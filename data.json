@@ -1,0 +1,1572 @@
+{
+  "aggiornato_alle": "2026-12-12T17:23:00.664624+00:00",
+  "soglia_alert_pct": 2.0,
+  "meteo": {
+    "localita": "Alonte (VI)",
+    "coordinate": {
+      "lat": 45.367,
+      "lon": 11.454
+    },
+    "attuale": {
+      "temperatura_c": 1.6,
+      "percepita_c": -1.3,
+      "umidita_pct": 97,
+      "pioggia_mm": 0.0,
+      "vento_kmh": 6.6,
+      "weather_code": 45
+    },
+    "previsioni_5_giorni": [
+      {
+        "data": "2026-12-12",
+        "temp_min": -0.9,
+        "temp_max": 7.1,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 48
+      },
+      {
+        "data": "2026-12-13",
+        "temp_min": -1.4,
+        "temp_max": 5.0,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 45
+      },
+      {
+        "data": "2026-12-14",
+        "temp_min": -0.7,
+        "temp_max": 7.1,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 3
+      },
+      {
+        "data": "2026-12-15",
+        "temp_min": -0.6,
+        "temp_max": 8.4,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 45
+      },
+      {
+        "data": "2026-12-16",
+        "temp_min": -0.4,
+        "temp_max": 5.7,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 45
+      }
+    ]
+  },
+  "tassi": {
+    "elenco": [
+      {
+        "id": "ECBDFR",
+        "nome": "Tasso Depositi BCE",
+        "area": "Eurozona",
+        "nota": "Tasso di riferimento principale BCE",
+        "valore_pct": 2.5,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-11",
+        "errore": null
+      },
+      {
+        "id": "DFF",
+        "nome": "Fed Funds Rate",
+        "area": "USA",
+        "nota": "Tasso effettivo Federal Reserve",
+        "valore_pct": 4.14,
+        "variazione_pt": 0.25,
+        "data_rilevazione": "2026-12-10",
+        "errore": null
+      },
+      {
+        "id": "IRLTLT01ITM156N",
+        "nome": "BTP 10 Anni (Rendimento)",
+        "area": "Italia",
+        "nota": "Titolo di Stato decennale italiano",
+        "valore_pct": 4.68,
+        "variazione_pt": 0.318,
+        "data_rilevazione": "2026-10-01",
+        "errore": null
+      },
+      {
+        "id": "IRLTLT01DEM156N",
+        "nome": "Bund 10 Anni (Rendimento)",
+        "area": "Germania",
+        "nota": "Benchmark decennale area Euro",
+        "valore_pct": 3.416,
+        "variazione_pt": -0.058,
+        "data_rilevazione": "2026-10-01",
+        "errore": null
+      },
+      {
+        "id": "DGS10",
+        "nome": "US Treasury 10 Anni",
+        "area": "USA",
+        "nota": "Rendimento decennale governativo USA",
+        "valore_pct": 4.93,
+        "variazione_pt": 0.01,
+        "data_rilevazione": "2026-12-10",
+        "errore": null
+      }
+    ],
+    "spread_btp_bund_bps": 126,
+    "tassi_reali": [
+      {
+        "area": "Eurozona",
+        "tasso_nominale_nome": "Tasso BCE",
+        "tasso_nominale_pct": 2.5,
+        "inflazione_yoy_pct": 4.01,
+        "data_inflazione": "2026-10-01",
+        "tasso_reale_pct": -1.51
+      },
+      {
+        "area": "USA",
+        "tasso_nominale_nome": "Fed Funds",
+        "tasso_nominale_pct": 4.14,
+        "inflazione_yoy_pct": 3.73,
+        "data_inflazione": "2026-11-01",
+        "tasso_reale_pct": 0.41
+      }
+    ]
+  },
+  "indici": [
+    {
+      "ticker": "FTSEMIB.MI",
+      "nome": "FTSE MIB",
+      "area": "Italia",
+      "prezzo": 49236.0,
+      "variazione_pct": -1.11,
+      "regime_vix": null
+    },
+    {
+      "ticker": "^STOXX50E",
+      "nome": "Euro Stoxx 50",
+      "area": "Eurozona",
+      "prezzo": 6075.43,
+      "variazione_pct": -0.74,
+      "regime_vix": null
+    },
+    {
+      "ticker": "^GSPC",
+      "nome": "S&P 500",
+      "area": "USA",
+      "prezzo": 7066.17,
+      "variazione_pct": 0.28,
+      "regime_vix": null
+    },
+    {
+      "ticker": "^NDX",
+      "nome": "Nasdaq 100",
+      "area": "USA",
+      "prezzo": 26312.85,
+      "variazione_pct": 1.28,
+      "regime_vix": null
+    },
+    {
+      "ticker": "^VIX",
+      "nome": "Indice VIX (Volatilità)",
+      "area": "USA",
+      "prezzo": 23.25,
+      "variazione_pct": -11.36,
+      "regime_vix": "Volatilità normale"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "AAPL",
+      "nome": "Apple",
+      "categoria": "Azioni",
+      "prezzo": 338.65,
+      "variazione_pct": -0.81,
+      "variazione_assoluta": -2.78,
+      "valuta": "USD",
+      "min_52w": 245.8435,
+      "max_52w": 358.54,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-10-30",
+          "chiusura": 344.3683
+        },
+        {
+          "data": "2026-11-02",
+          "chiusura": 338.0631
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 331.648
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 349.2447
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 343.9087
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 342.11
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 350.4237
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 348.2454
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 355.36
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 354.88
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 356.27
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 352.78
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 351.91
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 352.45
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 349.21
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 342.56
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 349.08
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 354.07
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 355.58
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 358.54
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 354.0
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 351.19
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 350.95
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 346.85
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 345.87
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 349.46
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 354.05
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 352.27
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 341.43
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 338.65
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "NVDA",
+      "nome": "Nvidia",
+      "categoria": "Azioni",
+      "prezzo": 127.53,
+      "variazione_pct": 1.56,
+      "variazione_assoluta": 1.96,
+      "valuta": "USD",
+      "min_52w": 125.3297,
+      "max_52w": 238.8582,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-10-30",
+          "chiusura": 204.3134
+        },
+        {
+          "data": "2026-11-02",
+          "chiusura": 201.7376
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 206.3602
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 199.8107
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 181.3102
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 186.3422
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 178.3849
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 168.6205
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 173.4528
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 165.9248
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 162.5901
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 155.8908
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 155.2119
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 150.7191
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 145.7471
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 125.3297
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 164.7866
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 155.1321
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 149.0618
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 150.2499
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 152.3066
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 156.42
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 151.72
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 150.57
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 138.81
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 130.87
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 129.86
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 132.82
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 125.57
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 127.53
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "AMZN",
+      "nome": "Amazon",
+      "categoria": "Azioni",
+      "prezzo": 252.39,
+      "variazione_pct": 1.0,
+      "variazione_assoluta": 2.5,
+      "valuta": "USD",
+      "min_52w": 198.79,
+      "max_52w": 284.02,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-10-30",
+          "chiusura": 240.35
+        },
+        {
+          "data": "2026-11-02",
+          "chiusura": 245.63
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 250.69
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 266.03
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 260.21
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 259.3
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 266.93
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 270.87
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 266.17
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 267.44
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 266.66
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 257.75
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 257.89
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 267.74
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 257.37
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 246.82
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 255.39
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 252.29
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 244.43
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 254.12
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 258.74
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 262.48
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 262.47
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 258.78
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 254.52
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 255.26
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 259.43
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 257.55
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 249.89
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 252.39
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "ISP.MI",
+      "nome": "Intesa Sanpaolo",
+      "categoria": "Azioni",
+      "prezzo": 5.609,
+      "variazione_pct": -1.3,
+      "variazione_assoluta": -0.074,
+      "valuta": "EUR",
+      "min_52w": 4.6225,
+      "max_52w": 6.6591,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-11-02",
+          "chiusura": 5.7311
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 5.7638
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 6.0478
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 6.0314
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 5.9467
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 6.1161
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 6.1537
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 6.067
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 6.0131
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 6.0295
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 6.0439
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 5.9592
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 5.8389
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 5.8216
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 5.681
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 5.838
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 5.686
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 5.496
+        },
+        {
+          "data": "2026-11-26",
+          "chiusura": 5.631
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 5.707
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 5.696
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 5.79
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 5.853
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 5.759
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 5.709
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 5.699
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 5.685
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 5.803
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 5.683
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 5.609
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "EURUSD=X",
+      "nome": "Euro / Dollaro USA",
+      "categoria": "Valute",
+      "prezzo": 1.0762,
+      "variazione_pct": -1.19,
+      "variazione_assoluta": -0.013,
+      "valuta": "USD",
+      "min_52w": 1.0762,
+      "max_52w": 1.2018,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-11-02",
+          "chiusura": 1.1157
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 1.1192
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 1.1207
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 1.1235
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 1.1228
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 1.1147
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 1.1222
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 1.1169
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 1.1095
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 1.105
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 1.1025
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 1.0998
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 1.0993
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 1.0972
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 1.097
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 1.0972
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 1.0908
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 1.0962
+        },
+        {
+          "data": "2026-11-26",
+          "chiusura": 1.097
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 1.0972
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 1.0933
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 1.0883
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 1.0858
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 1.0844
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 1.0813
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 1.0822
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 1.0871
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 1.0866
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 1.0892
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 1.0762
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "EURJPY=X",
+      "nome": "Euro / Yen Giapponese",
+      "categoria": "Valute",
+      "prezzo": 173.865,
+      "variazione_pct": -0.9,
+      "variazione_assoluta": -1.586,
+      "valuta": "JPY",
+      "min_52w": 173.444,
+      "max_52w": 187.558,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-11-02",
+          "chiusura": 175.918
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 176.71
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 177.595
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 177.909
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 176.821
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 176.448
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 177.295
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 177.253
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 177.223
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 176.659
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 176.158
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 175.437
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 175.335
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 174.867
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 175.168
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 174.374
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 173.444
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 174.579
+        },
+        {
+          "data": "2026-11-26",
+          "chiusura": 174.654
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 174.724
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 174.452
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 173.7
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 174.499
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 174.149
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 174.017
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 173.936
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 174.301
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 174.646
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 175.451
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 173.865
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "USDJPY=X",
+      "nome": "Dollaro USA / Yen",
+      "categoria": "Valute",
+      "prezzo": 161.56,
+      "variazione_pct": 0.29,
+      "variazione_assoluta": 0.466,
+      "valuta": "JPY",
+      "min_52w": 152.453,
+      "max_52w": 163.864,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-11-02",
+          "chiusura": 157.677
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 157.915
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 158.469
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 158.357
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 157.498
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 158.292
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 157.983
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 158.705
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 159.734
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 159.875
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 159.78
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 159.523
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 159.504
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 159.381
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 159.707
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 158.931
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 159.009
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 159.262
+        },
+        {
+          "data": "2026-11-26",
+          "chiusura": 159.215
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 159.281
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 159.561
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 159.611
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 160.71
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 160.578
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 160.935
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 160.74
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 160.332
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 160.734
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 161.094
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 161.56
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "GC=F",
+      "nome": "Oro (Futures)",
+      "categoria": "Materie Prime",
+      "prezzo": 3743.7,
+      "variazione_pct": -0.06,
+      "variazione_assoluta": -2.1001,
+      "valuta": "USD",
+      "min_52w": 3515.3999,
+      "max_52w": 5318.3999,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-10-30",
+          "chiusura": 3898.8999
+        },
+        {
+          "data": "2026-11-02",
+          "chiusura": 3969.6001
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 3940.3999
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 4073.0
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 4113.5
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 4074.8999
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 4114.5
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 4030.2
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 4000.5
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 3885.3
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 3886.3
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 3853.0
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 3864.2
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 3741.8999
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 3685.5
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 3515.3999
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 3651.3999
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 3561.8999
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 3535.8
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 3639.6001
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 3665.8
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 3627.7
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 3679.5
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 3770.8999
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 3783.3
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 3784.8
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 3797.1001
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 3801.8
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 3745.8
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 3743.7
+        }
+      ],
+      "errore": null
+    },
+    {
+      "ticker": "SI=F",
+      "nome": "Argento (Futures)",
+      "categoria": "Materie Prime",
+      "prezzo": 43.292,
+      "variazione_pct": -1.39,
+      "variazione_assoluta": -0.611,
+      "valuta": "USD",
+      "min_52w": 40.052,
+      "max_52w": 115.08,
+      "alert_soglia": false,
+      "storico_30d": [
+        {
+          "data": "2026-10-30",
+          "chiusura": 49.097
+        },
+        {
+          "data": "2026-11-02",
+          "chiusura": 50.72
+        },
+        {
+          "data": "2026-11-03",
+          "chiusura": 49.587
+        },
+        {
+          "data": "2026-11-04",
+          "chiusura": 52.12
+        },
+        {
+          "data": "2026-11-05",
+          "chiusura": 52.233
+        },
+        {
+          "data": "2026-11-06",
+          "chiusura": 51.803
+        },
+        {
+          "data": "2026-11-09",
+          "chiusura": 52.564
+        },
+        {
+          "data": "2026-11-10",
+          "chiusura": 51.101
+        },
+        {
+          "data": "2026-11-11",
+          "chiusura": 51.881
+        },
+        {
+          "data": "2026-11-12",
+          "chiusura": 49.972
+        },
+        {
+          "data": "2026-11-13",
+          "chiusura": 49.031
+        },
+        {
+          "data": "2026-11-16",
+          "chiusura": 46.785
+        },
+        {
+          "data": "2026-11-17",
+          "chiusura": 47.288
+        },
+        {
+          "data": "2026-11-18",
+          "chiusura": 44.999
+        },
+        {
+          "data": "2026-11-19",
+          "chiusura": 44.318
+        },
+        {
+          "data": "2026-11-20",
+          "chiusura": 41.035
+        },
+        {
+          "data": "2026-11-23",
+          "chiusura": 43.147
+        },
+        {
+          "data": "2026-11-24",
+          "chiusura": 40.76
+        },
+        {
+          "data": "2026-11-25",
+          "chiusura": 40.052
+        },
+        {
+          "data": "2026-11-27",
+          "chiusura": 43.167
+        },
+        {
+          "data": "2026-11-30",
+          "chiusura": 42.918
+        },
+        {
+          "data": "2026-12-01",
+          "chiusura": 42.798
+        },
+        {
+          "data": "2026-12-02",
+          "chiusura": 44.237
+        },
+        {
+          "data": "2026-12-03",
+          "chiusura": 45.926
+        },
+        {
+          "data": "2026-12-04",
+          "chiusura": 45.683
+        },
+        {
+          "data": "2026-12-07",
+          "chiusura": 44.634
+        },
+        {
+          "data": "2026-12-08",
+          "chiusura": 44.924
+        },
+        {
+          "data": "2026-12-09",
+          "chiusura": 45.467
+        },
+        {
+          "data": "2026-12-10",
+          "chiusura": 43.903
+        },
+        {
+          "data": "2026-12-11",
+          "chiusura": 43.292
+        }
+      ],
+      "errore": null
+    }
+  ],
+  "news_ai": {
+    "sintesi_giornata": "Analisi AI non disponibile in questo ciclo: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "notizie": [
+      {
+        "titolo": "Terminal container, ricavi in salita ma operatori indipendenti in calo",
+        "riassunto": "Cresce il fatturato dei terminal container in Italia. È quanto emerge da un’analisi economico finanziaria sul settore, messa a punto dal centro studi di Fedespedi. Ma, proprio basandosi sui numeri...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
+      },
+      {
+        "titolo": "«Così è nato il primo Villaggio di Natale italiano»",
+        "riassunto": "All’inizio era stata solo un’intuizione, dopo un viaggio a Rothenburg ob der Tauber, cittadina fortificata nel Land della Baviera, in Germania, sul colle che domina il fiume Tauber, lungo la...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cosi-e-nato-primo-villaggio-natale-italiano-AJbNWyiC"
+      },
+      {
+        "titolo": "Cambiare per resistere, la subfornitura meccanica trova nuove opportunità",
+        "riassunto": "Una trasformazione profonda, e per certi versi inevitabile, sta cambiando il volto della subfornitura meccanica italiana, che in Veneto trova una delle sue punte di diamante. La crisi di comparti...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
+      },
+      {
+        "titolo": "Usa, cinque milioni di download per la lavagna digitale made in Italy",
+        "riassunto": "L’app digitale creata dalla genovese Dot Next è utilizzata da oltre mille istituti scolastici e 50mila famiglie, in particolare negli Stati Uniti",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/usa-cinque-milioni-download-la-lavagna-digitale-made-italy-AJBVAQjC"
+      },
+      {
+        "titolo": "Contratto bancari, trattativa no stop per il rinnovo a fine gennaio",
+        "riassunto": "Dopo l’incontro sull’occupazione, il 21 dicembre Abi e i sindacati si rivedranno per parlare di Intelligenza artificiale. Archiviata l’Opas di Intesa su Mps, dal 25 al 29 gennaio si tenterà l’affondo",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
+      },
+      {
+        "titolo": "Lavoro irregolare, con il metodo Milano recuperati in un anno 668 milioni",
+        "riassunto": "Ci sono i 17.244 lavoratori in più nelle aziende fornitrici di BRT, i 7.423 assorbiti nell’ambito della riorganizzazione degli appalti di GLS, i 7.131 di Lidl e gli oltre tremila...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/lavoro-irregolare-il-metodo-milano-recuperati-un-anno-668-milioni-AJcajzhC"
+      },
+      {
+        "titolo": "Calzature, per il rinnovo del contratto in scadenza chiesto un aumento di 210 euro",
+        "riassunto": "I sindacati di categoria, Filctem, Femca e Uiltec hanno approvato la piattaforma per il triennio 2027-2029 che riguarda quasi 70mila lavoratori",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/calzature-il-rinnovo-contratto-scadenza-chiesto-aumento-210-euro-AJN5QXjC"
+      },
+      {
+        "titolo": "Grimaldi ordina cinque navi: commessa da 600 milioni di dollari",
+        "riassunto": "A pochi giorni dall’ordine (il 4 dicembre scorso) di cinque nuove navi pure car &amp; truck carrier da 11.500 ceu (<i>car equivalent unit</i>), il gruppo Grimaldi ha firmato un’ulteriore commessa...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
+      },
+      {
+        "titolo": "Sncf, 800 milioni di euro per lo sbarco con 15 Tgv sull’Alta velocità in Italia",
+        "riassunto": "La compagnia francese sarà in competizione con Fs e Italo: il debutto dal 2028",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
+      },
+      {
+        "titolo": "Istat, produzione industriale: +0,2% a ottobre, -1,9% su anno",
+        "riassunto": "A ottobre si stima che l’indice destagionalizzato della produzione industriale aumenti dello 0,2% rispetto a settembre. L’indice destagionalizzato mensile segna aumenti congiunturali per i beni di consumo e i beni...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/produzione-industriale-02percento-ottobre-19percento-anno-AJU4OriC"
+      },
+      {
+        "titolo": "Sardegna, continuità territoriale aerea: 96 milioni per la tratta Cagliari Roma",
+        "riassunto": "Un piano da 96 milioni di euro per garantire i collegamenti aerei in continuità territoriale, ossia a tariffe calmierate e fisse, sulla rotta Cagliari Roma e viceversa. A prevedere lo...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/sardegna-continuita-territoriale-aerea-96-milioni-la-tratta-cagliari-roma-AJJkfTiC"
+      },
+      {
+        "titolo": "Il progetto ForgIA sbarca a Dubai",
+        "riassunto": "Una serie di edifici in miniatura, in apparenza banali.</p> <p>Impressione “minimalista” fuorviante, tuttavia, perché il plastico posto davanti a noi, una volta materializzato in strutture reali, si sarà tradotto in...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/il-progetto-forgia-sbarca-dubai-AJWesffC"
+      },
+      {
+        "titolo": "L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi - Forbes Italia",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5\" target=\"_blank\">L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes Italia</font>",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Forbes Italia",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
+      },
+      {
+        "titolo": "Banche centrali, la previsione di Ing su Fed, Bce, BoE e BoJ di settembre 2026 - la Repubblica",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzhzUFc1Q3N2OXVadXU0anNMZ3VjUUlxOUREb2FKc1Y1MmtRcF9aRkNiZFoyMk5tbTJXdlJVV0VZNWhXb2tfRXFWR2lDTC1HV1h5MnlHREdqWk5LX1NSZmNWbG1wSXZGZlJyS1B6S2ZzcktIdnBqTkpmWVZBZklxR3p5YVNqa2VncEx0SjJIenRMbDg5cmlkY05FQUYzOGpXelR2X3c2dzdDMnhuc19MdXlDTUpuckRWLW1DZ1FiOWtqaGFGV2JmRnc5by1ma0d3TURmamxPM3JyVEg4TERLVXc5dlotRDdIcDlLN2VTd01lZUliWG1saW02LXZkSHVLd3pn?o",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "la Repubblica",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzhzUFc1Q3N2OXVadXU0anNMZ3VjUUlxOUREb2FKc1Y1MmtRcF9aRkNiZFoyMk5tbTJXdlJVV0VZNWhXb2tfRXFWR2lDTC1HV1h5MnlHREdqWk5LX1NSZmNWbG1wSXZGZlJyS1B6S2ZzcktIdnBqTkpmWVZBZklxR3p5YVNqa2VncEx0SjJIenRMbDg5cmlkY05FQUYzOGpXelR2X3c2dzdDMnhuc19MdXlDTUpuckRWLW1DZ1FiOWtqaGFGV2JmRnc5by1ma0d3TURmamxPM3JyVEg4TERLVXc5dlotRDdIcDlLN2VTd01lZUliWG1saW02LXZkSHVLd3pn?oc=5"
+      },
+      {
+        "titolo": "Fed e tassi, i mercati guardano a Jackson Hole per capire le prossime mosse - Corriere della Sera",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPUUxUQ1VpQkNHRjhfSS1Fd1JMTG83Y0d1UXRqOUJNOHpNSnRJczdJWHZ5UVAxUkMtekZNdTFGUHg3Y1ZuNmF2U0R4RkNjSmlRUEdYYXo2aThQR1VTcHBaTFYzanNVQkdYWGtVRV9YdDBMQUZxRkFlcDRlT0NnN0wtT25TeFNJbWVycC1pbFF5UEVxTmZVTTJOYnZPZVAyT1ItZndjSkFmU3JwVTYtV0hvNk03YU82Ty14OVZzejM1LVFSRjFnWjR4eE4zeGFQdllTVDJtZ3hYNHBWZlM4anhPbFVHZ3RJLUVoQnFUTW4zdFgzX2dLVndteDNseGRmYUJL0gGGAk",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Corriere della Sera",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUUxUQ1VpQkNHRjhfSS1Fd1JMTG83Y0d1UXRqOUJNOHpNSnRJczdJWHZ5UVAxUkMtekZNdTFGUHg3Y1ZuNmF2U0R4RkNjSmlRUEdYYXo2aThQR1VTcHBaTFYzanNVQkdYWGtVRV9YdDBMQUZxRkFlcDRlT0NnN0wtT25TeFNJbWVycC1pbFF5UEVxTmZVTTJOYnZPZVAyT1ItZndjSkFmU3JwVTYtV0hvNk03YU82Ty14OVZzejM1LVFSRjFnWjR4eE4zeGFQdllTVDJtZ3hYNHBWZlM4anhPbFVHZ3RJLUVoQnFUTW4zdFgzX2dLVndteDNseGRmYUJL0gGGAkFVX3lxTE5YNE5uWmNFeFFqaE9EdVJma2x1aW42azVWcENadmVrWlNMVGlSOUF5U1pIdXdTSGNuWFRTaEN1ZlFDZTNKQW9pbTRsVG1acUg4clVTcUZKczdsZlFoSTR6ZTE0M0xxM3RPajZLTjRldVJlY0s1X3N0SzNCMzVfTWk4YW94OEM1Yi11dzBBNzVxYnoyQ2R5UldrZEM5T1JOZjcwZldpczVCY2oxNmdaNDFURS1ZN3EzOTRtakJDeHpySG91VURtX0NGSnFWRU1Ma29KMktRWExiai0zQmxlWTJ5Yml2ZnZETG5xUUFzUGp1cVF5MU1qZVdhWldTYzNWcllSSlNsT1E?oc=5"
+      },
+      {
+        "titolo": "Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026 - Investing.com",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5\" target=\"_blank\">Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5"
+      },
+      {
+        "titolo": "Dopo Fed e Bce, Tokio alza i tassi. Lo spread della Francia a 100 punti - Il Messaggero",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEptZFlqTG1fX1otaDRoUjhqb1pVR1J2SmRWV0lnWHZwcXFWYkRHNmRwT1QzX3l4MlN3dS16aS11Tm9kc05BUUd0UDNOSERSU1F6ZVZkakE5VHRlZkhCeGNGMFdCMDR5c0tUVExYMFFKR0RFVzJhcGtuRHBvUERNWE9BQXZMOHIwa1hvd3VHcTJMUzZMbEdSMTA2QWE0dFBRdUkyNU5rNkRzNGxabGfSAawBQVVfeXFMTUVra0dPbkVGZHB2T091RWx3OHFwb19IUVZmRXZPMmJmeWZrNV9DWkdSU2tHRjJjOVVoOUJOaEt0WnRhMmgyZjZLaUJxRzlxcnBlMG",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Messaggero",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEptZFlqTG1fX1otaDRoUjhqb1pVR1J2SmRWV0lnWHZwcXFWYkRHNmRwT1QzX3l4MlN3dS16aS11Tm9kc05BUUd0UDNOSERSU1F6ZVZkakE5VHRlZkhCeGNGMFdCMDR5c0tUVExYMFFKR0RFVzJhcGtuRHBvUERNWE9BQXZMOHIwa1hvd3VHcTJMUzZMbEdSMTA2QWE0dFBRdUkyNU5rNkRzNGxabGfSAawBQVVfeXFMTUVra0dPbkVGZHB2T091RWx3OHFwb19IUVZmRXZPMmJmeWZrNV9DWkdSU2tHRjJjOVVoOUJOaEt0WnRhMmgyZjZLaUJxRzlxcnBlMGVvSEFGRTVKQ2ZZejVxSXVjY1NnSnE5czZXRTRDNlF0VEZzU3U2ZEhoajA5R29GdjhZTTZSQjh0bnQyREpQYjlESTVzbjNyNURkU19kQmlqdTlRMk85b2RJYQ?oc=5"
+      },
+      {
+        "titolo": "Warsh: la Fed USA deciderà sul rialzo dei tassi tra 4 settimane - Euronews.com",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLTB5YVVfanJyeExWM1ZVVTFKLUFHT0VEWUQyaUdqMnV5UTNzSzdBYl9BUWNmc2xKSE03SXdxZFRVamRNaXVpQU51UFJrTmVsZkFWQ3RJWTZlWGVnQko1NEs5eDNjZmE3VFdram9ONEVldEN0cDdtRGlrbkQ0QVE3OU5WSGZZeWJiNnRyYUh6T2hNaUlkbXFCVTlsUkJKUEh6NnJaV294WUM?oc=5\" target=\"_blank\">Warsh: la Fed USA deciderà sul rialzo dei tassi tra 4 settimane</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Euronews.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLTB5YVVfanJyeExWM1ZVVTFKLUFHT0VEWUQyaUdqMnV5UTNzSzdBYl9BUWNmc2xKSE03SXdxZFRVamRNaXVpQU51UFJrTmVsZkFWQ3RJWTZlWGVnQko1NEs5eDNjZmE3VFdram9ONEVldEN0cDdtRGlrbkQ0QVE3OU5WSGZZeWJiNnRyYUh6T2hNaUlkbXFCVTlsUkJKUEh6NnJaV294WUM?oc=5"
+      }
+    ],
+    "operazioni_evidenza": [],
+    "appuntamenti_macro": [],
+    "aspettative_mercato": {
+      "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
+      "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
+      "valute_materie_prime": "Dati di consenso non disponibili in questo ciclo."
+    },
+    "concetto_del_giorno": {
+      "termine": "Tasso di Interesse Reale",
+      "spiegazione": "Il tasso di interesse reale misura il rendimento effettivo di un investimento o il costo reale del denaro al netto dell'inflazione. Secondo l'equazione di Fisher, è approssimato dalla differenza tra il tasso nominale e il tasso di inflazione attesa o corrente.",
+      "collegamento_oggi": "Permette di valutare se la politica monetaria di BCE e Fed è effettivamente restrittiva."
+    }
+  }
+}
