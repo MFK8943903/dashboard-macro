@@ -2,8 +2,8 @@ name: Aggiorna Dashboard Macro e News AI
 
 on:
   schedule:
-    # Ogni 30 minuti (orario UTC)
-    - cron: "*/30 * * * *"
+    # Ogni 60 minuti (orario UTC)
+    - cron: "*/60 * * * *"
   workflow_dispatch:
     # Consente avvio manuale dalla scheda Actions di GitHub
 
