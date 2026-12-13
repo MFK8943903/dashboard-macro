@@ -4,6 +4,7 @@ import io
 import json
 import os
 from typing import Literal
+from zoneinfo import ZoneInfo
 
 import feedparser
 from google import genai
@@ -98,16 +99,33 @@ RSS_FEEDS = [
     "https://news.google.com/rss/search?q=(riunione+BCE+OR+riunione+Fed+OR+dati+inflazione+OR+PIL+Eurozona+OR+calendario+economico)+settimana&hl=it&gl=IT&ceid=IT:it",
     # Previsioni, outlook e aspettative su borse, tassi e valute
     "https://news.google.com/rss/search?q=(previsioni+OR+outlook+OR+attese+OR+taglio+tassi+OR+target)+borse+BCE+Fed+euro+dollaro&hl=it&gl=IT&ceid=IT:it",
+    # Bilancio settimanale dei mercati (utile per il riepilogo del weekend)
+    "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
 GEMINI_MODEL = "gemini-3.8-flash"
-MAX_RAW_ITEMS = 65
+MAX_RAW_ITEMS = 70
 MAX_OUTPUT_NEWS = 18
 
 
 # ==============================================================================
 # 2. SCHEMA DI OUTPUT STRUTTURATO PER GEMINI
 # ==============================================================================
+
+
+class PuntoQuadroGiornata(BaseModel):
+  ambito: str = Field(description="Breve etichetta (es. 'Mercati & Borse', 'Macro & Tassi', 'Focus Riapertura')")
+  testo: str = Field(description="Analisi chiara di 2 frasi con fatti concreti e implicazioni")
+
+
+class RiepilogoSettimanaleWeekend(BaseModel):
+  titolo: str = Field(description="Titolo sintetico della settimana appena trascorsa")
+  punti_chiave: list[str] = Field(
+      description="4 o 5 punti elenco dettagliati con i principali avvenimenti economici, finanziari e geopolitici della settimana precedente"
+  )
+  bilancio_mercati: str = Field(
+      description="Sintesi di 2-3 frasi su come si sono mossi indici, tassi, valute e materie prime nell'intera settimana"
+  )
 
 
 class NotiziaFiltrata(BaseModel):
@@ -173,8 +191,12 @@ class ConcettoEconomico(BaseModel):
 
 
 class RisultatoAnalisiAI(BaseModel):
-  sintesi_giornata: str = Field(
-      description="Breve quadro di 2-3 righe su mercati, macro e temi chiave"
+  quadro_punti: list[PuntoQuadroGiornata] = Field(
+      description="Esattamente 3 punti chiave approfonditi sul quadro della giornata/mercati"
+  )
+  riepilogo_settimana: RiepilogoSettimanaleWeekend | None = Field(
+      default=None,
+      description="Compilare SOLO se è sabato o domenica; altrimenti null",
   )
   notizie: list[NotiziaFiltrata]
   operazioni_evidenza: list[OperazioneAziendale] = Field(
@@ -251,7 +273,7 @@ def fetch_meteo(lat: float, lon: float, tz: str) -> dict:
 
 
 # ==============================================================================
-# 4. RACCOLTA TASSI, INFLAZIONE E TASSO REALE STIMATO (FRED CSV PUBBLICI)
+# 4. RACCOLTA TASSI, SERIE PER MINIGRAFICI E TASSO REALE (FRED CSV PUBBLICI)
 # ==============================================================================
 
 
@@ -285,6 +307,7 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
         "valore_pct": None,
         "variazione_pt": None,
         "data_rilevazione": None,
+        "storico_breve": [],
         "errore": None,
     }
     try:
@@ -296,6 +319,8 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
         record["valore_pct"] = round(last_val, 3)
         record["data_rilevazione"] = last_date
         record["variazione_pt"] = delta
+        # Ultimi 24 punti validi per minigrafico sparkline
+        record["storico_breve"] = [round(v, 3) for _, v in rows[-24:]]
         by_id[s["id"]] = round(last_val, 3)
     except Exception as exc:
       record["errore"] = str(exc)
@@ -349,7 +374,7 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
 
 
 # ==============================================================================
-# 5. RACCOLTA INDICI, VIX E WATCHLIST CON STORICO 30 GIORNI (YFINANCE)
+# 5. RACCOLTA INDICI (CON MINIGRAFICO), VIX E WATCHLIST (CAP + VOLUMI)
 # ==============================================================================
 
 
@@ -363,15 +388,17 @@ def fetch_market_indices(indices_map: dict) -> list[dict]:
         "prezzo": None,
         "variazione_pct": None,
         "regime_vix": None,
+        "storico_breve": [],
     }
     try:
       tk = yf.Ticker(symbol)
-      hist = tk.history(period="10d")
+      hist = tk.history(period="1mo")
       if hist is not None and not hist.empty and "Close" in hist.columns:
         closes = hist["Close"].dropna()
         if len(closes) >= 1:
           ultimo = float(closes.iloc[-1])
           item["prezzo"] = round(ultimo, 2)
+          item["storico_breve"] = [round(float(v), 2) for v in closes.tail(15)]
           if len(closes) >= 2 and float(closes.iloc[-2]) != 0:
             prev = float(closes.iloc[-2])
             item["variazione_pct"] = round(((ultimo - prev) / prev) * 100.0, 2)
@@ -400,6 +427,8 @@ def fetch_watchlist(tickers_map: dict) -> list[dict]:
         "variazione_pct": None,
         "variazione_assoluta": None,
         "valuta": None,
+        "capitalizzazione": None,
+        "volume": None,
         "min_52w": None,
         "max_52w": None,
         "alert_soglia": False,
@@ -429,12 +458,16 @@ def fetch_watchlist(tickers_map: dict) -> list[dict]:
           item["min_52w"] = round(float(closes.min()), 4)
           item["max_52w"] = round(float(closes.max()), 4)
 
-          # Serie storica ultimi 30 giorni di borsa per grafico interattivo
           recent = closes.tail(30)
           item["storico_30d"] = [
               {"data": idx.strftime("%Y-%m-%d"), "chiusura": round(float(val), 4)}
               for idx, val in recent.items()
           ]
+
+        if "Volume" in hist.columns:
+          vols = hist["Volume"].dropna()
+          if len(vols) >= 1 and float(vols.iloc[-1]) > 0:
+            item["volume"] = int(vols.iloc[-1])
 
       fast = getattr(tk, "fast_info", None)
       if fast:
@@ -445,6 +478,15 @@ def fetch_watchlist(tickers_map: dict) -> list[dict]:
           lp = getattr(fast, "last_price", None)
           if lp is not None:
             item["prezzo"] = round(float(lp), 4)
+
+        mcap = getattr(fast, "market_cap", None)
+        if mcap is not None and float(mcap) > 0:
+          item["capitalizzazione"] = float(mcap)
+
+        if item["volume"] is None:
+          lvol = getattr(fast, "last_volume", None)
+          if lvol is not None and float(lvol) > 0:
+            item["volume"] = int(lvol)
 
     except Exception as exc:
       item["errore"] = str(exc)
@@ -498,7 +540,50 @@ def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list
 # ==============================================================================
 
 
-def analizza_con_gemini(raw_news: list[dict], oggi_str: str) -> dict:
+def build_market_context_summary(indici: list[dict], tassi: dict, watchlist: list[dict]) -> str:
+  idx_parts = [
+      f"{i['nome']}: {i['prezzo']} ({i['variazione_pct']}%)"
+      for i in indici
+      if i.get("prezzo") is not None
+  ]
+  rate_parts = [
+      f"{r['nome']}: {r['valore_pct']}%"
+      for r in tassi.get("elenco", [])
+      if r.get("valore_pct") is not None
+  ]
+  wl_parts = [
+      f"{w['nome']}: {w['prezzo']} ({w['variazione_pct']}%)"
+      for w in watchlist
+      if w.get("prezzo") is not None
+  ]
+  return (
+      f"Indici: {', '.join(idx_parts)} | "
+      f"Tassi/Rendimenti: {', '.join(rate_parts)} (Spread BTP-Bund: {tassi.get('spread_btp_bund_bps')} pb) | "
+      f"Watchlist: {', '.join(wl_parts)}"
+  )
+
+
+def analizza_con_gemini(
+    raw_news: list[dict],
+    oggi_str: str,
+    giorno_settimana_it: str,
+    is_weekend: bool,
+    market_context: str,
+) -> dict:
+  fallback_punti = [
+      {
+          "ambito": "Mercati & Borse",
+          "testo": "Dati di mercato aggiornati in tabella; analisi AI non disponibile in questo ciclo.",
+      },
+      {
+          "ambito": "Macro & Tassi",
+          "testo": "Monitorare l'andamento dei rendimenti governativi e lo spread BTP-Bund.",
+      },
+      {
+          "ambito": "Focus Operativo",
+          "testo": "Verificare i prossimi appuntamenti macroeconomici in calendario.",
+      },
+  ]
   fallback_aspettative = {
       "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
       "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
@@ -516,7 +601,8 @@ def analizza_con_gemini(raw_news: list[dict], oggi_str: str) -> dict:
 
   if not raw_news:
     return {
-        "sintesi_giornata": "Nessuna notizia grezza recuperata dai feed RSS.",
+        "quadro_punti": fallback_punti,
+        "riepilogo_settimana": None,
         "notizie": [],
         "operazioni_evidenza": [],
         "appuntamenti_macro": [],
@@ -527,7 +613,8 @@ def analizza_con_gemini(raw_news: list[dict], oggi_str: str) -> dict:
   api_key = os.getenv("GEMINI_API_KEY")
   if not api_key:
     return {
-        "sintesi_giornata": "GEMINI_API_KEY non impostata: mostro notizie non filtrate.",
+        "quadro_punti": fallback_punti,
+        "riepilogo_settimana": None,
         "notizie": [
             {
                 "titolo": n["titolo"],
@@ -548,30 +635,41 @@ def analizza_con_gemini(raw_news: list[dict], oggi_str: str) -> dict:
 
   client = genai.Client(api_key=api_key)
 
+  weekend_instruction = (
+      "OGGI È WEEKEND (sabato o domenica, mercati chiusi): DEVI compilare anche il campo "
+      "'riepilogo_settimana' con un bilancio completo e ben strutturato dei principali avvenimenti "
+      "economici, finanziari, societari e politici della settimana appena trascorsa."
+      if is_weekend
+      else "OGGI È UN GIORNO FERIALE: imposta 'riepilogo_settimana' a null."
+  )
+
   prompt = f"""
-Data odierna: {oggi_str}.
+Data odierna: {oggi_str} ({giorno_settimana_it}).
+Contesto numerico dei mercati in questo momento:
+{market_context}
+
 Sei un analista economico e finanziario che prepara una dashboard per un imprenditore
 e per due studenti universitari di economia.
 
-Analizza l'elenco di notizie RSS in ingresso (in formato JSON) e produci:
-1. "notizie": rimuovi duplicati e cronaca minore; seleziona fino a {MAX_OUTPUT_NEWS} notizie rilevanti negli ambiti:
+Analizza le notizie RSS e il contesto di mercato e produci:
+1. "quadro_punti": ESATTAMENTE 3 punti chiave ben argomentati (ciascuno con 'ambito' e 'testo' di 2 frasi):
+   - Punto 1: cosa ha guidato borse, indici e asset nella seduta (o nell'ultima chiusura se weekend) usando anche i dati numerici forniti sopra.
+   - Punto 2: quadro macroeconomico, tassi BCE/Fed, rendimenti e politica economica.
+   - Punto 3: temi chiave e driver da monitorare nelle prossime sedute (o alla riapertura dei mercati).
+2. "riepilogo_settimana": {weekend_instruction}
+3. "notizie": rimuovi duplicati e cronaca minore; seleziona fino a {MAX_OUTPUT_NEWS} notizie rilevanti negli ambiti:
    - Economia
    - Tassi & Politica Monetaria
    - Operazioni Aziendali
    - Politica Essenziale
    Per ciascuna scrivi un riassunto chiaro in 1-2 frasi in italiano, mantenendo esattamente il "link" originale.
-2. "operazioni_evidenza": estrai fino a 4 operazioni aziendali straordinarie di grande rilevanza
-   (M&A, fusioni, acquisizioni, OPA, IPO, trimestrali fuori dalle attese o cambi ai vertici) evidenziando
-   società coinvolte, tipologia, dettagli e impatto atteso.
-3. "appuntamenti_macro": estrai fino a 6 prossimi appuntamenti macroeconomici o riunioni di banche centrali
+4. "operazioni_evidenza": estrai fino a 4 operazioni aziendali straordinarie di grande rilevanza
+   (M&A, fusioni, acquisizioni, OPA, IPO, trimestrali fuori dalle attese o cambi ai vertici).
+5. "appuntamenti_macro": estrai fino a 6 prossimi appuntamenti macroeconomici o riunioni di banche centrali
    che risultano imminenti dalle notizie. Non inventare date se non presenti nel testo.
-4. "aspettative_mercato": sintetizza le attese e il consenso degli operatori su:
-   - indici_azioni (outlook borse e settori)
-   - tassi_banche_centrali (attese su prossime mosse BCE e Fed)
-   - valute_materie_prime (attese su EUR/USD, Yen, Oro/energia)
-5. "concetto_del_giorno": scegli un concetto tecnico di economia o finanza collegato alle notizie di oggi,
+6. "aspettative_mercato": sintetizza le attese e il consenso degli operatori su indici/azioni, tassi BCE/Fed e valute/materie prime.
+7. "concetto_del_giorno": scegli un concetto tecnico di economia o finanza collegato alle notizie di oggi,
    spiegalo in modo chiaro e universitario in 3-4 righe e collegalo a un fatto del giorno.
-6. "sintesi_giornata": breve quadro di 2-3 righe sui temi chiave della giornata.
 
 Notizie in ingresso:
 {json.dumps(raw_news, ensure_ascii=False)}
@@ -584,14 +682,19 @@ Notizie in ingresso:
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
             response_schema=RisultatoAnalisiAI,
-            temperature=0.2,
+            temperature=0.25,
         ),
     )
     parsed_result = RisultatoAnalisiAI.model_validate_json(response.text)
-    return parsed_result.model_dump()
+    data = parsed_result.model_dump()
+    if not is_weekend:
+      data["riepilogo_settimana"] = None
+    return data
   except Exception as exc:
+    fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({exc})."
     return {
-        "sintesi_giornata": f"Analisi AI non disponibile in questo ciclo: {exc}",
+        "quadro_punti": fallback_punti,
+        "riepilogo_settimana": None,
         "notizie": [
             {
                 "titolo": n["titolo"],
@@ -618,17 +721,41 @@ Notizie in ingresso:
 
 def main() -> None:
   now_utc = datetime.now(timezone.utc)
-  oggi_str = now_utc.strftime("%Y-%m-%d")
+  now_rome = now_utc.astimezone(ZoneInfo(TIMEZONE))
+  oggi_str = now_rome.strftime("%Y-%m-%d")
+
+  giorni_it = [
+      "Lunedì",
+      "Martedì",
+      "Mercoledì",
+      "Giovedì",
+      "Venerdì",
+      "Sabato",
+      "Domenica",
+  ]
+  weekday_idx = now_rome.weekday()  # 5 = Sabato, 6 = Domenica
+  giorno_settimana_it = giorni_it[weekday_idx]
+  is_weekend = weekday_idx in (5, 6)
 
   meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
   tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
   indici = fetch_market_indices(MARKET_INDICES)
   watchlist = fetch_watchlist(WATCHLIST_TICKERS)
   raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
-  ai_output = analizza_con_gemini(raw_news, oggi_str)
+
+  market_context = build_market_context_summary(indici, tassi, watchlist)
+  ai_output = analizza_con_gemini(
+      raw_news=raw_news,
+      oggi_str=oggi_str,
+      giorno_settimana_it=giorno_settimana_it,
+      is_weekend=is_weekend,
+      market_context=market_context,
+  )
 
   output = {
       "aggiornato_alle": now_utc.isoformat(),
+      "giorno_settimana": giorno_settimana_it,
+      "is_weekend": is_weekend,
       "soglia_alert_pct": ALERT_THRESHOLD_PCT,
       "meteo": meteo,
       "tassi": tassi,
@@ -641,7 +768,8 @@ def main() -> None:
     json.dump(output, f, ensure_ascii=False, indent=2)
 
   print(
-      f"Completato: {len(indici)} indici, {len(tassi.get('elenco', []))} tassi, "
+      f"Completato ({giorno_settimana_it}, weekend={is_weekend}): "
+      f"{len(indici)} indici, {len(tassi.get('elenco', []))} tassi, "
       f"{len(watchlist)} asset, {len(ai_output.get('notizie', []))} notizie salvate in data.json"
   )
 
