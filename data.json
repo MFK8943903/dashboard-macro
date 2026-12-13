@@ -1,5 +1,5 @@
 {
-  "aggiornato_alle": "2026-12-13T15:55:03.791874+00:00",
+  "aggiornato_alle": "2026-12-13T16:08:21.636433+00:00",
   "giorno_settimana": "Domenica",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
@@ -10,11 +10,11 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 2.4,
-      "percepita_c": 0.3,
+      "temperatura_c": 2.2,
+      "percepita_c": -0.1,
       "umidita_pct": 94,
       "pioggia_mm": 0.0,
-      "vento_kmh": 2.2,
+      "vento_kmh": 2.5,
       "weather_code": 1
     },
     "previsioni_5_giorni": [
@@ -1629,31 +1629,50 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "L'ultima ottava si è conclusa evidenziando una marcata divergenza geografica, con Wall Street sostenuta dal comparto tecnologico come dimostrano i progressi di Nasdaq 100 (+1,28%) ed S&P 500 (+0,28%), mentre i listini europei hanno archiviato la seduta in territorio negativo con il FTSE MIB a 49.236 punti (-1,11%) e l'Euro Stoxx 50 a -0,74%. Il calo dell'indice VIX a 23,25 (-11,36%) segnala un parziale assorbimento delle tensioni a breve termine, nonostante le vendite abbiano penalizzato titoli finanziari come Intesa Sanpaolo (-1,30%)."
+        "testo": "L'ultima ottava si è chiusa con una netta divergenza geografica: l'azionario europeo ha accusato forti realizzi, con il FTSE MIB a 49.236,0 punti (-1,11%) e l'Euro Stoxx 50 a 6.075,43 (-0,74%), zavorrati dalle vendite sul comparto bancario come Intesa Sanpaolo (-1,3%). Al contrario, Wall Street ha trovato slancio grazie ai titoli tecnologici, portando il Nasdaq 100 a 26.312,85 (+1,28%) spinto da Nvidia (+1,56%) e Amazon (+1,0%), mentre l'indice VIX è sceso dell'11,36% a 23,25 punti pur segnalando una prudenza ancora tangibile."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "Il quadro monetario resta dominato dalla divergenza nelle politiche di rifinanziamento, con i tassi di deposito BCE fermi al 2,50% e i Fed Funds al 4,14%. Sul fronte obbligazionario governativo i rendimenti decennali rimangono elevati, attestandosi al 4,68% per il BTP italiano e al 4,93% per l'US Treasury, con lo spread BTP-Bund stabile a 126 punti base a fronte di una produzione industriale italiana in modesto recupero mensile (+0,2% a ottobre)."
+        "testo": "I mercati obbligazionari riflettono il rigore delle banche centrali, con il tasso depositi della BCE fermo al 2,50% e i Fed Funds al 4,14%. Negli Stati Uniti il rendimento del Treasury decennale si attesta al 4,93%, mentre in Europa il Bund viaggia al 3,416% e il BTP decennale al 4,68%, mantenendo lo spread BTP-Bund stabile nell'intorno dei 126 punti base a fronte di una produzione industriale italiana che mostra un recupero congiunturale modesto dello 0,2% ma resta in calo dell'1,9% su base annua."
       },
       {
         "ambito": "Focus Riapertura",
-        "testo": "Alla riapertura degli scambi gli operatori valuteranno la tenuta del dollaro dopo la flessione dell'euro scivolato a 1,0762 e l'evoluzione delle commodity con l'oro stabile a 3.743,7 dollari l'oncia. L'attenzione degli investitori sarà rivolta alle prossime indicazioni sui bilanci aziendali e alle trattative contrattuali nei settori strategici dei trasporti e dei servizi finanziari."
+        "testo": "Alla riapertura di lunedì gli operatori valuteranno la tenuta del dollaro, con il cambio EUR/USD scivolato a 1,0762 (-1,19%) e il dollaro/yen salito a 161,56, alimentato dai differenziali di rendimento transatlantici. Sotto la lente anche le quotazioni delle materie prime con l'oro stabile a 3.743,7 dollari l'oncia, mentre sul fronte industriale si monitoreranno gli impatti dei piani di investimento nella logistica e nei trasporti marittimi e ferroviari."
       }
     ],
     "riepilogo_settimana": {
-      "titolo": "Settimana di divergenza transatlantica tra resilienza tech Usa e cautela manifatturiera europea",
+      "titolo": "Settimana di divergenza tra tech USA ed Europa, con tassi elevati e manovre nei trasporti",
       "punti_chiave": [
-        "I listini azionari statunitensi hanno registrato una tenuta migliore rispetto a quelli europei, trainati dagli acquisti sui grandi nomi dei semiconduttori come Nvidia (+1,56%) e sulla distribuzione tech come Amazon (+1,00%).",
-        "In Europa il sentiment è rimasto prudente a causa dei dati contrastanti dell'economia reale, evidenziati dalla produzione industriale italiana in aumento congiunturale dello 0,2% ma ancora in contrazione annua del -1,9%.",
-        "Sul fronte corporate spiccano le manovre nel trasporto e nella logistica, con la maxi commessa marittima da 600 milioni di dollari firmata da Grimaldi e il piano di investimenti da 800 milioni di SNCF per lanciare convogli TGV sull'alta velocità italiana.",
-        "Le relazioni industriali in Italia sono entrate nel vivo con i rinnovi contrattuali per il comparto calzaturiero e l'avvio del confronto ABI-sindacati incentrato sull'impatto dell'intelligenza artificiale e la gestione del personale dopo l'archiviazione delle grandi aggregazioni bancarie."
+        "Divergenza sui listini azionari: debolezza per le piazze europee colpite dal ribasso dei finanziari, mentre il Nasdaq ha toccato nuovi massimi grazie al rinnovato vigore dei megacap dell'intelligenza artificiale.",
+        "Resilienza dei rendimenti sovrani: Treasury al 4,93% e Bund oltre il 3,40%, a conferma del consenso circa un percorso di politica monetaria prudente da parte di Fed e BCE senza tagli anticipati.",
+        "Macroeconomia italiana in chiaroscuro: la produzione industriale a ottobre ha registrato un lieve rimbalzo congiunturale (+0,2%) ma certifica una contrazione dell'1,9% rispetto allo scorso anno.",
+        "Grandi manovre nei trasporti e nella logistica: Grimaldi ha deliberato una commessa navale da 600 milioni di dollari e il gruppo francese Sncf ha annunciato un piano da 800 milioni per l'Alta Velocità italiana.",
+        "Tensioni contrattuali e lavoro: avviate le trattative per i rinnovi contrattuali nei settori calzature e bancario, mentre le indagini sul lavoro negli appalti della logistica hanno permesso il recupero di 668 milioni di euro."
       ],
-      "bilancio_mercati": "Nel corso della settimana i mercati azionari hanno visto il Nasdaq sovraperformare le borse dell'Eurozona, zavorrate dai titoli ciclici e industriali. I rendimenti obbligazionari si sono mantenuti su livelli restrittivi sia negli Stati Uniti (Treasury al 4,93%) che in Italia (BTP al 4,68%), mantenendo lo spread a 126 punti base. Il dollaro ha guadagnato terreno contro le principali valute portando l'EUR/USD a 1,0762, mentre l'oro ha consolidato le quotazioni attorno ai 3.743 dollari l'oncia."
+      "bilancio_mercati": "Nell'arco della settimana gli indici americani hanno confermato un tono costruttivo guidato dal tech (S&P 500 +0,28%, Nasdaq 100 +1,28%), a fronte di vendite sui listini europei (FTSE MIB -1,11%). Il dollaro ha guadagnato terreno contro tutte le principali valute portando l'EUR/USD a 1,0762 e l'USD/JPY a 161,56, mentre i rendimenti obbligazionari sono rimasti sostenuti sui massimi di periodo. Tra le materie prime, l'oro ha consolidato sui massimi storici a 3.743,7 dollari l'oncia e l'argento si è attestato a 43,68 dollari."
     },
     "notizie": [
       {
-        "titolo": "Produzione industriale Istat: +0,2% a ottobre, contrazione del -1,9% su anno",
-        "riassunto": "La produzione industriale italiana mostra a ottobre un lieve rimbalzo congiunturale trainato dai beni di consumo, ma evidenzia ancora fragilità strutturale su base annua. Il dato conferma un recupero lento del settore manifatturiero in un contesto di domanda aggregata moderata.",
+        "titolo": "Grimaldi ordina cinque navi con una commessa da 600 milioni di dollari",
+        "riassunto": "Il gruppo marittimo Grimaldi consolida la propria flotta mercantile con un ordine da 600 milioni di dollari per cinque unità car carrier, rafforzando la leadership globale nella logistica automotive.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
+      },
+      {
+        "titolo": "Sncf investe 800 milioni per entrare nell'Alta Velocità italiana con 15 TGV",
+        "riassunto": "La compagnia ferroviaria statale francese investirà 800 milioni di euro per sfidare Trenitalia e Italo dal 2028, incrementando la concorrenza infrastrutturale nel mercato dei trasporti.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
+      },
+      {
+        "titolo": "Produzione industriale Istat: +0,2% congiunturale a ottobre ma -1,9% su base annua",
+        "riassunto": "La produzione industriale italiana mostra una lieve ripresa mensile trainata dai beni di consumo, ma il dato tendenziale evidenzia il persistere di una debolezza strutturale del manifatturiero.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1661,35 +1680,17 @@
         "link": "https://www.ilsole24ore.com/art/produzione-industriale-02percento-ottobre-19percento-anno-AJU4OriC"
       },
       {
-        "titolo": "Sncf investe 800 milioni di euro per l'ingresso nell'Alta velocità italiana",
-        "riassunto": "La compagnia ferroviaria francese lancia un piano per introdurre 15 convogli TGV sui binari italiani dal 2028 in concorrenza con Trenitalia e Italo. L'investimento amplia l'offerta commerciale e accentua la competizione sui corridoi di trasporto strategici del Paese.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
-      },
-      {
-        "titolo": "Gruppo Grimaldi ordina cinque nuove navi con commessa da 600 milioni di dollari",
-        "riassunto": "L'armatore partenopeo rafforza la flotta con un nuovo ordine di navi car & truck carrier da 11.500 ceu per un controvalore di oltre mezzo miliardo di dollari. L'operazione punta sull'ammodernamento ecologico e sull'efficienza di scala nelle rotte marittime globali.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
-      },
-      {
-        "titolo": "Contratto bancari: confronto su intelligenza artificiale e trattative a gennaio",
-        "riassunto": "Abi e organizzazioni sindacali fissano la sessione negoziale del 21 dicembre focalizzata sulle nuove tecnologie e preparano il rush finale di fine gennaio per il rinnovo contrattuale. Il superamento delle manovre straordinarie di M&A bancario consente alle parti di concentrarsi su assetti e livelli salariali.",
+        "titolo": "Contratto bancari: trattativa serrata verso il rinnovo fissato a fine gennaio",
+        "riassunto": "Abi e sindacati accelerano il confronto su occupazione e intelligenza artificiale per giungere all'accordo contrattuale definitivo entro fine gennaio dopo il superamento delle tensioni societarie.",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
       },
       {
-        "titolo": "Contrasto al caporalato e lavoro irregolare: metodo Milano recupera 668 milioni",
-        "riassunto": "Le inchieste e i controlli nella logistica e grande distribuzione lombarda portano alla regolarizzazione di decine di migliaia di contratti di fornitura e all'emersione di gettito fiscale. L'azione migliora la trasparenza delle filiere e la tutela della concorrenza legale tra operatori.",
+        "titolo": "Lavoro irregolare e appalti: con il modello Milano recuperati 668 milioni di euro",
+        "riassunto": "Le inchieste e gli accordi nei comparti logistica e grande distribuzione hanno portato all'assunzione diretta di oltre 30mila addetti e al versamento di cospicue entrate all'erario.",
         "categoria": "Politica Essenziale",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1697,8 +1698,8 @@
         "link": "https://www.ilsole24ore.com/art/lavoro-irregolare-il-metodo-milano-recuperati-un-anno-668-milioni-AJcajzhC"
       },
       {
-        "titolo": "Terminal container italiani: fatturato in crescita ma calano gli operatori indipendenti",
-        "riassunto": "Il report di Fedespedi evidenzia un incremento dei ricavi per i porti italiani affiancato da un processo di forte consolidamento societario guidato dai grandi vettori globali. Si riduce lo spazio economico per le imprese terminaliste non integrate verticalmente.",
+        "titolo": "Terminal container: fatturato in crescita ma calano gli operatori indipendenti",
+        "riassunto": "L'analisi Fedespedi segnala l'aumento dei ricavi nei porti italiani, accompagnato tuttavia da una progressiva concentrazione guidata dai grandi vettori globali a scapito dei terminalisti autonomi.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1706,26 +1707,17 @@
         "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
       },
       {
-        "titolo": "Rinnovo contratto calzature: i sindacati chiedono 210 euro di incremento salariale",
-        "riassunto": "Filctem, Femca e Uiltec presentano la piattaforma per il periodo 2027-2029 che interessa circa 70mila lavoratori del settore calzaturiero italiano. Le richieste mirano al recupero del potere d'acquisto in una fase di transizione e ristrutturazione della moda.",
+        "titolo": "Subfornitura meccanica: riorganizzazione strategica per contrastare la crisi dell'auto",
+        "riassunto": "Le aziende della componentistica del Nordest riposizionano le proprie filiere verso aerospazio, medicale ed energia per assorbire il rallentamento della committenza automotive tedesca.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/calzature-il-rinnovo-contratto-scadenza-chiesto-aumento-210-euro-AJN5QXjC"
-      },
-      {
-        "titolo": "Subfornitura meccanica: riconversione industriale e nuove filiere in Veneto",
-        "riassunto": "Le aziende della subfornitura meccanica del Nord-Est si riposizionano verso mercati alternativi per fronteggiare il rallentamento della componentistica automotive tradizionale. L'innovazione di processo e l'apertura a nuovi settori esteri diventano fattori determinanti di competitività.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
       },
       {
-        "titolo": "Continuità territoriale Sardegna: bando aereo da 96 milioni sulla tratta Cagliari-Roma",
-        "riassunto": "Viene definito il pacchetto di risorse per sostenere le tariffe aeree calmierate per i residenti sardi sulla rotta primaria per la capitale. L'intervento punta a garantire la coesione territoriale riducendo gli svantaggi competitivi legati all'insularità.",
+        "titolo": "Continuità territoriale aerea in Sardegna: bando da 96 milioni sulla rotta Cagliari-Roma",
+        "riassunto": "Pubblicato il piano economico per garantire collegamenti aerei a tariffe calmierate per i residenti sardi, tutelando la connettività regionale strategica.",
         "categoria": "Politica Essenziale",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1733,8 +1725,17 @@
         "link": "https://www.ilsole24ore.com/art/sardegna-continuita-territoriale-aerea-96-milioni-la-tratta-cagliari-roma-AJJkfTiC"
       },
       {
-        "titolo": "EdTech made in Italy: cinque milioni di download negli USA per Dot Next",
-        "riassunto": "L'applicazione per lavagna digitale sviluppata dalla startup genovese conquista un milione di istituti scolastici americani. Il successo commerciale conferma la capacità delle pmi tecnologiche italiane di scalare sui mercati software internazionali.",
+        "titolo": "Contratto calzature: i sindacati chiedono 210 euro di aumento per il triennio 2027-2029",
+        "riassunto": "Approvata la piattaforma rivendicativa per 70mila lavoratori del settore moda calzaturiero volta a difendere i salari dall'inflazione passata.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/calzature-il-rinnovo-contratto-scadenza-chiesto-aumento-210-euro-AJN5QXjC"
+      },
+      {
+        "titolo": "Tecnologia scolastica: la genovese Dot Next supera i 5 milioni di download negli USA",
+        "riassunto": "L'applicazione didattica italiana ottiene un forte riscontro commerciale negli Stati Uniti venendo adottata da oltre mille istituti scolastici d'oltreoceano.",
         "categoria": "Economia",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
@@ -1742,67 +1743,89 @@
         "link": "https://www.ilsole24ore.com/art/usa-cinque-milioni-download-la-lavagna-digitale-made-italy-AJBVAQjC"
       },
       {
-        "titolo": "Lane (BCE): disinflazione energetica non elimina la cautela sui tassi",
-        "riassunto": "Il capo economista dell'Eurotower sottolinea che il rallentamento dell'indice dei prezzi non attenua del tutto i rischi di volatilità delle materie prime. L'orientamento monetario continuerà a fondarsi sulla prudenza per evitare rimbalzi dell'inflazione core.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Quotidiano Nazionale",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
-      },
-      {
-        "titolo": "Hotellerie di alta gamma: Egnazia punta su 100 nuove assunzioni e formazione",
-        "riassunto": "Il gruppo pugliese dell'accoglienza di lusso avvia un piano di reclutamento su cinque tappe per rafforzare gli organici in vista delle prossime stagioni. L'iniziativa testimonia la vitalità della filiera turistica d'alta fascia e la necessità di manodopera specializzata.",
+        "titolo": "Egnazia Ospitalità Italiana avvia un piano di assunzioni per 100 figure professionali",
+        "riassunto": "Il gruppo alberghiero italiano lancia un tour di selezione per potenziare il personale ricettivo e valorizzare i percorsi formativi nel turismo d'alta gamma.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/egnatia-ospitalita-italiana-tour-5-tappe-ricerca-100-talenti-AJV0QHjC"
+      },
+      {
+        "titolo": "BCE e Fed orientate alla prudenza: tassi fermi di fronte a spinte inflazionistiche persistenti",
+        "riassunto": "Gli istituti centrali mantengono un approccio attendista a causa dell'inflazione core rigida, rimandando allentamenti monetari più marcati.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Forbes Italia",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "SNCF / TGV",
+        "societa": "Gruppo Grimaldi",
         "tipo": "Strategia / Governance",
-        "titolo": "Piano da 800 milioni di euro per lanciare il TGV sull'Alta velocità italiana",
-        "dettagli": "Il gruppo ferroviario statale francese stanzia 800 milioni per schierare 15 treni ad alta velocità sulle tratte italiane entro il 2028. L'operazione apre a un mercato competitivo tripolare con FS e Italo sui corridoi commerciali a maggior traffico passeggeri.",
+        "titolo": "Nuova commessa da 600 milioni di dollari per cinque pure car & truck carrier",
+        "dettagli": "L'ordine fa seguito a un analogo piano deliberato a inizio dicembre e punta a espandere la capacità di trasporto navale a basse emissioni con navi da 11.500 ceu.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
+      },
+      {
+        "societa": "SNCF",
+        "tipo": "Strategia / Governance",
+        "titolo": "Sbarco sull'Alta Velocità italiana con 15 convogli TGV e 800 milioni di spesa",
+        "dettagli": "L'operatore ferroviario statale francese entra direttamente nel mercato passeggeri AV italiano per competere con Frecciarossa e Italo a partire dal 2028.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
       },
       {
-        "societa": "Gruppo Grimaldi",
-        "tipo": "Strategia / Governance",
-        "titolo": "Maxi commessa navale da 600 milioni di dollari per cinque nuove car carrier",
-        "dettagli": "L'armatore italiano amplia il programma di rinnovo navale ordinando cinque ulteriori Pure Car & Truck Carrier da 11.500 ceu. L'investimento incrementa la capacità di stiva ecosostenibile per il commercio intercontinentale di veicoli industriali e passeggeri.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
+        "societa": "Intesa Sanpaolo / Banca Monte dei Paschi di Siena",
+        "tipo": "OPA / Offerta",
+        "titolo": "Archiviazione dell'ipotesi di offerta straordinaria sul polo senese",
+        "dettagli": "Il superamento delle ipotesi di aggregazione straordinaria libera il tavolo bancario per concentrarsi sul rinnovo del contratto nazionale di categoria e sulla governance dell'AI.",
+        "impatto_atteso": "Neutro",
+        "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "21 dicembre 2026",
-        "area": "Italia",
-        "evento": "Tavolo nazionale ABI e sindacati sull'Intelligenza Artificiale",
-        "importanza": "Media",
-        "perche_conta": "Definirà le linee guida per la gestione delle competenze digitali e della produttività nell'intero settore creditizio nazionale."
+        "periodo": "Prossimi giorni",
+        "area": "Eurozona",
+        "evento": "Monitoraggio decisioni sui tassi del Consiglio Direttivo BCE",
+        "importanza": "Alta",
+        "perche_conta": "Fornisce la traiettoria sul costo del denaro europeo attualmente ancorato al tasso depositi del 2,50%."
       },
       {
-        "periodo": "25-29 gennaio 2027",
+        "periodo": "Prossimi giorni",
+        "area": "USA",
+        "evento": "Riunione del FOMC della Federal Reserve",
+        "importanza": "Alta",
+        "perche_conta": "Determina l'orientamento dei Fed Funds al 4,14% e le aspettative sul costo di rifinanziamento globale in dollari."
+      },
+      {
+        "periodo": "21 dicembre",
         "area": "Italia",
-        "evento": "Sessione conclusiva per il rinnovo del CCNL Credito",
+        "evento": "Tavolo ABI-Sindacati su impatto dell'AI e occupazione bancaria",
         "importanza": "Media",
-        "perche_conta": "Determinerà l'adeguamento delle tabelle retributive e l'organizzazione del lavoro per centinaia di migliaia di dipendenti bancari."
+        "perche_conta": "Definisce i costi operativi e le linee guida tecnologiche del comparto creditizio nazionale."
+      },
+      {
+        "periodo": "Fine gennaio",
+        "area": "Italia",
+        "evento": "Chiusura della trattativa per il rinnovo del CCNL Bancari",
+        "importanza": "Media",
+        "perche_conta": "Incide direttamente sulle dinamiche salariali e sulla redditività operativa dei principali istituti di credito italiani."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Gli operatori mantengono un approccio selettivo sulle azioni, privilegiando i titoli tech e industriali ad alto valore aggiunto rispetto ai comparti sensibili al rallentamento dei consumi. La divergenza tra il recupero dei listini USA e l'incertezza dei listini europei suggerisce una gestione cauta sui titoli a larga capitalizzazione ciclica.",
-      "tassi_banche_centrali": "Il mercato stima che la Federal Reserve mantenga un atteggiamento prudente con tassi al 4,14% per monitorare la resilienza del PIL e il costo del lavoro. La BCE con il tasso depositi al 2,50% è considerata in una fase di attesa attiva, condizionata dall'andamento dell'inflazione dei servizi e dalle tensioni sulle forniture energetiche.",
-      "valute_materie_prime": "Il dollaro si mantiene sostenuto rispetto all'euro e alle principali valute mondiali per effetto del differenziale nei tassi d'interesse nominali e reali. L'oro sopra i 3.740 dollari per oncia riflette una costante domanda di copertura patrimoniale a fronte dei rischi geopolitici e del livello elevato dei debiti sovrani."
+      "indici_azioni": "Il sentiment generale resta caratterizzato da una divergenza strutturale, con il comparto tecnologico statunitense favorito dalla redditività dei semiconduttori e dei servizi cloud. Al contrario, i listini dell'Eurozona appaiono vincolati alla debolezza manifatturiera e al rallentamento dei margini di interesse bancari.",
+      "tassi_banche_centrali": "Gli operatori prezzano una fase prolungata di tassi guida stabili, con la BCE orientata a salvaguardare il livello del 2,50% sui depositi per non alimentare nuove fiammate sui servizi. Negli USA la Federal Reserve mantiene un tono cauto sui Fed Funds al 4,14%, rimandando eventuali tagli al consolidamento della discesa dell'inflazione core.",
+      "valute_materie_prime": "Il dollaro consolida il proprio dominio sostenuto dai rendimenti del Treasury al 4,93%, penalizzando l'euro verso 1,0760 e comprimendo lo yen oltre quota 161. L'oro si conferma bene rifugio strategico sopra i 3.740 dollari l'oncia, supportato dalla diversificazione delle riserve valutarie e dalle incertezze geopolitiche globali."
     },
     "concetto_del_giorno": {
-      "termine": "Integrazione Verticale nei Servizi Terminalisti",
-      "spiegazione": "L'integrazione verticale descrive la strategia con cui un operatore espande le proprie attività lungo diversi stadi della catena del valore dello stesso settore, come le compagnie di navigazione marittima che acquisiscono il controllo diretto delle banchine portuali e dei terminal container. Questa concentrazione consente di ottimizzare costi logistici e flussi di carico, ma riduce i margini e l'indipendenza commerciale per i fornitori terzi e gli operatori standalone.",
-      "collegamento_oggi": "Il concetto si applica direttamente all'analisi Fedespedi che evidenzia una crescita dei ricavi dei terminal portuali a fronte di una progressiva riduzione e marginalizzazione dei gestori logistici indipendenti in Italia."
+      "termine": "Differenziale di rendimento (Interest Rate Differential)",
+      "spiegazione": "Il differenziale di rendimento misura lo scarto tra i tassi di interesse a parità di scadenza offerti da strumenti a reddito fisso emessi in valute diverse. Secondo la parità coperta dei tassi, flussi di capitale tendono a convergere verso la giurisdizione che garantisce un tasso privo di rischio superiore, determinando l'apprezzamento della valuta a maggior rendimento. Questo squilibrio influenza sia il costo di finanziamento per le imprese multinazionali che la direzione del carry trade internazionale.",
+      "collegamento_oggi": "Il marcato divario tra il Treasury statunitense decennale al 4,93% e il Bund tedesco al 3,416% continua a premiare il dollaro, provocando la contestuale discesa dell'EUR/USD a 1,0762."
     }
   }
 }
