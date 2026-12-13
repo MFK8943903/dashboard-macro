@@ -1,5 +1,7 @@
 {
-  "aggiornato_alle": "2026-12-13T09:54:14.177769+00:00",
+  "aggiornato_alle": "2026-12-13T15:55:03.791874+00:00",
+  "giorno_settimana": "Domenica",
+  "is_weekend": true,
   "soglia_alert_pct": 2.0,
   "meteo": {
     "localita": "Alonte (VI)",
@@ -9,51 +11,51 @@
     },
     "attuale": {
       "temperatura_c": 2.4,
-      "percepita_c": -0.0,
-      "umidita_pct": 84,
+      "percepita_c": 0.3,
+      "umidita_pct": 94,
       "pioggia_mm": 0.0,
       "vento_kmh": 2.2,
-      "weather_code": 2
+      "weather_code": 1
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-13",
         "temp_min": -1.7,
-        "temp_max": 4.3,
+        "temp_max": 4.1,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-14",
-        "temp_min": 1.2,
-        "temp_max": 5.9,
+        "temp_min": 1.7,
+        "temp_max": 6.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 3
       },
       {
         "data": "2026-12-15",
-        "temp_min": -0.1,
-        "temp_max": 7.3,
+        "temp_min": 1.1,
+        "temp_max": 8.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-16",
-        "temp_min": -0.9,
-        "temp_max": 5.1,
+        "temp_min": -1.9,
+        "temp_max": 5.6,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-17",
-        "temp_min": 1.0,
-        "temp_max": 6.9,
-        "precipitazioni_mm": 0.5,
-        "prob_pioggia_pct": 18,
+        "temp_min": 1.1,
+        "temp_max": 7.5,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 25,
         "weather_code": 61
       }
     ]
@@ -68,6 +70,32 @@
         "valore_pct": 2.5,
         "variazione_pt": 0.0,
         "data_rilevazione": "2026-12-11",
+        "storico_breve": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
         "errore": null
       },
       {
@@ -78,6 +106,32 @@
         "valore_pct": 4.14,
         "variazione_pt": 0.25,
         "data_rilevazione": "2026-12-10",
+        "storico_breve": [
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          4.14
+        ],
         "errore": null
       },
       {
@@ -88,6 +142,32 @@
         "valore_pct": 4.68,
         "variazione_pt": 0.318,
         "data_rilevazione": "2026-10-01",
+        "storico_breve": [
+          3.569,
+          3.321,
+          3.676,
+          3.575,
+          3.887,
+          3.712,
+          3.629,
+          3.501,
+          3.537,
+          3.538,
+          3.559,
+          3.442,
+          3.459,
+          3.552,
+          3.492,
+          3.388,
+          3.733,
+          3.818,
+          3.839,
+          3.734,
+          3.881,
+          3.986,
+          4.362,
+          4.68
+        ],
         "errore": null
       },
       {
@@ -98,6 +178,32 @@
         "valore_pct": 3.416,
         "variazione_pt": -0.058,
         "data_rilevazione": "2026-10-01",
+        "storico_breve": [
+          2.306,
+          2.179,
+          2.484,
+          2.405,
+          2.741,
+          2.51,
+          2.563,
+          2.519,
+          2.631,
+          2.673,
+          2.693,
+          2.618,
+          2.658,
+          2.814,
+          2.807,
+          2.745,
+          2.91,
+          3.001,
+          3.046,
+          2.964,
+          3.07,
+          3.186,
+          3.474,
+          3.416
+        ],
         "errore": null
       },
       {
@@ -108,6 +214,32 @@
         "valore_pct": 4.93,
         "variazione_pt": 0.01,
         "data_rilevazione": "2026-12-10",
+        "storico_breve": [
+          4.84,
+          4.86,
+          4.88,
+          4.98,
+          5.1,
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.04,
+          4.92,
+          4.92,
+          4.91,
+          4.85,
+          4.94,
+          4.93,
+          5.06,
+          5.07,
+          5.08,
+          5.01,
+          5.01,
+          5.01,
+          4.92,
+          4.93
+        ],
         "errore": null
       }
     ],
@@ -138,7 +270,24 @@
       "area": "Italia",
       "prezzo": 49236.0,
       "variazione_pct": -1.11,
-      "regime_vix": null
+      "regime_vix": null,
+      "storico_breve": [
+        49022.0,
+        48121.0,
+        47249.0,
+        48362.0,
+        49276.0,
+        49294.0,
+        49936.0,
+        50428.0,
+        50094.0,
+        49893.0,
+        49763.0,
+        49765.0,
+        50453.0,
+        49788.0,
+        49236.0
+      ]
     },
     {
       "ticker": "^STOXX50E",
@@ -146,7 +295,24 @@
       "area": "Eurozona",
       "prezzo": 6075.43,
       "variazione_pct": -0.74,
-      "regime_vix": null
+      "regime_vix": null,
+      "storico_breve": [
+        6074.47,
+        6003.76,
+        5894.46,
+        6014.74,
+        6089.2,
+        6092.09,
+        6137.36,
+        6210.59,
+        6221.01,
+        6201.54,
+        6188.39,
+        6173.87,
+        6210.3,
+        6120.96,
+        6075.43
+      ]
     },
     {
       "ticker": "^GSPC",
@@ -154,7 +320,24 @@
       "area": "USA",
       "prezzo": 7066.17,
       "variazione_pct": 0.28,
-      "regime_vix": null
+      "regime_vix": null,
+      "storico_breve": [
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17
+      ]
     },
     {
       "ticker": "^NDX",
@@ -162,7 +345,24 @@
       "area": "USA",
       "prezzo": 26312.85,
       "variazione_pct": 1.28,
-      "regime_vix": null
+      "regime_vix": null,
+      "storico_breve": [
+        25028.98,
+        26746.1,
+        26214.17,
+        26046.9,
+        26726.39,
+        27065.43,
+        27523.77,
+        27367.56,
+        27610.99,
+        26895.39,
+        26454.18,
+        26691.38,
+        26852.44,
+        25980.12,
+        26312.85
+      ]
     },
     {
       "ticker": "^VIX",
@@ -170,7 +370,24 @@
       "area": "USA",
       "prezzo": 23.25,
       "variazione_pct": -11.36,
-      "regime_vix": "Volatilità normale"
+      "regime_vix": "Volatilità normale",
+      "storico_breve": [
+        26.62,
+        26.36,
+        28.29,
+        26.8,
+        23.81,
+        21.96,
+        19.26,
+        18.38,
+        18.46,
+        21.67,
+        23.26,
+        21.83,
+        20.73,
+        26.23,
+        23.25
+      ]
     }
   ],
   "watchlist": [
@@ -182,6 +399,8 @@
       "variazione_pct": -0.81,
       "variazione_assoluta": -2.78,
       "valuta": "USD",
+      "capitalizzazione": 4921323345602.6,
+      "volume": 41301200,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
@@ -317,6 +536,8 @@
       "variazione_pct": 1.56,
       "variazione_assoluta": 1.96,
       "valuta": "USD",
+      "capitalizzazione": 3060719970703.125,
+      "volume": 272607300,
       "min_52w": 125.3297,
       "max_52w": 238.8582,
       "alert_soglia": false,
@@ -452,6 +673,8 @@
       "variazione_pct": 1.0,
       "variazione_assoluta": 2.5,
       "valuta": "USD",
+      "capitalizzazione": 2729127970451.524,
+      "volume": 36189700,
       "min_52w": 198.79,
       "max_52w": 284.02,
       "alert_soglia": false,
@@ -587,6 +810,8 @@
       "variazione_pct": -1.3,
       "variazione_assoluta": -0.074,
       "valuta": "EUR",
+      "capitalizzazione": 97042253799.00275,
+      "volume": 64533131,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
       "alert_soglia": false,
@@ -722,6 +947,8 @@
       "variazione_pct": -1.19,
       "variazione_assoluta": -0.013,
       "valuta": "USD",
+      "capitalizzazione": null,
+      "volume": null,
       "min_52w": 1.0762,
       "max_52w": 1.2018,
       "alert_soglia": false,
@@ -857,6 +1084,8 @@
       "variazione_pct": -0.9,
       "variazione_assoluta": -1.586,
       "valuta": "JPY",
+      "capitalizzazione": null,
+      "volume": null,
       "min_52w": 173.444,
       "max_52w": 187.558,
       "alert_soglia": false,
@@ -992,6 +1221,8 @@
       "variazione_pct": 0.29,
       "variazione_assoluta": 0.466,
       "valuta": "JPY",
+      "capitalizzazione": null,
+      "volume": null,
       "min_52w": 152.453,
       "max_52w": 163.864,
       "alert_soglia": false,
@@ -1127,6 +1358,8 @@
       "variazione_pct": -0.06,
       "variazione_assoluta": -2.1001,
       "valuta": "USD",
+      "capitalizzazione": null,
+      "volume": 123580,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1262,6 +1495,8 @@
       "variazione_pct": -0.5,
       "variazione_assoluta": -0.221,
       "valuta": "USD",
+      "capitalizzazione": null,
+      "volume": 50317,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1391,11 +1626,34 @@
     }
   ],
   "news_ai": {
-    "sintesi_giornata": "La produzione industriale italiana mostra una lieve ripresa congiunturale a ottobre, sebbene rimanga la debolezza su base annua. Sul fronte corporate spiccano grandi investimenti nei trasporti e nella logistica marittima e ferroviaria, mentre nel settore bancario proseguono i negoziati contrattuali post-M&A. Sul piano monetario globale permane incertezza sulle prossime traiettorie di Federal Reserve e BCE tra fiammate inflazionistiche e rischi geopolitici.",
+    "quadro_punti": [
+      {
+        "ambito": "Mercati & Borse",
+        "testo": "L'ultima ottava si è conclusa evidenziando una marcata divergenza geografica, con Wall Street sostenuta dal comparto tecnologico come dimostrano i progressi di Nasdaq 100 (+1,28%) ed S&P 500 (+0,28%), mentre i listini europei hanno archiviato la seduta in territorio negativo con il FTSE MIB a 49.236 punti (-1,11%) e l'Euro Stoxx 50 a -0,74%. Il calo dell'indice VIX a 23,25 (-11,36%) segnala un parziale assorbimento delle tensioni a breve termine, nonostante le vendite abbiano penalizzato titoli finanziari come Intesa Sanpaolo (-1,30%)."
+      },
+      {
+        "ambito": "Macro & Tassi",
+        "testo": "Il quadro monetario resta dominato dalla divergenza nelle politiche di rifinanziamento, con i tassi di deposito BCE fermi al 2,50% e i Fed Funds al 4,14%. Sul fronte obbligazionario governativo i rendimenti decennali rimangono elevati, attestandosi al 4,68% per il BTP italiano e al 4,93% per l'US Treasury, con lo spread BTP-Bund stabile a 126 punti base a fronte di una produzione industriale italiana in modesto recupero mensile (+0,2% a ottobre)."
+      },
+      {
+        "ambito": "Focus Riapertura",
+        "testo": "Alla riapertura degli scambi gli operatori valuteranno la tenuta del dollaro dopo la flessione dell'euro scivolato a 1,0762 e l'evoluzione delle commodity con l'oro stabile a 3.743,7 dollari l'oncia. L'attenzione degli investitori sarà rivolta alle prossime indicazioni sui bilanci aziendali e alle trattative contrattuali nei settori strategici dei trasporti e dei servizi finanziari."
+      }
+    ],
+    "riepilogo_settimana": {
+      "titolo": "Settimana di divergenza transatlantica tra resilienza tech Usa e cautela manifatturiera europea",
+      "punti_chiave": [
+        "I listini azionari statunitensi hanno registrato una tenuta migliore rispetto a quelli europei, trainati dagli acquisti sui grandi nomi dei semiconduttori come Nvidia (+1,56%) e sulla distribuzione tech come Amazon (+1,00%).",
+        "In Europa il sentiment è rimasto prudente a causa dei dati contrastanti dell'economia reale, evidenziati dalla produzione industriale italiana in aumento congiunturale dello 0,2% ma ancora in contrazione annua del -1,9%.",
+        "Sul fronte corporate spiccano le manovre nel trasporto e nella logistica, con la maxi commessa marittima da 600 milioni di dollari firmata da Grimaldi e il piano di investimenti da 800 milioni di SNCF per lanciare convogli TGV sull'alta velocità italiana.",
+        "Le relazioni industriali in Italia sono entrate nel vivo con i rinnovi contrattuali per il comparto calzaturiero e l'avvio del confronto ABI-sindacati incentrato sull'impatto dell'intelligenza artificiale e la gestione del personale dopo l'archiviazione delle grandi aggregazioni bancarie."
+      ],
+      "bilancio_mercati": "Nel corso della settimana i mercati azionari hanno visto il Nasdaq sovraperformare le borse dell'Eurozona, zavorrate dai titoli ciclici e industriali. I rendimenti obbligazionari si sono mantenuti su livelli restrittivi sia negli Stati Uniti (Treasury al 4,93%) che in Italia (BTP al 4,68%), mantenendo lo spread a 126 punti base. Il dollaro ha guadagnato terreno contro le principali valute portando l'EUR/USD a 1,0762, mentre l'oro ha consolidato le quotazioni attorno ai 3.743 dollari l'oncia."
+    },
     "notizie": [
       {
-        "titolo": "Istat, produzione industriale: +0,2% a ottobre, -1,9% su anno",
-        "riassunto": "La produzione industriale italiana registra un modesto incremento congiunturale a ottobre guidato da beni di consumo, ma evidenzia ancora una flessione tendenziale dell'1,9%. L'impatto economico riflette una persistente cautela del comparto manifatturiero nazionale.",
+        "titolo": "Produzione industriale Istat: +0,2% a ottobre, contrazione del -1,9% su anno",
+        "riassunto": "La produzione industriale italiana mostra a ottobre un lieve rimbalzo congiunturale trainato dai beni di consumo, ma evidenzia ancora fragilità strutturale su base annua. Il dato conferma un recupero lento del settore manifatturiero in un contesto di domanda aggregata moderata.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1403,26 +1661,26 @@
         "link": "https://www.ilsole24ore.com/art/produzione-industriale-02percento-ottobre-19percento-anno-AJU4OriC"
       },
       {
-        "titolo": "Grimaldi ordina cinque navi: commessa da 600 milioni di dollari",
-        "riassunto": "Il Gruppo Grimaldi amplia la propria flotta mercantile con un ordine da 600 milioni di dollari per navi Pure Car & Truck Carrier. L'operazione potenzia la capacità logistica marittima e sostiene il commercio globale di veicoli.",
+        "titolo": "Sncf investe 800 milioni di euro per l'ingresso nell'Alta velocità italiana",
+        "riassunto": "La compagnia ferroviaria francese lancia un piano per introdurre 15 convogli TGV sui binari italiani dal 2028 in concorrenza con Trenitalia e Italo. L'investimento amplia l'offerta commerciale e accentua la competizione sui corridoi di trasporto strategici del Paese.",
         "categoria": "Operazioni Aziendali",
         "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
-      },
-      {
-        "titolo": "Sncf investe 800 milioni per sbarcare sull'Alta velocità italiana",
-        "riassunto": "La compagnia ferroviaria francese Sncf stanzia 800 milioni di euro per introdurre 15 Tgv sul mercato italiano a partire dal 2028. L'operazione incrementerà la concorrenza diretta nei trasporti passeggeri con Ferrovie dello Stato e Italo.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
       },
       {
-        "titolo": "Contratto bancari, trattativa verso la chiusura a fine gennaio",
-        "riassunto": "Archiviata l'integrazione di Mps in Intesa, proseguono i tavoli negoziali tra Abi e sindacati sull'occupazione e l'impatto dell'intelligenza artificiale. L'esito definirà il costo del lavoro e l'evoluzione tecnologica del settore bancario italiano.",
+        "titolo": "Gruppo Grimaldi ordina cinque nuove navi con commessa da 600 milioni di dollari",
+        "riassunto": "L'armatore partenopeo rafforza la flotta con un nuovo ordine di navi car & truck carrier da 11.500 ceu per un controvalore di oltre mezzo miliardo di dollari. L'operazione punta sull'ammodernamento ecologico e sull'efficienza di scala nelle rotte marittime globali.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
+      },
+      {
+        "titolo": "Contratto bancari: confronto su intelligenza artificiale e trattative a gennaio",
+        "riassunto": "Abi e organizzazioni sindacali fissano la sessione negoziale del 21 dicembre focalizzata sulle nuove tecnologie e preparano il rush finale di fine gennaio per il rinnovo contrattuale. Il superamento delle manovre straordinarie di M&A bancario consente alle parti di concentrarsi su assetti e livelli salariali.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1430,17 +1688,8 @@
         "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
       },
       {
-        "titolo": "Terminal container: salgono i ricavi ma calano gli operatori indipendenti",
-        "riassunto": "Lo studio di Fedespedi segnala una crescita di fatturato per i terminal container italiani, accompagnata da una progressiva concentrazione industriale ai danni degli operatori indipendenti. La tendenza ridisegna gli equilibri della filiera logistica portuale.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
-      },
-      {
-        "titolo": "Lavoro irregolare, con il metodo Milano recuperati 668 milioni di euro",
-        "riassunto": "I controlli su appalti e logistica hanno portato alla regolarizzazione di decine di migliaia di lavoratori e a un gettito recuperato di 668 milioni di euro. L'intervento promuove condizioni di parità concorrenziale tra gli operatori della supply chain.",
+        "titolo": "Contrasto al caporalato e lavoro irregolare: metodo Milano recupera 668 milioni",
+        "riassunto": "Le inchieste e i controlli nella logistica e grande distribuzione lombarda portano alla regolarizzazione di decine di migliaia di contratti di fornitura e all'emersione di gettito fiscale. L'azione migliora la trasparenza delle filiere e la tutela della concorrenza legale tra operatori.",
         "categoria": "Politica Essenziale",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1448,26 +1697,17 @@
         "link": "https://www.ilsole24ore.com/art/lavoro-irregolare-il-metodo-milano-recuperati-un-anno-668-milioni-AJcajzhC"
       },
       {
-        "titolo": "Subfornitura meccanica, la trasformazione per intercettare nuovi mercati",
-        "riassunto": "Il comparto meccanico italiano affronta la crisi di alcuni segmenti tradizionali riconvertendo la produzione verso settori ad alto valore aggiunto. La riorganizzazione punta a salvaguardare competitività e occupazione.",
+        "titolo": "Terminal container italiani: fatturato in crescita ma calano gli operatori indipendenti",
+        "riassunto": "Il report di Fedespedi evidenzia un incremento dei ricavi per i porti italiani affiancato da un processo di forte consolidamento societario guidato dai grandi vettori globali. Si riduce lo spazio economico per le imprese terminaliste non integrate verticalmente.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
+        "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
       },
       {
-        "titolo": "Sardegna, 96 milioni per la continuità territoriale aerea Cagliari-Roma",
-        "riassunto": "La Regione Sardegna ha stanziato 96 milioni di euro per garantire tariffe calmierate e collegamenti aerei stabili con la capitale. La misura assicura accessibilità ai residenti e sostegno alle attività economiche locali.",
-        "categoria": "Politica Essenziale",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/sardegna-continuita-territoriale-aerea-96-milioni-la-tratta-cagliari-roma-AJJkfTiC"
-      },
-      {
-        "titolo": "Calzature, chiesti 210 euro di aumento per il rinnovo contrattuale",
-        "riassunto": "I sindacati di categoria presentano la piattaforma per il contratto 2027-2029 che coinvolge circa 70mila addetti della filiera calzaturiera. Le richieste salariali mirano a tutelare il potere d'acquisto a fronte delle pressioni inflattive.",
+        "titolo": "Rinnovo contratto calzature: i sindacati chiedono 210 euro di incremento salariale",
+        "riassunto": "Filctem, Femca e Uiltec presentano la piattaforma per il periodo 2027-2029 che interessa circa 70mila lavoratori del settore calzaturiero italiano. Le richieste mirano al recupero del potere d'acquisto in una fase di transizione e ristrutturazione della moda.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1475,111 +1715,94 @@
         "link": "https://www.ilsole24ore.com/art/calzature-il-rinnovo-contratto-scadenza-chiesto-aumento-210-euro-AJN5QXjC"
       },
       {
-        "titolo": "Bce e Fed, tassi fermi ma inflazione ancora elevata",
-        "riassunto": "I banchieri centrali mantengono una linea attendista sui tassi guida nonostante una crescita dei prezzi al consumo ancora superiore agli obiettivi. La strategia cerca di preservare l'attività economica senza rischiare nuove fiammate inflazionistiche.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Forbes Italia",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
-      },
-      {
-        "titolo": "Banche centrali senza forward guidance: decisioni riunione per riunione",
-        "riassunto": "BCE e Fed procedono senza indicazioni prospettiche vincolanti per adeguarsi all'elevata volatilità del quadro macroeconomico. L'approccio data-driven accresce l'incertezza sul percorso futuro dei tassi d'interesse.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "HuffPost Italia",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbTllUGJtQUJ1U212UXFXMEtFYWlPc1lrNmtlS2VlcXZ1eERONV9DODZkVEk4eFB4YVpuSTM1ZGEzZGR4WlFwS0xmR1laUmpWXzl1ZTl2U2U2TTV3b1NQV1RhNDN5dkNiUE5fNTZDSGxXQjRhVC1qMmlSdWFpVW94bk85MGR0T0N3eFBzb0x1c2JidDJPYVZlbE1lVnpGZkIxeXh0aDV2N0RmazFkd2F2NVl0WWtnNDNKaDNSSmdoMVp2N2JBUUtNU2t3VlVGb2NVeVF2OENsaGUyTlNWRFlObw?oc=5"
-      },
-      {
-        "titolo": "Morningstar: Fed orientata a tassi stabili ma con possibili tagli nel 2027",
-        "riassunto": "Gli analisti stimano una politica monetaria restrittiva e tassi stabili negli Stati Uniti a breve, rimandando allentamenti più incisivi al 2027. Questo profilo temporale prolunga l'onere finanziario su debito e investimenti d'impresa.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFdoQmMwTmpab3llcXdHUGRMRDdvVlRuMTRfTjZyRDc4MnZFVU5YWG96bGlyV2o0NXZ1ZzU1a2NZVHd2SThXRXdfZDVuY3lEWDFoSHY2TUpMbzlrZ3ZDb3lnTGpTOGQxdG5kYzhCVmg2NS1Rekg3YjhsekFiRTllcHhTb1dEYkVIU3JqeGNZYVNTTXgzdWYxTlQ2X1Q5eVFWVzktNDVlSUJGVmNYbEl6OWJRNzlPeXpN?oc=5"
-      },
-      {
-        "titolo": "Lane (BCE): l'incertezza sulla Fed è un rischio per la crescita dell'Eurozona",
-        "riassunto": "Il capo economista Philip Lane evidenzia come i cambiamenti di rotta della Fed condizionino i mercati finanziari globali ed esorta a riforme strutturali in Europa. La divergenza monetaria potrebbe esporre l'euro a forti oscillazioni.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Negativo",
-        "fonte": "La Stampa",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVOcTdOTzI3b0kzQzNmM3VUWnB5N0tqR1FPdHBxaUh5bTJhZG9zV0g4cS0zcjloZDN3dndoVjFiaDRxSzkwWEhQMnVuLU9CcXJkMTRtNFZFNDNsbkpFdnVHY1lxTjVtSG94cThnWnNuZEpoWG50TjduYTRUWUFJcXNfc1M2dXN2cjZZNTRnNWVZUlFvZl9NNExrUVh1OU1abDRmNzJ0N1R3dXhMRVpv?oc=5"
-      },
-      {
-        "titolo": "Banca del Giappone verso un inasprimento del costo del denaro",
-        "riassunto": "La Bank of Japan prosegue il progressivo rialzo dei tassi d'interesse per arginare le pressioni sui prezzi interni. L'abbandono definitivo dei tassi ultra-bassi influenza i flussi di carry trade e i mercati obbligazionari internazionali.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVFreUdSaWFIekdwN3VzalJmbHhWZlRYZl90OFlIV0hIejFicDF0VU55ckVDNWFrNnBnU1RYNERfb05fcGlLd2FQdHBVNnZLUEVJNnZPaDRUd2lWakZOX3h2RDhzVE4tQkw4Q0tZeWd4YkNCa3I3Zll0aVJOZXF2VWhUdXpxM2I5R0U4azVfQkRPTDNxUnlTQUhRODJWZEpuMk9ZVkZR?oc=5"
-      },
-      {
-        "titolo": "EdTech made in Italy: Dot Next raggiunge 5 milioni di download negli USA",
-        "riassunto": "La pmi innovativa ligure consolida la propria espansione sul mercato scolastico statunitense con la sua piattaforma di lavagna digitale. L'operazione testimonia il potenziale di crescita internazionale per l'innovazione software italiana.",
+        "titolo": "Subfornitura meccanica: riconversione industriale e nuove filiere in Veneto",
+        "riassunto": "Le aziende della subfornitura meccanica del Nord-Est si riposizionano verso mercati alternativi per fronteggiare il rallentamento della componentistica automotive tradizionale. L'innovazione di processo e l'apertura a nuovi settori esteri diventano fattori determinanti di competitività.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
+      },
+      {
+        "titolo": "Continuità territoriale Sardegna: bando aereo da 96 milioni sulla tratta Cagliari-Roma",
+        "riassunto": "Viene definito il pacchetto di risorse per sostenere le tariffe aeree calmierate per i residenti sardi sulla rotta primaria per la capitale. L'intervento punta a garantire la coesione territoriale riducendo gli svantaggi competitivi legati all'insularità.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/sardegna-continuita-territoriale-aerea-96-milioni-la-tratta-cagliari-roma-AJJkfTiC"
+      },
+      {
+        "titolo": "EdTech made in Italy: cinque milioni di download negli USA per Dot Next",
+        "riassunto": "L'applicazione per lavagna digitale sviluppata dalla startup genovese conquista un milione di istituti scolastici americani. Il successo commerciale conferma la capacità delle pmi tecnologiche italiane di scalare sui mercati software internazionali.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/usa-cinque-milioni-download-la-lavagna-digitale-made-italy-AJBVAQjC"
+      },
+      {
+        "titolo": "Lane (BCE): disinflazione energetica non elimina la cautela sui tassi",
+        "riassunto": "Il capo economista dell'Eurotower sottolinea che il rallentamento dell'indice dei prezzi non attenua del tutto i rischi di volatilità delle materie prime. L'orientamento monetario continuerà a fondarsi sulla prudenza per evitare rimbalzi dell'inflazione core.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Quotidiano Nazionale",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
+      },
+      {
+        "titolo": "Hotellerie di alta gamma: Egnazia punta su 100 nuove assunzioni e formazione",
+        "riassunto": "Il gruppo pugliese dell'accoglienza di lusso avvia un piano di reclutamento su cinque tappe per rafforzare gli organici in vista delle prossime stagioni. L'iniziativa testimonia la vitalità della filiera turistica d'alta fascia e la necessità di manodopera specializzata.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/egnatia-ospitalita-italiana-tour-5-tappe-ricerca-100-talenti-AJV0QHjC"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "Gruppo Grimaldi",
+        "societa": "SNCF / TGV",
         "tipo": "Strategia / Governance",
-        "titolo": "Nuova commessa navale da 600 milioni di dollari",
-        "dettagli": "L'armatore italiano ha siglato un contratto per 5 navi car & truck carrier da 11.500 ceu, accelerando il rinnovamento ed efficientamento della propria flotta merci.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
-      },
-      {
-        "societa": "SNCF",
-        "tipo": "Strategia / Governance",
-        "titolo": "Piano da 800 milioni per l'Alta velocità ferroviaria in Italia",
-        "dettagli": "L'operatore ferroviario statale francese investe nell'acquisto di 15 convogli ad alta velocità per competere direttamente sulle principali tratte italiane a partire dal 2028.",
+        "titolo": "Piano da 800 milioni di euro per lanciare il TGV sull'Alta velocità italiana",
+        "dettagli": "Il gruppo ferroviario statale francese stanzia 800 milioni per schierare 15 treni ad alta velocità sulle tratte italiane entro il 2028. L'operazione apre a un mercato competitivo tripolare con FS e Italo sui corridoi commerciali a maggior traffico passeggeri.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
       },
       {
-        "societa": "Intesa Sanpaolo / Banca Monte dei Paschi di Siena",
-        "tipo": "OPA / Offerta",
-        "titolo": "Conclusione dell'Opas nel credito e apertura tavolo sindacale",
-        "dettagli": "A seguito dell'Opas promossa su MPS, il settore creditizio italiano si prepara a ridefinire organici e organizzazione operativa nell'ambito del rinnovo contrattuale Abi.",
-        "impatto_atteso": "Neutro",
-        "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
+        "societa": "Gruppo Grimaldi",
+        "tipo": "Strategia / Governance",
+        "titolo": "Maxi commessa navale da 600 milioni di dollari per cinque nuove car carrier",
+        "dettagli": "L'armatore italiano amplia il programma di rinnovo navale ordinando cinque ulteriori Pure Car & Truck Carrier da 11.500 ceu. L'investimento incrementa la capacità di stiva ecosostenibile per il commercio intercontinentale di veicoli industriali e passeggeri.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "21 dicembre",
+        "periodo": "21 dicembre 2026",
         "area": "Italia",
-        "evento": "Tavolo Abi-Sindacati su Occupazione e Intelligenza Artificiale",
+        "evento": "Tavolo nazionale ABI e sindacati sull'Intelligenza Artificiale",
         "importanza": "Media",
-        "perche_conta": "Fornisce indicazioni cruciali sulla riorganizzazione del lavoro e sulla produttività nel settore bancario italiano."
+        "perche_conta": "Definirà le linee guida per la gestione delle competenze digitali e della produttività nell'intero settore creditizio nazionale."
       },
       {
-        "periodo": "25-29 gennaio",
+        "periodo": "25-29 gennaio 2027",
         "area": "Italia",
-        "evento": "Sessione decisiva sul rinnovo del Contratto Collettivo Bancari",
+        "evento": "Sessione conclusiva per il rinnovo del CCNL Credito",
         "importanza": "Media",
-        "perche_conta": "Determina le dinamiche salariali e la struttura dei costi per i principali istituti di credito italiani."
+        "perche_conta": "Determinerà l'adeguamento delle tabelle retributive e l'organizzazione del lavoro per centinaia di migliaia di dipendenti bancari."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "I mercati azionari si muovono con prudenza dopo le recenti corse, frenati dal permanere di condizioni finanziarie restrittive e dal rallentamento dei consumi. Gli operatori concentrano gli acquisti sui titoli industriali e delle infrastrutture capaci di mantenere buoni margini di fronte alla volatilità dei cicli economici.",
-      "tassi_banche_centrali": "Il consenso indica un prolungato mantenimento dello status quo sia da parte della BCE che della Federal Reserve, escludendo allentamenti aggressivi a breve termine. L'abbandono delle forward guidance lascia i banchieri centrali ancorati ai singoli dati macro, con aspettative di tagli significativi posticipate a fasi più avanzate del ciclo.",
-      "valute_materie_prime": "Il dollaro resta sostenuto dai differenziali di rendimento e dall'attesa di tassi USA fermi su livelli restrittivi, mentre l'euro sconta la debolezza del ciclo manifatturiero continentale. I mercati energetici e le materie prime risentono delle tensioni in Medio Oriente e della ridefinizione delle rotte logistiche marittime mondiali."
+      "indici_azioni": "Gli operatori mantengono un approccio selettivo sulle azioni, privilegiando i titoli tech e industriali ad alto valore aggiunto rispetto ai comparti sensibili al rallentamento dei consumi. La divergenza tra il recupero dei listini USA e l'incertezza dei listini europei suggerisce una gestione cauta sui titoli a larga capitalizzazione ciclica.",
+      "tassi_banche_centrali": "Il mercato stima che la Federal Reserve mantenga un atteggiamento prudente con tassi al 4,14% per monitorare la resilienza del PIL e il costo del lavoro. La BCE con il tasso depositi al 2,50% è considerata in una fase di attesa attiva, condizionata dall'andamento dell'inflazione dei servizi e dalle tensioni sulle forniture energetiche.",
+      "valute_materie_prime": "Il dollaro si mantiene sostenuto rispetto all'euro e alle principali valute mondiali per effetto del differenziale nei tassi d'interesse nominali e reali. L'oro sopra i 3.740 dollari per oncia riflette una costante domanda di copertura patrimoniale a fronte dei rischi geopolitici e del livello elevato dei debiti sovrani."
     },
     "concetto_del_giorno": {
-      "termine": "Forward Guidance (Indicazione Prospettica)",
-      "spiegazione": "È uno strumento di politica monetaria non convenzionale con cui la banca centrale comunica al mercato le proprie intenzioni future riguardo al livello dei tassi d'interesse. Serve a gestire le aspettative degli investitori, a influenzare la curva dei rendimenti a medio-lungo termine e a ridurre l'incertezza finanziaria. Quando l'incertezza macroeconomica diventa eccessiva, le banche centrali tendono ad abbandonarla per tornare a decisioni strettamente data-driven.",
-      "collegamento_oggi": "BCE e Federal Reserve hanno confermato l'abbandono delle indicazioni prospettiche vincolanti per decidere i tassi esclusivamente riunione per riunione."
+      "termine": "Integrazione Verticale nei Servizi Terminalisti",
+      "spiegazione": "L'integrazione verticale descrive la strategia con cui un operatore espande le proprie attività lungo diversi stadi della catena del valore dello stesso settore, come le compagnie di navigazione marittima che acquisiscono il controllo diretto delle banchine portuali e dei terminal container. Questa concentrazione consente di ottimizzare costi logistici e flussi di carico, ma riduce i margini e l'indipendenza commerciale per i fornitori terzi e gli operatori standalone.",
+      "collegamento_oggi": "Il concetto si applica direttamente all'analisi Fedespedi che evidenzia una crescita dei ricavi dei terminal portuali a fronte di una progressiva riduzione e marginalizzazione dei gestori logistici indipendenti in Italia."
     }
   }
 }
