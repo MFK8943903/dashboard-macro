@@ -56,18 +56,41 @@
     <!-- BANNER ERRORE / AVVISO -->
     <div id="alert-box" class="hidden rounded-xl border border-amber-500/40 bg-amber-950/40 text-amber-200 px-4 py-3 text-sm"></div>
 
-    <!-- STRISCIA INDICI PRINCIPALI & VIX -->
+    <!-- STRISCIA INDICI PRINCIPALI & VIX CON MINIGRAFICI SVG -->
     <section aria-label="Indici principali e volatilità">
-      <div id="indices-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+      <div id="indices-strip" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
         <!-- Popolato via JS -->
       </div>
     </section>
 
-    <!-- FASCIA 1: METEO + SINTESI AI -->
+    <!-- RIASSUNTO SETTIMANALE (VISIBILE SOLO IL SABATO E LA DOMENICA) -->
+    <section id="weekend-recap-section" class="hidden rounded-2xl bg-gradient-to-r from-indigo-950/60 via-slate-900 to-sky-950/50 border border-indigo-700/50 p-5">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div>
+          <span class="text-xs uppercase tracking-wider text-indigo-300 font-semibold">Edizione Weekend · Bilancio della Settimana</span>
+          <h2 id="weekend-recap-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">
+            Riassunto della Settimana Precedente
+          </h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-indigo-900/70 text-indigo-200 border border-indigo-600/40">
+          Sabato &amp; Domenica
+        </span>
+      </div>
+
+      <p id="weekend-recap-markets" class="text-sm text-slate-200 leading-relaxed mb-4">
+        —
+      </p>
+
+      <ul id="weekend-recap-bullets" class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200">
+        <!-- Popolato via JS -->
+      </ul>
+    </section>
+
+    <!-- FASCIA 1: METEO + QUADRO DELLA GIORNATA IN 3 PUNTI -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
 
       <!-- METEO ALONTE -->
-      <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
+      <div class="lg:col-span-4 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
         <div>
           <div class="flex items-center justify-between mb-3">
             <div>
@@ -88,22 +111,25 @@
           </div>
         </div>
 
-        <div id="meteo-forecast" class="grid grid-cols-5 gap-2 pt-3 border-t border-bordercard text-center text-xs">
+        <div id="meteo-forecast" class="grid grid-cols-5 gap-1.5 pt-3 border-t border-bordercard text-center text-xs">
           <!-- Popolato via JS -->
         </div>
       </div>
 
-      <!-- SINTESI GIORNATA AI -->
-      <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
+      <!-- QUADRO DELLA GIORNATA AI (3 PUNTI CHIAVE) -->
+      <div class="lg:col-span-8 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
         <div>
-          <div class="flex items-center justify-between mb-2">
-            <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Briefing AI</span>
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Briefing AI · 3 Punti Chiave</span>
+              <h2 class="text-lg font-semibold text-white">Quadro della Giornata</h2>
+            </div>
             <span id="news-count-badge" class="text-xs text-slate-400">0 notizie selezionate</span>
           </div>
-          <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
-          <p id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Caricamento sintesi...
-          </p>
+
+          <div id="ai-summary-points" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <!-- Popolato via JS -->
+          </div>
         </div>
 
         <!-- LINK RAPIDI ISTITUZIONALI -->
@@ -119,7 +145,7 @@
       </div>
     </section>
 
-    <!-- FASCIA 2: TASSI NOMINALI, TASSI REALI & APPUNTAMENTI MACRO -->
+    <!-- FASCIA 2: TASSI NOMINALI (CON MINIGRAFICI), TASSI REALI & APPUNTAMENTI MACRO -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
 
       <!-- TASSI E RENDIMENTI + TASSI REALI -->
@@ -172,7 +198,7 @@
 
     </section>
 
-    <!-- FASCIA 3: WATCHLIST ASSET + GRAFICO STORICO 30 GIORNI -->
+    <!-- FASCIA 3: WATCHLIST ASSET (CON CAPITALIZZAZIONE E VOLUMI) + GRAFICO STORICO 30 GIORNI -->
     <section class="rounded-2xl bg-cardbg border border-bordercard p-5 space-y-5">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
@@ -201,17 +227,19 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
         <!-- TABELLA ASSET -->
-        <div class="lg:col-span-7 overflow-x-auto">
+        <div class="xl:col-span-8 overflow-x-auto">
           <table class="w-full text-left border-collapse">
             <thead>
               <tr class="border-b border-bordercard text-xs uppercase tracking-wider text-slate-400">
-                <th class="py-3 px-3">Asset</th>
-                <th class="py-3 px-3">Categoria</th>
-                <th class="py-3 px-3 text-right">Prezzo</th>
-                <th class="py-3 px-3 text-right">Var. %</th>
-                <th class="py-3 px-3 text-right hidden sm:table-cell">Range 52s</th>
+                <th class="py-3 px-2.5">Asset</th>
+                <th class="py-3 px-2.5">Categoria</th>
+                <th class="py-3 px-2.5 text-right">Prezzo</th>
+                <th class="py-3 px-2.5 text-right">Var. %</th>
+                <th class="py-3 px-2.5 text-right hidden md:table-cell">Cap. Mercato</th>
+                <th class="py-3 px-2.5 text-right hidden sm:table-cell">Volume</th>
+                <th class="py-3 px-2.5 text-right hidden lg:table-cell">Range 52s</th>
               </tr>
             </thead>
             <tbody id="watchlist-body" class="divide-y divide-bordercard/70 text-sm">
@@ -221,7 +249,7 @@
         </div>
 
         <!-- PANNELLO GRAFICO STORICO 30G -->
-        <div class="lg:col-span-5 rounded-xl bg-slate-900/90 border border-slate-800 p-4">
+        <div class="xl:col-span-4 rounded-xl bg-slate-900/90 border border-slate-800 p-4">
           <div class="flex items-center justify-between mb-2">
             <div>
               <span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">Storico 30 Giorni</span>
@@ -334,6 +362,10 @@
     let selectedTicker = null;
     let historyChartInstance = null;
 
+    const nf0 = new Intl.NumberFormat('it-IT', {
+      maximumFractionDigits: 0
+    });
+
     const nf2 = new Intl.NumberFormat('it-IT', {
       minimumFractionDigits: 2,
       maximumFractionDigits: 2
@@ -348,6 +380,58 @@
       if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
       const num = Number(val);
       return Math.abs(num) < 10 ? nf4.format(num) : nf2.format(num);
+    }
+
+    function formatCompactNumber(val, currency = '') {
+      if (val === null || val === undefined || Number.isNaN(Number(val)) || Number(val) <= 0) {
+        return '—';
+      }
+      const num = Number(val);
+      const suffix = currency ? ` ${currency}` : '';
+      if (num >= 1e12) return `${nf2.format(num / 1e12)} Tld${suffix}`;
+      if (num >= 1e9) return `${nf2.format(num / 1e9)} Mld${suffix}`;
+      if (num >= 1e6) return `${nf2.format(num / 1e6)} Mln${suffix}`;
+      if (num >= 1e3) return `${nf0.format(num / 1e3)} mila${suffix}`;
+      return `${nf0.format(num)}${suffix}`;
+    }
+
+    function buildSparklineSvg(values, strokeOverride = null) {
+      if (!Array.isArray(values) || values.length < 2) {
+        return '';
+      }
+      const nums = values.map(Number).filter((v) => !Number.isNaN(v));
+      if (nums.length < 2) return '';
+
+      const w = 110;
+      const h = 28;
+      const pad = 2;
+      const min = Math.min(...nums);
+      const max = Math.max(...nums);
+      const span = max - min;
+
+      const coords = nums.map((v, i) => {
+        const x = pad + (i / (nums.length - 1)) * (w - pad * 2);
+        const y = span === 0
+          ? h / 2
+          : h - pad - ((v - min) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      });
+
+      const isUp = nums[nums.length - 1] >= nums[0];
+      const color = strokeOverride || (isUp ? '#34d399' : '#fb7185');
+
+      return `
+        <svg viewBox="0 0 ${w} ${h}" class="w-full h-7 overflow-visible" preserveAspectRatio="none" aria-hidden="true">
+          <polyline
+            fill="none"
+            stroke="${color}"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            points="${coords.join(' ')}"
+          />
+        </svg>
+      `;
     }
 
     function formatDateShort(isoDate) {
@@ -395,8 +479,8 @@
         const isVix = idx.ticker === '^VIX';
         const card = document.createElement('div');
         card.className = isVix
-          ? 'rounded-xl bg-slate-900 border border-amber-700/50 p-3.5'
-          : 'rounded-xl bg-cardbg border border-bordercard p-3.5';
+          ? 'rounded-xl bg-slate-900 border border-amber-700/50 p-3.5 flex flex-col justify-between'
+          : 'rounded-xl bg-cardbg border border-bordercard p-3.5 flex flex-col justify-between';
 
         const pct = idx.variazione_pct;
         let pctStr = '—';
@@ -411,17 +495,52 @@
           ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/50">${idx.regime_vix}</span>`
           : `<span class="text-[11px] text-slate-400">${idx.area || ''}</span>`;
 
+        const sparkSvg = buildSparklineSvg(idx.storico_breve, isVix ? '#fbbf24' : null);
+
         card.innerHTML = `
-          <div class="flex items-center justify-between gap-1 mb-1">
-            <span class="text-xs font-semibold text-slate-200 truncate">${idx.nome}</span>
-            ${subTag}
+          <div>
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="text-xs font-semibold text-slate-200 truncate">${idx.nome}</span>
+              ${subTag}
+            </div>
+            <div class="flex items-baseline justify-between gap-2 mt-1">
+              <span class="text-base sm:text-lg font-bold font-mono text-white">${formatPrice(idx.prezzo)}</span>
+              <span class="text-xs font-mono font-semibold ${pctCls}">${pctStr}</span>
+            </div>
           </div>
-          <div class="flex items-baseline justify-between gap-2 mt-1.5">
-            <span class="text-base sm:text-lg font-bold font-mono text-white">${formatPrice(idx.prezzo)}</span>
-            <span class="text-xs font-mono font-semibold ${pctCls}">${pctStr}</span>
+          <div class="mt-2 pt-1.5 border-t border-slate-800/80">
+            ${sparkSvg || '<div class="h-7"></div>'}
           </div>
         `;
         strip.appendChild(card);
+      });
+    }
+
+    function renderWeekendRecap(data) {
+      const section = document.getElementById('weekend-recap-section');
+      const recap = data?.news_ai?.riepilogo_settimana;
+      const isWeekend = Boolean(data?.is_weekend);
+
+      if (!isWeekend || !recap) {
+        section.classList.add('hidden');
+        return;
+      }
+
+      section.classList.remove('hidden');
+      document.getElementById('weekend-recap-title').textContent =
+        recap.titolo || 'Riassunto degli Avvenimenti della Settimana';
+      document.getElementById('weekend-recap-markets').textContent =
+        recap.bilancio_mercati || '';
+
+      const ul = document.getElementById('weekend-recap-bullets');
+      ul.innerHTML = '';
+      const punti = Array.isArray(recap.punti_chiave) ? recap.punti_chiave : [];
+
+      punti.forEach((p) => {
+        const li = document.createElement('li');
+        li.className = 'rounded-xl bg-slate-950/60 border border-indigo-800/40 p-3 flex items-start gap-2';
+        li.innerHTML = `<span class="text-indigo-400 font-bold mt-0.5">•</span><span>${p}</span>`;
+        ul.appendChild(li);
       });
     }
 
@@ -450,18 +569,58 @@
 
       giorni.forEach((g) => {
         const cell = document.createElement('div');
-        cell.className = 'rounded-lg bg-slate-900/80 border border-slate-800 p-2 flex flex-col items-center gap-1';
+        cell.className = 'rounded-lg bg-slate-900/80 border border-slate-800 p-1.5 flex flex-col items-center gap-1';
         const tMin = g.temp_min !== null && g.temp_min !== undefined ? `${Math.round(g.temp_min)}°` : '—';
         const tMax = g.temp_max !== null && g.temp_max !== undefined ? `${Math.round(g.temp_max)}°` : '—';
         const pioggia = g.prob_pioggia_pct !== null && g.prob_pioggia_pct !== undefined ? `${g.prob_pioggia_pct}%` : '—';
 
         cell.innerHTML = `
-          <span class="font-medium text-slate-300 capitalize">${formatDateShort(g.data)}</span>
-          <span class="text-[11px] text-slate-400">${weatherLabel(g.weather_code)}</span>
+          <span class="font-medium text-slate-300 capitalize text-[11px]">${formatDateShort(g.data)}</span>
+          <span class="text-[10px] text-slate-400">${weatherLabel(g.weather_code)}</span>
           <span class="text-xs font-semibold text-white">${tMax} / <span class="text-slate-400">${tMin}</span></span>
-          <span class="text-[11px] text-sky-400">💧 ${pioggia}</span>
+          <span class="text-[10px] text-sky-400">💧 ${pioggia}</span>
         `;
         forecastContainer.appendChild(cell);
+      });
+    }
+
+    function renderQuadroGiornata(newsAi) {
+      const container = document.getElementById('ai-summary-points');
+      const countBadge = document.getElementById('news-count-badge');
+      const allNews = Array.isArray(newsAi?.notizie) ? newsAi.notizie : [];
+      countBadge.textContent = `${allNews.length} notizie selezionate`;
+
+      container.innerHTML = '';
+      const punti = Array.isArray(newsAi?.quadro_punti) ? newsAi.quadro_punti : [];
+
+      if (punti.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full text-sm text-slate-300">
+            ${newsAi?.sintesi_giornata || 'Sintesi non disponibile.'}
+          </div>
+        `;
+        return;
+      }
+
+      punti.forEach((pt, idx) => {
+        const card = document.createElement('div');
+        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 p-3.5 flex flex-col justify-between';
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-emerald-950 text-emerald-300 border border-emerald-700/60 text-[11px] font-bold">
+                ${idx + 1}
+              </span>
+              <span class="text-xs font-semibold text-emerald-300 uppercase tracking-wide">
+                ${pt.ambito || `Punto ${idx + 1}`}
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              ${pt.testo || ''}
+            </p>
+          </div>
+        `;
+        container.appendChild(card);
       });
     }
 
@@ -498,6 +657,8 @@
           deltaHtml = `<span class="text-[11px] font-mono ${cls}">${sign}${nf2.format(d)} pt</span>`;
         }
 
+        const sparkSvg = buildSparklineSvg(r.storico_breve, '#818cf8');
+
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-1 mb-1">
@@ -506,9 +667,10 @@
             </div>
             <h3 class="text-xs sm:text-sm font-medium text-slate-200 leading-snug">${r.nome}</h3>
           </div>
-          <div class="mt-2.5">
+          <div class="mt-2">
             <div class="text-lg font-bold font-mono text-white">${valStr}</div>
-            <div class="text-[11px] text-slate-500 mt-0.5">${r.data_rilevazione ? `Ril. ${r.data_rilevazione}` : ''}</div>
+            <div class="mt-1.5">${sparkSvg || ''}</div>
+            <div class="text-[10px] text-slate-500 mt-1">${r.data_rilevazione ? `Ril. ${r.data_rilevazione}` : ''}</div>
           </div>
         `;
         grid.appendChild(card);
@@ -665,7 +827,7 @@
       if (items.length === 0) {
         tbody.innerHTML = `
           <tr>
-            <td colspan="5" class="py-6 px-3 text-center text-slate-400">
+            <td colspan="7" class="py-6 px-3 text-center text-slate-400">
               Nessun asset trovato con i filtri selezionati.
             </td>
           </tr>
@@ -694,25 +856,33 @@
         }
 
         const valuta = item.valuta ? `<span class="text-[11px] text-slate-400 ml-1">${item.valuta}</span>` : '';
+        const capStr = formatCompactNumber(item.capitalizzazione, item.valuta || '');
+        const volStr = formatCompactNumber(item.volume);
         const isSelected = item.ticker === selectedTicker;
 
         const tr = document.createElement('tr');
         tr.className = `cursor-pointer transition ${isSelected ? 'bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
         tr.innerHTML = `
-          <td class="py-3 px-3">
+          <td class="py-3 px-2.5">
             <div class="font-medium text-white">${item.nome || item.ticker}</div>
             <div class="font-mono text-[11px] text-slate-400">${item.ticker}</div>
           </td>
-          <td class="py-3 px-3">
+          <td class="py-3 px-2.5">
             <span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">
               ${item.categoria || 'Asset'}
             </span>
           </td>
-          <td class="py-3 px-3 text-right font-mono font-semibold text-white">
+          <td class="py-3 px-2.5 text-right font-mono font-semibold text-white">
             ${formatPrice(item.prezzo)}${valuta}
           </td>
-          <td class="py-3 px-3 text-right">${pctHtml}</td>
-          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">
+          <td class="py-3 px-2.5 text-right">${pctHtml}</td>
+          <td class="py-3 px-2.5 text-right font-mono text-xs text-slate-300 hidden md:table-cell">
+            ${capStr}
+          </td>
+          <td class="py-3 px-2.5 text-right font-mono text-xs text-slate-300 hidden sm:table-cell">
+            ${volStr}
+          </td>
+          <td class="py-3 px-2.5 text-right font-mono text-[11px] text-slate-400 hidden lg:table-cell">
             ${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}
           </td>
         `;
@@ -783,12 +953,7 @@
 
     function renderNews(newsAi) {
       const grid = document.getElementById('news-grid');
-      const summaryEl = document.getElementById('ai-summary');
-      const countBadge = document.getElementById('news-count-badge');
-
       const allNews = Array.isArray(newsAi?.notizie) ? newsAi.notizie : [];
-      summaryEl.textContent = newsAi?.sintesi_giornata || 'Sintesi non disponibile.';
-      countBadge.textContent = `${allNews.length} notizie selezionate`;
 
       const filtered = allNews.filter((n) => {
         if (selectedNewsCategory === 'TUTTE') return true;
@@ -860,11 +1025,14 @@
           const formatted = Number.isNaN(dt.getTime())
             ? data.aggiornato_alle
             : dt.toLocaleString('it-IT', { dateStyle: 'medium', timeStyle: 'short' });
-          document.getElementById('last-update').textContent = `Ultimo aggiornamento: ${formatted}`;
+          const dayPrefix = data.giorno_settimana ? `${data.giorno_settimana} · ` : '';
+          document.getElementById('last-update').textContent = `Ultimo aggiornamento: ${dayPrefix}${formatted}`;
         }
 
         renderIndices(data.indici);
+        renderWeekendRecap(data);
         renderMeteo(data.meteo);
+        renderQuadroGiornata(data.news_ai);
         renderTassi(data.tassi);
         renderAppuntamentiMacro(data.news_ai?.appuntamenti_macro);
         renderWatchlist(data.watchlist);
