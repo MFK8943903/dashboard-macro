@@ -1,5 +1,5 @@
 {
-  "aggiornato_alle": "2026-12-14T01:34:18.595597+00:00",
+  "aggiornato_alle": "2026-12-14T16:52:02.668903+00:00",
   "giorno_settimana": "Lunedì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -10,33 +10,33 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 1.6,
-      "percepita_c": -1.0,
-      "umidita_pct": 84,
+      "temperatura_c": 3.7,
+      "percepita_c": 0.9,
+      "umidita_pct": 70,
       "pioggia_mm": 0.0,
-      "vento_kmh": 2.6,
-      "weather_code": 1
+      "vento_kmh": 3.9,
+      "weather_code": 0
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-14",
-        "temp_min": 0.8,
-        "temp_max": 6.4,
+        "temp_min": -0.0,
+        "temp_max": 7.1,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 3
       },
       {
         "data": "2026-12-15",
-        "temp_min": 3.0,
-        "temp_max": 8.3,
+        "temp_min": 2.9,
+        "temp_max": 8.4,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 3
       },
       {
         "data": "2026-12-16",
-        "temp_min": -1.6,
+        "temp_min": 0.3,
         "temp_max": 5.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
@@ -44,19 +44,19 @@
       },
       {
         "data": "2026-12-17",
-        "temp_min": 2.1,
+        "temp_min": 1.4,
         "temp_max": 7.6,
-        "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 34,
-        "weather_code": 45
+        "precipitazioni_mm": 3.1,
+        "prob_pioggia_pct": 36,
+        "weather_code": 61
       },
       {
         "data": "2026-12-18",
-        "temp_min": 7.5,
-        "temp_max": 9.8,
-        "precipitazioni_mm": 15.3,
-        "prob_pioggia_pct": 70,
-        "weather_code": 80
+        "temp_min": 6.7,
+        "temp_max": 10.3,
+        "precipitazioni_mm": 25.1,
+        "prob_pioggia_pct": 93,
+        "weather_code": 63
       }
     ]
   },
@@ -69,7 +69,7 @@
         "nota": "Tasso di riferimento principale BCE",
         "valore_pct": 2.5,
         "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-11",
+        "data_rilevazione": "2026-12-14",
         "storico_breve": [
           2.5,
           2.5,
@@ -268,11 +268,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 49236.0,
-      "variazione_pct": -1.11,
+      "prezzo": 49258.91,
+      "variazione_pct": 0.05,
       "regime_vix": null,
       "storico_breve": [
-        49022.0,
         48121.0,
         47249.0,
         48362.0,
@@ -286,18 +285,18 @@
         49765.0,
         50453.0,
         49788.0,
-        49236.0
+        49236.0,
+        49258.91
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6075.43,
-      "variazione_pct": -0.74,
+      "prezzo": 6075.15,
+      "variazione_pct": -0.0,
       "regime_vix": null,
       "storico_breve": [
-        6074.47,
         6003.76,
         5894.46,
         6014.74,
@@ -311,18 +310,18 @@
         6173.87,
         6210.3,
         6120.96,
-        6075.43
+        6075.43,
+        6075.15
       ]
     },
     {
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": 7066.17,
-      "variazione_pct": 0.28,
+      "prezzo": 7037.16,
+      "variazione_pct": -0.41,
       "regime_vix": null,
       "storico_breve": [
-        6910.39,
         7237.17,
         7201.09,
         7182.78,
@@ -336,18 +335,18 @@
         7257.08,
         7258.07,
         7046.57,
-        7066.17
+        7066.17,
+        7037.16
       ]
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 26312.85,
-      "variazione_pct": 1.28,
+      "prezzo": 26228.0,
+      "variazione_pct": -0.32,
       "regime_vix": null,
       "storico_breve": [
-        25028.98,
         26746.1,
         26214.17,
         26046.9,
@@ -361,18 +360,18 @@
         26691.38,
         26852.44,
         25980.12,
-        26312.85
+        26312.85,
+        26228.0
       ]
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 23.25,
-      "variazione_pct": -11.36,
+      "prezzo": 22.74,
+      "variazione_pct": -2.19,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        26.62,
         26.36,
         28.29,
         26.8,
@@ -386,7 +385,8 @@
         21.83,
         20.73,
         26.23,
-        23.25
+        23.25,
+        22.74
       ]
     }
   ],
@@ -395,20 +395,16 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 338.65,
-      "variazione_pct": -0.81,
-      "variazione_assoluta": -2.78,
+      "prezzo": 333.6,
+      "variazione_pct": -1.49,
+      "variazione_assoluta": -5.05,
       "valuta": "USD",
-      "capitalizzazione": 4921323345602.6,
-      "volume": 41301200,
+      "capitalizzazione": 4847936003897.4,
+      "volume": 14031615,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-10-30",
-          "chiusura": 344.3683
-        },
         {
           "data": "2026-11-02",
           "chiusura": 338.0631
@@ -524,6 +520,10 @@
         {
           "data": "2026-12-11",
           "chiusura": 338.65
+        },
+        {
+          "data": "2026-12-14",
+          "chiusura": 333.6
         }
       ],
       "errore": null
@@ -532,20 +532,16 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 127.53,
-      "variazione_pct": 1.56,
-      "variazione_assoluta": 1.96,
+      "prezzo": 125.8212,
+      "variazione_pct": -1.34,
+      "variazione_assoluta": -1.7088,
       "valuta": "USD",
-      "capitalizzazione": 3060719970703.125,
-      "volume": 272607300,
+      "capitalizzazione": 3019708740234.375,
+      "volume": 94686452,
       "min_52w": 125.3297,
       "max_52w": 238.8582,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-10-30",
-          "chiusura": 204.3134
-        },
         {
           "data": "2026-11-02",
           "chiusura": 201.7376
@@ -661,6 +657,10 @@
         {
           "data": "2026-12-11",
           "chiusura": 127.53
+        },
+        {
+          "data": "2026-12-14",
+          "chiusura": 125.8212
         }
       ],
       "errore": null
@@ -669,20 +669,16 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 252.39,
-      "variazione_pct": 1.0,
-      "variazione_assoluta": 2.5,
+      "prezzo": 253.48,
+      "variazione_pct": 0.43,
+      "variazione_assoluta": 1.09,
       "valuta": "USD",
-      "capitalizzazione": 2729127970451.524,
-      "volume": 36189700,
+      "capitalizzazione": 2740914251606.169,
+      "volume": 12872712,
       "min_52w": 198.79,
       "max_52w": 284.02,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-10-30",
-          "chiusura": 240.35
-        },
         {
           "data": "2026-11-02",
           "chiusura": 245.63
@@ -798,6 +794,10 @@
         {
           "data": "2026-12-11",
           "chiusura": 252.39
+        },
+        {
+          "data": "2026-12-14",
+          "chiusura": 253.48
         }
       ],
       "errore": null
@@ -807,19 +807,15 @@
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
       "prezzo": 5.609,
-      "variazione_pct": -1.3,
-      "variazione_assoluta": -0.074,
+      "variazione_pct": 0.0,
+      "variazione_assoluta": 0.0,
       "valuta": "EUR",
       "capitalizzazione": 97042253799.00275,
-      "volume": 64533131,
+      "volume": 40691539,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-02",
-          "chiusura": 5.7311
-        },
         {
           "data": "2026-11-03",
           "chiusura": 5.7638
@@ -935,6 +931,10 @@
         {
           "data": "2026-12-11",
           "chiusura": 5.609
+        },
+        {
+          "data": "2026-12-14",
+          "chiusura": 5.609
         }
       ],
       "errore": null
@@ -943,13 +943,13 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0785,
-      "variazione_pct": 0.22,
-      "variazione_assoluta": 0.0023,
+      "prezzo": 1.075,
+      "variazione_pct": -0.11,
+      "variazione_assoluta": -0.0012,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0762,
+      "min_52w": 1.075,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
@@ -1071,7 +1071,7 @@
         },
         {
           "data": "2026-12-14",
-          "chiusura": 1.0785
+          "chiusura": 1.075
         }
       ],
       "errore": null
@@ -1080,9 +1080,9 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 174.071,
-      "variazione_pct": 0.12,
-      "variazione_assoluta": 0.206,
+      "prezzo": 173.83,
+      "variazione_pct": -0.02,
+      "variazione_assoluta": -0.035,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1208,7 +1208,7 @@
         },
         {
           "data": "2026-12-14",
-          "chiusura": 174.071
+          "chiusura": 173.83
         }
       ],
       "errore": null
@@ -1217,9 +1217,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.458,
-      "variazione_pct": -0.06,
-      "variazione_assoluta": -0.102,
+      "prezzo": 161.747,
+      "variazione_pct": 0.12,
+      "variazione_assoluta": 0.187,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1345,7 +1345,7 @@
         },
         {
           "data": "2026-12-14",
-          "chiusura": 161.458
+          "chiusura": 161.747
         }
       ],
       "errore": null
@@ -1354,12 +1354,12 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3748.7,
-      "variazione_pct": 0.13,
-      "variazione_assoluta": 5.0,
+      "prezzo": 3685.8,
+      "variazione_pct": -1.55,
+      "variazione_assoluta": -57.8999,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 9333,
+      "volume": 74783,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1481,8 +1481,8 @@
           "chiusura": 3743.7
         },
         {
-          "data": "2026-12-13",
-          "chiusura": 3748.7
+          "data": "2026-12-14",
+          "chiusura": 3685.8
         }
       ],
       "errore": null
@@ -1491,15 +1491,15 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 43.92,
-      "variazione_pct": 1.45,
-      "variazione_assoluta": 0.628,
+      "prezzo": 42.19,
+      "variazione_pct": -2.55,
+      "variazione_assoluta": -1.102,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 2809,
+      "volume": 26999,
       "min_52w": 40.052,
       "max_52w": 115.08,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
         {
           "data": "2026-11-02",
@@ -1618,8 +1618,8 @@
           "chiusura": 43.292
         },
         {
-          "data": "2026-12-13",
-          "chiusura": 43.92
+          "data": "2026-12-14",
+          "chiusura": 42.19
         }
       ],
       "errore": null
@@ -1629,103 +1629,40 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "La seduta evidenzia una chiara divergenza geografica, con i listini europei appesantiti dal comparto bancario (FTSE MIB a 49.236 punti, -1,11% e Intesa Sanpaolo a -1,30%), mentre Wall Street avanza trainata dai titoli tecnologici come Nvidia (+1,56%) che spingono il Nasdaq a +1,28%. Contestualmente, l'indice di volatilità VIX arretra dell'11,36% attestandosi a 23,25 punti, segnalando un rientro parziale dell'avversione al rischio globale nonostante le tensioni settoriali."
+        "testo": "I listini azionari mostrano una dinamica divergente e prudente, con Piazza Affari piatta (+0,05% a 49.258,91 punti) mentre Wall Street arretra sotto il peso del comparto tech, guidato dai cali di Apple (-1,49%) e Nvidia (-1,34%). L'indice VIX a quota 22,74 segnala una persistente cautela degli operatori, accentuata dalle prese di beneficio sulle materie prime preziose come oro (-1,55%) e argento (-2,55%)."
       },
       {
-        "ambito": "Macro & Tassi",
-        "testo": "Sui mercati obbligazionari i rendimenti restano tesi con il decennale statunitense al 4,93% e il BTP italiano al 4,68%, mantenendo lo spread BTP-Bund a 126 punti base con il tasso sui depositi BCE fermo al 2,50% e i Fed Funds al 4,14%. Gli operatori valutano con attenzione l'evoluzione delle dichiarazioni dei banchieri centrali, tra cui gli interventi del capo economista BCE Philip Lane, che evidenziano i rischi strutturali dell'energia e la cautela sulle future traiettorie dei tassi."
+        "ambito": "Macro & Rendimenti",
+        "testo": "Sul fronte obbligazionario governativo i rendimenti si mantengono tesi, con il Treasury decennale USA al 4,93% e il Bund tedesco al 3,42%, riflettendo una politica monetaria restrittiva con tassi Fed al 4,14% e BCE sui depositi al 2,50%. Il BTP italiano a 10 anni scambia al 4,68%, preservando uno spread di 126 punti base rispetto al benchmark tedesco, sostenuto dall'assenza di shock immediati sui conti pubblici."
       },
       {
-        "ambito": "Focus Driver & Riaperture",
-        "testo": "Nelle prossime sedute l'attenzione degli investitori convergerà sulla tenuta del ciclo economico e sugli sviluppi industriali, alla luce del dato Istat sulla produzione industriale italiana (+0,2% mensile ma -1,9% su base annua). Ulteriori spunti giungeranno dal mercato dei cambi, con l'euro poco mosso sul dollaro a 1,0785, e dalla solidità dei beni rifugio con l'oro stabile sui massimi a 3.748 dollari l'oncia."
+        "ambito": "Driver & Prospettive",
+        "testo": "L'attenzione degli investitori resta concentrata sulle aspettative di percorso dei tassi da parte di Fed e BCE, in un contesto in cui le pressioni inflazionistiche di fondo tardano a rientrare completamente. Nelle prossime sedute peseranno le indicazioni provenienti dai rinnovi contrattuali europei e la tenuta del dollaro, che scambia a 1,075 sull'euro e oltre 161 sullo yen."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "titolo": "Istat, produzione industriale italiana: +0,2% a ottobre ma -1,9% su anno",
-        "riassunto": "L'indice destagionalizzato della produzione industriale registra un lieve recupero congiunturale a ottobre, trainato dai beni di consumo. Su base annua persiste tuttavia una contrazione significativa dell'1,9%, confermando il momento di debolezza per la manifattura.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/produzione-industriale-02percento-ottobre-19percento-anno-AJU4OriC"
-      },
-      {
-        "titolo": "Sncf investe 800 milioni per sbarcare con 15 Tgv sull'Alta Velocità italiana",
-        "riassunto": "La compagnia ferroviaria statale francese lancia un piano di investimenti da 800 milioni di euro per entrare in concorrenza diretta con Trenitalia e Italo a partire dal 2028. L'operazione segna un passaggio storico nella liberalizzazione del trasporto passeggeri ad alta velocità in Italia.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
-      },
-      {
-        "titolo": "Grimaldi espande la flotta: commessa da 600 milioni di dollari per cinque nuove navi",
-        "riassunto": "Il gruppo armatoriale Grimaldi ha formalizzato un nuovo ordine per cinque navi pure car & truck carrier ad alta capacità, rafforzando la leadership logistica globale. La spesa consolida il massiccio programma di rinnovo navale e decarbonizzazione della compagnia.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
-      },
-      {
-        "titolo": "Contratto bancari, negoziati verso la stretta finale tra Abi e sindacati",
-        "riassunto": "Dopo il confronto sui livelli occupazionali e l'impatto dell'intelligenza artificiale, le parti sociali si preparano alla sessione negoziale decisiva di fine gennaio per il rinnovo contrattuale. Il confronto riprende con un quadro di consolidamento bancario ancora al centro dell'attenzione del settore.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
-      },
-      {
-        "titolo": "Contrasto al caporalato: il modello Milano recupera 668 milioni in un anno",
-        "riassunto": "Le indagini e le regolarizzazioni nei comparti della logistica e della grande distribuzione hanno portato all'emersione di decine di migliaia di lavoratori e a rilevanti versamenti contributivi. Il metodo giudiziario milanese si afferma come standard operativo nella prevenzione dei reati d'intermediazione illecita.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/lavoro-irregolare-il-metodo-milano-recuperati-un-anno-668-milioni-AJcajzhC"
-      },
-      {
-        "titolo": "Terminal container italiani, ricavi in crescita ma calano gli operatori indipendenti",
-        "riassunto": "L'analisi di Fedespedi evidenzia un incremento del giro d'affari complessivo dei terminal portuali accompagnato da una rapida concentrazione societaria nelle mani dei grandi colossi marittimi. L'arretramento degli operatori indipendenti riduce la contendibilità delle banchine nazionali.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
-      },
-      {
-        "titolo": "Calzature, chiesti 210 euro di aumento per il rinnovo del CCNL 2027-2029",
-        "riassunto": "I sindacati Filctem, Femca e Uiltec hanno varato la piattaforma contrattuale che coinvolge circa 70.000 addetti del manifatturiero calzaturiero. La richiesta punta a tutelare il potere d'acquisto dei salari rispetto all'inflazione cumulata.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/calzature-il-rinnovo-contratto-scadenza-chiesto-aumento-210-euro-AJN5QXjC"
-      },
-      {
-        "titolo": "Subfornitura meccanica, il modello veneto scommette su riconversione e flessibilità",
-        "riassunto": "I distretti della subfornitura industriale si riposizionano per superare le difficoltà della filiera automotive tradizionale esplorando segmenti a maggior valore aggiunto. La digitalizzazione dei processi e la diversificazione dei mercati rappresentano i fattori chiave di resilienza.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
-      },
-      {
-        "titolo": "Software educativo made in Italy: cinque milioni di download negli Stati Uniti",
-        "riassunto": "L'applicazione per lavagne digitali sviluppata dalla genovese Dot Next registra un forte successo sul mercato scolastico americano con l'adozione in oltre mille istituti. L'innovazione tecnologica italiana guadagna quote di mercato strategiche nel settore EdTech globale.",
+        "titolo": "Ansaldo Energia sigla accordo di manutenzione a lungo termine in Thailandia",
+        "riassunto": "La società ha firmato un'intesa con l'ente elettrico thailandese Egat per la manutenzione decennale di due turbine a gas GT26. La commessa consolida il portafoglio ordini internazionale dell'azienda nel settore dei servizi energetici avanzati.",
         "categoria": "Operazioni Aziendali",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/usa-cinque-milioni-download-la-lavagna-digitale-made-italy-AJBVAQjC"
+        "link": "https://www.ilsole24ore.com/art/ansaldo-contratto-thailandia-la-manutenzione-turbine-AJf8UplC"
       },
       {
-        "titolo": "Lane (BCE): 'Il calo dell'inflazione non azzera l'impatto dei costi energetici'",
-        "riassunto": "Il capo economista dell'Eurotower ribadisce che la politica monetaria deve restare attenta ai rincari dell'energia e alle pressioni di fondo prima di allentare i tassi. Un approccio data-dependent resta imperativo per non compromettere il rientro stabile dei prezzi al 2%.",
+        "titolo": "Contratto terziario: al via negoziato unitario con richiesta di 220 euro di aumento",
+        "riassunto": "È iniziato il tavolo di confronto tra i sindacati di categoria e le sigle datoriali del commercio per rinnovare l'intesa entro fine marzo. L'adeguamento salariale punta a recuperare il potere d'acquisto eroso dalla fiammata inflazionistica.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/terziario-via-negoziato-unitario-rinnovare-contratto-lavoro-entro-marzo-AJ6SynlC"
+      },
+      {
+        "titolo": "Lane (BCE): il calo dell'inflazione non azzera i rischi energetici",
+        "riassunto": "Il capo economista della BCE ha evidenziato che la moderazione dei prezzi al consumo non risolve le vulnerabilità legate all'energia, giustificando un approccio cauto e restrittivo sui tassi. Una dinamica che invita alla massima prudenza nell'allentamento monetario europeo.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
         "sentiment": "Neutro",
@@ -1733,89 +1670,119 @@
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
       },
       {
-        "titolo": "Lane (BCE) sollecita riforme strutturali urgenti per stimolare la crescita dell'UE",
-        "riassunto": "L'esponente della BCE avverte che le sole manovre sui tassi non possono compensare il divario di produttività e competitività dell'Unione Europea rispetto a Stati Uniti e Asia. Servono investimenti coordinati e riforme strutturali mirate su scala continentale.",
-        "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "La Stampa",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVOcTdOTzI3b0kzQzNmM3VUWnB5N0tqR1FPdHBxaUh5bTJhZG9zV0g4cS0zcjloZDN3dndoVjFiaDRxSzkwWEhQMnVuLU9CcXJkMTRtNFZFNDNsbkpFdnVHY1lxTjVtSG94cThnWnNuZEpoWG50TjduYTRUWUFJcXNfc1M2dXN2cjZZNTRnNWVZUlFvZl9NNExrUVh1OU1abDRmNzJ0N1R3dXhMRVpv?oc=5"
-      },
-      {
-        "titolo": "BCE e Fed guidano la politica monetaria 'a carte coperte' senza forward guidance",
-        "riassunto": "Entrambe le principali banche centrali hanno abbandonato indicazioni rigide sulle mosse future, ancorandosi all'evoluzione dei dati inflattivi macroeconomici. L'incertezza sui tempi di allentamento monetario mantiene volatilità sui mercati valutari e dei governativi.",
+        "titolo": "Fed e BCE: tassi fermi ma inflazione core ancora monitorata",
+        "riassunto": "Le due principali banche centrali mantengono invariati i tassi d'interesse per scongiurare una riaccelerazione dei prezzi al consumo. La traiettoria futura dei costi di finanziamento rimane strettamente dipendente dai dati macroeconomici.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
         "sentiment": "Neutro",
-        "fonte": "HuffPost Italia",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbTllUGJtQUJ1U212UXFXMEtFYWlPc1lrNmtlS2VlcXZ1eERONV9DODZkVEk4eFB4YVpuSTM1ZGEzZGR4WlFwS0xmR1laUmpWXzl1ZTl2U2U2TTV3b1NQV1RhNDN5dkNiUE5fNTZDSGxXQjRhVC1qMmlSdWFpVW94bk85MGR0T0N3eFBzb0x1c2JidDJPYVZlbE1lVnpGZkIxeXh0aDV2N0RmazFkd2F2NVl0WWtnNDNKaDNSSmdoMVp2N2JBUUtNU2t3VlVGb2NVeVF2OENsaGUyTlNWRFlObw?oc=5"
+        "fonte": "Forbes Italia",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
+      },
+      {
+        "titolo": "La BCE conferma il tasso sui depositi al 2,50%",
+        "riassunto": "L'istituto di Francoforte ha ribadito lo status quo sui tassi di riferimento per ancorare stabilmente le aspettative di inflazione nel medio termine. La decisione riflette un compromesso tra il sostegno alla crescita dell'Eurozona e il contenimento dei prezzi.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Sky TG24",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
+      },
+      {
+        "titolo": "Terminal container italiani: crescono i ricavi ma calano gli indipendenti",
+        "riassunto": "Il report di Fedespedi evidenzia un incremento complessivo del fatturato della logistica portuale italiana, accompagnato però da una concentrazione di mercato a sfavore degli operatori autonomi. La tendenza riflette spinte di consolidamento globale nelle catene di fornitura marittime.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/terminal-container-ricavi-salita-ma-operatori-indipendenti-calo-AJdWariC"
+      },
+      {
+        "titolo": "Subfornitura meccanica: riconversione industriale e nuove opportunità in Veneto",
+        "riassunto": "Il comparto metalmeccanico del Nordest avvia una riorganizzazione strategica dei processi produttivi verso filiere ad alto valore aggiunto. L'adattamento mitiga il rallentamento della domanda tedesca tradizionale.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cambiare-resistere-subfornitura-meccanica-trova-nuove-opportunita-AJXxaDjC"
+      },
+      {
+        "titolo": "Sequestro da 60 milioni per riciclaggio e investimenti turistici in Sicilia",
+        "riassunto": "La magistratura di Palermo ha disposto il blocco di capitali e strutture ricettive legate a prestanome di Cosa Nostra e a canali esteri. L'operazione mette in luce l'impatto distorsivo dei flussi illeciti sul settore alberghiero e sugli incentivi pubblici.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Negativo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/dai-petrodollari-dell-angola-resort-selinunte-affari-all-ombra-messina-denaro-AJzJVXlC"
+      },
+      {
+        "titolo": "IIT di Genova sviluppa un robot quadrupede per scenari di emergenza",
+        "riassunto": "L'Istituto Italiano di Tecnologia ha presentato 'Kyon', un prototipo robotico avanzato dotato di due bracci manipolatori per interventi in ambienti critici. L'innovazione rafforza il primato italiano nella meccatronica applicata alla sicurezza civile.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/iit-nuovo-quadrupede-robot-operare-scenari-d-emergenza-AJlULjlC"
+      },
+      {
+        "titolo": "EdTech made in Italy: l'app di Dot Next raggiunge 5 milioni di download negli USA",
+        "riassunto": "La piattaforma ligure per l'apprendimento scolastico registra una rapida espansione sul mercato nordamericano, venendo adottata da migliaia di istituti e famiglie. L'iniziativa conferma la competitività del software educativo italiano su scala globale.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/usa-cinque-milioni-download-la-lavagna-digitale-made-italy-AJBVAQjC"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "SNCF / Ferrovie dello Stato / Italo",
+        "societa": "Ansaldo Energia / Egat",
         "tipo": "Strategia / Governance",
-        "titolo": "Sbarco di SNCF sull'Alta Velocità italiana",
-        "dettagli": "Il gruppo ferroviario francese ha deliberato un piano da 800 milioni di euro per introdurre 15 convogli TGV sulla rete AV italiana entro il 2028, aprendo una concorrenza diretta sui principali corridoi di traffico.",
+        "titolo": "Accordo decennale per la manutenzione di turbine a gas in Thailandia",
+        "dettagli": "L'intesa a lungo termine assicura assistenza specialistica su due turbine GT26 dell'operatore elettrico thailandese, rafforzando la visibilità dei ricavi nel comparto post-vendita e manutenzioni ad alta marginalità.",
         "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/sncf-800-milioni-euro-lo-sbarco-15-tgv-sull-alta-velocita-italia-AJfrAxiC"
+        "link": "https://www.ilsole24ore.com/art/ansaldo-contratto-thailandia-la-manutenzione-turbine-AJf8UplC"
       },
       {
-        "societa": "Grimaldi Group",
+        "societa": "Confcommercio, Confesercenti, Federdistribuzione e Sindacati",
         "tipo": "Strategia / Governance",
-        "titolo": "Maxi-commessa marittima per 5 navi car carrier",
-        "dettagli": "L'ordine dal controvalore di 600 milioni di dollari amplia la flotta di trasporto veicoli a livello internazionale, puntando su navi di ultima generazione a minor consumo e maggiore stazza commerciale.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/grimaldi-ordina-cinque-navi-commessa-600-milioni-dollari-AJQ3BLjC"
-      },
-      {
-        "societa": "Intesa Sanpaolo / Banca Monte dei Paschi di Siena",
-        "tipo": "OPA / Offerta",
-        "titolo": "Archiviazione delle operazioni straordinarie e focus sul rinnovo CCNL",
-        "dettagli": "Chiusa la fase legata ai dossier di aggregazione bancaria tra cui l'Opas, il comparto bancario italiano orienta le risorse sul contenimento dei costi del lavoro e la gestione dell'automazione da intelligenza artificiale.",
+        "titolo": "Apertura della trattativa sul CCNL terziario e distribuzione",
+        "dettagli": "I sindacati richiedono un incremento salariale di 220 euro lordi a regime; l'esito determinerà il costo del lavoro per milioni di dipendenti e l'evoluzione dei consumi delle famiglie in Italia.",
         "impatto_atteso": "Neutro",
-        "link": "https://www.ilsole24ore.com/art/contratto-bancari-trattativa-no-stop-il-rinnovo-fine-gennaio-AJcNtRjC"
+        "link": "https://www.ilsole24ore.com/art/terziario-via-negoziato-unitario-rinnovare-contratto-lavoro-entro-marzo-AJ6SynlC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Questa settimana (21 Dicembre)",
-        "area": "Italia",
-        "evento": "Tavolo Abi-Sindacati su Intelligenza Artificiale nel credito",
-        "importanza": "Media",
-        "perche_conta": "L'accordo determinerà l'impatto dei guadagni di produttività tecnologica sui costi operativi e sull'occupazione bancaria italiana."
-      },
-      {
-        "periodo": "Prossimi giorni (25-29 Gennaio)",
-        "area": "Italia",
-        "evento": "Sessione decisiva sul rinnovo del contratto collettivo bancari",
-        "importanza": "Alta",
-        "perche_conta": "L'intesa definirà la dinamica salariale e la struttura dei costi per l'intero settore finanziario nazionale."
-      },
-      {
-        "periodo": "Questa settimana",
+        "periodo": "Prossime sedute",
         "area": "Eurozona",
-        "evento": "Valutazione indicatori prezzi al consumo ed energia BCE",
+        "evento": "Monitoraggio costi energetici e dichiarazioni Bce",
         "importanza": "Alta",
-        "perche_conta": "I dati confermeranno se l'inflazione di fondo consentirà l'avvio della riduzione del tasso di deposito oggi al 2,50%."
+        "perche_conta": "Eventuali rialzi dei prezzi dell'energia potrebbero costringere la BCE a mantenere il tasso depositi elevato al 2,50% più a lungo del previsto."
       },
       {
-        "periodo": "Prossimi giorni",
+        "periodo": "Prossime sedute",
         "area": "USA",
-        "evento": "Dati macroeconomici su salari e consumi per riunione Fed",
+        "evento": "Analisi delle condizioni monetarie Fed su tassi guida",
         "importanza": "Alta",
-        "perche_conta": "Condizionano le probabilità di un taglio del tasso Fed Funds dal livello restrittivo del 4,14%."
+        "perche_conta": "Con i Fed Funds oltre il 4,1% e il rendimento del decennale al 4,93%, il costo del debito impatta direttamente sulle valutazioni dei titoli tecnologici."
+      },
+      {
+        "periodo": "Entro marzo",
+        "area": "Italia",
+        "evento": "Conclusione del negoziato contrattuale sul settore terziario",
+        "importanza": "Media",
+        "perche_conta": "L'adeguamento dei salari inciderà sui margini delle catene distributive e sulla componente interna dell'inflazione core italiana."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Il mercato azionario evidenzia una rotazione favorevole ai titoli tecnologici statunitensi a scapito dei listini ciclici ed esposti al credito dell'Eurozona. Gli operatori mantengono un approccio selettivo in attesa di conferme sulla resilienza degli utili societari e sui margini operativi per il primo trimestre.",
-      "tassi_banche_centrali": "Le aspettative indicano prudenza da parte della BCE, orientata a preservare il tasso di deposito al 2,50% finché le componenti energetiche non saranno pienamente assorbite. Negli Stati Uniti il consenso scommette su un approccio prudente della Fed sui Fed Funds al 4,14%, con aperture a tagli solo in presenza di un indebolimento più marcato dell'occupazione.",
-      "valute_materie_prime": "Il cambio EUR/USD rimane ancorato attorno a 1,0785 a fronte di un differenziale di rendimento ancora favorevole ai Treasuries USA rispetto al Bund tedesco. Sui metalli preziosi, oro e argento mantengono un solido trend rialzista con quotazioni sostenute dalla domanda di copertura contro i rischi geopolitici e l'inflazione strutturale."
+      "indici_azioni": "I mercati azionari appaiono bloccati in una fase di consolidamento e digestione dei recenti massimi, frenati dai multipli esigenti nel settore tecnologico e dal rendimento elevato dei bond sovrani. Per le prossime settimane gli investitori attendono conferme sulla resilienza degli utili societari e sull'eventuale distensione della volatilità, oggi oltre soglia 22.",
+      "tassi_banche_centrali": "Il consenso stima una fase prolungata di pausa nei tagli da parte della Federal Reserve, determinata da un mercato del lavoro resiliente e dal timore di rimbalzi inflazionistici. Sul fronte europeo, la BCE intende mantenere il tasso depositi al 2,50%, procedendo con estrema gradualità e subordinando qualunque mossa futura all'evoluzione dei costi energetici.",
+      "valute_materie_prime": "Il dollaro si mantiene sostenuto contro euro (a 1,075) e su livelli di forza storica contro lo yen (161,75), alimentato dal differenziale positivo dei rendimenti obbligazionari USA. Sui metalli preziosi si osservano correzioni tecniche, con l'oro sceso a 3.685 dollari e l'argento in calo a 42,19 dollari, penalizzati dall'aumento dei tassi reali e dalla tenuta della valuta americana."
     },
     "concetto_del_giorno": {
-      "termine": "Data-Dependent Monetary Policy (Politica Monetaria Dipendente dai Dati)",
-      "spiegazione": "È l'approccio di gestione dei tassi d'interesse in cui la banca centrale non si vincola a una traiettoria prefissata (abbandonando la forward guidance), ma adegua le proprie decisioni di politica monetaria riunione per riunione sulla base delle informazioni macroeconomiche via via disponibili, con particolare riguardo a inflazione core, dinamica salariale e PIL. Questo regime riduce il rischio di policy error ma accresce l'incertezza e la volatilità sui rendimenti a breve e medio termine.",
-      "collegamento_oggi": "Spiega la cautela espressa dal capo economista Philip Lane sul livello dei tassi BCE al 2,50% e la scelta di Fed ed Eurotower di navigare a vista senza impegni temporali definiti."
+      "termine": "Spirale Salari-Prezzi (Wage-Price Spiral)",
+      "spiegazione": "È un fenomeno macroeconomico di retroazione in cui la crescita dell'inflazione induce i lavoratori a richiedere incrementi retributivi per tutelare il salario reale. Se le imprese trasferiscono il conseguente aumento del costo unitario del lavoro sui prezzi finali di vendita, si innesca una rincorsa continua tra salari e prezzi. Le banche centrali contrastano questa dinamica mantenendo una politica monetaria restrittiva per impedire che le aspettative di inflazione a medio termine si disancorino.",
+      "collegamento_oggi": "Il concetto è direttamente legato all'avvio delle trattative contrattuali nel terziario italiano, dove la richiesta di aumenti fino a 220 euro mensili bilancia la difesa dei consumi con il rischio di rigidità sui costi operativi delle aziende."
     }
   }
 }
