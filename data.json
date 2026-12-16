@@ -1,6 +1,6 @@
 {
-  "aggiornato_alle": "2026-12-16T17:46:30.409897+00:00",
-  "giorno_settimana": "Mercoledì",
+  "aggiornato_alle": "2026-12-16T23:45:14.318991+00:00",
+  "giorno_settimana": "Giovedì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
   "meteo": {
@@ -10,53 +10,53 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 4.4,
-      "percepita_c": 2.1,
-      "umidita_pct": 90,
+      "temperatura_c": 4.9,
+      "percepita_c": 3.0,
+      "umidita_pct": 92,
       "pioggia_mm": 0.0,
-      "vento_kmh": 4.7,
+      "vento_kmh": 3.3,
       "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-16",
-        "temp_min": -0.4,
-        "temp_max": 6.6,
-        "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 0,
-        "weather_code": 45
-      },
-      {
         "data": "2026-12-17",
-        "temp_min": 3.9,
-        "temp_max": 8.0,
-        "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 78,
+        "temp_min": 4.5,
+        "temp_max": 7.9,
+        "precipitazioni_mm": 0.4,
+        "prob_pioggia_pct": 55,
         "weather_code": 61
       },
       {
         "data": "2026-12-18",
-        "temp_min": 6.8,
-        "temp_max": 11.2,
-        "precipitazioni_mm": 30.3,
+        "temp_min": 5.8,
+        "temp_max": 10.4,
+        "precipitazioni_mm": 21.65,
         "prob_pioggia_pct": 100,
-        "weather_code": 80
+        "weather_code": 63
       },
       {
         "data": "2026-12-19",
-        "temp_min": 7.6,
-        "temp_max": 10.2,
-        "precipitazioni_mm": 5.0,
-        "prob_pioggia_pct": 75,
+        "temp_min": 5.9,
+        "temp_max": 10.0,
+        "precipitazioni_mm": 3.2,
+        "prob_pioggia_pct": 76,
         "weather_code": 80
       },
       {
         "data": "2026-12-20",
-        "temp_min": 9.6,
-        "temp_max": 16.1,
-        "precipitazioni_mm": 19.5,
-        "prob_pioggia_pct": 99,
-        "weather_code": 61
+        "temp_min": 8.3,
+        "temp_max": 16.0,
+        "precipitazioni_mm": 8.7,
+        "prob_pioggia_pct": 100,
+        "weather_code": 80
+      },
+      {
+        "data": "2026-12-21",
+        "temp_min": 2.9,
+        "temp_max": 11.7,
+        "precipitazioni_mm": 3.0,
+        "prob_pioggia_pct": 45,
+        "weather_code": 95
       }
     ]
   },
@@ -105,7 +105,7 @@
         "nota": "Tasso effettivo Federal Reserve",
         "valore_pct": 4.14,
         "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-14",
+        "data_rilevazione": "2026-12-15",
         "storico_breve": [
           3.88,
           3.88,
@@ -115,7 +115,6 @@
           3.88,
           3.88,
           3.88,
-          3.88,
           3.89,
           3.89,
           3.89,
@@ -126,6 +125,7 @@
           3.89,
           3.89,
           3.89,
+          4.14,
           4.14,
           4.14,
           4.14,
@@ -211,11 +211,10 @@
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": 4.86,
+        "valore_pct": 4.84,
         "variazione_pt": -0.02,
-        "data_rilevazione": "2026-12-14",
+        "data_rilevazione": "2026-12-15",
         "storico_breve": [
-          4.88,
           4.98,
           5.1,
           5.15,
@@ -238,7 +237,8 @@
           4.92,
           4.93,
           4.88,
-          4.86
+          4.86,
+          4.84
         ],
         "errore": null
       }
@@ -268,10 +268,11 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 48261.02,
-      "variazione_pct": -0.87,
+      "prezzo": 48686.0,
+      "variazione_pct": -1.16,
       "regime_vix": null,
       "storico_breve": [
+        47249.0,
         48362.0,
         49276.0,
         49294.0,
@@ -285,18 +286,18 @@
         49788.0,
         49236.0,
         49258.0,
-        48686.0,
-        48261.02
+        48686.0
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 5948.72,
-      "variazione_pct": -0.99,
+      "prezzo": 6008.3,
+      "variazione_pct": -1.1,
       "regime_vix": null,
       "storico_breve": [
+        5894.46,
         6014.74,
         6089.2,
         6092.09,
@@ -310,16 +311,15 @@
         6120.96,
         6075.43,
         6075.15,
-        6008.3,
-        5948.72
+        6008.3
       ]
     },
     {
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": 6950.15,
-      "variazione_pct": 0.82,
+      "prezzo": 6974.08,
+      "variazione_pct": 1.17,
       "regime_vix": null,
       "storico_breve": [
         7182.78,
@@ -336,15 +336,15 @@
         7066.17,
         6984.58,
         6893.46,
-        6950.15
+        6974.08
       ]
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 26072.31,
-      "variazione_pct": 1.34,
+      "prezzo": 26252.68,
+      "variazione_pct": 2.04,
       "regime_vix": null,
       "storico_breve": [
         26046.9,
@@ -361,15 +361,15 @@
         26312.85,
         25951.63,
         25728.48,
-        26072.31
+        26252.68
       ]
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 24.28,
-      "variazione_pct": -4.41,
+      "prezzo": 23.77,
+      "variazione_pct": -6.42,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
         26.8,
@@ -386,7 +386,7 @@
         23.25,
         24.61,
         25.4,
-        24.28
+        23.77
       ]
     }
   ],
@@ -395,12 +395,12 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 326.0596,
-      "variazione_pct": -0.49,
-      "variazione_assoluta": -1.6204,
+      "prezzo": 326.57,
+      "variazione_pct": -0.34,
+      "variazione_assoluta": -1.11,
       "valuta": "USD",
-      "capitalizzazione": 4738357462110.047,
-      "volume": 19242323,
+      "capitalizzazione": 4745774782176.88,
+      "volume": 54126911,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
@@ -523,7 +523,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 326.0596
+          "chiusura": 326.57
         }
       ],
       "errore": null
@@ -532,15 +532,15 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 120.275,
-      "variazione_pct": 0.88,
-      "variazione_assoluta": 1.055,
+      "prezzo": 123.28,
+      "variazione_pct": 3.41,
+      "variazione_assoluta": 4.06,
       "valuta": "USD",
-      "capitalizzazione": 2886600036621.0938,
-      "volume": 160875911,
+      "capitalizzazione": 2958719970703.125,
+      "volume": 304905155,
       "min_52w": 119.22,
       "max_52w": 238.8582,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
         {
           "data": "2026-11-04",
@@ -660,7 +660,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 120.275
+          "chiusura": 123.28
         }
       ],
       "errore": null
@@ -669,12 +669,12 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 249.2694,
-      "variazione_pct": -0.64,
-      "variazione_assoluta": -1.6006,
+      "prezzo": 250.29,
+      "variazione_pct": -0.23,
+      "variazione_assoluta": -0.58,
       "valuta": "USD",
-      "capitalizzazione": 2695384431919.47,
-      "volume": 19310653,
+      "capitalizzazione": 2706420314010.7656,
+      "volume": 49478511,
       "min_52w": 198.79,
       "max_52w": 284.02,
       "alert_soglia": false,
@@ -797,7 +797,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 249.2694
+          "chiusura": 250.29
         }
       ],
       "errore": null
@@ -806,16 +806,20 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.425,
-      "variazione_pct": -0.86,
-      "variazione_assoluta": -0.047,
+      "prezzo": 5.472,
+      "variazione_pct": -2.44,
+      "variazione_assoluta": -0.137,
       "valuta": "EUR",
-      "capitalizzazione": 93858838658.33588,
+      "capitalizzazione": 93858835358.4,
       "volume": 60997723,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
+        {
+          "data": "2026-11-04",
+          "chiusura": 6.0478
+        },
         {
           "data": "2026-11-05",
           "chiusura": 6.0314
@@ -931,10 +935,6 @@
         {
           "data": "2026-12-15",
           "chiusura": 5.472
-        },
-        {
-          "data": "2026-12-16",
-          "chiusura": 5.425
         }
       ],
       "errore": null
@@ -943,13 +943,13 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0673,
-      "variazione_pct": -0.65,
-      "variazione_assoluta": -0.007,
+      "prezzo": 1.0675,
+      "variazione_pct": -0.64,
+      "variazione_assoluta": -0.0069,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0673,
+      "min_52w": 1.0675,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
@@ -1071,7 +1071,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 1.0673
+          "chiusura": 1.0675
         }
       ],
       "errore": null
@@ -1080,13 +1080,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.118,
-      "variazione_pct": -0.38,
-      "variazione_assoluta": -0.66,
+      "prezzo": 173.009,
+      "variazione_pct": -0.44,
+      "variazione_assoluta": -0.769,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 173.118,
+      "min_52w": 173.009,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1208,7 +1208,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 173.118
+          "chiusura": 173.009
         }
       ],
       "errore": null
@@ -1217,9 +1217,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 162.233,
-      "variazione_pct": 0.29,
-      "variazione_assoluta": 0.471,
+      "prezzo": 162.119,
+      "variazione_pct": 0.22,
+      "variazione_assoluta": 0.357,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1345,7 +1345,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 162.233
+          "chiusura": 162.119
         }
       ],
       "errore": null
@@ -1354,15 +1354,15 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3642.8,
-      "variazione_pct": -2.55,
-      "variazione_assoluta": -95.3,
+      "prezzo": 3687.3999,
+      "variazione_pct": -1.36,
+      "variazione_assoluta": -50.7002,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 94137,
+      "volume": 2750,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
         {
           "data": "2026-11-04",
@@ -1482,7 +1482,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 3642.8
+          "chiusura": 3687.3999
         }
       ],
       "errore": null
@@ -1491,15 +1491,15 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 41.855,
-      "variazione_pct": -2.52,
-      "variazione_assoluta": -1.083,
+      "prezzo": 42.795,
+      "variazione_pct": -0.33,
+      "variazione_assoluta": -0.143,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 29335,
+      "volume": 560,
       "min_52w": 40.052,
       "max_52w": 115.08,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
         {
           "data": "2026-11-04",
@@ -1619,7 +1619,7 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 41.855
+          "chiusura": 42.795
         }
       ],
       "errore": null
@@ -1629,22 +1629,31 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "I listini azionari mostrano una netta divergenza geografica, con l'Europa debole guidata dai cali di FTSE MIB (-0,87%) ed Euro Stoxx 50 (-0,99%), mentre Wall Street avanza sostenuta dal comparto tecnologico con il Nasdaq 100 in rialzo dell'1,34% e S&P 500 a 6.950 punti. Contestualmente, la volatilità arretra con il VIX a 24,28 (-4,41%), mentre le materie prime subiscono una brusca correzione guidata dal calo dei metalli preziosi, con l'oro in flessione del 2,55% a 3.642,8 dollari."
+        "testo": "I listini azionari mostrano una marcata divergenza geografica: mentre l'Europa arretra con il FTSE MIB a -1,16% e l'Euro Stoxx 50 a -1,10% appesantiti dai bancari come Intesa Sanpaolo (-2,44%), Wall Street accelera con il Nasdaq a +2,04% e l'S&P 500 a +1,17% sostenuti dal rally dei semiconduttori e di Nvidia (+3,41%). La flessione della volatilità con il VIX in calo a 23,77 punti segnala una ricomposizione settoriale verso il comparto tech americano a scapito dell'azionario continentale."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "I rendimenti obbligazionari restano su livelli elevati con il Treasury decennale al 4,86% e il BTP decennale al 4,68%, mantenendo lo spread con il Bund (3,296%) a 138 punti base. Le banche centrali preservano un approccio restrittivo di fronte alla vischiosità dell'inflazione, con il tasso depositi BCE fermo al 2,50% e i Fed Funds al 4,14%, segnalando tassi elevati più a lungo."
+        "testo": "I rendimenti obbligazionari riflettono il rigore delle banche centrali, con il Treasury USA a 10 anni fermo al 4,84% a fronte di un tasso Fed sui fondi federali al 4,14%, mentre in Europa il Bund decennale rende il 3,296% e il BTP il 4,68% con spread a 138 punti base. Nonostante il tasso di deposito BCE sia fissato al 2,50%, le dichiarazioni degli esponenti dell'Eurotower e i timori sui rincari energetici allontanano l'ipotesi di tagli aggressivi del costo del denaro."
       },
       {
-        "ambito": "Focus Riapertura",
-        "testo": "Nelle prossime sedute l'attenzione degli operatori sarà concentrata sulla tenuta dei margini industriali europei alle prese con costi di finanziamento elevati e rinnovate pressioni sui prezzi energetici. Sarà fondamentale monitorare la reazione del cambio EUR/USD, scivolato a 1,0673, e l'impatto del sell-off sui beni rifugio sull'allocazione di portafoglio globale."
+        "ambito": "Driver & Riaperture",
+        "testo": "L'attenzione dei mercati rimane catalizzata dalle prossime indicazioni sui dati di inflazione al consumo e dalle prospettive di spesa in investimenti produttivi ad alto contenuto tecnologico. Parallelamente, il ritracciamento delle quotazioni dell'oro a 3.687 dollari l'oncia (-1,36%) e la tenuta del dollaro a 1,0675 contro l'euro indicano un riposizionamento tattico dei portafogli in vista delle chiusure contabili di fine anno."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "titolo": "Mapei raddoppia la presenza industriale in Germania",
-        "riassunto": "Mapei ha avviato la costruzione di un nuovo impianto produttivo a Bruckbach, in Baviera, per accelerare l'espansione e consolidare la quota di mercato nel manifatturiero tedesco.",
+        "titolo": "Nucleare, al Brasimone avviato il dimostratore di reattore raffreddato al piombo",
+        "riassunto": "Al centro Enea del Brasimone prende forma il primo dimostratore industriale di quarta generazione raffreddato al piombo liquido. Il progetto consolida la filiera tecnologica italiana nel quadro delle collaborazioni nucleari internazionali.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
+      },
+      {
+        "titolo": "Mapei raddoppia la presenza produttiva in Germania",
+        "riassunto": "Il gruppo chimico Mapei investe nell'Alta Baviera avviando la costruzione di un nuovo stabilimento a Bruckbach. L'espansione rafforza la competitività manifatturiera e logistica dell'azienda nel mercato tedesco.",
         "categoria": "Operazioni Aziendali",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
@@ -1652,8 +1661,8 @@
         "link": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
       },
       {
-        "titolo": "Leonardo e Regione Liguria: partnership strategica per AI e cybersecurity",
-        "riassunto": "Siglata un'intesa volta a integrare competenze tecnologiche e scientifiche territoriali per lo sviluppo congiunto di soluzioni avanzate di intelligenza artificiale e sicurezza informatica.",
+        "titolo": "Intesa tra Leonardo e Regione Liguria su AI e cybersecurity",
+        "riassunto": "Siglato un protocollo strategico per integrare competenze scientifiche e industriali nello sviluppo dell'intelligenza artificiale e della sicurezza digitale. L'iniziativa mira a valorizzare i dati della pubblica amministrazione e a potenziare la resilienza informatica territoriale.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1661,8 +1670,8 @@
         "link": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
       },
       {
-        "titolo": "Accordo quadro tra imprese e sindacati su salari e contrattazione",
-        "riassunto": "A oltre tre decenni dal protocollo del 1993, le parti sociali hanno raggiunto un'intesa storica per rimodulare gli assetti contrattuali e rafforzare la tutela del potere d'acquisto.",
+        "titolo": "Salari e rappresentanza: accordo quadro storico tra imprese e sindacati",
+        "riassunto": "Le parti sociali rinnovano gli assetti della contrattazione collettiva a oltre trent'anni dal Protocollo del 1993, fissando nuove regole su produttività e salari. L'intesa definisce criteri omogenei per misurare la rappresentanza sindacale e contrastare i contratti pirata.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1670,8 +1679,8 @@
         "link": "https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-AJsU4GnC"
       },
       {
-        "titolo": "Adozione dell'AI nelle imprese italiane: la carenza di competenze frena la crescita",
-        "riassunto": "Sebbene l'uso dell'intelligenza artificiale sia salito al 16% nelle aziende con almeno dieci addetti, lo shortage di professionalità qualificate costituisce il principale collo di bottiglia.",
+        "titolo": "Adozione dell'AI nelle imprese: la carenza di competenze supera l'ostacolo dei costi",
+        "riassunto": "L'uso dell'intelligenza artificiale nelle imprese italiane con almeno dieci addetti è salito al 16%, ma il collo di bottiglia principale è rappresentato dalla mancanza di tecnici qualificati. Il divario formativo rischia di rallentare i guadagni di produttività attesi dagli investimenti digitali.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1679,17 +1688,17 @@
         "link": "https://www.ilsole24ore.com/art/intelligenza-artificiale-carenza-competenze-frena-piu-costi-AJ5HtnnC"
       },
       {
-        "titolo": "Passaggio generazionale nelle PMI: necessaria maggiore managerializzazione",
-        "riassunto": "Nel prossimo decennio un'impresa familiare su tre affronterà la successione alla guida, rendendo cruciale l'ingresso di figure manageriali esterne per sostenere competitività e governance.",
+        "titolo": "Passaggio generazionale nelle PMI: manager esterni per favorire la crescita",
+        "riassunto": "Un terzo delle medie imprese familiari affronterà un ricambio al vertice nel prossimo decennio, richiedendo una progressiva managerializzazione dei ruoli chiave. L'apertura della governance a figure esterne viene indicata come condizione cruciale per preservare la continuità aziendale.",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/piu-manager-sostenere-innovazione-e-crescita-pmi-AJeXPnnC"
       },
       {
-        "titolo": "Intesa europea sulla pesca: l'Italia scongiura i tagli alle quote",
-        "riassunto": "I ministri europei hanno approvato i contingenti di pesca consentendo all'Italia di preservare i volumi operativi, anche se il settore chiede una riforma strutturale del regolamento.",
+        "titolo": "Accordo UE sulla pesca: l'Italia scongiura i tagli alle quote",
+        "riassunto": "Il Consiglio europeo raggiunge un compromesso che preserva i contingenti di cattura per la flotta italiana per il secondo anno consecutivo. Gli operatori di settore continuano tuttavia a sollecitare una revisione strutturale dei regolamenti comunitari di sostenibilità.",
         "categoria": "Politica Essenziale",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
@@ -1697,8 +1706,17 @@
         "link": "https://www.ilsole24ore.com/art/intesa-ue-pesca-l-italia-evita-tagli-ma-i-pescatori-serve-riforma-regole-AJb9slnC"
       },
       {
-        "titolo": "Mercato del lavoro a Milano: rallentano i dirigenti, salgono i contratti brevi",
-        "riassunto": "L'area milanese evidenzia segnali di affaticamento occupazionale con una marcata concentrazione di contratti a termine e una contrazione delle assunzioni apicali.",
+        "titolo": "Trento: accordo quadriennale per il potenziamento del Digital Innovation Hub",
+        "riassunto": "Confindustria Trento e Fondazione HIT estendono la collaborazione a supporto della transizione tecnologica delle PMI del territorio. L'intesa facilita l'accesso a laboratori di ricerca applicata e a programmi di trasferimento tecnologico.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/trento-nuovo-accordo-quadriennale-il-digital-innovation-hub-AJP34DnC"
+      },
+      {
+        "titolo": "Mercato del lavoro a Milano: frenata sui dirigenti e incremento dei contratti brevi",
+        "riassunto": "Le rilevazioni sull'occupazione nell'area milanese mostrano una rotazione verso forme contrattuali a breve termine e una flessione nelle assunzioni apicali. I dati segnalano una fase di maggiore prudenza delle imprese nei costi di struttura.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Negativo",
@@ -1706,26 +1724,8 @@
         "link": "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC"
       },
       {
-        "titolo": "Industria del vetro piano: produzione prevista a +1,6% nel 2026",
-        "riassunto": "Il comparto dell'arredo stimola la domanda di vetro piano, ma i produttori lanciano l'allarme per la concorrenza estera a basso costo e i rincari dell'energia.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/industria-vetro-piano-l-arredo-traina-crescita-2026-AJ5G7ymC"
-      },
-      {
-        "titolo": "BCE e Fed mantengono tassi fermi di fronte a un'inflazione vischiosa",
-        "riassunto": "I banchieri centrali scelgono la linea dell'attesa lasciando i tassi invariati, con il tasso di deposito BCE fermo al 2,50% per bilanciare stabilità dei prezzi e crescita.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Forbes Italia",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
-      },
-      {
-        "titolo": "Lane (BCE): reazione misurata sui tassi ma l'energia desta preoccupazione",
-        "riassunto": "Il capo economista Philip Lane sottolinea che il recente raffreddamento dei prezzi non elimina le criticità sui costi energetici, giustificando la cautela monetaria dell'Eurotower.",
+        "titolo": "Lane (BCE): la discesa dell'inflazione non azzera i rischi energetici",
+        "riassunto": "Il capo economista Philip Lane sottolinea che, sebbene la dinamica inflattiva stia rallentando, la volatilità dei prezzi dell'energia impone una politica monetaria prudente. I tassi di interesse dovranno rimanere sufficientemente restrittivi per garantire l'ancoraggio delle aspettative al target del 2%.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
         "sentiment": "Neutro",
@@ -1733,67 +1733,82 @@
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
       },
       {
-        "titolo": "La Fed rialza i tassi: timori per un contagio sui costi di finanziamento europei",
-        "riassunto": "La stretta monetaria decisa da Washington alimenta tensioni sulle curve dei rendimenti globali, accrescendo le pressioni restrittive anche verso Francoforte.",
+        "titolo": "La BCE conferma i tassi sui depositi al 2,50% in ottica di stabilità",
+        "riassunto": "Il Consiglio direttivo della BCE mantiene invariato il costo del denaro difendendo l'approccio data-dependent. La misura mira a bilanciare la debolezza del ciclo economico europeo con la persistenza dell'inflazione core nei servizi.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
-        "sentiment": "Negativo",
-        "fonte": "Quotidiano Nazionale",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGhabW1kbVdod3I4ZWNJS3VPSmJBeXpDQ0tjeWVLdTNzYnUzM19heFJxSjhpTzRrcnAzU0RBd2lxX3lHamh4TTV2clR2XzBYclhET2dEUmFHUjBSc0Fmd0RpOXJxSjdRNndrMndzeG1ESkRKbzVDSHFWMXNjbGpHVmJWdndLQ3R4OTVaLXo3eGJlQm8?oc=5"
+        "sentiment": "Neutro",
+        "fonte": "Sky TG24",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
       },
       {
-        "titolo": "Allianz Trade: possibile rimbalzo dell'inflazione verso l'inizio del 2027",
-        "riassunto": "Secondo le stime di Allianz Trade, le pressioni geopolitiche e sui costi di approvvigionamento potrebbero innescare una nuova accelerazione della dinamica inflativa.",
-        "categoria": "Economia",
+        "titolo": "Divergenza monetaria tra Fed e banche centrali globali",
+        "riassunto": "I mercati scontano traiettorie divergenti tra Washington e Francoforte, complice la maggiore resilienza dei consumi e del mercato del lavoro statunitensi. Tale asimmetria continua a esercitare pressioni al rialzo sul dollaro e sui rendimenti sovrani a lungo termine.",
+        "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
-        "sentiment": "Negativo",
-        "fonte": "Be Bankers",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDVpN2UwWXFhRXd6X0NXaFcxdkZneTY1cksycGdXaXpKNnNaaWppZk4xQUpCMUZNdkFGZU9iNkhtb3JWV3k4OTVQaW9GUGVnZmhMb2owU0p0RGdCeVF1TDFzMVVUVW5scnloazBTcXl0bXV1VTJlbS1zWkstNXQ0Y0dESU5ZZVVwQ084eld3RW5jNUExZ2JqcF9JZw?oc=5"
+        "sentiment": "Neutro",
+        "fonte": "Quotidiano Nazionale",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGhabW1kbVdod3I4ZWNJS3VPSmJBeXpDQ0tjeWVLdTNzYnUzM19heFJxSjhpTzRrcnAzU0RBd2lxX3lHamh4TTV2clR2XzBYclhET2dEUmFHUjBSc0Fmd0RpOXJxSjdRNndrMndzeG1ESkRKbzVDSHFWMXNjbGpHVmJWdndLQ3R4OTVaLXo3eGJlQm8?oc=5"
       }
     ],
     "operazioni_evidenza": [
       {
         "societa": "Mapei",
         "tipo": "Strategia / Governance",
-        "titolo": "Espansione industriale di Mapei in Germania con nuovo stabilimento a Bruckbach",
-        "dettagli": "Il gruppo della chimica per l'edilizia ha avviato la realizzazione di un nuovo polo produttivo in Baviera per rafforzare la presenza nel mercato tedesco ed europeo.",
+        "titolo": "Nuovo stabilimento industriale Mapei a Bruckbach in Germania",
+        "dettagli": "Il gruppo italiano leader negli adesivi e prodotti chimici per l'edilizia espande la propria capacità produttiva nell'Alta Baviera per rafforzare la quota di mercato mitteleuropea. L'investimento greenfield consente di ottimizzare la logistica e ridurre i costi di fornitura verso i mercati del Nord Europa.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
       },
       {
-        "societa": "Leonardo - Regione Liguria",
+        "societa": "Leonardo / Regione Liguria",
         "tipo": "Strategia / Governance",
-        "titolo": "Accordo industriale tra Leonardo e Liguria su intelligenza artificiale e sicurezza cibernetica",
-        "dettagli": "Intesa siglata per creare sinergie di sistema su dati, AI e protezione delle infrastrutture critiche con ricadute tecnologiche e occupazionali.",
+        "titolo": "Accordo quadro su intelligenza artificiale applicata e sicurezza cibernetica",
+        "dettagli": "Partnership istituzionale-industriale finalizzata allo sviluppo congiunto di algoritmi di calcolo ad alte prestazioni e protocolli di difesa informatica. Il piano favorisce la creazione di un polo di ricerca applicata e lo sviluppo di brevetti industriali con ricadute positive sulle commesse del gruppo.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
+      },
+      {
+        "societa": "ENEA / Filiera Nucleare",
+        "tipo": "Strategia / Governance",
+        "titolo": "Avvio al Brasimone del reattore dimostratore a piombo liquido",
+        "dettagli": "L'infrastruttura di ricerca accoglie il prototipo di quarta generazione per la produzione modulare di energia pulita e sicura in sinergia con partner internazionali. Il progetto punta a posizionare l'ingegneria italiana al vertice della tecnologia Small Modular Reactors (SMR).",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Prossimi giorni",
+        "periodo": "Prossime sedute",
         "area": "Eurozona",
-        "evento": "Decisione sui tassi d'interesse del Consiglio Direttivo BCE",
+        "evento": "Discorsi ufficiali dei membri del Consiglio direttivo BCE su tassi e inflazione",
         "importanza": "Alta",
-        "perche_conta": "Determina il costo della liquidità per il sistema bancario europeo alla luce della dinamica dei prezzi energetici."
+        "perche_conta": "Fornisce chiarimenti sul timing della politica di allentamento monetario e sull'impatto dei costi energetici sulle stime dei prezzi al consumo."
       },
       {
         "periodo": "Prossimi giorni",
         "area": "USA",
-        "evento": "Riunione FOMC della Federal Reserve sui tassi di riferimento",
+        "evento": "Dati macroeconomici su PIL trimestrale e consumi personali negli Stati Uniti",
         "importanza": "Alta",
-        "perche_conta": "Indica l'orientamento di politica monetaria statunitense influenzando i rendimenti dei Treasuries e il dollaro."
+        "perche_conta": "Offre indicazioni determinanti per valutare la tenuta della domanda aggregata e le decisioni del FOMC sul tasso neutrale."
+      },
+      {
+        "periodo": "Prossimi giorni",
+        "area": "Italia",
+        "evento": "Aggiornamenti Istat su contrattazione collettiva e retribuzioni contrattuali",
+        "importanza": "Media",
+        "perche_conta": "Permette di quantificare gli effetti del nuovo accordo quadro tra imprese e sindacati sulla dinamica dei costi orari del lavoro."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "L'azionario vive una fase di rotazione settoriale con Wall Street sostenuta dai titoli tech, mentre le borse europee restano frenate dai timori sul rallentamento industriale e sui tassi. Il principale rischio per gli indici risiede nella tenuta degli utili societari e nella persistenza di rendimenti sovrani elevati.",
-      "tassi_banche_centrali": "Gli operatori incorporano un orientamento 'higher for longer' da parte della Federal Reserve, escludendo allentamenti rapidi nel breve termine. Sul fronte europeo il consensus stima tassi fermi da parte della BCE, con crescenti divergenze interne legate al contenimento dei costi energetici.",
-      "valute_materie_prime": "Il biglietto verde si rafforza con il cross EUR/USD fermo a quota 1,0673 per via del differenziale di rendimento transatlantico. I metalli preziosi subiscono forti prese di beneficio con l'oro in arretramento a 3.642,8 dollari l'oncia e l'argento in calo di oltre il 2,5%."
+      "indici_azioni": "Il consenso evidenzia una marcata rotazione a favore dei titoli tecnologici a larga capitalizzazione statunitensi, favoriti dagli investimenti in intelligenza artificiale. I listini europei rimangono invece vulnerabili alle prese di beneficio sul comparto bancario e ai timori di una debole crescita del PIL nell'area euro.",
+      "tassi_banche_centrali": "Gli operatori incorporano un mantenimento dei tassi di interesse della BCE attorno al 2,50%, con ridotte probabilità di ribassi a breve data la persistenza delle tensioni salariali. Negli Stati Uniti, la Federal Reserve manovra con cautela sui fed funds al 4,14%, vincolata alla decelerazione dell'inflazione di fondo prima di inaugurare tagli distensivi.",
+      "valute_materie_prime": "Il cambio EUR/USD rimane ancorato sotto 1,07 a causa del premio di rendimento garantito dai titoli di Stato americani rispetto al Bund. Le materie prime registrano vendite sull'oro in scia all'aumento dei tassi reali e alla diminuzione delle coperture di portafoglio, mentre il petrolio risente delle oscillazioni geopolitiche globali."
     },
     "concetto_del_giorno": {
-      "termine": "Differenziale di rendimento (Interest Rate Differential)",
-      "spiegazione": "Il differenziale di rendimento misura lo scarto tra i tassi di interesse nominali o i rendimenti dei titoli governativi di due diverse aree valutarie. In economia monetaria e sui mercati valutari, questo spread è uno dei principali determinanti dei flussi di capitale internazionali e dei tassi di cambio spot attraverso la parità dei tassi di interesse. Quando i rendimenti negli Stati Uniti risultano strutturalmente superiori a quelli europei, gli investitori globali tendono ad allocare liquidità in asset denominati in dollari, provocando l'apprezzamento della valuta USA.",
-      "collegamento_oggi": "Il premio di rendimento del Treasury decennale al 4,86% rispetto al Bund al 3,29% e il divario tra i tassi Fed (4,14%) e BCE (2,50%) spiegano l'odierna debolezza dell'euro, sceso a 1,0673."
+      "termine": "Disallineamento della Politica Monetaria (Monetary Policy Divergence)",
+      "spiegazione": "Situazione macroeconomica in cui due o più banche centrali adottano orientamenti opposti o asimmetrici in termini di tassi d'interesse ufficiali a causa di divari nei rispettivi cicli economici e tassi di inflazione. Tale asimmetria genera flussi di capitale transfrontalieri orientati verso l'area a rendimento più elevato secondo la teoria della parità coperta dei tassi. La conseguenza diretta consiste nell'apprezzamento della valuta dell'economia più restrittiva e nell'aumento della volatilità valutaria.",
+      "collegamento_oggi": "Il fenomeno è visibile nel divario tra i tassi Fed al 4,14% e il tasso depositi BCE al 2,50%, che comprime il cambio Euro/Dollaro a 1,0675 e amplia il rendimento offerto dai Treasury rispetto al Bund."
     }
   }
 }
