@@ -1,5 +1,5 @@
 {
-  "aggiornato_alle": "2026-12-17T04:39:24.809953+00:00",
+  "aggiornato_alle": "2026-12-17T11:26:50.398574+00:00",
   "giorno_settimana": "Giovedì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -10,53 +10,53 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 4.5,
-      "percepita_c": 2.7,
-      "umidita_pct": 97,
+      "temperatura_c": 8.0,
+      "percepita_c": 6.3,
+      "umidita_pct": 79,
       "pioggia_mm": 0.0,
-      "vento_kmh": 2.9,
-      "weather_code": 45
+      "vento_kmh": 2.5,
+      "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-17",
-        "temp_min": 3.9,
-        "temp_max": 7.8,
-        "precipitazioni_mm": 0.8,
-        "prob_pioggia_pct": 90,
+        "temp_min": 3.5,
+        "temp_max": 8.5,
+        "precipitazioni_mm": 1.1,
+        "prob_pioggia_pct": 88,
         "weather_code": 61
       },
       {
         "data": "2026-12-18",
-        "temp_min": 7.3,
-        "temp_max": 10.3,
-        "precipitazioni_mm": 31.1,
+        "temp_min": 6.9,
+        "temp_max": 9.9,
+        "precipitazioni_mm": 22.25,
         "prob_pioggia_pct": 100,
-        "weather_code": 80
+        "weather_code": 63
       },
       {
         "data": "2026-12-19",
-        "temp_min": 6.7,
-        "temp_max": 10.5,
-        "precipitazioni_mm": 5.12,
-        "prob_pioggia_pct": 88,
+        "temp_min": 7.4,
+        "temp_max": 10.3,
+        "precipitazioni_mm": 3.73,
+        "prob_pioggia_pct": 83,
         "weather_code": 80
       },
       {
         "data": "2026-12-20",
-        "temp_min": 8.5,
-        "temp_max": 12.7,
-        "precipitazioni_mm": 25.6,
-        "prob_pioggia_pct": 97,
+        "temp_min": 8.8,
+        "temp_max": 14.2,
+        "precipitazioni_mm": 19.3,
+        "prob_pioggia_pct": 99,
         "weather_code": 80
       },
       {
         "data": "2026-12-21",
-        "temp_min": 6.2,
-        "temp_max": 10.9,
-        "precipitazioni_mm": 1.0,
-        "prob_pioggia_pct": 58,
-        "weather_code": 61
+        "temp_min": 5.4,
+        "temp_max": 8.8,
+        "precipitazioni_mm": 0.2,
+        "prob_pioggia_pct": 78,
+        "weather_code": 45
       }
     ]
   },
@@ -268,11 +268,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 48261.0,
-      "variazione_pct": -0.87,
+      "prezzo": 49022.81,
+      "variazione_pct": 1.58,
       "regime_vix": null,
       "storico_breve": [
-        48362.0,
         49276.0,
         49294.0,
         49936.0,
@@ -286,18 +285,18 @@
         49236.0,
         49258.0,
         48686.0,
-        48261.0
+        48261.0,
+        49022.81
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 5948.72,
-      "variazione_pct": -0.99,
+      "prezzo": 6022.71,
+      "variazione_pct": 1.24,
       "regime_vix": null,
       "storico_breve": [
-        6014.74,
         6089.2,
         6092.09,
         6137.36,
@@ -311,7 +310,8 @@
         6075.43,
         6075.15,
         6008.3,
-        5948.72
+        5948.72,
+        6022.71
       ]
     },
     {
@@ -368,11 +368,10 @@
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 23.77,
-      "variazione_pct": -6.42,
+      "prezzo": 21.99,
+      "variazione_pct": -7.49,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        26.8,
         23.81,
         21.96,
         19.26,
@@ -386,7 +385,8 @@
         23.25,
         24.61,
         25.4,
-        23.77
+        23.77,
+        21.99
       ]
     }
   ],
@@ -806,24 +806,16 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.472,
-      "variazione_pct": -2.44,
-      "variazione_assoluta": -0.137,
+      "prezzo": 5.515,
+      "variazione_pct": 1.66,
+      "variazione_assoluta": 0.09,
       "valuta": "EUR",
-      "capitalizzazione": 93858835358.4,
-      "volume": 60997723,
+      "capitalizzazione": 95415938151.16489,
+      "volume": 13865722,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-04",
-          "chiusura": 6.0478
-        },
-        {
-          "data": "2026-11-05",
-          "chiusura": 6.0314
-        },
         {
           "data": "2026-11-06",
           "chiusura": 5.9467
@@ -935,6 +927,14 @@
         {
           "data": "2026-12-15",
           "chiusura": 5.472
+        },
+        {
+          "data": "2026-12-16",
+          "chiusura": 5.425
+        },
+        {
+          "data": "2026-12-17",
+          "chiusura": 5.515
         }
       ],
       "errore": null
@@ -943,13 +943,13 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0679,
-      "variazione_pct": -0.75,
-      "variazione_assoluta": -0.008,
+      "prezzo": 1.0704,
+      "variazione_pct": -0.51,
+      "variazione_assoluta": -0.0055,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0679,
+      "min_52w": 1.0704,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
@@ -1071,7 +1071,7 @@
         },
         {
           "data": "2026-12-17",
-          "chiusura": 1.0679
+          "chiusura": 1.0704
         }
       ],
       "errore": null
@@ -1080,13 +1080,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.132,
-      "variazione_pct": -0.55,
-      "variazione_assoluta": -0.949,
+      "prezzo": 173.248,
+      "variazione_pct": -0.48,
+      "variazione_assoluta": -0.833,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 173.132,
+      "min_52w": 173.248,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1208,7 +1208,7 @@
         },
         {
           "data": "2026-12-17",
-          "chiusura": 173.132
+          "chiusura": 173.248
         }
       ],
       "errore": null
@@ -1217,9 +1217,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 162.135,
-      "variazione_pct": 0.21,
-      "variazione_assoluta": 0.342,
+      "prezzo": 161.902,
+      "variazione_pct": 0.07,
+      "variazione_assoluta": 0.109,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1345,7 +1345,7 @@
         },
         {
           "data": "2026-12-17",
-          "chiusura": 162.135
+          "chiusura": 161.902
         }
       ],
       "errore": null
@@ -1354,20 +1354,16 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3699.6001,
-      "variazione_pct": -1.03,
-      "variazione_assoluta": -38.5,
+      "prezzo": 3693.1001,
+      "variazione_pct": 1.49,
+      "variazione_assoluta": 54.3,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 18745,
+      "volume": 40367,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-04",
-          "chiusura": 4073.0
-        },
         {
           "data": "2026-11-05",
           "chiusura": 4113.5
@@ -1482,7 +1478,11 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 3699.6001
+          "chiusura": 3638.8
+        },
+        {
+          "data": "2026-12-17",
+          "chiusura": 3693.1001
         }
       ],
       "errore": null
@@ -1491,20 +1491,16 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 43.07,
-      "variazione_pct": 0.31,
-      "variazione_assoluta": 0.132,
+      "prezzo": 43.34,
+      "variazione_pct": 4.73,
+      "variazione_assoluta": 1.959,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 6731,
+      "volume": 15118,
       "min_52w": 40.052,
       "max_52w": 115.08,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-04",
-          "chiusura": 52.12
-        },
         {
           "data": "2026-11-05",
           "chiusura": 52.233
@@ -1619,7 +1615,11 @@
         },
         {
           "data": "2026-12-16",
-          "chiusura": 43.07
+          "chiusura": 41.381
+        },
+        {
+          "data": "2026-12-17",
+          "chiusura": 43.34
         }
       ],
       "errore": null
@@ -1629,22 +1629,76 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "La seduta evidenzia una marcata divergenza transatlantica, con i listini europei appesantiti dal comparto bancario (FTSE MIB a -0,87% e Intesa Sanpaolo a -2,44%), mentre Wall Street accelera spinta dal rally dei semiconduttori, guidato da Nvidia (+3,41%) e Nasdaq 100 (+2,04%). Il ripiegamento del VIX a 23,77 punti riflette un parziale assorbimento delle tensioni a breve termine negli USA, a fronte di un persistente attendismo sui mercati del Vecchio Continente."
+        "testo": "Le piazze azionarie registrano un robusto rally corale guidato dal comparto tecnologico, con il Nasdaq 100 in rialzo del 2,04% sostenuto da Nvidia (+3,41%) e il FTSE MIB a 49.022,81 punti (+1,58%) trainato dai bancari come Intesa Sanpaolo (+1,66%). Il deciso calo del VIX a 21,99 (-7,49%) segnala una rapida distensione dell'avversione al rischio, mentre metalli preziosi come oro ($3.693/oz) e argento (+4,73%) beneficiano del rinnovato interesse per le coperture."
       },
       {
-        "ambito": "Macro & Rendimenti",
-        "testo": "Sul fronte obbligazionario i rendimenti governativi restano tesi con il decennale statunitense al 4,84% e il BTP decennale al 4,68%, mantenendo lo spread col Bund a quota 138 punti base con tassi BCE fermi al 2,50% e Fed Funds al 4,14%. Le recenti dichiarazioni del capo economista BCE Lane confermano che il rallentamento dell'inflazione non azzera i rischi legati ai costi energetici, limitando lo spazio per manovre monetarie espansive a breve raggio."
+        "ambito": "Macro & Tassi",
+        "testo": "I rendimenti obbligazionari evidenziano un contesto di tassi terminali elevati, con il Treasury USA a 10 anni fermo al 4,84% e il BTP decennale al 4,68%, mantenendo lo spread contro Bund stabile a 138 punti base. Con il tasso sui depositi BCE al 2,50% e il Fed Funds al 4,14%, i banchieri centrali confermano un approccio attendista data-dependent, monitorando la resilienza del mercato del lavoro e le sacche di inflazione da costi."
       },
       {
-        "ambito": "Driver da Monitorare",
-        "testo": "Gli operatori mantengono il focus sulla traiettoria del cambio Euro/Dollaro, sceso a 1,0679 (-0,75%), e sul contestuale storno dell'oro a 3.699 dollari l'oncia, indicatori di un rafforzamento generalizzato del biglietto verde. Per le prossime sedute risulteranno determinanti gli aggiornamenti su salari contrattuali e produttività industriale europea, fattori critici per valutare la tenuta dei margini aziendali in un contesto di tassi terminali più alti a lungo."
+        "ambito": "Focus Riapertura & Driver",
+        "testo": "Nelle prossime sedute l'attenzione degli operatori convergerà sul consolidamento delle valutazioni azionarie e sui possibili riposizionamenti tecnici in vista delle scadenze contabili di fine anno. Saranno determinanti i riscontri dei consumi festivi e la traiettoria del cambio Euro/Dollaro, sceso a 1,0704, quale barometro per la competitività dell'export europeo."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "titolo": "Nucleare, al Brasimone avviato il dimostratore per il reattore al piombo",
-        "riassunto": "Al centro Enea del Brasimone è stato avviato il dimostratore industriale per il reattore di quarta generazione raffreddato al piombo liquido. Il progetto consolida la filiera tecnologica avanzata italiana per la transizione energetica europea.",
+        "titolo": "Difesa, l'Italia accelera i ricavi a 24,2 miliardi e guida l'M&A europeo",
+        "riassunto": "L'industria italiana della difesa chiude con un incremento del 9,5% nei ricavi, superando le dinamiche di crescita di Francia e Germania e imponendosi come catalizzatore di fusioni e acquisizioni.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
+      },
+      {
+        "titolo": "Finint Equity for Growth acquisisce Uno Contract negli arredi di lusso",
+        "riassunto": "Il fondo gestito da Finint Investments rileva Uno Contract per espandere il business delle forniture contract di alta gamma verso hotellerie e crociere.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/il-fondo-finint-si-allarga-arredi-lusso-acquisita-contract-AJTKsHoC"
+      },
+      {
+        "titolo": "Esselunga sigla l'integrativo: settimana di 5 giorni e premi per 28mila dipendenti",
+        "riassunto": "Rinnovato il contratto integrativo con i sindacati che introduce una migliore organizzazione dei turni, incentivi di produttività e maggiorazioni per i festivi.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC"
+      },
+      {
+        "titolo": "Automazione e robotica: mercato in flessione nel 2026, atteso rimbalzo fino al 10%",
+        "riassunto": "La transizione tecnologica subisce una frenata temporanea a causa del ciclo degli investimenti, ma i nuovi crediti fiscali prospettano una solida ripresa della domanda.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/robot-frenata-2026-ma-ripresa-e-arrivo-AJE8wLoC"
+      },
+      {
+        "titolo": "Svolta nelle relazioni industriali: firmata intesa quadro tra imprese e sindacati",
+        "riassunto": "Siglato un accordo definito storico volto a rafforzare la contrattazione collettiva, la produttività e la stabilità delle relazioni di lavoro sul territorio nazionale.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/il-dialogo-diventa-azione-e-un-intesa-storica-AJ6H5PoC"
+      },
+      {
+        "titolo": "Infrastrutture alpine, Maeg avvia le consegne per il ponte Lueg da 40 milioni",
+        "riassunto": "L'azienda trevigiana ha fornito i primi tronconi in acciaio per l'opera viaria austriaca, asse strategico per le merci transfrontaliere tra Italia ed Europa centrale.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC"
+      },
+      {
+        "titolo": "Nucleare di IV generazione: al Brasimone avviato il dimostratore a piombo",
+        "riassunto": "Il centro ricerche Enea inaugura il test tecnologico su reattori refrigerati a piombo, posizionando l'ingegneria italiana nella filiera dei piccoli reattori modulari (SMR).",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1652,71 +1706,17 @@
         "link": "https://www.ilsole24ore.com/art/nucleare-brasimone-avviato-dimostratore-reattore-raffreddato-piombo-AJf7dFoC"
       },
       {
-        "titolo": "Mapei investe in Germania: via alla fabbrica di Bruckbach",
-        "riassunto": "Il gruppo chimico Mapei ha avviato i lavori di costruzione di un nuovo stabilimento produttivo in Alta Baviera. L'investimento rafforza la presenza manifatturiera dell'azienda nel centro Europa, puntando su prossimità ai clienti ed efficienza logistica.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
-      },
-      {
-        "titolo": "Leonardo e Regione Liguria: alleanza strategica su AI e cibersicurezza",
-        "riassunto": "Siglata un'intesa tra Leonardo e l'ente regionale per mettere a sistema competenze industriali e scientifiche su intelligenza artificiale e sicurezza cibernetica. La partnership mira a potenziare infrastrutture critiche e poli tecnologici territoriali.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
-      },
-      {
-        "titolo": "Salari e rappresentanza: firmato lo storico Accordo quadro tra imprese e sindacati",
-        "riassunto": "A oltre trent'anni dal Protocollo del 1993, parti sociali e datori di lavoro hanno definito nuove linee su contrattazione collettiva, misurazione della rappresentanza e recupero del potere d'acquisto salariale.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/salari-e-rappresentanza-cosa-prevede-l-accordo-quadro-imprese-e-sindacati-AJsU4GnC"
-      },
-      {
-        "titolo": "Adozione dell'AI nelle imprese italiane frenata dal gap di competenze",
-        "riassunto": "Sebbene l'adozione dell'intelligenza artificiale nelle imprese con oltre 10 addetti sia salita al 16%, lo shortage di figure specializzate rappresenta il principale collo di bottiglia per la digitalizzazione.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/intelligenza-artificiale-carenza-competenze-frena-piu-costi-AJ5HtnnC"
-      },
-      {
-        "titolo": "Passaggio generazionale nelle PMI: un'impresa su tre cambierà guida",
-        "riassunto": "Le dinamiche demografiche impongono alle imprese familiari italiane l'apertura a figure manageriali esterne per garantire continuità di governance e innovazione competitiva.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/piu-manager-sostenere-innovazione-e-crescita-pmi-AJeXPnnC"
-      },
-      {
-        "titolo": "Pesca UE: accordo sulle quote, nessun taglio per la flotta italiana",
-        "riassunto": "Il Consiglio UE trova l'intesa annuale sulle possibilità di pesca, scongiurando tagli per l'Italia e aprendo a possibili incrementi a condizioni ambientali verificate.",
-        "categoria": "Politica Essenziale",
-        "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/intesa-ue-pesca-l-italia-evita-tagli-ma-i-pescatori-serve-riforma-regole-AJb9slnC"
-      },
-      {
-        "titolo": "Milano, il mercato del lavoro evidenzia un aumento dei contratti a breve termine",
-        "riassunto": "I dati occupazionali milanesi registrano un incremento della precarietà contrattuale e un rallentamento nell'assunzione di figure dirigenziali, segnalando cautela sul ciclo economico locale.",
+        "titolo": "Addizionale d'imbarco al Marco Polo: contesa legale e scontro tra SAVE e Venezia",
+        "riassunto": "La società di gestione aeroportuale contesta l'aumento della tassa comunale d'imbarco deliberata dal Comune, paventando rischi di riduzione del traffico aereo e delle rotte.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Negativo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/a-milano-cambia-l-occupazione-piu-contratti-brevi-e-meno-dirigenti-AJPg3JnC"
+        "link": "https://www.ilsole24ore.com/art/save-contro-comune-venezia-la-nuova-addizionale-d-imbarco-AJcK8EoC"
       },
       {
-        "titolo": "Lane (BCE): discesa dell'inflazione non azzera l'incertezza energetica",
-        "riassunto": "Philip Lane sottolinea che, pur con la discesa degli indici generali dei prezzi, la volatilità energetica impone massima prudenza sui futuri tagli dei tassi ufficiali europei.",
+        "titolo": "Lane (BCE): calo dell'inflazione incoraggiante ma i rincari energetici impongono cautela",
+        "riassunto": "Il capoeconomista della BCE difende l'approccio misurato sui tassi, avvertendo che la volatilità delle materie prime richiede prudenza prima di accelerare sui tagli monetari.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
         "sentiment": "Neutro",
@@ -1724,83 +1724,99 @@
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
       },
       {
-        "titolo": "BCE e Fed mantengono tassi elevati tra incognite geopolitiche e inflazione core",
-        "riassunto": "L'orientamento restrittivo delle banche centrali resta guidato dalla necessità di ancorare stabilmente le aspettative di prezzo contro i rischi di nuovi rincari delle materie prime.",
+        "titolo": "Bce mantiene il tasso sui depositi al 2,50% confermando la pausa sui tassi",
+        "riassunto": "L'istituto di Francoforte conferma il costo del denaro invariato per bilanciare la tenuta economica con il consolidamento del target di inflazione al 2%.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
         "sentiment": "Neutro",
-        "fonte": "Forbes Italia",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
+        "fonte": "Sky TG24",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
       },
       {
-        "titolo": "Piazza Affari sotto pressione: banche frenate dalla stretta sul credito",
-        "riassunto": "I titoli del comparto bancario registrano realizzi a causa della prospettiva di margini di interesse piatti e del rallentamento della domanda di prestiti da parte delle imprese.",
+        "titolo": "Fed divisa sulle prossime mosse tra tenuta del PIL e rigidità dell'inflazione",
+        "riassunto": "Il FOMC valuta il timing per eventuali allentamenti del tasso guida (4,14%) a fronte di un'economia americana resiliente e di un'inflazione che fatica a scendere.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Morningstar",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFdoQmMwTmpab3llcXdHUGRMRDdvVlRuMTRfTjZyRDc4MnZFVU5YWG96bGlyV2o0NXZ1ZzU1a2NZVHd2SThXRXdfZDVuY3lEWDFoSHY2TUpMbzlrZ3ZDb3lnTGpTOGQxdG5kYzhCVmg2NS1Rekg3YjhsekFiRTllcHhTb1dEYkVIU3JqeGNZYVNTTXgzdWYxTlQ2X1Q5eVFWVzktNDVlSUJGVmNYbEl6OWJRNzlPeXpN?oc=5"
+      },
+      {
+        "titolo": "Inflazione cumulata: carrello della spesa rincarato del 26% in cinque anni",
+        "riassunto": "L'analisi sul potere d'acquisto dei consumatori evidenzia una persistente perdita reale nei redditi familiari, spingendo la cautela nei consumi non discrezionali.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Negativo",
-        "fonte": "QuiFinanza",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRHB2S2t1eTE3ZHIyWUJlYU9PZkdXN1NibW9VZ1ZkN3NqSVRraFFsZE10YVBiMzlPdy1Ed3hBUGdaT2EwUDhwQlZrQTdTRF8xZXZ3Z1lHNGd6NGFNMGlLQmxLSXdIZEFiY2NEQ3hUZkxDZjRQbFhsck5nQURzcHU3UXFIbDR1QzTSAYwBQVVfeXFMT29VdXVWaDZEeFk2djgyNm1VNWZjcHY3YjRQMEdaQ2trZ3VzTXJFNWZiQnQ1Y2NYWENBWFVTQVVmcllEdWN5Zi12cjlzUFBFbV9VYUxDRG5uSjRnNklteUV6TFlWZUZrVm9rVU5QeGZkRkxXd250Mkd5Ti1hYWdONkZBbEhGWnZwLVpNQmI?oc=5"
-      },
-      {
-        "titolo": "Allianz Trade stima una potenziale risalita delle pressioni inflattive",
-        "riassunto": "Secondo le stime di Allianz Trade, i colli di bottiglia commerciali e la riorganizzazione delle catene globali del valore manterranno l'inflazione strutturalmente più alta della media pre-crisi.",
-        "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Negativo",
-        "fonte": "Be Bankers",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDVpN2UwWXFhRXd6X0NXaFcxdkZneTY1cksycGdXaXpKNnNaaWppZk4xQUpCMUZNdkFGZU9iNkhtb3JWV3k4OTVQaW9GUGVnZmhMb2owU0p0RGdCeVF1TDFzMVVUVW5scnloazBTcXl0bXV1VTJlbS1zWkstNXQ0Y0dESU5ZZVVwQ084eld3RW5jNUExZ2JqcF9JZw?oc=5"
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/la-spesa-costa-26percento-piu-cinque-anni-fa-e-tua-vai-calcolatore-AJT67ynC"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "Mapei",
-        "tipo": "Strategia / Governance",
-        "titolo": "Espansione industriale in Germania a Bruckbach",
-        "dettagli": "Mapei avvia la costruzione di un nuovo impianto in Baviera per consolidare la capacità produttiva nel mercato tedesco e ottimizzare la distribuzione nell'Europa centrale. L'operazione rafforza la presenza fisica del gruppo italiano in un polo strategico dell'eurozona.",
+        "societa": "Finint Investments / Uno Contract",
+        "tipo": "M&A / Fusione",
+        "titolo": "Finint Equity for Growth rileva Uno Contract negli arredi di lusso",
+        "dettagli": "Il private equity punta ad accelerare la penetrazione nei canali navale e ricettivo premium, supportando la crescita organica e l'internazionalizzazione della controllata.",
         "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/mapei-raddoppio-germania-AJ6EoynC"
+        "link": "https://www.ilsole24ore.com/art/il-fondo-finint-si-allarga-arredi-lusso-acquisita-contract-AJTKsHoC"
       },
       {
-        "societa": "Leonardo / Regione Liguria",
+        "societa": "Industria della Difesa Italiana",
         "tipo": "Strategia / Governance",
-        "titolo": "Partnership per lo sviluppo di AI e sicurezza informatica",
-        "dettagli": "Accordo di cooperazione per promuovere progetti ad alto contenuto innovativo su cybersecurity e supercalcolo tra industria e pubblica amministrazione locale. L'intesa mira a catalizzare investimenti e sinergie sui poli di ricerca tecnologica sul territorio.",
+        "titolo": "Settore Difesa italiano sale a 24,2 miliardi di fatturato e traina l'aggregazione",
+        "dettagli": "Con una crescita annua del 9,5%, i campioni industriali italiani guidano la razionalizzazione del comparto tramite partnership strategiche e M&A cross-border.",
         "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/intesa-leonardo-e-regione-liguria-sviluppo-ai-e-cibersicurezza-AJpBiqnC"
+        "link": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
+      },
+      {
+        "societa": "Maeg Costruzioni",
+        "tipo": "Strategia / Governance",
+        "titolo": "Commessa da 40 milioni di euro per il viadotto autostradale Lueg",
+        "dettagli": "L'azienda veneta ha avviato la fornitura degli impalcati metallici per l'opera del Brennero, consolidando il portafoglio ordini nelle grandi infrastrutture continentali.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC"
+      },
+      {
+        "societa": "Esselunga",
+        "tipo": "Strategia / Governance",
+        "titolo": "Accordo integrativo aziendale per 28.000 lavoratori",
+        "dettagli": "Rinnovata la contrattazione di secondo livello con incremento di produttività e flessibilità oraria, rafforzando la fidelizzazione della forza lavoro nella grande distribuzione.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Prossimi giorni",
+        "periodo": "Prossime sedute",
         "area": "Eurozona",
-        "evento": "Valutazione del Consiglio Direttivo BCE sull'inflazione core ed energia",
+        "evento": "Dati flash sul sentiment economico e monitoraggio inflazione HICP",
         "importanza": "Alta",
-        "perche_conta": "Fornisce indicazioni cruciali sulla sostenibilità del tasso di deposito al 2,50% alla luce delle tensioni sui costi energetici."
+        "perche_conta": "Fornisce evidenze decisive sull'intensità del rallentamento nell'Eurozona e sulle prospettive di stabilità dei tassi BCE al 2,50%."
       },
       {
-        "periodo": "Prossimi giorni",
+        "periodo": "Prossime settimane",
         "area": "USA",
-        "evento": "Aggiornamento sulle proiezioni macroeconomiche del FOMC (Fed)",
+        "evento": "Rilascio dell'indice dei prezzi al consumo (CPI) e stime PIL",
         "importanza": "Alta",
-        "perche_conta": "Indica se la Federal Reserve intende mantenere i Fed Funds al 4,14% o aprire a una pausa prolungata nei tagli."
+        "perche_conta": "Condiziona direttamente le aspettative del mercato su eventuali tagli dei Fed Funds attualmente al 4,14%."
       },
       {
-        "periodo": "Prossima settimana",
+        "periodo": "Prossimi giorni",
         "area": "Eurozona",
-        "evento": "Rilascio degli indici di fiducia economica e indicatori PMI compositi",
+        "evento": "Discorsi ufficiali dei membri del Consiglio Direttivo BCE",
         "importanza": "Media",
-        "perche_conta": "Rappresenta un test primario sulla solidità della produzione manifatturiera e sulla domanda di credito nei paesi core."
+        "perche_conta": "Chiariscono l'orientamento di Francoforte in merito ai rischi inflattivi legati al comparto energetico e alle tensioni geopolitiche."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "I mercati azionari continuano a muoversi su binari divergenti, dove l'indice tecnologico USA beneficia del momentum trainato dai semiconduttori, mentre le borse europee soffrono la pressione sul credito bancario e la debolezza manifatturiera. Il rischio principale resta un repricing al ribasso dei multipli qualora i tassi risk-free a lungo termine rimangano ancorati sopra il 4,5%.",
-      "tassi_banche_centrali": "Il mercato sconta un prolungamento della fase di tassi 'higher for longer', con la BCE ferma al 2,50% per monitorare i riflessi energetici e la Fed attenta a non allentare prematuramente con fondi al 4,14%. Le aspettative di allentamento monetario aggressivo per la prima parte del nuovo anno appaiono ridimensionate dagli operatori.",
-      "valute_materie_prime": "Il dollaro USA mantiene una netta posizione di forza favorita dal differenziale di rendimento positivo rispetto all'euro, con il cross EUR/USD confinato sotto quota 1,07. L'oro registra prese di beneficio sotto i 3.700 dollari l'oncia, mentre l'argento tiene quota 43 dollari grazie al supporto della domanda industriale."
+      "indici_azioni": "Il sentiment sui mercati azionari rimane costruttivo, supportato dal calo della volatilità VIX (-7,5%) e dal recupero delle mega-cap tecnologiche come Nvidia. Tuttavia, multipli di bilancio elevati e rendimenti decennali al 4,8% negli USA impongono selettività orientata ai titoli ad alta generazione di cassa.",
+      "tassi_banche_centrali": "Gli operatori incorporano un prolungato scenario di pausa con tassi BCE stabili al 2,50% e Fed al 4,14%, in attesa di segnali più netti di debolezza del ciclo. Eventuali allentamenti monetari vengono progressivamente posticipati, escludendo manovre espansive aggressive nel breve termine.",
+      "valute_materie_prime": "Il dollaro mantiene una posizione dominante spingendo il cambio EUR/USD verso 1,0704, condizionato dal differenziale di rendimento governativo favorevole a Washington. Parallelamente, la corsa dell'oro a $3.693/oz e dell'argento a $43,34 riflette la forte domanda di riserve difensive contro il debito sovrano globale e le incertezze geopolitiche."
     },
     "concetto_del_giorno": {
-      "termine": "Skills Mismatch (Disallineamento delle Competenze)",
-      "spiegazione": "In macroeconomia del lavoro, lo skills mismatch definisce la discrepanza strutturale tra le competenze richieste dalle imprese innovative e il profilo formativo del capitale umano offerto sul mercato. Tale fenomeno sposta verso l'esterno la Curva di Beveridge, generando disoccupazione o contratti a breve termine anche in presenza di un elevato numero di posizioni vacanti. Per le aziende comporta un rallentamento della crescita potenziale e maggiori costi di ricerca e transazione.",
-      "collegamento_oggi": "Il dato emerso sull'adozione dell'intelligenza artificiale in Italia, dove l'assenza di profili tecnici idonei frena la transizione più degli stessi oneri finanziari, esemplifica plasticamente questo vincolo economico."
+      "termine": "Data-Dependent Monetary Stance (Approccio dipendente dai dati)",
+      "spiegazione": "È la prassi operativa adottata dalle banche centrali di non fornire forward guidance vincolante o impegni prefissati sui tassi, deliberando invece le mosse monetarie riunione per riunione sulla base esclusiva dei riscontri macroeconomici in arrivo. Tale quadro evita che i mercati prezzino automatismi nelle politiche di allentamento o restrizione in contesti di elevata incertezza esogena. Per le imprese e gli investitori ciò accresce l'importanza di monitorare metriche puntuali come inflazione core, costo del lavoro e PMI.",
+      "collegamento_oggi": "Questo principio descrive fedelmente l'attuale atteggiamento della BCE al 2,50% e della Fed al 4,14%, che preferiscono attendere dati consolidati sui costi energetici prima di modificare i tassi."
     }
   }
 }
