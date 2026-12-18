@@ -750,7 +750,7 @@ RSS_BANDI_VENETO = [
     "https://news.google.com/rss/search?q=(enoturismo+OR+agriturismo+OR+oleoturismo+OR+OCM+Vino)+bando+Veneto&hl=it&gl=IT&ceid=IT:it",
 ]
 
-=============================================================================
+# =============================================================================
 
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
     if not raw_news:
