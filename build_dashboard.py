@@ -106,6 +106,39 @@ RSS_FEEDS = [
     "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
+RSS_AI = [
+    "https://news.google.com/rss/search?q=(intelligenza+artificiale+OR+OpenAI+OR+Google+Gemini+OR+Anthropic+OR+Claude+OR+LLM)+novit%C3%A0&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(artificial+intelligence+OR+AI+model+OR+NVIDIA+AI)+breakthrough+OR+release&hl=en-US&gl=US&ceid=US:en",
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+]
+
+RSS_SCIENZA = [
+    "https://news.google.com/rss/search?q=(ricerca+scientifica+OR+scoperta+OR+spazio+OR+ESA+OR+NASA+OR+fisica+OR+energia)+scienza&hl=it&gl=IT&ceid=IT:it",
+    "https://www.ansa.it/sito/notizie/scienza/scienza_rss.xml",
+    "https://www.sciencedaily.com/rss/top/science.xml",
+]
+
+RSS_AGRICOLTURA = [
+    "https://news.google.com/rss/search?q=(viticoltura+OR+vigneto+OR+Colli+Berici+OR+Prosecco+OR+vino+Veneto)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(agritech+OR+agricoltura+di+precisione+OR+fitosanitario+Veneto)&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_ENERGIA = [
+    "https://news.google.com/rss/search?q=(PUN+OR+PSV+OR+prezzo+elettricit%C3%A0+OR+prezzo+gas)+Italia&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(fotovoltaico+OR+agrivoltaico+OR+comunit%C3%A0+energetica+OR+Transizione+5.0)+Veneto+OR+Italia&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_NORMATIVE = [
+    "https://news.google.com/rss/search?q=(Agenzia+delle+Entrate+OR+regime+forfettario+OR+Legge+di+Bilancio+OR+IVA+agricola)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(PAC+OR+IAP+OR+Coltivatore+Diretto+OR+riforma+fiscale)+agricoltura&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_BANDI_VENETO = [
+    "https://news.google.com/rss/search?q=(CSR+Veneto+OR+AVEPA+OR+bandi+agricoltura+Veneto+OR+SRD03+OR+SRD01)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(enoturismo+OR+agriturismo+OR+oleoturismo+OR+OCM+Vino)+bando+Veneto&hl=it&gl=IT&ceid=IT:it",
+]
+
+
 GEMINI_MODEL = "gemini-3.8-flash"
 MAX_RAW_ITEMS = 70
 MAX_OUTPUT_NEWS = 18
