@@ -2,9 +2,22 @@ name: Aggiorna Dashboard Macro e News AI
 
 on:
   schedule:
-    # Ogni 60 minuti (orario UTC)
-    - cron: "*/60 * * * *"
+    # 1. Mercati, Tassi & Meteo: ogni 30 minuti
+    - cron: "*/30 * * * *"
+    # 2. Tematici giornalieri (AI, Scienza, Agricoltura, Energia): ogni giorno alle 06:30 UTC (07:30 IT)
+    - cron: "30 6 * * *"
+    # 3. Normative, Fisco & Bandi Veneto: ogni lunedì alle 07:00 UTC (08:00 IT)
+    - cron: "0 7 * * 1"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Modalità aggiornamento (fast, daily, weekly, all)"
+        required: false
+        default: "all"
+
+      workflow_dispatch:
+
+
     # Consente avvio manuale dalla scheda Actions di GitHub
 
 permissions:
@@ -33,11 +46,28 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python build_dashboard.py
 
+      - name: Esegui build_dashboard.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode || 'all' }}"
+          elif [ "${{ github.event.schedule }}" = "0 7 * * 1" ]; then
+            MODE="weekly"
+          elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then
+            MODE="daily"
+          else
+            MODE="fast"
+          fi
+          echo "Modalità attiva: $MODE"
+          python build_dashboard.py --mode "$MODE"
+
+
       - name: Commit e push di data.json se aggiornato
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
+          git add data*.json
           if git diff --staged --quiet; then
             echo "Nessuna modifica in data.json"
           else
