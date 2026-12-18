@@ -755,10 +755,12 @@ RSS_BANDI_VENETO = [
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
     if not raw_news:
         return {"quadro_giornata": f"Nessuna notizia rilevante raccolta oggi per {tema}.", "notizie": []}
-
+    
+    import os
+    import re
+    import time
     from google import genai
     from google.genai import errors
-    import os
 
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
@@ -791,8 +793,11 @@ Regole:
 - Usa solo gli URL originali presenti nell'elenco.
 - Per bandi o normative, cita sempre codici intervento (es. SRD01, SRD03) o scadenze se presenti nel titolo.
 
+
 Notizie grezze:
 {elenco}
+"""
+
 resp = None
     ultimo_err = None
 
