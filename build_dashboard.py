@@ -907,7 +907,7 @@ def main() -> None:
         for filename, tema, feeds, cats in daily_jobs:
             print(f"[{tema}] Fetch RSS...", flush=True)
             raw = fetch_rss_news(feeds, max_items=35)
-            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...",
+            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
             dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
             with open(filename, "w", encoding="utf-8") as f:
                 json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
@@ -923,7 +923,7 @@ def main() -> None:
         for filename, tema, feeds, cats in weekly_jobs:
             print(f"[{tema}] Fetch RSS...", flush=True)
             raw = fetch_rss_news(feeds, max_items=35)
-            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...",
+            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
             dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
             with open(filename, "w", encoding="utf-8") as f:
                 json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
