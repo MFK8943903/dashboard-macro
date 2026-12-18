@@ -757,6 +757,7 @@ def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
         return {"quadro_giornata": f"Nessuna notizia rilevante raccolta oggi per {tema}.", "notizie": []}
 
     from google import genai
+    from google.genai import errors
     import os
 
     api_key = os.getenv("GEMINI_API_KEY")
@@ -792,20 +793,51 @@ Regole:
 
 Notizie grezze:
 {elenco}
-"""
-    resp = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
-        config={"response_mime_type": "application/json"},
-    )
+resp = None
+    ultimo_err = None
+
+    for tentativo in range(4):
+        try:
+            resp = client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=prompt,
+                config={"response_mime_type": "application/json"},
+            )
+            break
+        except errors.APIError as e:
+            ultimo_err = e
+            codice = getattr(e, "code", None)
+            msg = str(e)
+            is_transient = (
+                codice in (429, 500, 503, 504)
+                or "503" in msg
+                or "UNAVAILABLE" in msg
+                or "429" in msg
+                or "RESOURCE_EXHAUSTED" in msg
+            )
+            if not is_transient:
+                raise
+            attesa = (2 ** tentativo) * 3 + (tentativo * 1.5)
+            print(f"[{tema}] {GEMINI_MODEL} temporaneamente non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...")
+            time.sleep(attesa)
+
+    if resp is None:
+        print(f"[{tema}] Chiamata AI fallita su {GEMINI_MODEL} ({ultimo_err}), uso fallback vuoto.")
+        return {"quadro_giornata": f"Servizio AI temporaneamente non disponibile per {tema}.", "notizie": []}
+
+    testo = (resp.text or "").strip()
+    if testo.startswith("```"):
+        testo = re.sub(r"^```(?:json)?\s*|\s*```$", "", testo, flags=re.DOTALL).strip()
+
     try:
-        data = json.loads(resp.text)
+        data = json.loads(testo)
+        if not isinstance(data, dict):
+            return {"quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
         if "notizie" not in data or not isinstance(data["notizie"], list):
             data["notizie"] = []
         return data
     except Exception:
         return {"quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
-
 
 
 # ==============================================================================
