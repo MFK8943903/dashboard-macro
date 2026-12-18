@@ -106,39 +106,6 @@ RSS_FEEDS = [
     "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
-RSS_AI = [
-    "https://news.google.com/rss/search?q=(intelligenza+artificiale+OR+OpenAI+OR+Google+Gemini+OR+Anthropic+OR+Claude+OR+LLM)+novit%C3%A0&hl=it&gl=IT&ceid=IT:it",
-    "https://news.google.com/rss/search?q=(artificial+intelligence+OR+AI+model+OR+NVIDIA+AI)+breakthrough+OR+release&hl=en-US&gl=US&ceid=US:en",
-    "https://techcrunch.com/category/artificial-intelligence/feed/",
-]
-
-RSS_SCIENZA = [
-    "https://news.google.com/rss/search?q=(ricerca+scientifica+OR+scoperta+OR+spazio+OR+ESA+OR+NASA+OR+fisica+OR+energia)+scienza&hl=it&gl=IT&ceid=IT:it",
-    "https://www.ansa.it/sito/notizie/scienza/scienza_rss.xml",
-    "https://www.sciencedaily.com/rss/top/science.xml",
-]
-
-RSS_AGRICOLTURA = [
-    "https://news.google.com/rss/search?q=(viticoltura+OR+vigneto+OR+Colli+Berici+OR+Prosecco+OR+vino+Veneto)&hl=it&gl=IT&ceid=IT:it",
-    "https://news.google.com/rss/search?q=(agritech+OR+agricoltura+di+precisione+OR+fitosanitario+Veneto)&hl=it&gl=IT&ceid=IT:it",
-]
-
-RSS_ENERGIA = [
-    "https://news.google.com/rss/search?q=(PUN+OR+PSV+OR+prezzo+elettricit%C3%A0+OR+prezzo+gas)+Italia&hl=it&gl=IT&ceid=IT:it",
-    "https://news.google.com/rss/search?q=(fotovoltaico+OR+agrivoltaico+OR+comunit%C3%A0+energetica+OR+Transizione+5.0)+Veneto+OR+Italia&hl=it&gl=IT&ceid=IT:it",
-]
-
-RSS_NORMATIVE = [
-    "https://news.google.com/rss/search?q=(Agenzia+delle+Entrate+OR+regime+forfettario+OR+Legge+di+Bilancio+OR+IVA+agricola)&hl=it&gl=IT&ceid=IT:it",
-    "https://news.google.com/rss/search?q=(PAC+OR+IAP+OR+Coltivatore+Diretto+OR+riforma+fiscale)+agricoltura&hl=it&gl=IT&ceid=IT:it",
-]
-
-RSS_BANDI_VENETO = [
-    "https://news.google.com/rss/search?q=(CSR+Veneto+OR+AVEPA+OR+bandi+agricoltura+Veneto+OR+SRD03+OR+SRD01)&hl=it&gl=IT&ceid=IT:it",
-    "https://news.google.com/rss/search?q=(enoturismo+OR+agriturismo+OR+oleoturismo+OR+OCM+Vino)+bando+Veneto&hl=it&gl=IT&ceid=IT:it",
-]
-
-
 GEMINI_MODEL = "gemini-3.8-flash"
 MAX_RAW_ITEMS = 70
 MAX_OUTPUT_NEWS = 18
@@ -748,6 +715,97 @@ Notizie in ingresso:
         "aspettative_mercato": fallback_aspettative,
         "concetto_del_giorno": fallback_concetto,
     }
+
+
+
+RSS_AI = [
+    "https://news.google.com/rss/search?q=(intelligenza+artificiale+OR+OpenAI+OR+Google+Gemini+OR+Anthropic+OR+Claude+OR+LLM)+novit%C3%A0&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(artificial+intelligence+OR+AI+model+OR+NVIDIA+AI)+breakthrough+OR+release&hl=en-US&gl=US&ceid=US:en",
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+]
+
+RSS_SCIENZA = [
+    "https://news.google.com/rss/search?q=(ricerca+scientifica+OR+scoperta+OR+spazio+OR+ESA+OR+NASA+OR+fisica+OR+energia)+scienza&hl=it&gl=IT&ceid=IT:it",
+    "https://www.ansa.it/sito/notizie/scienza/scienza_rss.xml",
+    "https://www.sciencedaily.com/rss/top/science.xml",
+]
+
+RSS_AGRICOLTURA = [
+    "https://news.google.com/rss/search?q=(viticoltura+OR+vigneto+OR+Colli+Berici+OR+Prosecco+OR+vino+Veneto)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(agritech+OR+agricoltura+di+precisione+OR+fitosanitario+Veneto)&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_ENERGIA = [
+    "https://news.google.com/rss/search?q=(PUN+OR+PSV+OR+prezzo+elettricit%C3%A0+OR+prezzo+gas)+Italia&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(fotovoltaico+OR+agrivoltaico+OR+comunit%C3%A0+energetica+OR+Transizione+5.0)+Veneto+OR+Italia&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_NORMATIVE = [
+    "https://news.google.com/rss/search?q=(Agenzia+delle+Entrate+OR+regime+forfettario+OR+Legge+di+Bilancio+OR+IVA+agricola)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(PAC+OR+IAP+OR+Coltivatore+Diretto+OR+riforma+fiscale)+agricoltura&hl=it&gl=IT&ceid=IT:it",
+]
+
+RSS_BANDI_VENETO = [
+    "https://news.google.com/rss/search?q=(CSR+Veneto+OR+AVEPA+OR+bandi+agricoltura+Veneto+OR+SRD03+OR+SRD01)&hl=it&gl=IT&ceid=IT:it",
+    "https://news.google.com/rss/search?q=(enoturismo+OR+agriturismo+OR+oleoturismo+OR+OCM+Vino)+bando+Veneto&hl=it&gl=IT&ceid=IT:it",
+]
+
+=============================================================================
+
+def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
+    if not raw_news:
+        return {"quadro_giornata": f"Nessuna notizia rilevante raccolta oggi per {tema}.", "notizie": []}
+
+    from google import genai
+    import os
+
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError("GEMINI_API_KEY mancante.")
+
+    client = genai.Client(api_key=api_key)
+    elenco = "\n".join(
+        f"- [{i+1}] {n.get('titolo', '')} | Fonte: {n.get('fonte', '')} | URL: {n.get('url', n.get('link', ''))}"
+        for i, n in enumerate(raw_news)
+    )
+    cats_str = ", ".join(categorie_ammesse)
+
+    prompt = f"""Oggi è {oggi_str}.
+Sei un analista esperto in "{tema}". Analizza queste notizie grezze e restituisci SOLO un JSON valido (senza markdown o testo extra) con questa struttura esatta:
+{{
+  "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. ... 2. ... 3. ...) basata solo sulle notizie fornite.",
+  "notizie": [
+    {{
+      "titolo": "Titolo in italiano chiaro e conciso",
+      "sintesi": "Breve sintesi operativa di 1-2 frasi",
+      "categoria": "Una sola tra: {cats_str}",
+      "fonte": "Nome fonte",
+      "url": "URL originale della notizia"
+    }}
+  ]
+}}
+
+Regole:
+- Seleziona al massimo 12 notizie più rilevanti, evitando duplicati.
+- Usa solo gli URL originali presenti nell'elenco.
+- Per bandi o normative, cita sempre codici intervento (es. SRD01, SRD03) o scadenze se presenti nel titolo.
+
+Notizie grezze:
+{elenco}
+"""
+    resp = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt,
+        config={"response_mime_type": "application/json"},
+    )
+    try:
+        data = json.loads(resp.text)
+        if "notizie" not in data or not isinstance(data["notizie"], list):
+            data["notizie"] = []
+        return data
+    except Exception:
+        return {"quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
+
 
 
 # ==============================================================================
