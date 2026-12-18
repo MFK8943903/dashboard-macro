@@ -1,5 +1,5 @@
 {
-  "aggiornato_alle": "2026-12-18T07:44:54.775952+00:00",
+  "aggiornato_alle": "2026-12-18T14:40:09.735711+00:00",
   "giorno_settimana": "Venerdì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -10,52 +10,52 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 8.6,
-      "percepita_c": 5.7,
-      "umidita_pct": 92,
-      "pioggia_mm": 0.6,
-      "vento_kmh": 15.3,
+      "temperatura_c": 9.4,
+      "percepita_c": 7.4,
+      "umidita_pct": 90,
+      "pioggia_mm": 0.3,
+      "vento_kmh": 10.0,
       "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-18",
-        "temp_min": 7.1,
-        "temp_max": 9.8,
-        "precipitazioni_mm": 21.6,
+        "temp_min": 7.3,
+        "temp_max": 10.2,
+        "precipitazioni_mm": 19.7,
+        "prob_pioggia_pct": 100,
+        "weather_code": 63
+      },
+      {
+        "data": "2026-12-19",
+        "temp_min": 7.8,
+        "temp_max": 9.7,
+        "precipitazioni_mm": 6.8,
         "prob_pioggia_pct": 100,
         "weather_code": 80
       },
       {
-        "data": "2026-12-19",
-        "temp_min": 8.0,
-        "temp_max": 10.1,
-        "precipitazioni_mm": 5.05,
-        "prob_pioggia_pct": 98,
-        "weather_code": 61
-      },
-      {
         "data": "2026-12-20",
-        "temp_min": 8.4,
-        "temp_max": 11.1,
-        "precipitazioni_mm": 25.44,
-        "prob_pioggia_pct": 100,
+        "temp_min": 8.6,
+        "temp_max": 10.9,
+        "precipitazioni_mm": 18.65,
+        "prob_pioggia_pct": 93,
         "weather_code": 80
       },
       {
         "data": "2026-12-21",
-        "temp_min": 4.4,
-        "temp_max": 10.2,
-        "precipitazioni_mm": 3.5,
-        "prob_pioggia_pct": 57,
-        "weather_code": 95
+        "temp_min": 5.8,
+        "temp_max": 11.2,
+        "precipitazioni_mm": 5.6,
+        "prob_pioggia_pct": 56,
+        "weather_code": 80
       },
       {
         "data": "2026-12-22",
-        "temp_min": 4.4,
-        "temp_max": 9.6,
+        "temp_min": 5.6,
+        "temp_max": 9.1,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 34,
+        "prob_pioggia_pct": 43,
         "weather_code": 45
       }
     ]
@@ -69,7 +69,7 @@
         "nota": "Tasso di riferimento principale BCE",
         "valore_pct": 2.5,
         "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-17",
+        "data_rilevazione": "2026-12-18",
         "storico_breve": [
           2.5,
           2.5,
@@ -268,11 +268,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 49244.0,
-      "variazione_pct": 2.04,
+      "prezzo": 49472.69,
+      "variazione_pct": 0.46,
       "regime_vix": null,
       "storico_breve": [
-        49276.0,
         49294.0,
         49936.0,
         50428.0,
@@ -286,18 +285,18 @@
         49258.0,
         48686.0,
         48261.0,
-        49244.0
+        49244.0,
+        49472.69
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6051.28,
-      "variazione_pct": 1.72,
+      "prezzo": 6086.79,
+      "variazione_pct": 0.59,
       "regime_vix": null,
       "storico_breve": [
-        6089.2,
         6092.09,
         6137.36,
         6210.59,
@@ -311,18 +310,18 @@
         6075.15,
         6008.3,
         5948.72,
-        6051.28
+        6051.28,
+        6086.79
       ]
     },
     {
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": 7196.6,
-      "variazione_pct": 3.19,
+      "prezzo": 7200.21,
+      "variazione_pct": 0.05,
       "regime_vix": null,
       "storico_breve": [
-        7297.49,
         7344.73,
         7404.2,
         7401.26,
@@ -336,18 +335,18 @@
         6984.58,
         6893.46,
         6974.08,
-        7196.6
+        7196.6,
+        7200.21
       ]
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 27406.29,
-      "variazione_pct": 4.39,
+      "prezzo": 27361.73,
+      "variazione_pct": -0.16,
       "regime_vix": null,
       "storico_breve": [
-        26726.39,
         27065.43,
         27523.77,
         27367.56,
@@ -361,18 +360,18 @@
         25951.63,
         25728.48,
         26252.68,
-        27406.29
+        27406.29,
+        27361.73
       ]
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 20.38,
-      "variazione_pct": -14.26,
+      "prezzo": 20.19,
+      "variazione_pct": -0.93,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        23.81,
         21.96,
         19.26,
         18.38,
@@ -386,7 +385,8 @@
         24.61,
         25.4,
         23.77,
-        20.38
+        20.38,
+        20.19
       ]
     }
   ],
@@ -395,20 +395,16 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 328.73,
-      "variazione_pct": 0.66,
-      "variazione_assoluta": 2.16,
+      "prezzo": 326.6748,
+      "variazione_pct": -0.63,
+      "variazione_assoluta": -2.0552,
       "valuta": "USD",
-      "capitalizzazione": 4777164348515.32,
-      "volume": 62507700,
+      "capitalizzazione": 4747297716533.203,
+      "volume": 11601566,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 343.9087
-        },
         {
           "data": "2026-11-06",
           "chiusura": 342.11
@@ -524,6 +520,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 328.73
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 326.6748
         }
       ],
       "errore": null
@@ -532,20 +532,16 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 137.77,
-      "variazione_pct": 11.75,
-      "variazione_assoluta": 14.49,
+      "prezzo": 136.0,
+      "variazione_pct": -1.28,
+      "variazione_assoluta": -1.77,
       "valuta": "USD",
-      "capitalizzazione": 3306480102539.0625,
-      "volume": 386340900,
+      "capitalizzazione": 3264000000000.0,
+      "volume": 49816075,
       "min_52w": 119.22,
       "max_52w": 238.8582,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 181.3102
-        },
         {
           "data": "2026-11-06",
           "chiusura": 186.3422
@@ -661,6 +657,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 137.77
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 136.0
         }
       ],
       "errore": null
@@ -669,20 +669,16 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 259.43,
-      "variazione_pct": 3.65,
-      "variazione_assoluta": 9.14,
+      "prezzo": 259.88,
+      "variazione_pct": 0.17,
+      "variazione_assoluta": 0.45,
       "valuta": "USD",
-      "capitalizzazione": 2805252391527.7896,
-      "volume": 47497400,
+      "capitalizzazione": 2810118435761.8066,
+      "volume": 8170010,
       "min_52w": 198.79,
       "max_52w": 284.02,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 260.21
-        },
         {
           "data": "2026-11-06",
           "chiusura": 259.3
@@ -798,6 +794,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 259.43
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 259.88
         }
       ],
       "errore": null
@@ -806,24 +806,16 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.425,
-      "variazione_pct": -0.86,
-      "variazione_assoluta": -0.047,
+      "prezzo": 5.586,
+      "variazione_pct": 0.74,
+      "variazione_assoluta": 0.041,
       "valuta": "EUR",
-      "capitalizzazione": 95934975495.36,
-      "volume": 57691508,
+      "capitalizzazione": 96644322781.49954,
+      "volume": 33388133,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 6.0314
-        },
-        {
-          "data": "2026-11-06",
-          "chiusura": 5.9467
-        },
         {
           "data": "2026-11-09",
           "chiusura": 6.1161
@@ -935,6 +927,14 @@
         {
           "data": "2026-12-16",
           "chiusura": 5.425
+        },
+        {
+          "data": "2026-12-17",
+          "chiusura": 5.545
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 5.586
         }
       ],
       "errore": null
@@ -943,9 +943,9 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0719,
-      "variazione_pct": 0.45,
-      "variazione_assoluta": 0.0048,
+      "prezzo": 1.0685,
+      "variazione_pct": 0.12,
+      "variazione_assoluta": 0.0013,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1071,7 +1071,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 1.0719
+          "chiusura": 1.0685
         }
       ],
       "errore": null
@@ -1080,13 +1080,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.788,
-      "variazione_pct": -0.14,
-      "variazione_assoluta": -0.243,
+      "prezzo": 172.684,
+      "variazione_pct": -0.2,
+      "variazione_assoluta": -0.347,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 172.788,
+      "min_52w": 172.684,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1208,7 +1208,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 172.788
+          "chiusura": 172.684
         }
       ],
       "errore": null
@@ -1217,9 +1217,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.231,
-      "variazione_pct": -0.56,
-      "variazione_assoluta": -0.913,
+      "prezzo": 161.648,
+      "variazione_pct": -0.31,
+      "variazione_assoluta": -0.496,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1345,7 +1345,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 161.231
+          "chiusura": 161.648
         }
       ],
       "errore": null
@@ -1354,15 +1354,15 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3687.7,
-      "variazione_pct": -1.26,
-      "variazione_assoluta": -46.9001,
+      "prezzo": 3659.7,
+      "variazione_pct": -2.01,
+      "variazione_assoluta": -74.9001,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 24209,
+      "volume": 62180,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
         {
           "data": "2026-11-06",
@@ -1482,7 +1482,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 3687.7
+          "chiusura": 3659.7
         }
       ],
       "errore": null
@@ -1491,12 +1491,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 42.87,
-      "variazione_pct": -1.04,
-      "variazione_assoluta": -0.452,
+      "prezzo": 42.525,
+      "variazione_pct": -1.84,
+      "variazione_assoluta": -0.797,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 7720,
+      "volume": 18072,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1619,7 +1619,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 42.87
+          "chiusura": 42.525
         }
       ],
       "errore": null
@@ -1628,23 +1628,36 @@
   "news_ai": {
     "quadro_punti": [
       {
-        "ambito": "Mercati & Borse",
-        "testo": "La seduta chiude con un forte rally guidato dal comparto tecnologico, che trascina il Nasdaq a un balzo del 4,39% spinto dalla performance straordinaria di Nvidia (+11,75%), mentre il VIX crolla a 20,38 punti (-14,26%). Anche i listini europei archiviano guadagni robusti, con il FTSE MIB in rialzo del 2,04% a quota 49.244 punti e l'Euro Stoxx 50 che avanza dell'1,72%."
+        "ambito": "Mercati & Azionario",
+        "testo": "I listini europei archiviano la seduta in territorio positivo guidati dal FTSE MIB a 49.472,69 punti (+0,46%) e dall'Euro Stoxx 50 (+0,59%), mentre Wall Street si muove contrastata con l'S&P 500 piatto (+0,05%) e il Nasdaq in lieve flessione (-0,16%). La tenuta del settore bancario, esemplificata da Intesa Sanpaolo a +0,74%, compensa la debolezza dei giganti tecnologici statunitensi come Nvidia (-1,28%) e Apple (-0,63%) in un clima di volatilità contenuta con il VIX a 20,19 punti."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "Sui mercati obbligazionari i rendimenti sovrani restano elevati con il Treasury decennale al 4,90% e il BTP decennale al 4,68%, mantenendo lo spread con il Bund stabile a 138 punti base. Nonostante le dichiarazioni restrittive della BCE e il tasso sui depositi fermo al 2,50%, gli investitori prezzano una crescente divergenza rispetto alla politica monetaria della Federal Reserve."
+        "testo": "Sul fronte obbligazionario i rendimenti governativi restano elevati con il Treasury decennale al 4,90% e il BTP a 10 anni al 4,68%, mantenendo lo spread col Bund tedesco (3,30%) fermo a 138 punti base. Lo scenario dei tassi riflette la cautela di BCE (tasso depositi al 2,50%) e Federal Reserve (4,14%), alle prese con persistenti pressioni sui prezzi e la recente mossa restrittiva a sorpresa della Bank of Japan."
       },
       {
-        "ambito": "Focus Riapertura",
-        "testo": "In vista della prossima settimana l'attenzione resta catalizzata dalla tenuta delle catene logistiche globali e dalla ripresa del transito sul Canale di Suez con conseguente allentamento dei costi di nolo marittimo. Parallelamente, il ritracciamento delle materie prime con l'oro sceso a 3.687 dollari (-1,26%) riflette un graduale riposizionamento verso asset più ciclici a scapito dei beni rifugio."
+        "ambito": "Focus Merci & Riaperture",
+        "testo": "Sulle materie prime si registra una netta correzione dei metalli preziosi, con l'oro in ribasso del 2,01% a 3.659,7 dollari e l'argento in calo dell'1,84% a 42,52 dollari. Parallelamente, il graduale ripristino dei transiti commerciali nel canale di Suez prefigura una discesa dei noli marittimi mondiali, alleviando parzialmente i colli di bottiglia logistici per le catene industriali."
+      },
+      {
+        "ambito": "Macro & Tassi",
+        "testo": ""
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "titolo": "Suez: il traffico marittimo riprende e scendono i costi dei noli",
-        "riassunto": "Secondo un report di Coface il traffico mercantile nel Canale di Suez registra una progressiva normalizzazione dopo tre anni di crisi. La riapertura parziale delle rotte comporterà una riduzione dei noli marittimi e delle pressioni inflazionistiche sui beni scambiati.",
+        "titolo": "Bank of Japan alza i tassi di interesse allineandosi a Fed e BCE",
+        "riassunto": "La banca centrale nipponica ha varato un incremento del costo del denaro proseguendo l'uscita dai tassi negativi. La mossa conferma un orientamento globale ancora prudente contro i rischi inflattivi.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Quotidiano Nazionale",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5"
+      },
+      {
+        "titolo": "Canale di Suez: risale il traffico navale e calano i noli marittimi",
+        "riassunto": "Secondo un report di Coface, il transito marittimo attraverso Suez sta registrando una ripresa a tre anni dalle deviazioni di rotta. Il ritorno dei flussi commerciali favorisce una distensione dei costi di spedizione internazionale.",
         "categoria": "Economia",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
@@ -1652,8 +1665,8 @@
         "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
       },
       {
-        "titolo": "Ex Ilva: Arvedi prepara investimenti fino a 5,8 miliardi di euro",
-        "riassunto": "Il piano industriale di Arvedi per Acciaierie d'Italia prevede una prima fase da 2,8 miliardi per un forno elettrico con tecnologia ESP. L'operazione punta a rilanciare la siderurgia verde nazionale con forte impatto sull'indotto industriale.",
+        "titolo": "Ex Ilva: piano di Arvedi con investimenti industriali fino a 5,8 miliardi",
+        "riassunto": "Il gruppo Arvedi ha delineato un progetto di rilancio per il polo siderurgico articolato in due fasi, con un primo step da 2,8 miliardi per un forno elettrico innovativo. L'operazione punta a coniugare transizione green e salvaguardia produttiva.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1661,8 +1674,44 @@
         "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
       },
       {
-        "titolo": "ZES Unica Mezzogiorno: autorizzati 660 milioni di investimenti a Caserta",
-        "riassunto": "La ZES Unica sblocca importanti progetti produttivi nel casertano per un valore complessivo di 660 milioni di euro. Gli industriali chiedono continuità sugli incentivi fiscali a fronte delle discussioni sui fondi di coesione europei.",
+        "titolo": "BCE: Lane sottolinea cautela sui tassi e impatto dei costi energetici",
+        "riassunto": "Il capoeconomista Philip Lane ha ribadito che il rallentamento dell'inflazione non azzera i rischi legati all'energia. L'Eurotower conferma un approccio dipendente dai dati senza automatismi di allentamento monetario.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Quotidiano Nazionale",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
+      },
+      {
+        "titolo": "Banca MPS: accordo con i sindacati per aumentare il premio a 2.500 euro",
+        "riassunto": "Raggiunta l'intesa con le organizzazioni sindacali per incrementare di 1.000 euro il premio di risultato destinato a 16.500 dipendenti. La misura riflette il miglioramento della redditività operativa dell'istituto senese.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
+      },
+      {
+        "titolo": "Filiera nucleare italiana: pronte fino a 500 imprese industriali",
+        "riassunto": "Uno studio di settore evidenzia che 500 aziende italiane posseggono le competenze tecnologiche per entrare nella catena di fornitura dell'atomo. L'obiettivo decennale richiederà però un quadro normativo definito a partire dal 2027.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+      },
+      {
+        "titolo": "Conad: fatturato in rialzo del 4% e investimenti per 870 milioni",
+        "riassunto": "Il consorzio leader della GDO chiude l'anno sopra la media di mercato e annuncia un corposo piano pluriennale di ammodernamento della rete. Gli investimenti mirano a potenziare digitalizzazione e canali di vendita specializzati.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
+      },
+      {
+        "titolo": "ZES Unica: a Caserta sbloccati investimenti produttivi per 660 milioni",
+        "riassunto": "Confindustria Caserta annuncia l'autorizzazione di progetti industriali agevolati, pur esprimendo timori sui futuri fondi di coesione UE. I capitali sosterranno la manifattura e l'occupazione nel Mezzogiorno.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1670,53 +1719,8 @@
         "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
       },
       {
-        "titolo": "Difesa italiana: ricavi a 24,2 miliardi di euro con crescita del 9,5%",
-        "riassunto": "L'industria italiana del comparto aerospazio e difesa supera il ritmo di crescita di Francia e Germania e guida le operazioni di aggregazione societaria. Il settore si conferma trainante per export manifatturiero e investimenti tecnologici avanzati.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
-      },
-      {
-        "titolo": "Conad: fatturato in aumento del 4% e piano investimenti da 870 milioni",
-        "riassunto": "Il consorzio della grande distribuzione organizzata chiude l'esercizio con ricavi superiori alla media del settore. Il piano strategico indirizza 870 milioni di euro entro il 2027 su ammodernamento della rete e sostenibilità.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
-      },
-      {
-        "titolo": "Nautica da diporto: i cantieri italiani coprono il 54% degli ordini mondiali di superyacht",
-        "riassunto": "L'industria nautica tricolore rafforza la leadership mondiale con una quota del 54% nel portafoglio ordini globale di grandi imbarcazioni. Il comparto traina il surplus commerciale manifatturiero a elevato valore aggiunto.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
-      },
-      {
-        "titolo": "BCE: tassi fermi al 2,50% ma persistono i timori sulla dinamica dei prezzi",
-        "riassunto": "L'Eurotower mantiene il tasso sui depositi al 2,50% pur ribadendo un approccio guidato dall'andamento dell'inflazione core e dei salari. Le stime macroeconomiche continuano a segnalare incertezza sull'impatto dei rincari energetici.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Sky TG24",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
-      },
-      {
-        "titolo": "Federal Reserve: tassi stabili ma board diviso sulle prospettive per il 2027",
-        "riassunto": "La banca centrale statunitense lascia invariato il corridoio dei Fed Funds al 4,14% evidenziando una resilienza dell'economia americana. All'interno del direttivo emergono divergenze tra chi paventa nuove pressioni sui prezzi e chi suggerisce cautela.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzAyM3VKLUx6R2VLNU5FellCSzVvZm9RdXcteGdWTHhIR1N2TUtsazFTVEx3YllXcFA2LXlNM1J2WHFPMGVqcGRrMGh3WlIweXFSRjhUX2p3TU05YXVXaVc2dTM1T2JkQW9rLUE0R1JqV0M2OUxockNYOUtOMlppTDZpcHo3N1hIY3M1Y3pPMl9JckpKUThUeno0b3NycjZnMlE?oc=5"
-      },
-      {
-        "titolo": "Sky Wifi raggiunge 1 milione di clienti e avanza nella banda ultralarga",
-        "riassunto": "La controllata italiana di Comcast taglia il traguardo di 1 milione di famiglie abbonate consolidando la propria posizione nel mercato telecomunicazioni fisso. L'espansione riflette la crescente competizione tra operatori convergenti tlc e media.",
+        "titolo": "Sky Wifi raggiunge 1 milione di clienti nella connettività fissa",
+        "riassunto": "La controllata italiana di Comcast consolida la propria quota di mercato nella banda ultralarga raggiungendo un importante traguardo commerciale. Continua l'espansione integrata tra servizi tlc e contenuti televisivi.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1724,63 +1728,81 @@
         "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
       },
       {
-        "titolo": "Mps e sindacati siglano l'intesa: premio aziendale elevato a 2.500 euro",
-        "riassunto": "Monte dei Paschi di Siena concorda con i sindacati un incremento di 1.000 euro sul bonus di risultato che interesserà oltre 16.500 dipendenti. L'accordo riflette il ritorno alla redditività solida dell'istituto senese.",
-        "categoria": "Operazioni Aziendali",
+        "titolo": "Nautica: l'Italia detiene il 54% degli ordini mondiali di superyacht",
+        "riassunto": "I cantieri navali italiani confermano la leadership globale con una quota in ulteriore espansione del 2% su base annua. Il comparto traina l'export dell'alto di gamma manifatturiero nazionale.",
+        "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
+        "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
       },
       {
-        "titolo": "Banca del Giappone: stretta monetaria per contrastare l'inflazione interna",
-        "riassunto": "La Bank of Japan mantiene un orientamento restrittivo spingendo il costo del denaro verso i massimi pluridecennali. La manovra mira a frenare il deprezzamento dello yen e a stabilizzare la dinamica salariale nipponica.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVFreUdSaWFIekdwN3VzalJmbHhWZlRYZl90OFlIV0hIejFicDF0VU55ckVDNWFrNnBnU1RYNERfb05fcGlLd2FQdHBVNnZLUEVJNnZPaDRUd2lWakZOX3h2RDhzVE4tQkw4Q0tZeWd4YkNCa3I3Zll0aVJOZXF2VWhUdXpxM2I5R0U4azVfQkRPTDNxUnlTQUhRODJWZEpuMk9ZVkZR?oc=5"
-      },
-      {
-        "titolo": "Automazione e robotica: rallentamento nel 2026 ma segnali di rimbalzo per il nuovo anno",
-        "riassunto": "I produttori italiani di robotica registrano un rallentamento congiunturale delle consegne ma stimano ordini in aumento del 5-10% nel prossimo esercizio. La domanda è sostenuta dagli incentivi per l'ammodernamento delle linee di montaggio 5.0.",
+        "titolo": "Difesa: l'industria italiana cresce del 9,5% a 24,2 miliardi di fatturato",
+        "riassunto": "Il comparto nazionale dell'aerospazio e difesa supera il ritmo di crescita di Germania e Francia e accelera nelle operazioni straordinarie. La forte domanda estera sostiene ricavi e portafoglio ordini dei player nazionali.",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/robot-frenata-2026-ma-ripresa-e-arrivo-AJE8wLoC"
+        "link": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
+      },
+      {
+        "titolo": "Esselunga: rinnovato contratto integrativo per 28mila dipendenti",
+        "riassunto": "Sottoscritto l'accordo aziendale che introduce la settimana lavorativa distribuita su 5 giorni, premi incrementati e tutele per il part-time. L'intesa segna un nuovo standard per le relazioni industriali nella grande distribuzione.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC"
+      },
+      {
+        "titolo": "Allianz Trade: attesa nuova fiammata inflattiva entro inizio 2027",
+        "riassunto": "L'analisi previsionale evidenzia il rischio di rinnovate spinte sui prezzi legate a fattori geopolitici e costi di approvvigionamento industriale. Una dinamica che obbligherebbe le banche centrali a prorogare la stretta monetaria.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Negativo",
+        "fonte": "Be Bankers",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDVpN2UwWXFhRXd6X0NXaFcxdkZneTY1cksycGdXaXpKNnNaaWppZk4xQUpCMUZNdkFGZU9iNkhtb3JWV3k4OTVQaW9GUGVnZmhMb2owU0p0RGdCeVF1TDFzMVVUVW5scnloazBTcXl0bXV1VTJlbS1zWkstNXQ0Y0dESU5ZZVVwQ084eld3RW5jNUExZ2JqcF9JZw?oc=5"
+      },
+      {
+        "titolo": "Aeffe: annullati dal Tribunale 21 licenziamenti con forti impatti contabili",
+        "riassunto": "La decisione della magistratura impone al gruppo della moda oneri fino a 486 mensilità risarcitorie oltre contributi e spese legali. La sentenza peserà sulle voci di costo e sul bilancio del gruppo quotato.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Negativo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "Gruppo Arvedi / Acciaierie d'Italia",
+        "societa": "Gruppo Arvedi / Acciaierie d'Italia (Ex Ilva)",
         "tipo": "Strategia / Governance",
-        "titolo": "Piano industriale per la riconversione di Taranto",
-        "dettagli": "Impegno per 5,8 miliardi totali di cui 2,8 miliardi nella prima fase per installare impianti a forno elettrico ESP ad alta efficienza energetica.",
+        "titolo": "Piano industriale Arvedi fino a 5,8 miliardi per Ex Ilva",
+        "dettagli": "Il progetto prevede 2,8 miliardi iniziali per un nuovo impianto elettrico ESP e investimenti complessivi per 5,8 miliardi per completare la decarbonizzazione.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
       },
       {
-        "societa": "Conad",
+        "societa": "Banca Monte dei Paschi di Siena (MPS)",
         "tipo": "Strategia / Governance",
-        "titolo": "Piano investimenti retail 2027 da 870 milioni",
-        "dettagli": "Allocazione di risorse per potenziare logistica e formati specializzati a fronte di una crescita del volume d'affari del 4% annuo.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
-      },
-      {
-        "societa": "Banca Monte dei Paschi di Siena",
-        "tipo": "Strategia / Governance",
-        "titolo": "Rinnovo welfare e incremento premi di produttività",
-        "dettagli": "Accordo integrativo che fissa il premio a 2.500 euro pro capite per 16.500 dipendenti, sancendo il pieno risanamento economico della banca.",
+        "titolo": "Accordo sindacale su premio di risultato potenziato",
+        "dettagli": "L'istituto riconosce 2.500 euro a dipendente con un aumento di 1.000 euro rispetto all'anno precedente, consolidando il recupero di profittabilità e stabilità interna.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
       },
       {
-        "societa": "Sky Italia (Comcast)",
+        "societa": "Conad",
         "tipo": "Strategia / Governance",
-        "titolo": "Raggiungimento di 1 milione di utenze broadband fisse",
-        "dettagli": "Crescita organica nelle connessioni ultrabroadband con offerta integrata pay-tv e connettività sul mercato retail italiano.",
+        "titolo": "Piano investimenti 2027 da 870 milioni di euro",
+        "dettagli": "La cooperativa distributiva archivia un fatturato a +4% e finanzia un programma di modernizzazione logistica e rete di vendita al dettaglio.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
+      },
+      {
+        "societa": "Sky Italia / Comcast",
+        "tipo": "Strategia / Governance",
+        "titolo": "Sky Wifi raggiunge la soglia di 1 milione di utenze",
+        "dettagli": "Raggiunto il milione di clienti nella connettività ultralarga fissa in Italia, attestando la società come primario operatore alternativo nei servizi integrati.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
       }
@@ -1789,34 +1811,34 @@
       {
         "periodo": "Prossime settimane",
         "area": "USA",
-        "evento": "Riunione FOMC Federal Reserve sui tassi d'interesse",
+        "evento": "Riunione FOMC Federal Reserve sui tassi",
         "importanza": "Alta",
-        "perche_conta": "Fornirà indicazioni decisive sulla traiettoria del costo del denaro e sulla gestione delle divergenze interne all'istituto centrale."
+        "perche_conta": "Chiarirà l'orientamento della Fed sui tassi guida fermi al 4,14% a fronte di crescita solida e inflazione resiliente."
       },
       {
         "periodo": "Prossime settimane",
         "area": "Eurozona",
-        "evento": "Riunione del Consiglio Direttivo BCE",
+        "evento": "Consiglio Direttivo BCE su politica monetaria",
         "importanza": "Alta",
-        "perche_conta": "Chiarirà se il tasso sui depositi rimarrà ancorato al 2,50% a fronte dell'andamento dei prezzi energetici e della debolezza dell'attività manifatturiera."
+        "perche_conta": "Determinerà se mantenere il tasso depositi al 2,50% o adeguare la restrizione alle dinamiche salariali ed energetiche."
       },
       {
         "periodo": "Prossimi giorni",
         "area": "Mondo",
-        "evento": "Monitoraggio flussi commerciali e noli Suez / Mar Rosso",
+        "evento": "Monitoraggio flussi commerciali e noli Suez-Mar Rosso",
         "importanza": "Media",
-        "perche_conta": "La ripresa del traffico mercantile incide direttamente sull'inflazione importata e sui costi di approvvigionamento per l'industria europea."
+        "perche_conta": "La normalizzazione del transito canale incide direttamente su tariffe container e inflazione importata."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Il rally diffuso guidato dal settore dei semiconduttori e dall'intelligenza artificiale conferma la propensione al rischio degli investitori istituzionali. Rimane tuttavia il rischio di prese di beneficio in caso di mancata conferma delle stime sugli utili societari nelle prossime settimane.",
-      "tassi_banche_centrali": "La Federal Reserve è attesa mantenere un profilo prudente con tassi stabili attorno al 4,14% prima di valutare eventuali allentamenti. La BCE proseguirà su una linea di dipendenza dai dati macro, vigilando sull'inerzia dei rincari nel settore terziario prima di modificare il tasso depositi dal 2,50%.",
-      "valute_materie_prime": "Il cambio EUR/USD gravita intorno a 1,072 con un modesto recupero dell'euro sostenuto dal ridimensionamento della volatilità globale. L'oro e l'argento subiscono correzioni fisiologiche a fronte del minor premio per il rischio geopolitico e dell'apprezzamento delle borse."
+      "indici_azioni": "Il sentiment sull'azionario resta impostato a una moderata propensione al rischio, con le piazze europee favorite dal recupero dei consumi e dei titoli finanziari. Resta tuttavia prudenza sul settore tech americano a causa dei multipli elevati e della rigidità dei rendimenti sovrani a lungo termine.",
+      "tassi_banche_centrali": "Gli operatori incorporano un prolungato scenario di tassi fermi nel breve termine per Fed e BCE, rispettivamente attorno al 4,14% e 2,50%. Eventuali tagli vengono posticipati a fine 2027 a causa della persistenza dell'inflazione core e delle mosse restrittive della Bank of Japan.",
+      "valute_materie_prime": "Il cambio EUR/USD oscilla in area 1,068 in bilico tra il differenziale di rendimento favorevole al dollaro e la resilienza europea, mentre lo yen resta volatile contro le valute occidentali. Le materie prime vedono prese di beneficio sui metalli preziosi dopo i massimi storici e una pressione ribassista sui noli navali."
     },
     "concetto_del_giorno": {
-      "termine": "Noli Marittimi e Inflazione da Costi (Cost-Push)",
-      "spiegazione": "I noli marittimi rappresentano il prezzo corrisposto per il trasporto di merci via mare, calcolato in base alla rotta, alla domanda di stiva e alla disponibilità di navi. Variazioni improvvise di questi costi influenzano direttamente il margine operativo delle aziende importatrici e possono innescare fenomeni di cost-push inflation, dove il rincaro della logistica viene traslato sui prezzi finali al consumo lungo la catena globale del valore.",
-      "collegamento_oggi": "Il progressivo incremento del traffico navale nel Canale di Suez certificato da Coface prefigura una discesa dei noli di trasporto marittimo, riducendo le pressioni inflazionistiche sui beni industriali in arrivo in Europa."
+      "termine": "Noli Marittimi e Inflazione da Costi (Supply Chain Pressure)",
+      "spiegazione": "I noli marittimi rappresentano il costo unitario per il trasporto merci via container su rotte commerciali marittime. Variazioni marcate di queste tariffe, causate da strozzature logistiche o deviazioni geopolitiche (come la chiusura di stretti e canali), impattano direttamente i costi marginali di produzione dei beni intermedi e finali. Nei modelli macroeconomici, uno shock positivo sui noli genera uno spostamento verso l'alto della curva di offerta aggregata (inflazione da costi), riducendo l'output e ponendo le banche centrali di fronte a un trade-off tra controllo dei prezzi e sostegno all'attività economica.",
+      "collegamento_oggi": "Il dato della risalita dei transiti nel canale di Suez prospettato da Coface prefigura una discesa dei noli marittimi, attenuando le spinte inflazionistiche sui beni scambiati a livello globale."
     }
   }
 }
