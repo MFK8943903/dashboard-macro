@@ -3,6 +3,9 @@ from datetime import datetime, timezone
 import io
 import json
 import os
+import argparse
+import time
+
 from typing import Literal
 from zoneinfo import ZoneInfo
 
@@ -720,59 +723,80 @@ Notizie in ingresso:
 
 
 def main() -> None:
-  now_utc = datetime.now(timezone.utc)
-  now_rome = now_utc.astimezone(ZoneInfo(TIMEZONE))
-  oggi_str = now_rome.strftime("%Y-%m-%d")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mode", choices=["fast", "daily", "weekly", "all"], default="all")
+    args = parser.parse_args()
+    mode = args.mode
 
-  giorni_it = [
-      "Lunedì",
-      "Martedì",
-      "Mercoledì",
-      "Giovedì",
-      "Venerdì",
-      "Sabato",
-      "Domenica",
-  ]
-  weekday_idx = now_rome.weekday()  # 5 = Sabato, 6 = Domenica
-  giorno_settimana_it = giorni_it[weekday_idx]
-  is_weekend = weekday_idx in (5, 6)
+    now_utc = datetime.now(timezone.utc)
+    now_rome = now_utc.astimezone(ZoneInfo(TIMEZONE))
+    oggi_str = now_rome.strftime("%Y-%m-%d")
 
-  meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
-  tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
-  indici = fetch_market_indices(MARKET_INDICES)
-  watchlist = fetch_watchlist(WATCHLIST_TICKERS)
-  raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
+    giorni_it = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
+    weekday_idx = now_rome.weekday()
+    giorno_settimana_it = giorni_it[weekday_idx]
+    is_weekend = weekday_idx in (5, 6)
 
-  market_context = build_market_context_summary(indici, tassi, watchlist)
-  ai_output = analizza_con_gemini(
-      raw_news=raw_news,
-      oggi_str=oggi_str,
-      giorno_settimana_it=giorno_settimana_it,
-      is_weekend=is_weekend,
-      market_context=market_context,
-  )
+    # 1. FAST: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
+    if mode in ("fast", "all"):
+        meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
+        tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
+        indici = fetch_market_indices(MARKET_INDICES)
+        watchlist = fetch_watchlist(WATCHLIST_TICKERS)
+        raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
+        market_context = build_market_context_summary(indici, tassi, watchlist)
+        ai_output = analizza_con_gemini(
+            raw_news=raw_news,
+            oggi_str=oggi_str,
+            giorno_settimana_it=giorno_settimana_it,
+            is_weekend=is_weekend,
+            market_context=market_context,
+        )
+        output = {
+            "aggiornato_alle": now_utc.isoformat(),
+            "giorno_settimana": giorno_settimana_it,
+            "is_weekend": is_weekend,
+            "soglia_alert_pct": ALERT_THRESHOLD_PCT,
+            "meteo": meteo,
+            "tassi": tassi,
+            "indici": indici,
+            "watchlist": watchlist,
+            "news_ai": ai_output,
+        }
+        with open("data.json", "w", encoding="utf-8") as f:
+            json.dump(output, f, ensure_ascii=False, indent=2)
+        print("Aggiornato data.json (mode fast)")
+        time.sleep(2)
 
-  output = {
-      "aggiornato_alle": now_utc.isoformat(),
-      "giorno_settimana": giorno_settimana_it,
-      "is_weekend": is_weekend,
-      "soglia_alert_pct": ALERT_THRESHOLD_PCT,
-      "meteo": meteo,
-      "tassi": tassi,
-      "indici": indici,
-      "watchlist": watchlist,
-      "news_ai": ai_output,
-  }
+    # 2. DAILY: AI, Scienza, Agricoltura, Energia
+    if mode in ("daily", "all"):
+        daily_jobs = [
+            ("data_ai.json", "Intelligenza Artificiale", RSS_AI, ["Modelli & Release", "Strumenti & App", "Hardware & Chip", "AI Act & Business"]),
+            ("data_scienza.json", "Scienza & Ricerca", RSS_SCIENZA, ["Spazio & Astronomia", "Energia & Clima", "Medicina & Biotech", "Fisica & Tecnologie"]),
+            ("data_agricoltura.json", "Agricoltura & Viticoltura", RSS_AGRICOLTURA, ["Viticoltura & Vino", "Fitofarmaci & Difesa", "Mercati Agricoli", "Agritech"]),
+            ("data_energia.json", "Energia, Fotovoltaico & Agrivoltaico", RSS_ENERGIA, ["Prezzi PUN/PSV", "Fotovoltaico", "Agrivoltaico", "Incentivi & CER"]),
+        ]
+        for filename, tema, feeds, cats in daily_jobs:
+            raw = fetch_rss_news(feeds, max_items=35)
+            dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
+            with open(filename, "w", encoding="utf-8") as f:
+                json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
+            print(f"Aggiornato {filename}")
+            time.sleep(2)
 
-  with open("data.json", "w", encoding="utf-8") as f:
-    json.dump(output, f, ensure_ascii=False, indent=2)
-
-  print(
-      f"Completato ({giorno_settimana_it}, weekend={is_weekend}): "
-      f"{len(indici)} indici, {len(tassi.get('elenco', []))} tassi, "
-      f"{len(watchlist)} asset, {len(ai_output.get('notizie', []))} notizie salvate in data.json"
-  )
-
+    # 3. WEEKLY: Normative/Fisco e Bandi Veneto
+    if mode in ("weekly", "all"):
+        weekly_jobs = [
+            ("data_normative.json", "Normative & Fisco", RSS_NORMATIVE, ["Regime Forfettario", "IVA & Fisco Agricolo", "PAC & IAP", "Circolari AdE"]),
+            ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"]),
+        ]
+        for filename, tema, feeds, cats in weekly_jobs:
+            raw = fetch_rss_news(feeds, max_items=35)
+            dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
+            with open(filename, "w", encoding="utf-8") as f:
+                json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
+            print(f"Aggiornato {filename}")
+            time.sleep(2)
 
 if __name__ == "__main__":
   main()
