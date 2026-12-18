@@ -529,7 +529,7 @@ def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list
             "pubblicato": entry.get("published", ""),
             "estratto": (entry.get("summary") or "")[:400],
         })
-
+        
         if len(raccolte) >= max_items:
           return raccolte
     except Exception:
@@ -822,7 +822,7 @@ Notizie grezze:
             )
             if not is_transient:
                 raise
-            attesa = (2 ** tentativo) * 3 + (tentativo * 1.5)
+            attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
             print(f"[{tema}] {GEMINI_MODEL} temporaneamente non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...")
             time.sleep(attesa)
 
@@ -905,11 +905,13 @@ def main() -> None:
             ("data_energia.json", "Energia, Fotovoltaico & Agrivoltaico", RSS_ENERGIA, ["Prezzi PUN/PSV", "Fotovoltaico", "Agrivoltaico", "Incentivi & CER"]),
         ]
         for filename, tema, feeds, cats in daily_jobs:
+            print(f"[{tema}] Fetch RSS...", flush=True)
             raw = fetch_rss_news(feeds, max_items=35)
+            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...",
             dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
             with open(filename, "w", encoding="utf-8") as f:
                 json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
-            print(f"Aggiornato {filename}")
+            print(f"Aggiornato {filename}", flush=True)
             time.sleep(2)
 
     # 3. WEEKLY: Normative/Fisco e Bandi Veneto
@@ -919,11 +921,13 @@ def main() -> None:
             ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"]),
         ]
         for filename, tema, feeds, cats in weekly_jobs:
+            print(f"[{tema}] Fetch RSS...", flush=True)
             raw = fetch_rss_news(feeds, max_items=35)
+            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...",
             dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
             with open(filename, "w", encoding="utf-8") as f:
                 json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
-            print(f"Aggiornato {filename}")
+            print(f"Aggiornato {filename}", flush=True)
             time.sleep(2)
 
 if __name__ == "__main__":
