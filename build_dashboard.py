@@ -798,7 +798,7 @@ Notizie grezze:
 {elenco}
 """
 
-resp = None
+    resp = None
     ultimo_err = None
 
     for tentativo in range(4):
