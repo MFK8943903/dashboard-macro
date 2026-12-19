@@ -1,17 +1,17 @@
+import argparse
 import csv
 from datetime import datetime, timezone
 import io
 import json
 import os
-import argparse
+import re
 import time
-
 from typing import Literal
 from zoneinfo import ZoneInfo
 
 import feedparser
 from google import genai
-from google.genai import types
+from google.genai import errors, types
 from pydantic import BaseModel, Field
 import requests
 import yfinance as yf
@@ -90,19 +90,13 @@ FRED_INFLATION_SERIES = {
 }
 
 RSS_FEEDS = [
-    # Economia e finanza (Italia / Mondo)
     "https://www.ilsole24ore.com/rss/economia.xml",
     "https://www.ilsole24ore.com/rss/finanza-e-mercati.xml",
     "https://news.google.com/rss/search?q=economia+tassi+BCE+Fed+inflazione&hl=it&gl=IT&ceid=IT:it",
-    # Operazioni aziendali rilevanti (M&A, OPA, fusioni, bilanci)
     "https://news.google.com/rss/search?q=(acquisizione+OR+fusione+OR+OPA+OR+trimestrale+OR+dividendo)+borsa+aziende&hl=it&gl=IT&ceid=IT:it",
-    # Politica essenziale con impatto economico/istituzionale
     "https://news.google.com/rss/search?q=(governo+OR+parlamento+OR+UE+OR+dazi+OR+manovra)+economia+fisco&hl=it&gl=IT&ceid=IT:it",
-    # Prossimi appuntamenti macroeconomici e riunioni banche centrali
     "https://news.google.com/rss/search?q=(riunione+BCE+OR+riunione+Fed+OR+dati+inflazione+OR+PIL+Eurozona+OR+calendario+economico)+settimana&hl=it&gl=IT&ceid=IT:it",
-    # Previsioni, outlook e aspettative su borse, tassi e valute
     "https://news.google.com/rss/search?q=(previsioni+OR+outlook+OR+attese+OR+taglio+tassi+OR+target)+borse+BCE+Fed+euro+dollaro&hl=it&gl=IT&ceid=IT:it",
-    # Bilancio settimanale dei mercati (utile per il riepilogo del weekend)
     "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
@@ -117,99 +111,85 @@ MAX_OUTPUT_NEWS = 18
 
 
 class PuntoQuadroGiornata(BaseModel):
-  ambito: str = Field(description="Breve etichetta (es. 'Mercati & Borse', 'Macro & Tassi', 'Focus Riapertura')")
-  testo: str = Field(description="Analisi chiara di 2 frasi con fatti concreti e implicazioni")
+    ambito: str = Field(description="Breve etichetta (es. 'Mercati & Borse', 'Macro & Tassi', 'Focus Riapertura')")
+    testo: str = Field(description="Analisi chiara di 2 frasi con fatti concreti e implicazioni")
 
 
 class RiepilogoSettimanaleWeekend(BaseModel):
-  titolo: str = Field(description="Titolo sintetico della settimana appena trascorsa")
-  punti_chiave: list[str] = Field(
-      description="4 o 5 punti elenco dettagliati con i principali avvenimenti economici, finanziari e geopolitici della settimana precedente"
-  )
-  bilancio_mercati: str = Field(
-      description="Sintesi di 2-3 frasi su come si sono mossi indici, tassi, valute e materie prime nell'intera settimana"
-  )
+    titolo: str = Field(description="Titolo sintetico della settimana appena trascorsa")
+    punti_chiave: list[str] = Field(
+        description="4 o 5 punti elenco dettagliati con i principali avvenimenti economici, finanziari e geopolitici della settimana precedente"
+    )
+    bilancio_mercati: str = Field(
+        description="Sintesi di 2-3 frasi su come si sono mossi indici, tassi, valute e materie prime nell'intera settimana"
+    )
 
 
 class NotiziaFiltrata(BaseModel):
-  titolo: str = Field(description="Titolo chiaro e conciso in italiano")
-  riassunto: str = Field(
-      description="Sintesi in 1-2 frasi del fatto e dell'impatto economico"
-  )
-  categoria: Literal[
-      "Economia",
-      "Tassi & Politica Monetaria",
-      "Operazioni Aziendali",
-      "Politica Essenziale",
-  ]
-  area: Literal["Italia", "Europa / Mondo"]
-  sentiment: Literal["Positivo", "Neutro", "Negativo"]
-  fonte: str = Field(description="Nome della testata o fonte")
-  link: str = Field(description="URL originale della notizia")
+    titolo: str = Field(description="Titolo chiaro e conciso in italiano")
+    riassunto: str = Field(description="Sintesi in 1-2 frasi del fatto e dell'impatto economico")
+    categoria: Literal[
+        "Economia",
+        "Tassi & Politica Monetaria",
+        "Operazioni Aziendali",
+        "Politica Essenziale",
+    ]
+    area: Literal["Italia", "Europa / Mondo"]
+    sentiment: Literal["Positivo", "Neutro", "Negativo"]
+    fonte: str = Field(description="Nome della testata o fonte")
+    link: str = Field(description="URL originale della notizia")
 
 
 class OperazioneAziendale(BaseModel):
-  societa: str = Field(description="Azienda o aziende coinvolte")
-  tipo: Literal["M&A / Fusione", "OPA / Offerta", "Trimestrale / Bilancio", "Strategia / Governance"]
-  titolo: str = Field(description="Titolo sintetico dell'operazione")
-  dettagli: str = Field(description="Sintesi in 1-2 frasi su controvalore, razionale e impatto sul mercato")
-  impatto_atteso: Literal["Positivo", "Neutro", "Negativo"]
-  link: str = Field(description="URL originale della notizia")
+    societa: str = Field(description="Azienda o aziende coinvolte")
+    tipo: Literal["M&A / Fusione", "OPA / Offerta", "Trimestrale / Bilancio", "Strategia / Governance"]
+    titolo: str = Field(description="Titolo sintetico dell'operazione")
+    dettagli: str = Field(description="Sintesi in 1-2 frasi su controvalore, razionale e impatto sul mercato")
+    impatto_atteso: Literal["Positivo", "Neutro", "Negativo"]
+    link: str = Field(description="URL originale della notizia")
 
 
 class AppuntamentoMacro(BaseModel):
-  periodo: str = Field(
-      description="Data o finestra temporale indicativa (es. 'Questa settimana', 'Giovedì', 'Prossimi giorni')"
-  )
-  area: Literal["Italia", "Eurozona", "USA", "Mondo"]
-  evento: str = Field(
-      description="Nome dell'evento macro (es. Decisione tassi BCE, Dato inflazione CPI USA)"
-  )
-  importanza: Literal["Alta", "Media"]
-  perche_conta: str = Field(
-      description="Spiegazione sintetica in 1 frase dell'impatto su tassi o mercati"
-  )
+    periodo: str = Field(
+        description="Data o finestra temporale indicativa (es. 'Questa settimana', 'Giovedì', 'Prossimi giorni')"
+    )
+    area: Literal["Italia", "Eurozona", "USA", "Mondo"]
+    evento: str = Field(description="Nome dell'evento macro (es. Decisione tassi BCE, Dato inflazione CPI USA)")
+    importanza: Literal["Alta", "Media"]
+    perche_conta: str = Field(description="Spiegazione sintetica in 1 frase dell'impatto su tassi o mercati")
 
 
 class AspettativeMercato(BaseModel):
-  indici_azioni: str = Field(
-      description="Sintesi in 2 frasi su attese, driver e rischi per gli indici azionari"
-  )
-  tassi_banche_centrali: str = Field(
-      description="Sintesi in 2 frasi sulle aspettative di mercato su prossime mosse BCE e Fed"
-  )
-  valute_materie_prime: str = Field(
-      description="Sintesi in 2 frasi su scenario atteso per EUR/USD, Yen, Oro e materie prime"
-  )
+    indici_azioni: str = Field(description="Sintesi in 2 frasi su attese, driver e rischi per gli indici azionari")
+    tassi_banche_centrali: str = Field(description="Sintesi in 2 frasi sulle aspettative di mercato su prossime mosse BCE e Fed")
+    valute_materie_prime: str = Field(description="Sintesi in 2 frasi su scenario atteso per EUR/USD, Yen, Oro e materie prime")
 
 
 class ConcettoEconomico(BaseModel):
-  termine: str = Field(description="Nome del concetto economico o finanziario collegato all'attualità del giorno")
-  spiegazione: str = Field(
-      description="Spiegazione chiara e rigorosa in 3-4 righe adatta a studenti universitari di economia"
-  )
-  collegamento_oggi: str = Field(
-      description="1 frase che collega il concetto a una notizia o dato reale di oggi"
-  )
+    termine: str = Field(description="Nome del concetto economico o finanziario collegato all'attualità del giorno")
+    spiegazione: str = Field(
+        description="Spiegazione chiara e rigorosa in 3-4 righe adatta a studenti universitari di economia"
+    )
+    collegamento_oggi: str = Field(description="1 frase che collega il concetto a una notizia o dato reale di oggi")
 
 
 class RisultatoAnalisiAI(BaseModel):
-  quadro_punti: list[PuntoQuadroGiornata] = Field(
-      description="Esattamente 3 punti chiave approfonditi sul quadro della giornata/mercati"
-  )
-  riepilogo_settimana: RiepilogoSettimanaleWeekend | None = Field(
-      default=None,
-      description="Compilare SOLO se è sabato o domenica; altrimenti null",
-  )
-  notizie: list[NotiziaFiltrata]
-  operazioni_evidenza: list[OperazioneAziendale] = Field(
-      description="Fino a 4 operazioni aziendali straordinarie o trimestrali chiave in evidenza"
-  )
-  appuntamenti_macro: list[AppuntamentoMacro] = Field(
-      description="Fino a 6 prossimi appuntamenti macroeconomici o riunioni banche centrali"
-  )
-  aspettative_mercato: AspettativeMercato
-  concetto_del_giorno: ConcettoEconomico
+    quadro_punti: list[PuntoQuadroGiornata] = Field(
+        description="Esattamente 3 punti chiave approfonditi sul quadro della giornata/mercati"
+    )
+    riepilogo_settimana: RiepilogoSettimanaleWeekend | None = Field(
+        default=None,
+        description="Compilare SOLO se è sabato o domenica; altrimenti null",
+    )
+    notizie: list[NotiziaFiltrata]
+    operazioni_evidenza: list[OperazioneAziendale] = Field(
+        description="Fino a 4 operazioni aziendali straordinarie o trimestrali chiave in evidenza"
+    )
+    appuntamenti_macro: list[AppuntamentoMacro] = Field(
+        description="Fino a 6 prossimi appuntamenti macroeconomici o riunioni banche centrali"
+    )
+    aspettative_mercato: AspettativeMercato
+    concetto_del_giorno: ConcettoEconomico
 
 
 # ==============================================================================
@@ -218,61 +198,61 @@ class RisultatoAnalisiAI(BaseModel):
 
 
 def fetch_meteo(lat: float, lon: float, tz: str) -> dict:
-  url = "https://api.open-meteo.com/v1/forecast"
-  params = {
-      "latitude": lat,
-      "longitude": lon,
-      "timezone": tz,
-      "current": (
-          "temperature_2m,relative_humidity_2m,apparent_temperature,"
-          "precipitation,weather_code,wind_speed_10m"
-      ),
-      "daily": (
-          "weather_code,temperature_2m_max,temperature_2m_min,"
-          "precipitation_sum,precipitation_probability_max"
-      ),
-      "forecast_days": 5,
-  }
-  try:
-    resp = requests.get(url, params=params, timeout=15)
-    resp.raise_for_status()
-    payload = resp.json()
-
-    current = payload.get("current", {})
-    daily = payload.get("daily", {})
-    giorni = []
-
-    dates = daily.get("time", [])
-    for i, d in enumerate(dates):
-      giorni.append({
-          "data": d,
-          "temp_min": daily.get("temperature_2m_min", [None])[i],
-          "temp_max": daily.get("temperature_2m_max", [None])[i],
-          "precipitazioni_mm": daily.get("precipitation_sum", [None])[i],
-          "prob_pioggia_pct": daily.get("precipitation_probability_max", [None])[i],
-          "weather_code": daily.get("weather_code", [None])[i],
-      })
-
-    return {
-        "localita": "Alonte (VI)",
-        "coordinate": {"lat": lat, "lon": lon},
-        "attuale": {
-            "temperatura_c": current.get("temperature_2m"),
-            "percepita_c": current.get("apparent_temperature"),
-            "umidita_pct": current.get("relative_humidity_2m"),
-            "pioggia_mm": current.get("precipitation"),
-            "vento_kmh": current.get("wind_speed_10m"),
-            "weather_code": current.get("weather_code"),
-        },
-        "previsioni_5_giorni": giorni,
+    url = "https://api.open-meteo.com/v1/forecast"
+    params = {
+        "latitude": lat,
+        "longitude": lon,
+        "timezone": tz,
+        "current": (
+            "temperature_2m,relative_humidity_2m,apparent_temperature,"
+            "precipitation,weather_code,wind_speed_10m"
+        ),
+        "daily": (
+            "weather_code,temperature_2m_max,temperature_2m_min,"
+            "precipitation_sum,precipitation_probability_max"
+        ),
+        "forecast_days": 5,
     }
-  except Exception as exc:
-    return {
-        "localita": "Alonte (VI)",
-        "errore": f"Errore recupero meteo: {exc}",
-        "attuale": None,
-        "previsioni_5_giorni": [],
-    }
+    try:
+        resp = requests.get(url, params=params, timeout=15)
+        resp.raise_for_status()
+        payload = resp.json()
+
+        current = payload.get("current", {})
+        daily = payload.get("daily", {})
+        giorni = []
+
+        dates = daily.get("time", [])
+        for i, d in enumerate(dates):
+            giorni.append({
+                "data": d,
+                "temp_min": daily.get("temperature_2m_min", [None])[i],
+                "temp_max": daily.get("temperature_2m_max", [None])[i],
+                "precipitazioni_mm": daily.get("precipitation_sum", [None])[i],
+                "prob_pioggia_pct": daily.get("precipitation_probability_max", [None])[i],
+                "weather_code": daily.get("weather_code", [None])[i],
+            })
+
+        return {
+            "localita": "Alonte (VI)",
+            "coordinate": {"lat": lat, "lon": lon},
+            "attuale": {
+                "temperatura_c": current.get("temperature_2m"),
+                "percepita_c": current.get("apparent_temperature"),
+                "umidita_pct": current.get("relative_humidity_2m"),
+                "pioggia_mm": current.get("precipitation"),
+                "vento_kmh": current.get("wind_speed_10m"),
+                "weather_code": current.get("weather_code"),
+            },
+            "previsioni_5_giorni": giorni,
+        }
+    except Exception as exc:
+        return {
+            "localita": "Alonte (VI)",
+            "errore": f"Errore recupero meteo: {exc}",
+            "attuale": None,
+            "previsioni_5_giorni": [],
+        }
 
 
 # ==============================================================================
@@ -281,99 +261,96 @@ def fetch_meteo(lat: float, lon: float, tz: str) -> dict:
 
 
 def fetch_fred_rows(series_id: str) -> list[tuple[str, float]]:
-  url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
-  resp = requests.get(url, timeout=15)
-  resp.raise_for_status()
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
+    resp = requests.get(url, timeout=15)
+    resp.raise_for_status()
 
-  reader = csv.reader(io.StringIO(resp.text))
-  next(reader, None)
-  valid_rows = []
-  for row in reader:
-    if len(row) >= 2 and row[1] not in ("", "."):
-      try:
-        valid_rows.append((row[0], float(row[1])))
-      except ValueError:
-        continue
-  return valid_rows
+    reader = csv.reader(io.StringIO(resp.text))
+    next(reader, None)
+    valid_rows = []
+    for row in reader:
+        if len(row) >= 2 and row[1] not in ("", "."):
+            try:
+                valid_rows.append((row[0], float(row[1])))
+            except ValueError:
+                continue
+    return valid_rows
 
 
 def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
-  tassi = []
-  by_id = {}
+    tassi = []
+    by_id = {}
 
-  for s in series_list:
-    record = {
-        "id": s["id"],
-        "nome": s["nome"],
-        "area": s["area"],
-        "nota": s["nota"],
-        "valore_pct": None,
-        "variazione_pt": None,
-        "data_rilevazione": None,
-        "storico_breve": [],
-        "errore": None,
+    for s in series_list:
+        record = {
+            "id": s["id"],
+            "nome": s["nome"],
+            "area": s["area"],
+            "nota": s["nota"],
+            "valore_pct": None,
+            "variazione_pt": None,
+            "data_rilevazione": None,
+            "storico_breve": [],
+            "errore": None,
+        }
+        try:
+            rows = fetch_fred_rows(s["id"])
+            if rows:
+                last_date, last_val = rows[-1]
+                prev_val = rows[-2][1] if len(rows) >= 2 else None
+                delta = round(last_val - prev_val, 3) if prev_val is not None else None
+                record["valore_pct"] = round(last_val, 3)
+                record["data_rilevazione"] = last_date
+                record["variazione_pt"] = delta
+                record["storico_breve"] = [round(v, 3) for _, v in rows[-24:]]
+                by_id[s["id"]] = round(last_val, 3)
+        except Exception as exc:
+            record["errore"] = str(exc)
+
+        tassi.append(record)
+
+    spread_bps = None
+    if "IRLTLT01ITM156N" in by_id and "IRLTLT01DEM156N" in by_id:
+        spread_bps = round((by_id["IRLTLT01ITM156N"] - by_id["IRLTLT01DEM156N"]) * 100)
+
+    tassi_reali = []
+    area_rate_map = {
+        "Eurozona": ("Tasso BCE", by_id.get("ECBDFR")),
+        "USA": ("Fed Funds", by_id.get("DFF")),
     }
-    try:
-      rows = fetch_fred_rows(s["id"])
-      if rows:
-        last_date, last_val = rows[-1]
-        prev_val = rows[-2][1] if len(rows) >= 2 else None
-        delta = round(last_val - prev_val, 3) if prev_val is not None else None
-        record["valore_pct"] = round(last_val, 3)
-        record["data_rilevazione"] = last_date
-        record["variazione_pt"] = delta
-        # Ultimi 24 punti validi per minigrafico sparkline
-        record["storico_breve"] = [round(v, 3) for _, v in rows[-24:]]
-        by_id[s["id"]] = round(last_val, 3)
-    except Exception as exc:
-      record["errore"] = str(exc)
 
-    tassi.append(record)
+    for area, cpi_id in inflation_map.items():
+        rate_label, nominal_rate = area_rate_map.get(area, (None, None))
+        infl_yoy = None
+        infl_date = None
+        real_rate = None
+        try:
+            rows = fetch_fred_rows(cpi_id)
+            if len(rows) >= 13:
+                last_dt, last_idx = rows[-1]
+                _, prev_year_idx = rows[-13]
+                if prev_year_idx != 0:
+                    infl_yoy = round(((last_idx / prev_year_idx) - 1.0) * 100.0, 2)
+                    infl_date = last_dt
+                    if nominal_rate is not None:
+                        real_rate = round(nominal_rate - infl_yoy, 2)
+        except Exception:
+            pass
 
-  # Spread BTP-Bund in punti base
-  spread_bps = None
-  if "IRLTLT01ITM156N" in by_id and "IRLTLT01DEM156N" in by_id:
-    spread_bps = round((by_id["IRLTLT01ITM156N"] - by_id["IRLTLT01DEM156N"]) * 100)
+        tassi_reali.append({
+            "area": area,
+            "tasso_nominale_nome": rate_label,
+            "tasso_nominale_pct": nominal_rate,
+            "inflazione_yoy_pct": infl_yoy,
+            "data_inflazione": infl_date,
+            "tasso_reale_pct": real_rate,
+        })
 
-  # Calcolo Inflazione YoY (%) e Tasso Reale Ex-Post (Tasso nominale - Inflazione YoY)
-  tassi_reali = []
-  area_rate_map = {
-      "Eurozona": ("Tasso BCE", by_id.get("ECBDFR")),
-      "USA": ("Fed Funds", by_id.get("DFF")),
-  }
-
-  for area, cpi_id in inflation_map.items():
-    rate_label, nominal_rate = area_rate_map.get(area, (None, None))
-    infl_yoy = None
-    infl_date = None
-    real_rate = None
-    try:
-      rows = fetch_fred_rows(cpi_id)
-      if len(rows) >= 13:
-        last_dt, last_idx = rows[-1]
-        _, prev_year_idx = rows[-13]
-        if prev_year_idx != 0:
-          infl_yoy = round(((last_idx / prev_year_idx) - 1.0) * 100.0, 2)
-          infl_date = last_dt
-          if nominal_rate is not None:
-            real_rate = round(nominal_rate - infl_yoy, 2)
-    except Exception:
-      pass
-
-    tassi_reali.append({
-        "area": area,
-        "tasso_nominale_nome": rate_label,
-        "tasso_nominale_pct": nominal_rate,
-        "inflazione_yoy_pct": infl_yoy,
-        "data_inflazione": infl_date,
-        "tasso_reale_pct": real_rate,
-    })
-
-  return {
-      "elenco": tassi,
-      "spread_btp_bund_bps": spread_bps,
-      "tassi_reali": tassi_reali,
-  }
+    return {
+        "elenco": tassi,
+        "spread_btp_bund_bps": spread_bps,
+        "tassi_reali": tassi_reali,
+    }
 
 
 # ==============================================================================
@@ -382,121 +359,121 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
 
 
 def fetch_market_indices(indices_map: dict) -> list[dict]:
-  risultati = []
-  for symbol, meta in indices_map.items():
-    item = {
-        "ticker": symbol,
-        "nome": meta["nome"],
-        "area": meta["area"],
-        "prezzo": None,
-        "variazione_pct": None,
-        "regime_vix": None,
-        "storico_breve": [],
-    }
-    try:
-      tk = yf.Ticker(symbol)
-      hist = tk.history(period="1mo")
-      if hist is not None and not hist.empty and "Close" in hist.columns:
-        closes = hist["Close"].dropna()
-        if len(closes) >= 1:
-          ultimo = float(closes.iloc[-1])
-          item["prezzo"] = round(ultimo, 2)
-          item["storico_breve"] = [round(float(v), 2) for v in closes.tail(15)]
-          if len(closes) >= 2 and float(closes.iloc[-2]) != 0:
-            prev = float(closes.iloc[-2])
-            item["variazione_pct"] = round(((ultimo - prev) / prev) * 100.0, 2)
+    risultati = []
+    for symbol, meta in indices_map.items():
+        item = {
+            "ticker": symbol,
+            "nome": meta["nome"],
+            "area": meta["area"],
+            "prezzo": None,
+            "variazione_pct": None,
+            "regime_vix": None,
+            "storico_breve": [],
+        }
+        try:
+            tk = yf.Ticker(symbol)
+            hist = tk.history(period="1mo")
+            if hist is not None and not hist.empty and "Close" in hist.columns:
+                closes = hist["Close"].dropna()
+                if len(closes) >= 1:
+                    ultimo = float(closes.iloc[-1])
+                    item["prezzo"] = round(ultimo, 2)
+                    item["storico_breve"] = [round(float(v), 2) for v in closes.tail(15)]
+                    if len(closes) >= 2 and float(closes.iloc[-2]) != 0:
+                        prev = float(closes.iloc[-2])
+                        item["variazione_pct"] = round(((ultimo - prev) / prev) * 100.0, 2)
 
-          if symbol == "^VIX":
-            if ultimo < 15:
-              item["regime_vix"] = "Bassa volatilità"
-            elif ultimo < 25:
-              item["regime_vix"] = "Volatilità normale"
-            else:
-              item["regime_vix"] = "Alta tensione"
-    except Exception:
-      pass
-    risultati.append(item)
-  return risultati
+                    if symbol == "^VIX":
+                        if ultimo < 15:
+                            item["regime_vix"] = "Bassa volatilità"
+                        elif ultimo < 25:
+                            item["regime_vix"] = "Volatilità normale"
+                        else:
+                            item["regime_vix"] = "Alta tensione"
+        except Exception:
+            pass
+        risultati.append(item)
+    return risultati
 
 
 def fetch_watchlist(tickers_map: dict) -> list[dict]:
-  risultati = []
-  for symbol, meta in tickers_map.items():
-    item = {
-        "ticker": symbol,
-        "nome": meta["nome"],
-        "categoria": meta["categoria"],
-        "prezzo": None,
-        "variazione_pct": None,
-        "variazione_assoluta": None,
-        "valuta": None,
-        "capitalizzazione": None,
-        "volume": None,
-        "min_52w": None,
-        "max_52w": None,
-        "alert_soglia": False,
-        "storico_30d": [],
-        "errore": None,
-    }
-    try:
-      tk = yf.Ticker(symbol)
-      hist = tk.history(period="1y")
+    risultati = []
+    for symbol, meta in tickers_map.items():
+        item = {
+            "ticker": symbol,
+            "nome": meta["nome"],
+            "categoria": meta["categoria"],
+            "prezzo": None,
+            "variazione_pct": None,
+            "variazione_assoluta": None,
+            "valuta": None,
+            "capitalizzazione": None,
+            "volume": None,
+            "min_52w": None,
+            "max_52w": None,
+            "alert_soglia": False,
+            "storico_30d": [],
+            "errore": None,
+        }
+        try:
+            tk = yf.Ticker(symbol)
+            hist = tk.history(period="1y")
 
-      if hist is not None and not hist.empty and "Close" in hist.columns:
-        closes = hist["Close"].dropna()
-        if len(closes) >= 1:
-          ultimo = float(closes.iloc[-1])
-          item["prezzo"] = round(ultimo, 4)
+            if hist is not None and not hist.empty and "Close" in hist.columns:
+                closes = hist["Close"].dropna()
+                if len(closes) >= 1:
+                    ultimo = float(closes.iloc[-1])
+                    item["prezzo"] = round(ultimo, 4)
 
-          if len(closes) >= 2:
-            precedente = float(closes.iloc[-2])
-            if precedente != 0:
-              diff = ultimo - precedente
-              pct = (diff / precedente) * 100.0
-              item["variazione_assoluta"] = round(diff, 4)
-              item["variazione_pct"] = round(pct, 2)
-              if abs(pct) >= ALERT_THRESHOLD_PCT:
-                item["alert_soglia"] = True
+                    if len(closes) >= 2:
+                        precedente = float(closes.iloc[-2])
+                        if precedente != 0:
+                            diff = ultimo - precedente
+                            pct = (diff / precedente) * 100.0
+                            item["variazione_assoluta"] = round(diff, 4)
+                            item["variazione_pct"] = round(pct, 2)
+                            if abs(pct) >= ALERT_THRESHOLD_PCT:
+                                item["alert_soglia"] = True
 
-          item["min_52w"] = round(float(closes.min()), 4)
-          item["max_52w"] = round(float(closes.max()), 4)
+                    item["min_52w"] = round(float(closes.min()), 4)
+                    item["max_52w"] = round(float(closes.max()), 4)
 
-          recent = closes.tail(30)
-          item["storico_30d"] = [
-              {"data": idx.strftime("%Y-%m-%d"), "chiusura": round(float(val), 4)}
-              for idx, val in recent.items()
-          ]
+                    recent = closes.tail(30)
+                    item["storico_30d"] = [
+                        {"data": idx.strftime("%Y-%m-%d"), "chiusura": round(float(val), 4)}
+                        for idx, val in recent.items()
+                    ]
 
-        if "Volume" in hist.columns:
-          vols = hist["Volume"].dropna()
-          if len(vols) >= 1 and float(vols.iloc[-1]) > 0:
-            item["volume"] = int(vols.iloc[-1])
+                if "Volume" in hist.columns:
+                    vols = hist["Volume"].dropna()
+                    if len(vols) >= 1 and float(vols.iloc[-1]) > 0:
+                        item["volume"] = int(vols.iloc[-1])
 
-      fast = getattr(tk, "fast_info", None)
-      if fast:
-        valuta = getattr(fast, "currency", None)
-        if valuta:
-          item["valuta"] = valuta
-        if item["prezzo"] is None:
-          lp = getattr(fast, "last_price", None)
-          if lp is not None:
-            item["prezzo"] = round(float(lp), 4)
+            fast = getattr(tk, "fast_info", None)
+            if fast:
+                valuta = getattr(fast, "currency", None)
+                if valuta:
+                    item["valuta"] = valuta
+                if item["prezzo"] is None:
+                    lp = getattr(fast, "last_price", None)
+                    if lp is not None:
+                        item["prezzo"] = round(float(lp), 4)
 
-        mcap = getattr(fast, "market_cap", None)
-        if mcap is not None and float(mcap) > 0:
-          item["capitalizzazione"] = float(mcap)
+                mcap = getattr(fast, "market_cap", None)
+                if mcap is not None and float(mcap) > 0:
+                    item["capitalizzazione"] = float(mcap)
 
-        if item["volume"] is None:
-          lvol = getattr(fast, "last_volume", None)
-          if lvol is not None and float(lvol) > 0:
-            item["volume"] = int(lvol)
+                if item["volume"] is None:
+                    lvol = getattr(fast, "last_volume", None)
+                    if lvol is not None and float(lvol) > 0:
+                        item["volume"] = int(lvol)
 
-    except Exception as exc:
-      item["errore"] = str(exc)
+        except Exception as exc:
+            item["errore"] = str(exc)
 
-    risultati.append(item)
+        risultati.append(item)
 
-  return risultati
+    return risultati
 
 
 # ==============================================================================
@@ -505,37 +482,37 @@ def fetch_watchlist(tickers_map: dict) -> list[dict]:
 
 
 def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list[dict]:
-  viste = set()
-  raccolte = []
+    viste = set()
+    raccolte = []
 
-  for url in feed_urls:
-    try:
-      parsed = feedparser.parse(url)
-      feed_title = parsed.feed.get("title", "RSS")
-      for entry in parsed.entries:
-        titolo = (entry.get("title") or "").strip()
-        link = (entry.get("link") or "").strip()
-        chiave = titolo.lower() or link
-        if not chiave or chiave in viste:
-          continue
-        viste.add(chiave)
+    for url in feed_urls:
+        try:
+            parsed = feedparser.parse(url)
+            feed_title = parsed.feed.get("title", "RSS")
+            for entry in parsed.entries:
+                titolo = (entry.get("title") or "").strip()
+                link = (entry.get("link") or "").strip()
+                chiave = titolo.lower() or link
+                if not chiave or chiave in viste:
+                    continue
+                viste.add(chiave)
 
-        raccolte.append({
-            "titolo": titolo,
-            "link": link,
-            "fonte": entry.get("source", {}).get("title")
-            if isinstance(entry.get("source"), dict)
-            else feed_title,
-            "pubblicato": entry.get("published", ""),
-            "estratto": (entry.get("summary") or "")[:400],
-        })
-        
-        if len(raccolte) >= max_items:
-          return raccolte
-    except Exception:
-      continue
+                raccolte.append({
+                    "titolo": titolo,
+                    "link": link,
+                    "fonte": entry.get("source", {}).get("title")
+                    if isinstance(entry.get("source"), dict)
+                    else feed_title,
+                    "pubblicato": entry.get("published", ""),
+                    "estratto": (entry.get("summary") or "")[:400],
+                })
 
-  return raccolte
+                if len(raccolte) >= max_items:
+                    return raccolte
+        except Exception:
+            continue
+
+    return raccolte
 
 
 # ==============================================================================
@@ -544,26 +521,26 @@ def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list
 
 
 def build_market_context_summary(indici: list[dict], tassi: dict, watchlist: list[dict]) -> str:
-  idx_parts = [
-      f"{i['nome']}: {i['prezzo']} ({i['variazione_pct']}%)"
-      for i in indici
-      if i.get("prezzo") is not None
-  ]
-  rate_parts = [
-      f"{r['nome']}: {r['valore_pct']}%"
-      for r in tassi.get("elenco", [])
-      if r.get("valore_pct") is not None
-  ]
-  wl_parts = [
-      f"{w['nome']}: {w['prezzo']} ({w['variazione_pct']}%)"
-      for w in watchlist
-      if w.get("prezzo") is not None
-  ]
-  return (
-      f"Indici: {', '.join(idx_parts)} | "
-      f"Tassi/Rendimenti: {', '.join(rate_parts)} (Spread BTP-Bund: {tassi.get('spread_btp_bund_bps')} pb) | "
-      f"Watchlist: {', '.join(wl_parts)}"
-  )
+    idx_parts = [
+        f"{i['nome']}: {i['prezzo']} ({i['variazione_pct']}%)"
+        for i in indici
+        if i.get("prezzo") is not None
+    ]
+    rate_parts = [
+        f"{r['nome']}: {r['valore_pct']}%"
+        for r in tassi.get("elenco", [])
+        if r.get("valore_pct") is not None
+    ]
+    wl_parts = [
+        f"{w['nome']}: {w['prezzo']} ({w['variazione_pct']}%)"
+        for w in watchlist
+        if w.get("prezzo") is not None
+    ]
+    return (
+        f"Indici: {', '.join(idx_parts)} | "
+        f"Tassi/Rendimenti: {', '.join(rate_parts)} (Spread BTP-Bund: {tassi.get('spread_btp_bund_bps')} pb) | "
+        f"Watchlist: {', '.join(wl_parts)}"
+    )
 
 
 def analizza_con_gemini(
@@ -573,80 +550,80 @@ def analizza_con_gemini(
     is_weekend: bool,
     market_context: str,
 ) -> dict:
-  fallback_punti = [
-      {
-          "ambito": "Mercati & Borse",
-          "testo": "Dati di mercato aggiornati in tabella; analisi AI non disponibile in questo ciclo.",
-      },
-      {
-          "ambito": "Macro & Tassi",
-          "testo": "Monitorare l'andamento dei rendimenti governativi e lo spread BTP-Bund.",
-      },
-      {
-          "ambito": "Focus Operativo",
-          "testo": "Verificare i prossimi appuntamenti macroeconomici in calendario.",
-      },
-  ]
-  fallback_aspettative = {
-      "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
-      "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
-      "valute_materie_prime": "Dati di consenso non disponibili in questo ciclo.",
-  }
-  fallback_concetto = {
-      "termine": "Tasso di Interesse Reale",
-      "spiegazione": (
-          "Il tasso di interesse reale misura il rendimento effettivo di un investimento o il costo reale del denaro "
-          "al netto dell'inflazione. Secondo l'equazione di Fisher, è approssimato dalla differenza tra il tasso "
-          "nominale e il tasso di inflazione attesa o corrente."
-      ),
-      "collegamento_oggi": "Permette di valutare se la politica monetaria di BCE e Fed è effettivamente restrittiva.",
-  }
-
-  if not raw_news:
-    return {
-        "quadro_punti": fallback_punti,
-        "riepilogo_settimana": None,
-        "notizie": [],
-        "operazioni_evidenza": [],
-        "appuntamenti_macro": [],
-        "aspettative_mercato": fallback_aspettative,
-        "concetto_del_giorno": fallback_concetto,
+    fallback_punti = [
+        {
+            "ambito": "Mercati & Borse",
+            "testo": "Dati di mercato aggiornati in tabella; analisi AI non disponibile in questo ciclo.",
+        },
+        {
+            "ambito": "Macro & Tassi",
+            "testo": "Monitorare l'andamento dei rendimenti governativi e lo spread BTP-Bund.",
+        },
+        {
+            "ambito": "Focus Operativo",
+            "testo": "Verificare i prossimi appuntamenti macroeconomici in calendario.",
+        },
+    ]
+    fallback_aspettative = {
+        "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
+        "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
+        "valute_materie_prime": "Dati di consenso non disponibili in questo ciclo.",
+    }
+    fallback_concetto = {
+        "termine": "Tasso di Interesse Reale",
+        "spiegazione": (
+            "Il tasso di interesse reale misura il rendimento effettivo di un investimento o il costo reale del denaro "
+            "al netto dell'inflazione. Secondo l'equazione di Fisher, è approssimato dalla differenza tra il tasso "
+            "nominale e il tasso di inflazione attesa o corrente."
+        ),
+        "collegamento_oggi": "Permette di valutare se la politica monetaria di BCE e Fed è effettivamente restrittiva.",
     }
 
-  api_key = os.getenv("GEMINI_API_KEY")
-  if not api_key:
-    return {
-        "quadro_punti": fallback_punti,
-        "riepilogo_settimana": None,
-        "notizie": [
-            {
-                "titolo": n["titolo"],
-                "riassunto": n["estratto"] or n["titolo"],
-                "categoria": "Economia",
-                "area": "Italia",
-                "sentiment": "Neutro",
-                "fonte": n["fonte"],
-                "link": n["link"],
-            }
-            for n in raw_news[:MAX_OUTPUT_NEWS]
-        ],
-        "operazioni_evidenza": [],
-        "appuntamenti_macro": [],
-        "aspettative_mercato": fallback_aspettative,
-        "concetto_del_giorno": fallback_concetto,
-    }
+    if not raw_news:
+        return {
+            "quadro_punti": fallback_punti,
+            "riepilogo_settimana": None,
+            "notizie": [],
+            "operazioni_evidenza": [],
+            "appuntamenti_macro": [],
+            "aspettative_mercato": fallback_aspettative,
+            "concetto_del_giorno": fallback_concetto,
+        }
 
-  client = genai.Client(api_key=api_key)
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        return {
+            "quadro_punti": fallback_punti,
+            "riepilogo_settimana": None,
+            "notizie": [
+                {
+                    "titolo": n["titolo"],
+                    "riassunto": n["estratto"] or n["titolo"],
+                    "categoria": "Economia",
+                    "area": "Italia",
+                    "sentiment": "Neutro",
+                    "fonte": n["fonte"],
+                    "link": n["link"],
+                }
+                for n in raw_news[:MAX_OUTPUT_NEWS]
+            ],
+            "operazioni_evidenza": [],
+            "appuntamenti_macro": [],
+            "aspettative_mercato": fallback_aspettative,
+            "concetto_del_giorno": fallback_concetto,
+        }
 
-  weekend_instruction = (
-      "OGGI È WEEKEND (sabato o domenica, mercati chiusi): DEVI compilare anche il campo "
-      "'riepilogo_settimana' con un bilancio completo e ben strutturato dei principali avvenimenti "
-      "economici, finanziari, societari e politici della settimana appena trascorsa."
-      if is_weekend
-      else "OGGI È UN GIORNO FERIALE: imposta 'riepilogo_settimana' a null."
-  )
+    client = genai.Client(api_key=api_key)
 
-  prompt = f"""
+    weekend_instruction = (
+        "OGGI È WEEKEND (sabato o domenica, mercati chiusi): DEVI compilare anche il campo "
+        "'riepilogo_settimana' con un bilancio completo e ben strutturato dei principali avvenimenti "
+        "economici, finanziari, societari e politici della settimana appena trascorsa."
+        if is_weekend
+        else "OGGI È UN GIORNO FERIALE: imposta 'riepilogo_settimana' a null."
+    )
+
+    prompt = f"""
 Data odierna: {oggi_str} ({giorno_settimana_it}).
 Contesto numerico dei mercati in questo momento:
 {market_context}
@@ -678,44 +655,43 @@ Notizie in ingresso:
 {json.dumps(raw_news, ensure_ascii=False)}
 """
 
-  try:
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=RisultatoAnalisiAI,
-            temperature=0.25,
-        ),
-    )
-    parsed_result = RisultatoAnalisiAI.model_validate_json(response.text)
-    data = parsed_result.model_dump()
-    if not is_weekend:
-      data["riepilogo_settimana"] = None
-    return data
-  except Exception as exc:
-    fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({exc})."
-    return {
-        "quadro_punti": fallback_punti,
-        "riepilogo_settimana": None,
-        "notizie": [
-            {
-                "titolo": n["titolo"],
-                "riassunto": n["estratto"] or n["titolo"],
-                "categoria": "Economia",
-                "area": "Italia",
-                "sentiment": "Neutro",
-                "fonte": n["fonte"],
-                "link": n["link"],
-            }
-            for n in raw_news[:MAX_OUTPUT_NEWS]
-        ],
-        "operazioni_evidenza": [],
-        "appuntamenti_macro": [],
-        "aspettative_mercato": fallback_aspettative,
-        "concetto_del_giorno": fallback_concetto,
-    }
-
+    try:
+        response = client.models.generate_content(
+            model=GEMINI_MODEL,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                response_schema=RisultatoAnalisiAI,
+                temperature=0.25,
+            ),
+        )
+        parsed_result = RisultatoAnalisiAI.model_validate_json(response.text)
+        data = parsed_result.model_dump()
+        if not is_weekend:
+            data["riepilogo_settimana"] = None
+        return data
+    except Exception as exc:
+        fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({exc})."
+        return {
+            "quadro_punti": fallback_punti,
+            "riepilogo_settimana": None,
+            "notizie": [
+                {
+                    "titolo": n["titolo"],
+                    "riassunto": n["estratto"] or n["titolo"],
+                    "categoria": "Economia",
+                    "area": "Italia",
+                    "sentiment": "Neutro",
+                    "fonte": n["fonte"],
+                    "link": n["link"],
+                }
+                for n in raw_news[:MAX_OUTPUT_NEWS]
+            ],
+            "operazioni_evidenza": [],
+            "appuntamenti_macro": [],
+            "aspettative_mercato": fallback_aspettative,
+            "concetto_del_giorno": fallback_concetto,
+        }
 
 
 RSS_AI = [
@@ -750,17 +726,14 @@ RSS_BANDI_VENETO = [
     "https://news.google.com/rss/search?q=(enoturismo+OR+agriturismo+OR+oleoturismo+OR+OCM+Vino)+bando+Veneto&hl=it&gl=IT&ceid=IT:it",
 ]
 
-# =============================================================================
+# ==============================================================================
+# ANALISI SEZIONI TEMATICHE
+# ==============================================================================
+
 
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
     if not raw_news:
         return {"quadro_giornata": f"Nessuna notizia rilevante raccolta oggi per {tema}.", "notizie": []}
-    
-    import os
-    import re
-    import time
-    from google import genai
-    from google.genai import errors
 
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
@@ -792,7 +765,6 @@ Regole:
 - Seleziona al massimo 12 notizie più rilevanti, evitando duplicati.
 - Usa solo gli URL originali presenti nell'elenco.
 - Per bandi o normative, cita sempre codici intervento (es. SRD01, SRD03) o scadenze se presenti nel titolo.
-
 
 Notizie grezze:
 {elenco}
@@ -867,10 +839,6 @@ Notizie grezze:
     except Exception:
         return {"ai_ok": False, "stato_ai": "Errore parsing AI", "quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
 
-# ==============================================================================
-# ==============================================================================
-
-
 
 def carica_json_esistente(path: str) -> dict | None:
     if not os.path.exists(path):
@@ -883,12 +851,9 @@ def carica_json_esistente(path: str) -> dict | None:
         return None
 
 
-
 # ==============================================================================
-# 8. ESECUZIONE E SALVATAGGIO IN data.json
+# 8. ESECUZIONE E SALVATAGGIO
 # ==============================================================================
-
-
 
 
 def main() -> None:
@@ -902,94 +867,92 @@ def main() -> None:
     oggi_str = now_rome.strftime("%Y-%m-%d")
     aggiornato_roma_str = now_rome.strftime("%d/%m/%Y %H:%M")
 
-
     giorni_it = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
     weekday_idx = now_rome.weekday()
     giorno_settimana_it = giorni_it[weekday_idx]
     is_weekend = weekday_idx in (5, 6)
 
+    print(f"Avvio build_dashboard.py | mode={mode} | model={GEMINI_MODEL}", flush=True)
+
     def esegui_jobs_tematici(jobs, label):
-    for filename, tema, feeds, cats in jobs:
-        print(f"[{tema}] Fetch RSS...", flush=True)
-        raw = fetch_rss_news(feeds, max_items=35)
-        print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
-        dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
+        for filename, tema, feeds, cats in jobs:
+            print(f"[{label}][{tema}] Fetch RSS...", flush=True)
+            raw = fetch_rss_news(feeds, max_items=35)
+            print(f"[{label}][{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
+            dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
 
-        prev = carica_json_esistente(filename)
-        if dati.get("ai_ok") or prev is None:
-            payload = {
-                "aggiornato_alle": now_utc.isoformat(),
-                "aggiornato_roma": aggiornato_roma_str,
-                "tema": tema,
-                **dati,
-            }
-            with open(filename, "w", encoding="utf-8") as f:
-                json.dump(payload, f, ensure_ascii=False, indent=2)
-            print(f"Aggiornato {filename} ({aggiornato_roma_str})", flush=True)
-        else:
-            print(
-                f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai')})",
-                flush=True,
-            )
-        time.sleep(2)
-
-
+            prev = carica_json_esistente(filename)
+            if dati.get("ai_ok") or prev is None:
+                payload = {
+                    "aggiornato_alle": now_utc.isoformat(),
+                    "aggiornato_roma": aggiornato_roma_str,
+                    "tema": tema,
+                    **dati,
+                }
+                with open(filename, "w", encoding="utf-8") as f:
+                    json.dump(payload, f, ensure_ascii=False, indent=2)
+                print(f"Aggiornato {filename} ({aggiornato_roma_str})", flush=True)
+            else:
+                print(
+                    f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai')})",
+                    flush=True,
+                )
+            time.sleep(2)
 
     # 1. FAST: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
-  if mode in ("fast", "all"):
-    prev_data = carica_json_esistente("data.json") or {}
-    meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
-    tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
-    indici = fetch_market_indices(MARKET_INDICES)
-    watchlist = fetch_watchlist(WATCHLIST_TICKERS)
+    if mode in ("fast", "all"):
+        prev_data = carica_json_esistente("data.json") or {}
+        meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
+        tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
+        indici = fetch_market_indices(MARKET_INDICES)
+        watchlist = fetch_watchlist(WATCHLIST_TICKERS)
 
-    if mode == "fast":
-        # Niente chiamata Gemini in fast per rispettare i 20 RPD del Free Tier
-        ai_output = prev_data.get("news_ai") or {
-            "quadro_punti": [],
-            "riepilogo_settimana": None,
-            "notizie": [],
-            "operazioni_evidenza": [],
-            "appuntamenti_macro": [],
-            "aspettative_mercato": {},
-            "concetto_del_giorno": {},
+        if mode == "fast":
+            # Niente chiamata Gemini in fast per rispettare i 20 RPD del Free Tier
+            ai_output = prev_data.get("news_ai") or {
+                "quadro_punti": [],
+                "riepilogo_settimana": None,
+                "notizie": [],
+                "operazioni_evidenza": [],
+                "appuntamenti_macro": [],
+                "aspettative_mercato": {},
+                "concetto_del_giorno": {},
+            }
+            news_ai_aggiornato_alle = prev_data.get("news_ai_aggiornato_alle")
+            news_ai_aggiornato_roma = prev_data.get("news_ai_aggiornato_roma")
+        else:
+            raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
+            market_context = build_market_context_summary(indici, tassi, watchlist)
+            ai_output = analizza_con_gemini(
+                raw_news=raw_news,
+                oggi_str=oggi_str,
+                giorno_settimana_it=giorno_settimana_it,
+                is_weekend=is_weekend,
+                market_context=market_context,
+            )
+            news_ai_aggiornato_alle = now_utc.isoformat()
+            news_ai_aggiornato_roma = aggiornato_roma_str
+
+        output = {
+            "aggiornato_alle": now_utc.isoformat(),
+            "aggiornato_roma": aggiornato_roma_str,
+            "mercati_aggiornato_roma": aggiornato_roma_str,
+            "meteo_aggiornato_roma": aggiornato_roma_str,
+            "news_ai_aggiornato_alle": news_ai_aggiornato_alle,
+            "news_ai_aggiornato_roma": news_ai_aggiornato_roma,
+            "giorno_settimana": giorno_settimana_it,
+            "is_weekend": is_weekend,
+            "soglia_alert_pct": ALERT_THRESHOLD_PCT,
+            "meteo": meteo,
+            "tassi": tassi,
+            "indici": indici,
+            "watchlist": watchlist,
+            "news_ai": ai_output,
         }
-        news_ai_aggiornato_alle = prev_data.get("news_ai_aggiornato_alle")
-        news_ai_aggiornato_roma = prev_data.get("news_ai_aggiornato_roma")
-    else:
-        raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
-        market_context = build_market_context_summary(indici, tassi, watchlist)
-        ai_output = analizza_con_gemini(
-            raw_news=raw_news,
-            oggi_str=oggi_str,
-            giorno_settimana_it=giorno_settimana_it,
-            is_weekend=is_weekend,
-            market_context=market_context,
-        )
-        news_ai_aggiornato_alle = now_utc.isoformat()
-        news_ai_aggiornato_roma = aggiornato_roma_str
-
-    output = {
-        "aggiornato_alle": now_utc.isoformat(),
-        "aggiornato_roma": aggiornato_roma_str,
-        "mercati_aggiornato_roma": aggiornato_roma_str,
-        "meteo_aggiornato_roma": aggiornato_roma_str,
-        "news_ai_aggiornato_alle": news_ai_aggiornato_alle,
-        "news_ai_aggiornato_roma": news_ai_aggiornato_roma,
-        "giorno_settimana": giorno_settimana_it,
-        "is_weekend": is_weekend,
-        "soglia_alert_pct": ALERT_THRESHOLD_PCT,
-        "meteo": meteo,
-        "tassi": tassi,
-        "indici": indici,
-        "watchlist": watchlist,
-        "news_ai": ai_output,
-    }
-    with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Aggiornato data.json (mode={mode}, AI={'no' if mode == 'fast' else 'si'})", flush=True)
-    time.sleep(2)
-
+        with open("data.json", "w", encoding="utf-8") as f:
+            json.dump(output, f, ensure_ascii=False, indent=2)
+        print(f"Aggiornato data.json (mode={mode}, AI={'no' if mode == 'fast' else 'si'})", flush=True)
+        time.sleep(2)
 
     # 2. DAILY: AI, Scienza, Agricoltura, Energia
     if mode in ("daily", "all"):
@@ -1007,7 +970,8 @@ def main() -> None:
             ("data_normative.json", "Normative & Fisco", RSS_NORMATIVE, ["Regime Forfettario", "IVA & Fisco Agricolo", "PAC & IAP", "Circolari AdE"]),
             ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"]),
         ]
-       esegui_jobs_tematici(weekly_jobs, "weekly")
+        esegui_jobs_tematici(weekly_jobs, "weekly")
+
 
 if __name__ == "__main__":
-  main()
+    main()
