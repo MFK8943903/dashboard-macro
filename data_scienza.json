@@ -1,6 +1,94 @@
 {
-  "aggiornato_alle": "2026-12-19T07:15:31.558606+00:00",
+  "aggiornato_alle": "2026-12-19T09:35:08.192471+00:00",
+  "aggiornato_roma": "19/12/2026 10:35",
   "tema": "Scienza & Ricerca",
-  "quadro_giornata": "Servizio AI temporaneamente non disponibile per Scienza & Ricerca.",
-  "notizie": []
+  "quadro_giornata": "1. Grandi progressi nella fisica fondamentale e delle particelle, con osservazioni di decadimenti rarissimi al CERN, indagini sulle glueball con BESIII e nuovi studi sui neutrini. 2. L'intelligenza artificiale accelera le scoperte di laboratorio, trovando applicazioni concrete sia nella chimica computazionale che nella biotecnologia con sistemi analoghi a CRISPR. 3. Cresce la cooperazione internazionale nella ricerca accademica e tecnologica, dalle partnership italo-canadesi sul quantistico alle iniziative spaziali europee con Universeh.",
+  "notizie": [
+    {
+      "titolo": "CERN: osservato un decadimento rarissimo delle particelle",
+      "sintesi": "I ricercatori del CERN hanno individuato un evento di decadimento estremamente raro, con una frequenza stimata di uno ogni dieci miliardi. La scoperta apre nuove prospettive per testare i limiti del Modello Standard.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Università degli studi di Ferrara",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGR2NXpLOVNWeFJGRGlPeEdYWHloNi0yb1c2VFF4SnkxVC1iQnJWWjRaMy1fdDZsb2pCdmFkcW9mc19oLTVCQTd0WjItUFBfekZWeFBfa2hOOEJsNmtlT3JFcFR5blBhX256V09LblpwNkplSUtLRHJ3eWlvbDlsamVkc01CM25nWDZFYjlqTG53SEtjbURtOFlGZ09GeGF2a2VVS2JnLUxXTzJReF9EbDJNRQ?oc=5"
+    },
+    {
+      "titolo": "Esperimento BESIII: passi avanti nell'individuazione delle glueball",
+      "sintesi": "La collaborazione internazionale BESIII, con il contributo di Unife e INFN, registra progressi decisivi verso la conferma dell'esistenza delle glueball, particelle composte esclusivamente da gluoni.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Università degli studi di Ferrara",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmV4dVdqVFFGREZtQllDZ19hVXh1TDlfelJ2eHhVNFB1TVgxMDh6ZjhhNTBmQk5jN2xYZDRjUDhGNG9aRjg3QzJYRnZqMWlsYm9jWnlLM2ZmNm5HWmZPR3ZYbjdZRWxMd3FkYkE5aHhLT1M2YjR4M1l0eW1VQ013WV9uNA?oc=5"
+    },
+    {
+      "titolo": "Fisica delle particelle: l'Italia protagonista nell'esperimento internazionale DUNE",
+      "sintesi": "L'ateneo ferrarese partecipa attivamente al progetto DUNE, dedicato allo studio approfondito dei neutrini e all'origine dell'asimmetria materia-antimateria nell'universo.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Università degli studi di Ferrara",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVp3dnZsQldKR1pQT3dZZmNjbEtzbk5FT1RqS0dralZrbmxzNTVabDA3emQwX1RYQ1FOaWNWSlZTd1N4SmhtejhKbWl4Y3ExWGN2YkJjTWdNT21fMmhybmNfODdkdjMxOVNkN2YtYWVfRnRNV2l5aE1PUVZPVndPUTJkNVZtVWpNbFVaMV9PdS1sRTB2ZGtMUTJKaVRJQQ?oc=5"
+    },
+    {
+      "titolo": "Nobel per la Fisica: l'osservazione dei neutrini con l'osservatorio IceCube",
+      "sintesi": "Lucia Votano approfondisce il valore scientifico delle misurazioni dei neutrini astrofisici catturati al Polo Sud, centrali per la comprensione dei fenomeni cosmici ad altissima energia.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Scienza in rete",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nQnR5d0FxTkdlRHI4cFZkcGMtdGhQS0xxU3dLTEhZOTBiMFQtSHNSYmQ1Smt3ZWQySEhOX0VTd284VzBmMVpnSzRwYVd5V1A3OFNJYThfRlFHcUhTN3RzekdJQS1mNm5qd3JqaHhOZGxSQy1u?oc=5"
+    },
+    {
+      "titolo": "Biotecnologie: il modello IA Claude identifica un meccanismo biologico simile a CRISPR",
+      "sintesi": "Un sistema di intelligenza artificiale applicato alla biologia computazionale ha permesso di individuare una nuova struttura molecolare analoga all'editing genomico CRISPR, aprendo frontiere inedite nell'ingegneria genetica.",
+      "categoria": "Medicina & Biotech",
+      "fonte": "Scienza in rete",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWS1YM2RlQ0JKY2VWY3ZQek45MFhpeEltcGw0dWx3MXNuSk1sZkhINjcwaU9NbmgtTlRydlZmeGxOOHJJTEhveEVleVN3ZDBXVzhSQW5lcHduamRjZF9HV3hPNXJkZ1F6UFE2Q3d1SGVicWh3Z3RLMGRMZUZHSDJmNDN5ay1jRHg4d3JPdHZ3THdyVVE?oc=5"
+    },
+    {
+      "titolo": "Universeh 2026: a Roma Tor Vergata la ricerca spaziale con l'astronauta Nespoli",
+      "sintesi": "L'università ospita l'iniziativa europea dedicata allo spazio e alla ricerca avanzata, con testimonianze operative e divulgative sulle prossime missioni extra-atmosferiche.",
+      "categoria": "Spazio & Astronomia",
+      "fonte": "UniRoma2",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEpnRkEwSHRGeGJyRDgxWnFac19PY0g1OC1NNml3TW9KT1F0T0lHc3NoeWs2VW9VQUlXYWFXRFpIcU1TMTYxeTI3UTh2cGtwLVRvWWF2UXFDYzBGTThUR1RaU0JNTlNIVzZJX0h0QnRSYnY3cFoyVkJTZjJyRzhUTFR6VjRGU1poV05Qc3NHRDZadkJlUndTSnZUdEVwWTZUUkdzcnhGTlpzdEVCLUhsc09OYnlqX29BMWxzT1ZIUFFLdlhndWc?oc=5"
+    },
+    {
+      "titolo": "Scienza e Spazio: Nature seleziona i dieci protagonisti scientifici dell'anno",
+      "sintesi": "La prestigiosa rivista internazionale traccia il profilo degli scienziati che hanno guidato le maggiori innovazioni dell'anno nei settori dell'astrofisica, della biologia e dell'innovazione tecnologica.",
+      "categoria": "Spazio & Astronomia",
+      "fonte": "Sky TG24",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZeW15VVc3S29RRkx0aEo2c2o4TVZMblI4MWVBNnlzeWpFWnFQbDZJUkxtel9OZi16SHY0MHFDdzlLbGwyVXBlQjVlYUtWQVZOQlJmSm5FUExJMWtmbzJnRXFNelFBSk1OTHVLTG8xLWk?oc=5"
+    },
+    {
+      "titolo": "Ponti di luce: a Napoli l'ENEA promuove innovazione energetica e smart cities",
+      "sintesi": "L'evento unisce ricerca energetica, divulgazione e tecnologie urbane intelligenti, delineando strategie per l'efficienza energetica e la transizione ecologica.",
+      "categoria": "Energia & Clima",
+      "fonte": "ENEA-media",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWF9SWndmY2hYc3lLTzFTWmUtOURMRG5iMDNKSURHVG9XdWtJM2JjMFNqaGNncGdmcEp4UXNZUjI5NGZRSjMtT2NDMGUxemxaSkFNSFBjdDZYVDZmQk1KSFpIS3NDSElhelBYd3JVb3lIVzZuaHFXYjJlYVBmNUJOWTVydTRUYlBLS2h2bkxHSU5OTlpxMGV6Y0tBNXRaMjd0ZW1WYnlxT0NtNGdteERSR3puRzc4VWI2QTMxcGVxMFdueXZrMjY5Nkd0MA?oc=5"
+    },
+    {
+      "titolo": "Cooperazione Italia-Canada nelle tecnologie e scienze quantistiche",
+      "sintesi": "Accordo bilaterale per rafforzare la ricerca congiunta nel quantum computing e nelle telecomunicazioni quantistiche, con l'obiettivo di accelerare l'innovazione scientifica.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "insalutenews.it",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUtYbFZ0U19IQmRmc3dIY2dNLUJNaHBNeEdjRHIxUlNTdEUxOS12Z3NkcG00T3JpbXczTE9wdm9NMWZ5MHJzYkVyaDQ4Rmp2SWpQTlJVSGZBSjNBLVhNcE1Eb2pqdzBidW5MSnZNSGcwbXk4eW9BTkdoRm80ZElXTHc2STBBbDlKeXY5SWVwTDlVb1E2MUhOZGRrSXlGYXhxdHVsejJVeTNCWWdyY3J6Q0lqNmlRYnhZcHppQS1DdjFQaWQ1d0E?oc=5"
+    },
+    {
+      "titolo": "Intelligenza Artificiale: la nuova frontiera della sintesi chimica",
+      "sintesi": "L'integrazione di algoritmi generativi e simulazioni predittive sta accelerando la scoperta di nuove molecole e catalizzatori complessi, riducendo drasticamente i tempi di sperimentazione.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Scienza in rete",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ01xNlZJVGpWeVhnVXNlaWZsU2FHazNMTXIwVl81c1hndWxidmlONDE5MkVxc0UxWVlEWXY1NERRUjlibTVQekhNS0luR2dxS2llYmVKOUNxNTdBWndTNmZMT0FZZVpyd2FqVnNlV3N4eVpSQnNJMFFSbHlWeGltc1BWWjlqOURkTEdZSWZzVXFJQQ?oc=5"
+    },
+    {
+      "titolo": "IA e ricerca scientifica: bilancio tra produttività e rischi metodologici",
+      "sintesi": "Un'analisi critica evidenzia come l'automazione dei processi di ricerca incrementi la produzione accademica, sollevando al contempo problemi di replicabilità, accuratezza e supervisione etica.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "Corriere della Sera",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbU9YQXdweWl3SXN4X0FBX1dPc1hNbjcwUE85STllYzdSWk9aTDVReFExN2l5S1hRenVDMGR3bFNLSlhBVkQteVRvZ25tUmFqN0NwRWJ4ZHR6RXlHcnlueWZENWpwbUJxa0F0M2xOc2NfcmVKUC1odTFSSVdOSXd6SUJGdFNwem1qQU02cEo1RDdoSGkwNHFXNUtTSTU5V1A1eXpUQ2Qtb1ZPXzJtMjJ0NFRndTZRVFVNTzIza0RFU0lSQnhXOGlUVVh5SkJ3MzFjVVdnbVNDUVNGeXlPQVhQRkVFZGZaUFpOeHVJSXhUT0pKQ1U3WWtjUjFsN0wyTGd4eFZGSmtVSFlleVJMQncw0gGUAkFVX3lxTE9HR2JCSDhLMGlfUTZ3dDRjLUpXRU9jMU9NZmtseUN5TXJaNk9hR0xjeXJUSUpKbkRidTlPWE5rZlk0Ymh3ZHloOTFpcTdCYV9JdEtCMVJCVEcxazQzWDdoSnRTZDVPdC1xdDVlaHJBRG1reHNLc2xmZVE4bjJjNHlvN0lxejgxbEkzeWMtbFFTT0NLOTRFNS1RNE1Qa3JRTUNOVTFOTFp3OTJwVUVWZHE5clBoMy1nOEV1d3BYUF9mQnNIcEc0dTltTUo4Z0prZ19YWUpRNk4xS1dIOUpNX2Y2YnpJMkZncWVOTUdmbjZ6UHlEU1pzejZBY2hYZzlyN3JfS2M2WV83YXg3R08tSGZOTFpXSw?oc=5"
+    },
+    {
+      "titolo": "Novartis e la sfida della ricerca biomedica in Italia",
+      "sintesi": "Celebrando 250 anni di storia aziendale, vengono presentati i nuovi investimenti e le prospettive di sviluppo clinico orientate a terapie avanzate e medicina di precisione sul territorio italiano.",
+      "categoria": "Medicina & Biotech",
+      "fonte": "Mondosanità",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX3ZWc3hXY00tQjNfRGZRN3g2YjJ6LThBek1TRUFybEVoTjE0WkswTUp3SHlENnVuOGg0TWplQWxpNzJxOTlTNXJGZl9vSkhWT0dCM0R6REx0SDhKaWsyRFJOM0hkYnI1S3dyZXZ2QXQtUHRsdnFsamJyUXVMZXRZZXRrbm9vYkVWMDltcHJTR2FEc1VxMXltNmRhaWp2QTVHNndGUFZwVXRhNmFzUS1PWE50QUI5TldsN1pxWTV0aHFYNmlxb3FNTkJkUVlIQ1Rka0t6cGNtZlVUU3dFY3ptVWNrN3hkaGJxNWhUNmtCMjQ2dEJnMUdWSml2N1h2cmlT?oc=5"
+    }
+  ],
+  "ai_ok": true,
+  "stato_ai": "ok"
 }

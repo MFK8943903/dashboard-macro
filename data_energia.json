@@ -1,6 +1,80 @@
 {
-  "aggiornato_alle": "2026-12-19T07:15:31.558606+00:00",
+  "aggiornato_alle": "2026-12-19T09:35:08.192471+00:00",
+  "aggiornato_roma": "19/12/2026 10:35",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
-  "quadro_giornata": "Servizio AI temporaneamente non disponibile per Energia, Fotovoltaico & Agrivoltaico.",
-  "notizie": []
+  "quadro_giornata": "1. Intesa tra Italia e Unione Europea sul Decreto Bollette: definito l'accordo per l'introduzione di un tetto al prezzo del gas, con l'obiettivo di ridurre fino a un quarto il costo dell'elettricità all'ingrosso, anche se i benefici strutturali e gli sconti in bolletta sono attesi a partire dal 2027. 2. Mercati energetici sotto forte tensione e volatilità: nei primi dieci mesi del 2026 l'Italia registra un PUN medio elevato a 154 €/MWh, mentre le quotazioni del gas subiscono oscillazioni rilevanti tra i picchi stagionali legati agli stoccaggi e recenti fasi di ripiegamento sotto gli 85 €/MWh al TTF di Amsterdam. 3. Pressioni sui costi invernali: famiglie e imprese affrontano livelli tariffari record per la stagione invernale, spingendo il dibattito politico e industriale sulla necessità di disaccoppiare stabilmente il prezzo dell'elettricità da quello del gas.",
+  "notizie": [
+    {
+      "titolo": "Accordo Italia-UE sul Decreto Bollette: verso il tetto al gas per ridurre il costo elettrico",
+      "sintesi": "Raggiunta l'intesa con Bruxelles per calmierare il prezzo dell'elettricità in Borsa con una riduzione stimata fino al 25% grazie al meccanismo di tetto sul gas.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Corriere della Sera",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORVJra3d0LXp2Zzd0RzgxLUVEM1pNX3ByS3k3UEN5SGpjNDVSTWJ2UlV0SmpRX1IzbjhKX09MMzIwaFFULVkwVkZFV1QwMzdCUzJTNlVIbVlYbldZc1NacHd4elAxRjNLMnoyeGVXYmNmU0hfdFBLQkdDaGdBU0Y3RGVuRnhUT2ctcm95NDFEZmQxWjNyVHVrU045bmN6aE5tNkhDckJBQ0FFbFNRT3MxTVRVNDNtQzVuUWhuSEk1TmxIbjNaQzlKb21Nd2dHb1dDTjIwZkdfZW1HTEpQNERSRnJta2ZZZXgyemVpY1FvYm1ZZGstTkQ0Y3hsdDVXWHBpX01ETlhBb3gwNzQwcElXSERsczlYTGtGYW0xVjdpMkYzVnZiMHo4LUpn0gGvAkFVX3lxTE9raWN4djRzZW0tSWZJRnlGRFd2aFhYQ01wMEZHbVpDeXZ3OUFoekx5N2R4X0lyX29ZTFc4SEE0RG5xMzJyOG1DcDg5eGNzbjdYb29Ld2JET09tbGI2T25pMVd3WVE5MzJzMmh1bHVpbmNNR05yeERVQ2ZsYThsODRzeFlORHZRSW81NkIxLXpaWUdpWHJTcUhxSlR3c0JOMG5CRjlqU2VfOVdENzd3QnkzbUZWckhYeEFFWE1xZ3NIUEJCYk1YWVhDcDVVV25KLXllQWdGOEdKUHhpWldPaUdtLVN6YWY1N3ZzWEM5OXQ3QkN2Mlo5dTBUMUJoN0FUVDVwTTBpMndSS1NkRHBNX05qNkxYZ2x0U0ZqQ2x1M0paX3dUOWlKMHpwR2Vyc3pFOA?oc=5"
+    },
+    {
+      "titolo": "Decreto Bollette e tetto al gas: applicazione e decorrenza degli sconti dal 2027",
+      "sintesi": "Il nuovo provvedimento fissa i criteri per il contenimento dei prezzi del gas, ma gli effetti economici diretti per i consumatori finali scatteranno a regime solo a partire dal 2027.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Sky TG24",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmdSWkNORGgyMFRFRU9EWVlWcWd3NUI1aWc3elBJMS04elFnbzRXTGd6RHlLdzY3OXJ6Vkladm53Vi1UZVdaLVBTNEhQM2tvTkhDTFNlTDh2Y3Etdkl6dHExdVpqcXNWUmNJUjN6RHMybmphNjhNaU5DSmVkRHVfR3hxYV8xTWw5OHJIZWVn?oc=5"
+    },
+    {
+      "titolo": "PUN medio a 154 €/MWh nel 2026: Italia ai vertici dei costi elettrici europei",
+      "sintesi": "Nei primi dieci mesi del 2026 il Prezzo Unico Nazionale si è attestato a 154 €/MWh, confermando l'Italia tra i mercati più onerosi nell'Unione Europea per l'energia elettrica.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Rinnovabili",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFpsQUZyTDdQZzNaRjRVZ3ducENSMmd5c1ZILXFidFBmS3VCalB6LW0wOXNTUnJSeDE2ZW5IWFlMdVNYSUFLSGpqNS04dE9jT195RlkwV1JKcnZaNUpSNEJBWnVBU2dOTnZnMzRXWk9uNjk1NWUyZldkbEdrQ0RmME5PeGdOTlk?oc=5"
+    },
+    {
+      "titolo": "Gas TTF ad Amsterdam in flessione sotto gli 85 €/MWh",
+      "sintesi": "Decisa correzione al ribasso per l'indice di riferimento europeo del gas ad Amsterdam, sceso sotto quota 85 €/MWh grazie alle prospettive di incremento delle forniture.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Borsa Italiana",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVW9EZzAtN0FmOEVYOUFYYWdOdTBranNiTHYzLUUxRDNNbEhFS1VmVExaTXpiY1ZGcExMT2VyZ1dyS0JlTWNSbENSMlBseDhldDdtYXVjaUtoYnBBb0VpY2NNMXBRc05PTGc4a2tOYWxpNF9ScmtFSnRNN1JzS3c3VldPQzR2WW81Q29vQjIycmtfMGpVa2VXMEMxTWp4cjY1b0l2XzFYRWNKWHkydlplM3h1MG5VT05HOUdWWEtYQXN5ZFhmNUQtU3lIaGVNZi1Rb0VYLUdTaDFkMllHb0k0YldSZFJLbWJIemhYUUJoVmhNSU96T3EyalpjcE0?oc=5"
+    },
+    {
+      "titolo": "GME registra un calo sull'indice nazionale del prezzo del gas",
+      "sintesi": "Il Gestore dei Mercati Energetici evidenzia una fase ribassista per l'indice di scambio del gas naturale in Italia, allineandosi alle dinamiche dei mercati all'ingrosso.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "ANSA",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS2wtbDlFWHZETWpnY28xVlFZeFZkWGNRandVU2VVXzg4WFo4TmhNWHdyY2FKX2hacHR4a1VaN05kcms5R3B3OEowbXhuNTk0Zng5VVRKNFBwNzlmbGtNVlRPclFyZHV2Q3B3ZUdCQjcwX29zYXpDM2pIdDBnaTk0eDcxTjZEazVIZGNyU2gxVktmUHA1MW5TRm1tbkdJS1V6ZEZRaHpUVGZEdXBHTF9uLTdVWFdOaGpoeVJZdzk2NXJLR3dUVm5BTjJmYTlqN2lsT2g1WU1SZ1AxcS0z?oc=5"
+    },
+    {
+      "titolo": "PUN e PSV a metà dicembre: andamento volatile delle tariffe di luce e gas",
+      "sintesi": "Le rilevazioni giornaliere dei mercati energetici mostrano repentini cambi di direzione tra ribassi e rimbalzi a ridosso della seconda metà di dicembre.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Abbassalebollette.it",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHZXMHU3RlJGd2lDeHJTaWdlSHpnQUl6UjlfcGVwLTV1VVpIVU9BTFZiMU11S2tjSHhFYTY3NFVlbVZBOGJ1SHFQbWh3UHhNVV9nbkhZdXFTY0NrU3ZiOHJoZXBrTnpmLVgzY1hxZ1ZkVkpyY3hfRnktSDN4YWVsbHRHd2plQW5GaW4yMng5bGhyMlJIcVJOY3dnd3VjbFlnOUJsMmYwNXNEV0VTanJhWXVB?oc=5"
+    },
+    {
+      "titolo": "Rincari su luce e gas mettono sotto pressione i bilanci invernali",
+      "sintesi": "L'inverno in corso segna livelli particolarmente elevati per i costi di riscaldamento ed elettricità, mantenendo alta la spesa energetica di famiglie e imprese.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Corriere della Sera",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRzQxYnY1dDMta1B6bGpHWnBVZzBmeUZ4R0ZhRThUYkZXTXZ1UHBCeEQ2YTBXc3F1Q1lwVUZxNGpJcWRkaW8wSEMzSkxXRmF1UDdZTEJSX3h6dDA3X2dtN0VYLVAtS1ZiNnpwMHl5UVFiV2QwWmZMU0c2QmF2enduSmpiUUZ0dVB0aVF5UXpRQnBQeHZSTzVXb05rMmxVWGF6Mnc2OGZSUXdNSjBlSDc2UHg4TC1NLVk5eXN5ZldXRmJSWmU3N29maUxGcmlwbzFYa3BMejJhZTQtczBIeWRkc25kb3hyVmxHdncyVl9QQnlWNUJ6eVRYLXdEZjZDdTRhNWpyYzc4TGRhNnJ2eEk4MkduWG5WVWZDUkJhUkNXRlZwVmVNZDV3OF9iNzFiZlhydUFiODU1ZHpKdjjSAcACQVVfeXFMTmxfdEdTTHkxZjZ1OXhnbGJoeFlTX3JPU19rMElrMENOREI2X2JkLU9EVVdlQWhvUHJaWDh0WWxZVVB2a3pkbExxWlRkZWxKdjZBWjdTdjVqT1NWeDNiYWJpYnRvLTcwZDhDMzRoSkJBZUZYdzZYek9JZlhLdjBqdDdwT2VXY1I2c1NmNnB3TExzSmE1eEJOZFFYcERDWFRTemtKWUJ3aVpnNnlvcThGZG9HT212S3c0c202ZTh4TXRobFE1eFNZMS1JWDVvTkl1VkpKcFIwRW1acEw3TmtFUmJUQUtzblExOFRaam54UmFoVEVHZy1DcGZoWUZTelJ4bm16MXM5QWRUcVdwQ0hISEpiR3hvMVhBVk9QemowTkRNLVlkSGlKeEt5ZFA3RThOdTZSenBuX0FHNGk4LUNaNmE?oc=5"
+    },
+    {
+      "titolo": "Proposta di disaccoppiamento tra prezzo del kilowattora e quotazioni del gas",
+      "sintesi": "Ritorna centrale la richiesta di separare la formazione del prezzo elettrico dal marginale del gas per valorizzare l'apporto delle fonti rinnovabili a basso costo marginale.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Corriere Brescia",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQzh0bGV3azNYbXJRcW1QMHVndzc0cW9aUXlhRUN5SF9uanBoenc3WWcwZk42YXZ5WndlVzh0dl9hbjl4WDMtMkNwekpyNXQzSTZfbzVWaVU5VzJRYUhkS25KbThHYUFoUWdvYl9FWGJ1VHBZdTg1U1RELWlSSFh5LVZCVS1oYTlZZjJibnJYMXNjaXphSzFTRWthRXN4VXo1UXIzZEJHWkVaMTdZeElwSkRlUEcwcWtfYWdxUGtwVHNob2RuNFhWZnJjNnB0SGJGdmN3YTNMd3NBaFJQMEhNTVRGYllWUWlTekFnSTA1OUFHYURfVXJ6a0xKMWF2NzBmaGdDYVJkam1XUU9yNkN5ZEVXZGJ0WWo1b2hURUdNWWw0NE9fNmhTbF94Ym9Yb2tObTBIMjlpM2dUaEpuX05aWEtR0gHHAkFVX3lxTFBHRWVsX0pCUk1zaHVfdkNTYWFDYmlBbmxJYkFpZWtFeWFoR0lCOF9rTzFsM2ZKbHZsRGczbTNSVURYS1A3U0ZOSXpoSHpUQ2hOVTdGWl9XVHBKTi16T3Y4WXkxQU5HXzVRd3VMSVl5ejlNNFV1Vkc0ZU1JSl9scjVUS2hpS25vdGxobWdjazNMOEZ0WUNYd2JTemwyS19EdlZFb1JYb21ObHBZd1VCUEtpZXZoQ3l4dU13UWxqUFQyTTk0ZnB0UURsS0lBc3FEMzVqN19VOTVFLVNTUDF2dnJqdzZtLWQyRko0ZnoxSTVGUGpCOVZURG9SaFFJY0FGaWxRZWFNRjNONUw2RU0xNDJuVVpaWGRqX2tVeWVoXzYzSFY2U0ttcy0zZnBsQWdESDNoNnExNXBLcGtWT1E3cDFkTkI0X3k2QQ?oc=5"
+    },
+    {
+      "titolo": "Analisi sull'impatto reale del tetto al prezzo del gas per l'utenza finale",
+      "sintesi": "Studi di settore valutano la portata delle misure governative, evidenziando come i risparmi tangibili per gli utenti finali rischino di essere marginali nel breve periodo.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "ECCO think tank",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XSE9DWDVfbXdFUFllYzQ0bzJNV0J6YnlJblRkWHpmQWloSTdRdm0xWWw4R0ZsS1N0dUVnLWl3T3lWcG51RmY2aU1ramRkR3NDRmVQRUZtZ2NvOVU3VjZuUVVQcTVaNnpUeXM3bE1sMWJfRU1vSVNSRA?oc=5"
+    },
+    {
+      "titolo": "Stoccaggi gas e tensioni di mercato: i fattori che sostengono i prezzi",
+      "sintesi": "Nonostante i livelli soddisfacenti delle riserve invernali, le dinamiche di importazione e le incertezze geopolitiche mantengono elevata la pressione sulle quotazioni del gas.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Geopop",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2RmTUZVQm1udEMxX05VU0dEdTlzQmJ0dm1BRUVWYnRSS0xYQmlYUnhkZjdHVnZnNV9JVWpvWG9STno2LTdYX3dvX3J3SGhSWlpBTmx2ZjQ5YkF0OE5QUkIyR3AxeUIwc3pBNnd1RGQ2SGtRdlQtLU5LNnFKNld2cVhxMTRPbmV3NjE0cWpqYTBIUmg4X1hVU3lsRFpCZXFuT09xTkFqU2dDVEc4OFJWczhMdw?oc=5"
+    }
+  ],
+  "ai_ok": true,
+  "stato_ai": "ok"
 }
