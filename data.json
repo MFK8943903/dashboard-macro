@@ -1,11 +1,11 @@
 {
-  "aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
-  "aggiornato_roma": "19/12/2026 23:05",
-  "mercati_aggiornato_roma": "19/12/2026 23:05",
-  "meteo_aggiornato_roma": "19/12/2026 23:05",
+  "aggiornato_alle": "2026-12-19T23:39:46.610464+00:00",
+  "aggiornato_roma": "20/12/2026 00:39",
+  "mercati_aggiornato_roma": "20/12/2026 00:39",
+  "meteo_aggiornato_roma": "20/12/2026 00:39",
   "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
   "news_ai_aggiornato_roma": "19/12/2026 23:05",
-  "giorno_settimana": "Sabato",
+  "giorno_settimana": "Domenica",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
   "meteo": {
@@ -15,35 +15,27 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 9.1,
-      "percepita_c": 5.3,
-      "umidita_pct": 94,
+      "temperatura_c": 9.5,
+      "percepita_c": 5.9,
+      "umidita_pct": 90,
       "pioggia_mm": 0.0,
-      "vento_kmh": 22.8,
-      "weather_code": 61
+      "vento_kmh": 21.6,
+      "weather_code": 80
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-19",
-        "temp_min": 8.1,
-        "temp_max": 9.8,
-        "precipitazioni_mm": 3.4,
-        "prob_pioggia_pct": 100,
-        "weather_code": 80
-      },
-      {
         "data": "2026-12-20",
-        "temp_min": 8.6,
-        "temp_max": 11.7,
-        "precipitazioni_mm": 6.8,
+        "temp_min": 8.4,
+        "temp_max": 11.8,
+        "precipitazioni_mm": 7.8,
         "prob_pioggia_pct": 98,
-        "weather_code": 63
+        "weather_code": 80
       },
       {
         "data": "2026-12-21",
         "temp_min": 4.5,
-        "temp_max": 10.7,
-        "precipitazioni_mm": 0.2,
+        "temp_max": 11.1,
+        "precipitazioni_mm": 0.08,
         "prob_pioggia_pct": 60,
         "weather_code": 80
       },
@@ -61,6 +53,14 @@
         "temp_max": 6.6,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 10,
+        "weather_code": 45
+      },
+      {
+        "data": "2026-12-24",
+        "temp_min": -0.2,
+        "temp_max": 5.2,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
         "weather_code": 45
       }
     ]
@@ -108,11 +108,36 @@
         "nome": "Fed Funds Rate",
         "area": "USA",
         "nota": "Tasso effettivo Federal Reserve",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
+        "valore_pct": 4.14,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-17",
+        "storico_breve": [
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14
+        ],
+        "errore": null
       },
       {
         "id": "IRLTLT01ITM156N",
@@ -166,11 +191,36 @@
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+        "valore_pct": 4.99,
+        "variazione_pt": 0.09,
+        "data_rilevazione": "2026-12-17",
+        "storico_breve": [
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.04,
+          4.92,
+          4.92,
+          4.91,
+          4.85,
+          4.94,
+          4.93,
+          5.06,
+          5.07,
+          5.08,
+          5.01,
+          5.01,
+          5.01,
+          4.92,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.9,
+          4.99
+        ],
+        "errore": null
       }
     ],
     "spread_btp_bund_bps": null,
@@ -186,9 +236,9 @@
       {
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
-        "tasso_nominale_pct": null,
-        "inflazione_yoy_pct": 3.73,
-        "data_inflazione": "2026-11-01",
+        "tasso_nominale_pct": 4.14,
+        "inflazione_yoy_pct": null,
+        "data_inflazione": null,
         "tasso_reale_pct": null
       }
     ]
