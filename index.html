@@ -61,15 +61,7 @@
         </div>
       </div>
 
-     # <div class="flex items-center gap-2">
-    #  <button
-    #     id="refresh-btn"
-    #     type="button"
-    #     class="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 active:bg-sky-700 text-white text-sm font-medium transition cursor-pointer"
-    #   >
-    #     Aggiorna vista
-    #   </button>
-    # </div>
+
     </div>
 
     <nav aria-label="Sezioni dashboard" class="max-w-7xl mx-auto px-4 sm:px-6 pb-3 flex flex-wrap items-center gap-2 text-xs">
@@ -916,10 +908,7 @@
       btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab') || 'macro'));
     });
 
-   # document.getElementById('refresh-btn').addEventListener('click', () => {
-  #  if (activeTab === 'macro') loadDashboard();
-  #   else loadTopicTab(activeTab, true);
-  # });
+
 
     document.getElementById('category-filter').addEventListener('change', () => {
       if (dashboardData) renderWatchlist(dashboardData.watchlist);
