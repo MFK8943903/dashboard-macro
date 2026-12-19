@@ -1,8 +1,8 @@
 {
-  "aggiornato_alle": "2026-12-19T13:27:24.136879+00:00",
-  "aggiornato_roma": "19/12/2026 14:27",
-  "mercati_aggiornato_roma": "19/12/2026 14:27",
-  "meteo_aggiornato_roma": "19/12/2026 14:27",
+  "aggiornato_alle": "2026-12-19T17:46:06.865756+00:00",
+  "aggiornato_roma": "19/12/2026 18:46",
+  "mercati_aggiornato_roma": "19/12/2026 18:46",
+  "meteo_aggiornato_roma": "19/12/2026 18:46",
   "news_ai_aggiornato_alle": null,
   "news_ai_aggiornato_roma": null,
   "giorno_settimana": "Sabato",
@@ -15,53 +15,53 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 9.0,
-      "percepita_c": 7.3,
-      "umidita_pct": 97,
+      "temperatura_c": 8.0,
+      "percepita_c": 6.7,
+      "umidita_pct": 99,
       "pioggia_mm": 0.0,
-      "vento_kmh": 9.5,
-      "weather_code": 3
+      "vento_kmh": 5.4,
+      "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-19",
-        "temp_min": 8.1,
+        "temp_min": 8.0,
         "temp_max": 9.8,
-        "precipitazioni_mm": 6.4,
+        "precipitazioni_mm": 3.4,
         "prob_pioggia_pct": 98,
-        "weather_code": 81
-      },
-      {
-        "data": "2026-12-20",
-        "temp_min": 8.1,
-        "temp_max": 11.6,
-        "precipitazioni_mm": 9.98,
-        "prob_pioggia_pct": 98,
-        "weather_code": 63
-      },
-      {
-        "data": "2026-12-21",
-        "temp_min": 5.1,
-        "temp_max": 10.4,
-        "precipitazioni_mm": 4.7,
-        "prob_pioggia_pct": 55,
         "weather_code": 80
       },
       {
+        "data": "2026-12-20",
+        "temp_min": 7.9,
+        "temp_max": 11.8,
+        "precipitazioni_mm": 9.58,
+        "prob_pioggia_pct": 98,
+        "weather_code": 80
+      },
+      {
+        "data": "2026-12-21",
+        "temp_min": 4.7,
+        "temp_max": 11.1,
+        "precipitazioni_mm": 3.55,
+        "prob_pioggia_pct": 55,
+        "weather_code": 95
+      },
+      {
         "data": "2026-12-22",
-        "temp_min": 4.0,
-        "temp_max": 8.8,
-        "precipitazioni_mm": 2.2,
-        "prob_pioggia_pct": 45,
-        "weather_code": 61
+        "temp_min": 3.8,
+        "temp_max": 9.4,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 14,
+        "weather_code": 45
       },
       {
         "data": "2026-12-23",
-        "temp_min": 6.2,
-        "temp_max": 12.4,
-        "precipitazioni_mm": 1.7,
-        "prob_pioggia_pct": 49,
-        "weather_code": 61
+        "temp_min": 3.1,
+        "temp_max": 10.7,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 13,
+        "weather_code": 3
       }
     ]
   },
@@ -187,9 +187,9 @@
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
         "tasso_nominale_pct": 4.14,
-        "inflazione_yoy_pct": 3.73,
-        "data_inflazione": "2026-11-01",
-        "tasso_reale_pct": 0.41
+        "inflazione_yoy_pct": null,
+        "data_inflazione": null,
+        "tasso_reale_pct": null
       }
     ]
   },
