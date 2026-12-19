@@ -669,10 +669,12 @@ Notizie in ingresso:
         data = parsed_result.model_dump()
         if not is_weekend:
             data["riepilogo_settimana"] = None
+        data["ai_ok"] = True
         return data
     except Exception as exc:
         fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({exc})."
         return {
+            "ai_ok": False,
             "quadro_punti": fallback_punti,
             "riepilogo_settimana": None,
             "notizie": [
@@ -899,16 +901,18 @@ def main() -> None:
                 )
             time.sleep(2)
 
-    # 1. FAST: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
-    if mode in ("fast", "all"):
+# 1. FAST / DAILY / ALL: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
+    if mode in ("fast", "daily", "all"):
         prev_data = carica_json_esistente("data.json") or {}
         meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
         tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
         indici = fetch_market_indices(MARKET_INDICES)
         watchlist = fetch_watchlist(WATCHLIST_TICKERS)
 
-        if mode == "fast":
-            # Niente chiamata Gemini in fast per rispettare i 20 RPD del Free Tier
+        usa_ai_home = mode in ("daily", "all")
+
+        if not usa_ai_home:
+            # In fast: niente chiamata Gemini (0 RPD)
             ai_output = prev_data.get("news_ai") or {
                 "quadro_punti": [],
                 "riepilogo_settimana": None,
@@ -923,15 +927,27 @@ def main() -> None:
         else:
             raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
             market_context = build_market_context_summary(indici, tassi, watchlist)
-            ai_output = analizza_con_gemini(
+            nuovo_ai = analizza_con_gemini(
                 raw_news=raw_news,
                 oggi_str=oggi_str,
                 giorno_settimana_it=giorno_settimana_it,
                 is_weekend=is_weekend,
                 market_context=market_context,
             )
-            news_ai_aggiornato_alle = now_utc.isoformat()
-            news_ai_aggiornato_roma = aggiornato_roma_str
+
+            # Proteggi il vecchio news_ai se la nuova chiamata fallisce
+            if nuovo_ai.get("ai_ok") or not prev_data.get("news_ai"):
+                ai_output = nuovo_ai
+                news_ai_aggiornato_alle = now_utc.isoformat()
+                news_ai_aggiornato_roma = aggiornato_roma_str
+            else:
+                ai_output = prev_data["news_ai"]
+                news_ai_aggiornato_alle = prev_data.get("news_ai_aggiornato_alle")
+                news_ai_aggiornato_roma = prev_data.get("news_ai_aggiornato_roma")
+                print(
+                    f"Mantengo news_ai di data.json invariato (ultimo agg. valido: {news_ai_aggiornato_roma or 'n/d'})",
+                    flush=True,
+                )
 
         output = {
             "aggiornato_alle": now_utc.isoformat(),
@@ -951,8 +967,12 @@ def main() -> None:
         }
         with open("data.json", "w", encoding="utf-8") as f:
             json.dump(output, f, ensure_ascii=False, indent=2)
-        print(f"Aggiornato data.json (mode={mode}, AI={'no' if mode == 'fast' else 'si'})", flush=True)
+        print(
+            f"Aggiornato data.json (mode={mode}, AI={'si' if usa_ai_home else 'no'})",
+            flush=True,
+        )
         time.sleep(2)
+
 
     # 2. DAILY: AI, Scienza, Agricoltura, Energia
     if mode in ("daily", "all"):
