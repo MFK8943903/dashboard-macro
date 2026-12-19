@@ -6,7 +6,6 @@
   <title>Macro, Tassi &amp; Mercati — Dashboard</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -61,15 +60,6 @@
           </p>
         </div>
       </div>
-      <nav aria-label="Sezioni dashboard" class="max-w-7xl mx-auto px-4 sm:px-6 pb-3 flex flex-wrap items-center gap-2 text-xs">
-        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-sky-600 text-white font-medium">Macro</a>
-        <a href="./ai.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">AI</a>
-        <a href="./scienza.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Scienza</a>
-        <a href="./agricoltura.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Agricoltura</a>
-        <a href="./energia.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Energia</a>
-        <a href="./normative.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Normative</a>
-        <a href="./bandi_veneto.html" class="px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Bandi Veneto</a>
-      </nav>
 
       <div class="flex items-center gap-2">
         <button
@@ -81,6 +71,16 @@
         </button>
       </div>
     </div>
+
+    <nav aria-label="Sezioni dashboard" class="max-w-7xl mx-auto px-4 sm:px-6 pb-3 flex flex-wrap items-center gap-2 text-xs">
+      <button type="button" data-tab="macro" class="page-tab-btn px-3 py-1.5 rounded-lg bg-sky-600 text-white font-medium cursor-pointer">Macro</button>
+      <button type="button" data-tab="ai" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">AI</button>
+      <button type="button" data-tab="scienza" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Scienza</button>
+      <button type="button" data-tab="agricoltura" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Agricoltura</button>
+      <button type="button" data-tab="energia" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Energia</button>
+      <button type="button" data-tab="normative" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Normative</button>
+      <button type="button" data-tab="bandi" class="page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer">Bandi Veneto</button>
+    </nav>
   </header>
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
@@ -88,324 +88,284 @@
     <!-- BANNER ERRORE / AVVISO -->
     <div id="alert-box" class="hidden rounded-xl border border-amber-500/40 bg-amber-950/40 text-amber-200 px-4 py-3 text-sm"></div>
 
-    <!-- STRISCIA INDICI PRINCIPALI & VIX -->
-    <section aria-label="Indici principali e volatilità">
-      <div id="indices-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-        <!-- Popolato via JS -->
+    <!-- VISTA SEZIONE TEMATICA (AI, SCIENZA, AGRICOLTURA, ENERGIA, NORMATIVE, BANDI) -->
+    <section id="tab-topic-view" class="hidden space-y-6">
+      <div class="rounded-2xl bg-cardbg border border-bordercard p-5 space-y-4">
+        <div class="card-header">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Sezione Tematica</span>
+            <h2 id="topic-title" class="text-xl font-bold text-white mt-0.5">—</h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="topic-ts" class="ts-badge">Aggiornato: —</span>
+            <span id="topic-status" class="ts-badge">—</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+          <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1.5">Quadro della Giornata</h3>
+          <p id="topic-summary" class="text-sm text-slate-200 leading-relaxed whitespace-pre-line">Caricamento...</p>
+        </div>
+
+        <div id="topic-filters" class="flex flex-wrap gap-2"></div>
+
+        <div id="topic-news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
       </div>
     </section>
 
-    <!-- FASCIA 1: METEO + SINTESI AI -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+    <!-- VISTA MACRO (HOME) -->
+    <div id="tab-macro-view" class="space-y-6">
 
-      <!-- METEO ALONTE -->
-      <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <div>
-              <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Meteo Locale</span>
-              <h2 id="meteo-location" class="text-lg font-semibold text-white">Alonte (VI)</h2>
-              <div class="mt-1">
-                <span id="ts-meteo" class="ts-badge">Meteo: —</span>
+      <!-- STRISCIA INDICI PRINCIPALI & VIX -->
+      <section aria-label="Indici principali e volatilità">
+        <div id="indices-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
+      </section>
+
+      <!-- FASCIA 1: METEO + SINTESI AI -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Meteo Locale</span>
+                <h2 id="meteo-location" class="text-lg font-semibold text-white">Alonte (VI)</h2>
+                <div class="mt-1">
+                  <span id="ts-meteo" class="ts-badge">Meteo: —</span>
+                </div>
+              </div>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">Open-Meteo</span>
+            </div>
+
+            <div class="flex items-baseline gap-4 my-3">
+              <span id="meteo-temp" class="text-4xl font-bold text-white">--°C</span>
+              <div class="text-xs text-slate-400 space-y-0.5">
+                <p id="meteo-feels">Percepita: --°C</p>
+                <p id="meteo-humidity-wind">Umidità: --% · Vento: -- km/h</p>
               </div>
             </div>
-            <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
-              Open-Meteo
-            </span>
           </div>
 
-          <div class="flex items-baseline gap-4 my-3">
-            <span id="meteo-temp" class="text-4xl font-bold text-white">--°C</span>
-            <div class="text-xs text-slate-400 space-y-0.5">
-              <p id="meteo-feels">Percepita: --°C</p>
-              <p id="meteo-humidity-wind">Umidità: --% · Vento: -- km/h</p>
-            </div>
-          </div>
+          <div id="meteo-forecast" class="grid grid-cols-5 gap-2 pt-3 border-t border-bordercard text-center text-xs"></div>
         </div>
 
-        <div id="meteo-forecast" class="grid grid-cols-5 gap-2 pt-3 border-t border-bordercard text-center text-xs">
-          <!-- Popolato via JS -->
-        </div>
-      </div>
-
-      <!-- SINTESI GIORNATA AI -->
-      <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
-        <div>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Briefing AI</span>
-            <div class="flex items-center gap-2">
-              <span id="ts-ai" class="ts-badge">Sintesi AI: —</span>
-              <span id="news-count-badge" class="text-xs text-slate-400">0 notizie selezionate</span>
-            </div>
-          </div>
-          <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
-          <div id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed space-y-2">
-            Caricamento sintesi...
-          </div>
-        </div>
-
-        <!-- LINK RAPIDI ISTITUZIONALI -->
-        <div class="mt-4 pt-3 border-t border-bordercard flex flex-wrap items-center gap-2 text-xs">
-          <span class="text-slate-400 font-medium">Fonti ufficiali:</span>
-          <a href="[https://www.ecb.europa.eu/](https://www.ecb.europa.eu/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">BCE</a>
-          <a href="[https://www.federalreserve.gov/](https://www.federalreserve.gov/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Federal Reserve</a>
-          <a href="[https://www.bancaditalia.it/](https://www.bancaditalia.it/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Banca d'Italia</a>
-          <a href="[https://ec.europa.eu/eurostat](https://ec.europa.eu/eurostat)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Eurostat</a>
-          <a href="[https://www.borsaitaliana.it/](https://www.borsaitaliana.it/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Borsa Italiana</a>
-          <a href="[https://fred.stlouisfed.org/](https://fred.stlouisfed.org/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">FRED Data</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- RIEPILOGO SETTIMANALE WEEKEND (VISIBILE SOLO SABATO/DOMENICA SE PRESENTE) -->
-    <section id="weekend-summary-section" class="hidden rounded-2xl bg-gradient-to-br from-slate-900 via-cardbg to-sky-950/30 border border-sky-800/50 p-5 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Speciale Weekend · Bilancio Settimanale</span>
-          <h2 id="weekend-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">Bilancio della Settimana</h2>
-        </div>
-        <span class="text-xs px-2.5 py-1 rounded-full bg-sky-950/80 text-sky-300 border border-sky-700/60">
-          Mercati chiusi
-        </span>
-      </div>
-
-      <ul id="weekend-points" class="space-y-2 text-sm text-slate-200 list-disc list-inside">
-        <!-- Popolato via JS -->
-      </ul>
-
-      <div class="pt-3 border-t border-slate-800">
-        <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1">Bilancio Mercati</h3>
-        <p id="weekend-markets" class="text-sm text-slate-300 leading-relaxed">—</p>
-      </div>
-    </section>
-
-    <!-- FASCIA 2: TASSI NOMINALI, TASSI REALI & APPUNTAMENTI MACRO -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-
-      <!-- TASSI E RENDIMENTI + TASSI REALI -->
-      <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between space-y-4">
-        <div>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-            <div>
-              <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Politica Monetaria &amp; Obbligazioni</span>
-              <h2 class="text-lg font-semibold text-white">Tassi di Riferimento e Rendimenti</h2>
-              <div class="mt-1">
-                <span id="ts-mercati" class="ts-badge">Mercati/FRED: —</span>
+        <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Briefing AI</span>
+              <div class="flex items-center gap-2">
+                <span id="ts-ai" class="ts-badge">Sintesi AI: —</span>
+                <span id="news-count-badge" class="text-xs text-slate-400">0 notizie selezionate</span>
               </div>
             </div>
-            <div id="spread-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-300">
-              Spread BTP-Bund: <strong class="text-white">-- pb</strong>
+            <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
+            <div id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed space-y-2">
+              Caricamento sintesi...
             </div>
           </div>
 
-          <div id="rates-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-            <!-- Popolato via JS -->
+          <div class="mt-4 pt-3 border-t border-bordercard flex flex-wrap items-center gap-2 text-xs">
+            <span class="text-slate-400 font-medium">Fonti ufficiali:</span>
+            <a href="https://www.ecb.europa.eu/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">BCE</a>
+            <a href="https://www.federalreserve.gov/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Federal Reserve</a>
+            <a href="https://www.bancaditalia.it/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Banca d'Italia</a>
+            <a href="https://ec.europa.eu/eurostat" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Eurostat</a>
+            <a href="https://www.borsaitaliana.it/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Borsa Italiana</a>
+            <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">FRED Data</a>
           </div>
         </div>
+      </section>
 
-        <!-- TASSI REALI STIMATI -->
-        <div class="pt-3 border-t border-bordercard">
-          <div class="flex items-center justify-between mb-2.5">
-            <h3 class="text-xs uppercase tracking-wider text-teal-400 font-semibold">
+      <!-- RIEPILOGO SETTIMANALE WEEKEND -->
+      <section id="weekend-summary-section" class="hidden rounded-2xl bg-gradient-to-br from-slate-900 via-cardbg to-sky-950/30 border border-sky-800/50 p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Speciale Weekend · Bilancio Settimanale</span>
+            <h2 id="weekend-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">Bilancio della Settimana</h2>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-sky-950/80 text-sky-300 border border-sky-700/60">Mercati chiusi</span>
+        </div>
+        <ul id="weekend-points" class="space-y-2 text-sm text-slate-200 list-disc list-inside"></ul>
+        <div class="pt-3 border-t border-slate-800">
+          <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1">Bilancio Mercati</h3>
+          <p id="weekend-markets" class="text-sm text-slate-300 leading-relaxed">—</p>
+        </div>
+      </section>
+
+      <!-- FASCIA 2: TASSI + APPUNTAMENTI MACRO -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Politica Monetaria &amp; Obbligazioni</span>
+                <h2 class="text-lg font-semibold text-white">Tassi di Riferimento e Rendimenti</h2>
+                <div class="mt-1">
+                  <span id="ts-mercati" class="ts-badge">Mercati/FRED: —</span>
+                </div>
+              </div>
+              <div id="spread-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-300">
+                Spread BTP-Bund: <strong class="text-white">-- pb</strong>
+              </div>
+            </div>
+            <div id="rates-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
+          </div>
+
+          <div class="pt-3 border-t border-bordercard">
+            <h3 class="text-xs uppercase tracking-wider text-teal-400 font-semibold mb-2.5">
               Tasso di Interesse Reale Stimato (Nominale − Inflazione YoY)
             </h3>
-          </div>
-          <div id="real-rates-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <!-- Popolato via JS -->
+            <div id="real-rates-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
           </div>
         </div>
-      </div>
 
-      <!-- CALENDARIO APPUNTAMENTI MACRO -->
-      <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div>
-              <span class="text-xs uppercase tracking-wider text-rose-400 font-semibold">Market Movers</span>
-              <h2 class="text-lg font-semibold text-white">Prossimi Appuntamenti Macro</h2>
+        <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-rose-400 font-semibold">Market Movers</span>
+                <h2 class="text-lg font-semibold text-white">Prossimi Appuntamenti Macro</h2>
+              </div>
+              <span id="macro-events-count" class="text-xs text-slate-400">0 eventi</span>
             </div>
-            <span id="macro-events-count" class="text-xs text-slate-400">0 eventi</span>
-          </div>
-
-          <div id="macro-events-list" class="space-y-3">
-            <!-- Popolato via JS -->
+            <div id="macro-events-list" class="space-y-3"></div>
           </div>
         </div>
-      </div>
+      </section>
 
-    </section>
-
-    <!-- FASCIA 3: WATCHLIST ASSET + GRAFICO STORICO 30 GIORNI -->
-    <section class="rounded-2xl bg-cardbg border border-bordercard p-5 space-y-5">
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <div>
-          <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Mercati &amp; Asset</span>
-          <h2 class="text-lg font-semibold text-white">Watchlist Personale <span class="text-xs font-normal text-slate-400">(clicca su un asset per il grafico a 30 giorni)</span></h2>
+      <!-- FASCIA 3: WATCHLIST + GRAFICO -->
+      <section class="rounded-2xl bg-cardbg border border-bordercard p-5 space-y-5">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Mercati &amp; Asset</span>
+            <h2 class="text-lg font-semibold text-white">Watchlist Personale <span class="text-xs font-normal text-slate-400">(clicca su un asset per il grafico a 30 giorni)</span></h2>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <select id="category-filter" aria-label="Filtra categoria asset" class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200">
+              <option value="TUTTE">Tutte le categorie</option>
+              <option value="Azioni">Azioni</option>
+              <option value="Valute">Valute</option>
+              <option value="Materie Prime">Materie Prime</option>
+            </select>
+            <input id="asset-search" type="text" placeholder="Cerca asset o ticker..." class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 placeholder-slate-500" />
+          </div>
         </div>
 
-        <div class="flex flex-col sm:flex-row gap-2.5">
-          <select
-            id="category-filter"
-            aria-label="Filtra categoria asset"
-            class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 focus:outline-none focus:border-sky-500"
-          >
-            <option value="TUTTE">Tutte le categorie</option>
-            <option value="Azioni">Azioni</option>
-            <option value="Valute">Valute</option>
-            <option value="Materie Prime">Materie Prime</option>
-          </select>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-bordercard text-xs uppercase tracking-wider text-slate-400">
+                  <th class="py-3 px-3">Asset</th>
+                  <th class="py-3 px-3">Categoria</th>
+                  <th class="py-3 px-3 text-right">Prezzo</th>
+                  <th class="py-3 px-3 text-right">Var. %</th>
+                  <th class="py-3 px-3 text-right hidden sm:table-cell">Range 52s</th>
+                </tr>
+              </thead>
+              <tbody id="watchlist-body" class="divide-y divide-bordercard/70 text-sm"></tbody>
+            </table>
+          </div>
 
-          <input
-            id="asset-search"
-            type="text"
-            placeholder="Cerca asset o ticker..."
-            class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-sky-500"
-          />
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <!-- TABELLA ASSET -->
-        <div class="lg:col-span-7 overflow-x-auto">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="border-b border-bordercard text-xs uppercase tracking-wider text-slate-400">
-                <th class="py-3 px-3">Asset</th>
-                <th class="py-3 px-3">Categoria</th>
-                <th class="py-3 px-3 text-right">Prezzo</th>
-                <th class="py-3 px-3 text-right">Var. %</th>
-                <th class="py-3 px-3 text-right hidden sm:table-cell">Range 52s</th>
-              </tr>
-            </thead>
-            <tbody id="watchlist-body" class="divide-y divide-bordercard/70 text-sm">
-              <!-- Popolato via JS -->
-            </tbody>
-          </table>
-        </div>
-
-        <!-- PANNELLO GRAFICO STORICO 30G -->
-        <div class="lg:col-span-5 rounded-xl bg-slate-900/90 border border-slate-800 p-4">
-          <div class="flex items-center justify-between mb-2">
-            <div>
-              <span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">Storico 30 Giorni</span>
-              <h3 id="chart-asset-title" class="text-base font-semibold text-white">Seleziona un asset</h3>
+          <div class="lg:col-span-5 rounded-xl bg-slate-900/90 border border-slate-800 p-4">
+            <div class="flex items-center justify-between mb-2">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">Storico 30 Giorni</span>
+                <h3 id="chart-asset-title" class="text-base font-semibold text-white">Seleziona un asset</h3>
+              </div>
+              <span id="chart-asset-ticker" class="font-mono text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300">—</span>
             </div>
-            <span id="chart-asset-ticker" class="font-mono text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300">—</span>
-          </div>
-          <div class="relative h-56 w-full">
-            <canvas id="asset-history-chart"></canvas>
+            <div class="relative h-56 w-full">
+              <canvas id="asset-history-chart"></canvas>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- FASCIA 4: ASPETTATIVE DI MERCATO + CONCETTO ECONOMICO DEL GIORNO -->
-    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- FASCIA 4: ASPETTATIVE + CONCETTO -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-8 rounded-2xl bg-cardbg border border-bordercard p-5">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Consensus &amp; Scenario AI</span>
+            <h2 class="text-lg font-semibold text-white">Previsioni e Aspettative su Borse, Tassi e Valute</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+              <h3 class="text-xs uppercase tracking-wider text-sky-400 font-semibold mb-2">Indici &amp; Azionario</h3>
+              <p id="exp-indices" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
+            </div>
+            <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+              <h3 class="text-xs uppercase tracking-wider text-indigo-400 font-semibold mb-2">Tassi BCE &amp; Fed</h3>
+              <p id="exp-rates" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
+            </div>
+            <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+              <h3 class="text-xs uppercase tracking-wider text-amber-400 font-semibold mb-2">Valute &amp; Materie Prime</h3>
+              <p id="exp-fx" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
+            </div>
+          </div>
+        </div>
 
-      <!-- PREVISIONI E ASPETTATIVE DI BORSA, TASSI E VALUTE -->
-      <div class="lg:col-span-8 rounded-2xl bg-cardbg border border-bordercard p-5">
+        <div class="lg:col-span-4 rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950/40 border border-indigo-800/40 p-5 flex flex-col justify-between">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-indigo-300 font-semibold">Angolo Studio · Glossario AI</span>
+            <h2 id="concept-term" class="text-lg font-bold text-white mt-1 mb-2">Concetto del Giorno</h2>
+            <p id="concept-explanation" class="text-xs sm:text-sm text-slate-200 leading-relaxed">Caricamento...</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-indigo-800/40">
+            <p id="concept-link" class="text-xs text-indigo-200/90 italic">—</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FASCIA 5: OPERAZIONI -->
+      <section class="rounded-2xl bg-cardbg border border-bordercard p-5">
         <div class="mb-4">
-          <span class="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Consensus &amp; Scenario AI</span>
-          <h2 class="text-lg font-semibold text-white">Previsioni e Aspettative su Borse, Tassi e Valute</h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
-            <h3 class="text-xs uppercase tracking-wider text-sky-400 font-semibold mb-2">Indici &amp; Azionario</h3>
-            <p id="exp-indices" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
-          </div>
-          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
-            <h3 class="text-xs uppercase tracking-wider text-indigo-400 font-semibold mb-2">Tassi BCE &amp; Fed</h3>
-            <p id="exp-rates" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
-          </div>
-          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
-            <h3 class="text-xs uppercase tracking-wider text-amber-400 font-semibold mb-2">Valute &amp; Materie Prime</h3>
-            <p id="exp-fx" class="text-xs sm:text-sm text-slate-300 leading-relaxed">—</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- BOX CONCETTO ECONOMICO DEL GIORNO -->
-      <div class="lg:col-span-4 rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950/40 border border-indigo-800/40 p-5 flex flex-col justify-between">
-        <div>
-          <span class="text-xs uppercase tracking-wider text-indigo-300 font-semibold">Angolo Studio · Glossario AI</span>
-          <h2 id="concept-term" class="text-lg font-bold text-white mt-1 mb-2">Concetto del Giorno</h2>
-          <p id="concept-explanation" class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-            Caricamento...
-          </p>
-        </div>
-        <div class="mt-4 pt-3 border-t border-indigo-800/40">
-          <p id="concept-link" class="text-xs text-indigo-200/90 italic">
-            —
-          </p>
-        </div>
-      </div>
-
-    </section>
-
-    <!-- FASCIA 5: OPERAZIONI AZIENDALI IN EVIDENZA -->
-    <section class="rounded-2xl bg-cardbg border border-bordercard p-5">
-      <div class="flex items-center justify-between mb-4">
-        <div>
           <span class="text-xs uppercase tracking-wider text-orange-400 font-semibold">Finanza Straordinaria &amp; Corporate</span>
           <h2 class="text-lg font-semibold text-white">Operazioni Aziendali in Evidenza (M&amp;A, OPA, Trimestrali)</h2>
         </div>
-      </div>
+        <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </section>
 
-      <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        <!-- Popolato via JS -->
-      </div>
-    </section>
-
-    <!-- FASCIA 6: RASSEGNA NOTIZIE FILTRATA DALL'AI -->
-    <section class="rounded-2xl bg-cardbg border border-bordercard p-5">
-      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-5">
-        <div>
-          <span class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Rassegna Selezionata</span>
-          <h2 class="text-lg font-semibold text-white">Notizie Economiche, Aziendali &amp; Politica</h2>
+      <!-- FASCIA 6: RASSEGNA -->
+      <section class="rounded-2xl bg-cardbg border border-bordercard p-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-5">
+          <div>
+            <span class="text-xs uppercase tracking-wider text-purple-400 font-semibold">Rassegna Selezionata</span>
+            <h2 class="text-lg font-semibold text-white">Notizie Economiche, Aziendali &amp; Politica</h2>
+          </div>
+          <div id="news-filters" class="flex flex-wrap gap-2">
+            <button data-cat="TUTTE" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-sky-600 text-white cursor-pointer">Tutte</button>
+            <button data-cat="Economia" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Economia</button>
+            <button data-cat="Tassi & Politica Monetaria" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Tassi &amp; Monetaria</button>
+            <button data-cat="Operazioni Aziendali" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Operazioni Aziendali</button>
+            <button data-cat="Politica Essenziale" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Politica Essenziale</button>
+          </div>
         </div>
-
-        <div id="news-filters" class="flex flex-wrap gap-2">
-          <button data-cat="TUTTE" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-sky-600 text-white cursor-pointer">
-            Tutte
-          </button>
-          <button data-cat="Economia" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
-            Economia
-          </button>
-          <button data-cat="Tassi & Politica Monetaria" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
-            Tassi &amp; Monetaria
-          </button>
-          <button data-cat="Operazioni Aziendali" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
-            Operazioni Aziendali
-          </button>
-          <button data-cat="Politica Essenziale" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">
-            Politica Essenziale
-          </button>
-        </div>
-      </div>
-
-      <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-        <!-- Popolato via JS -->
-      </div>
-    </section>
+        <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+      </section>
+    </div>
 
   </main>
 
   <script>
+    const TOPIC_CONFIG = {
+      ai: { label: 'Intelligenza Artificiale', file: 'data_ai.json' },
+      scienza: { label: 'Scienza & Ricerca', file: 'data_scienza.json' },
+      agricoltura: { label: 'Agricoltura & Viticoltura', file: 'data_agricoltura.json' },
+      energia: { label: 'Energia, Fotovoltaico & Agrivoltaico', file: 'data_energia.json' },
+      normative: { label: 'Normative & Fisco', file: 'data_normative.json' },
+      bandi: { label: 'Bandi & Incentivi Veneto', file: 'data_bandi.json' }
+    };
+
+    let activeTab = 'macro';
     let dashboardData = null;
     let selectedNewsCategory = 'TUTTE';
     let selectedTicker = null;
     let historyChartInstance = null;
+    const topicCache = {};
+    let activeTopicCategory = 'TUTTE';
 
-    const nf2 = new Intl.NumberFormat('it-IT', {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2
-    });
-
-    const nf4 = new Intl.NumberFormat('it-IT', {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 4
-    });
+    const nf2 = new Intl.NumberFormat('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const nf4 = new Intl.NumberFormat('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 4 });
 
     function formatPrice(val) {
       if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
@@ -449,12 +409,143 @@
       box.classList.add('hidden');
     }
 
+    function setTabButtonsState() {
+      document.querySelectorAll('.page-tab-btn').forEach((btn) => {
+        const isActive = btn.getAttribute('data-tab') === activeTab;
+        btn.className = isActive
+          ? 'page-tab-btn px-3 py-1.5 rounded-lg bg-sky-600 text-white font-medium cursor-pointer'
+          : 'page-tab-btn px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 transition cursor-pointer';
+      });
+    }
+
+    async function switchTab(tab, forceReload = false) {
+      activeTab = tab;
+      setTabButtonsState();
+      hideAlert();
+
+      const macroView = document.getElementById('tab-macro-view');
+      const topicView = document.getElementById('tab-topic-view');
+
+      if (tab === 'macro') {
+        topicView.classList.add('hidden');
+        macroView.classList.remove('hidden');
+        await loadDashboard();
+        return;
+      }
+
+      macroView.classList.add('hidden');
+      topicView.classList.remove('hidden');
+      activeTopicCategory = 'TUTTE';
+      await loadTopicTab(tab, forceReload);
+    }
+
+    async function loadTopicTab(tab, forceReload = false) {
+      const cfg = TOPIC_CONFIG[tab];
+      if (!cfg) return;
+
+      document.getElementById('topic-title').textContent = cfg.label;
+      document.getElementById('topic-ts').textContent = 'Aggiornato: —';
+      document.getElementById('topic-status').textContent = 'Caricamento...';
+      document.getElementById('topic-summary').textContent = 'Caricamento sintesi...';
+      document.getElementById('topic-filters').innerHTML = '';
+      document.getElementById('topic-news-grid').innerHTML = '';
+
+      try {
+        let payload = topicCache[tab];
+        if (!payload || forceReload) {
+          const resp = await fetch(`./${cfg.file}?t=${Date.now()}`, { cache: 'no-store' });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          payload = await resp.json();
+          topicCache[tab] = payload;
+        }
+
+        document.getElementById('topic-title').textContent = payload.tema || cfg.label;
+        document.getElementById('topic-ts').textContent = `Aggiornato: ${payload.aggiornato_roma || '—'}`;
+        document.getElementById('topic-status').textContent = payload.stato_ai || (payload.ai_ok ? 'ok' : 'archivio');
+        document.getElementById('topic-summary').textContent = payload.quadro_giornata || 'Sintesi non disponibile.';
+
+        const items = Array.isArray(payload.notizie) ? payload.notizie : [];
+        const categories = ['TUTTE', ...new Set(items.map((n) => n.categoria).filter(Boolean))];
+        renderTopicFilters(tab, categories);
+        renderTopicNews(items);
+      } catch (err) {
+        document.getElementById('topic-status').textContent = 'non disponibile';
+        document.getElementById('topic-summary').textContent = `File ${cfg.file} non ancora disponibile (${err.message}). Esegui il job corrispondente in GitHub Actions.`;
+      }
+    }
+
+    function renderTopicFilters(tab, categories) {
+      const container = document.getElementById('topic-filters');
+      container.innerHTML = '';
+      categories.forEach((cat) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isActive = cat === activeTopicCategory;
+        btn.className = isActive
+          ? 'px-3 py-1.5 rounded-lg text-xs font-medium bg-sky-600 text-white cursor-pointer'
+          : 'px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer';
+        btn.textContent = cat === 'TUTTE' ? 'Tutte' : cat;
+        btn.addEventListener('click', () => {
+          activeTopicCategory = cat;
+          const payload = topicCache[tab];
+          const items = Array.isArray(payload?.notizie) ? payload.notizie : [];
+          renderTopicFilters(tab, categories);
+          renderTopicNews(items);
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function renderTopicNews(items) {
+      const grid = document.getElementById('topic-news-grid');
+      const filtered = activeTopicCategory === 'TUTTE'
+        ? items
+        : items.filter((n) => n.categoria === activeTopicCategory);
+
+      grid.innerHTML = '';
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-xl border border-slate-800 bg-slate-900/60 p-6 text-center text-sm text-slate-400">
+            Nessuna notizia disponibile in questa sezione/categoria.
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((n) => {
+        const rawUrl = n.url || n.link || '#';
+        const safeLink = rawUrl.startsWith('https://') || rawUrl.startsWith('http://') ? rawUrl : '#';
+        const card = document.createElement('article');
+        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
+                ${n.categoria || 'Sezione'}
+              </span>
+              <span class="text-[11px] text-slate-400 truncate">${n.fonte || 'Fonte'}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2">
+              <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
+                ${n.titolo || 'Senza titolo'}
+              </a>
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+              ${n.sintesi || n.riassunto || ''}
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 flex justify-end text-xs">
+            <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
     function renderIndices(indici) {
       const strip = document.getElementById('indices-strip');
       strip.innerHTML = '';
-      const list = Array.isArray(indici) ? indici : [];
-
-      list.forEach((idx) => {
+      (Array.isArray(indici) ? indici : []).forEach((idx) => {
         const isVix = idx.ticker === '^VIX';
         const card = document.createElement('div');
         card.className = isVix
@@ -491,13 +582,10 @@
     function renderMeteo(meteo) {
       if (!meteo) return;
       document.getElementById('meteo-location').textContent = meteo.localita || 'Alonte (VI)';
-
       const curr = meteo.attuale;
       if (curr && curr.temperatura_c !== null && curr.temperatura_c !== undefined) {
         document.getElementById('meteo-temp').textContent = `${nf2.format(curr.temperatura_c).replace(',00', '')}°C`;
-        const percepita = curr.percepita_c !== null && curr.percepita_c !== undefined
-          ? `${nf2.format(curr.percepita_c).replace(',00', '')}°C`
-          : '—';
+        const percepita = curr.percepita_c !== null && curr.percepita_c !== undefined ? `${nf2.format(curr.percepita_c).replace(',00', '')}°C` : '—';
         const umidita = curr.umidita_pct !== null && curr.umidita_pct !== undefined ? `${curr.umidita_pct}%` : '—';
         const vento = curr.vento_kmh !== null && curr.vento_kmh !== undefined ? `${nf2.format(curr.vento_kmh)} km/h` : '—';
         document.getElementById('meteo-feels').textContent = `Percepita: ${percepita} · ${weatherLabel(curr.weather_code)}`;
@@ -509,15 +597,12 @@
 
       const forecastContainer = document.getElementById('meteo-forecast');
       forecastContainer.innerHTML = '';
-      const giorni = Array.isArray(meteo.previsioni_5_giorni) ? meteo.previsioni_5_giorni : [];
-
-      giorni.forEach((g) => {
+      (Array.isArray(meteo.previsioni_5_giorni) ? meteo.previsioni_5_giorni : []).forEach((g) => {
         const cell = document.createElement('div');
         cell.className = 'rounded-lg bg-slate-900/80 border border-slate-800 p-2 flex flex-col items-center gap-1';
         const tMin = g.temp_min !== null && g.temp_min !== undefined ? `${Math.round(g.temp_min)}°` : '—';
         const tMax = g.temp_max !== null && g.temp_max !== undefined ? `${Math.round(g.temp_max)}°` : '—';
         const pioggia = g.prob_pioggia_pct !== null && g.prob_pioggia_pct !== undefined ? `${g.prob_pioggia_pct}%` : '—';
-
         cell.innerHTML = `
           <span class="font-medium text-slate-300 capitalize">${formatDateShort(g.data)}</span>
           <span class="text-[11px] text-slate-400">${weatherLabel(g.weather_code)}</span>
@@ -535,20 +620,16 @@
         section.classList.add('hidden');
         return;
       }
-
       section.classList.remove('hidden');
       document.getElementById('weekend-title').textContent = riepilogo.titolo || 'Bilancio della Settimana';
-
       const ul = document.getElementById('weekend-points');
       ul.innerHTML = '';
-      const punti = Array.isArray(riepilogo.punti_chiave) ? riepilogo.punti_chiave : [];
-      punti.forEach((pt) => {
+      (Array.isArray(riepilogo.punti_chiave) ? riepilogo.punti_chiave : []).forEach((pt) => {
         const li = document.createElement('li');
         li.className = 'leading-relaxed';
         li.textContent = pt;
         ul.appendChild(li);
       });
-
       document.getElementById('weekend-markets').textContent = riepilogo.bilancio_mercati || '—';
     }
 
@@ -558,25 +639,17 @@
       const spreadBadge = document.getElementById('spread-badge');
       grid.innerHTML = '';
       realGrid.innerHTML = '';
-
       if (!tassiData) return;
 
       const spread = tassiData.spread_btp_bund_bps;
-      if (spread !== null && spread !== undefined && !Number.isNaN(Number(spread))) {
-        spreadBadge.innerHTML = `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>`;
-      } else {
-        spreadBadge.innerHTML = `Spread BTP-Bund: <strong class="text-slate-400">—</strong>`;
-      }
+      spreadBadge.innerHTML = (spread !== null && spread !== undefined && !Number.isNaN(Number(spread)))
+        ? `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>`
+        : `Spread BTP-Bund: <strong class="text-slate-400">—</strong>`;
 
-      const elenco = Array.isArray(tassiData.elenco) ? tassiData.elenco : [];
-      elenco.forEach((r) => {
+      (Array.isArray(tassiData.elenco) ? tassiData.elenco : []).forEach((r) => {
         const card = document.createElement('div');
         card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 p-3.5 flex flex-col justify-between';
-
-        const valStr = r.valore_pct !== null && r.valore_pct !== undefined
-          ? `${nf2.format(Number(r.valore_pct))}%`
-          : '—';
-
+        const valStr = r.valore_pct !== null && r.valore_pct !== undefined ? `${nf2.format(Number(r.valore_pct))}%` : '—';
         let deltaHtml = '';
         if (r.variazione_pt !== null && r.variazione_pt !== undefined && Number(r.variazione_pt) !== 0) {
           const d = Number(r.variazione_pt);
@@ -584,7 +657,6 @@
           const cls = d > 0 ? 'text-amber-400' : 'text-emerald-400';
           deltaHtml = `<span class="text-[11px] font-mono ${cls}">${sign}${nf2.format(d)} pt</span>`;
         }
-
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-1 mb-1">
@@ -601,21 +673,12 @@
         grid.appendChild(card);
       });
 
-      const reali = Array.isArray(tassiData.tassi_reali) ? tassiData.tassi_reali : [];
-      reali.forEach((rr) => {
+      (Array.isArray(tassiData.tassi_reali) ? tassiData.tassi_reali : []).forEach((rr) => {
         const card = document.createElement('div');
         card.className = 'rounded-xl bg-slate-900/80 border border-teal-800/40 p-3 flex items-center justify-between gap-3';
-
-        const realStr = rr.tasso_reale_pct !== null && rr.tasso_reale_pct !== undefined
-          ? `${rr.tasso_reale_pct > 0 ? '+' : ''}${nf2.format(Number(rr.tasso_reale_pct))}%`
-          : '—';
-        const nomStr = rr.tasso_nominale_pct !== null && rr.tasso_nominale_pct !== undefined
-          ? `${nf2.format(Number(rr.tasso_nominale_pct))}%`
-          : '—';
-        const infStr = rr.inflazione_yoy_pct !== null && rr.inflazione_yoy_pct !== undefined
-          ? `${nf2.format(Number(rr.inflazione_yoy_pct))}%`
-          : '—';
-
+        const realStr = rr.tasso_reale_pct !== null && rr.tasso_reale_pct !== undefined ? `${rr.tasso_reale_pct > 0 ? '+' : ''}${nf2.format(Number(rr.tasso_reale_pct))}%` : '—';
+        const nomStr = rr.tasso_nominale_pct !== null && rr.tasso_nominale_pct !== undefined ? `${nf2.format(Number(rr.tasso_nominale_pct))}%` : '—';
+        const infStr = rr.inflazione_yoy_pct !== null && rr.inflazione_yoy_pct !== undefined ? `${nf2.format(Number(rr.inflazione_yoy_pct))}%` : '—';
         card.innerHTML = `
           <div>
             <div class="text-xs font-semibold text-white">${rr.area} · ${rr.tasso_nominale_nome || ''}</div>
@@ -634,33 +697,22 @@
       const list = document.getElementById('macro-events-list');
       const countBadge = document.getElementById('macro-events-count');
       list.innerHTML = '';
-
       const items = Array.isArray(eventi) ? eventi : [];
       countBadge.textContent = `${items.length} eventi`;
-
       if (items.length === 0) {
-        list.innerHTML = `
-          <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-xs text-slate-400">
-            Nessun appuntamento macro imminente estratto dalle notizie odierne.
-          </div>
-        `;
+        list.innerHTML = `<div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-xs text-slate-400">Nessun appuntamento macro imminente estratto dalle notizie odierne.</div>`;
         return;
       }
-
       items.forEach((ev) => {
         const row = document.createElement('div');
         row.className = 'rounded-xl bg-slate-900/80 border border-slate-800 p-3';
-
         const impBadge = ev.importanza === 'Alta'
           ? 'bg-rose-950 text-rose-300 border-rose-700/60'
           : 'bg-amber-950 text-amber-300 border-amber-700/60';
-
         row.innerHTML = `
           <div class="flex items-center justify-between gap-2 mb-1">
             <span class="text-[11px] font-semibold text-sky-400">${ev.periodo || 'Prossimi giorni'} · ${ev.area || ''}</span>
-            <span class="text-[10px] font-semibold px-2 py-0.5 rounded border ${impBadge}">
-              Impatto ${ev.importanza || 'Media'}
-            </span>
+            <span class="text-[10px] font-semibold px-2 py-0.5 rounded border ${impBadge}">Impatto ${ev.importanza || 'Media'}</span>
           </div>
           <h3 class="text-xs sm:text-sm font-semibold text-white mb-1">${ev.evento || ''}</h3>
           <p class="text-xs text-slate-400 leading-relaxed">${ev.perche_conta || ''}</p>
@@ -674,60 +726,30 @@
       selectedTicker = asset.ticker;
       document.getElementById('chart-asset-title').textContent = asset.nome || asset.ticker;
       document.getElementById('chart-asset-ticker').textContent = asset.ticker;
+      if (typeof Chart === 'undefined') return;
 
       const storico = Array.isArray(asset.storico_30d) ? asset.storico_30d : [];
       const labels = storico.map((p) => p.data.slice(5));
       const values = storico.map((p) => p.chiusura);
-
       const isUp = values.length >= 2 && values[values.length - 1] >= values[0];
       const lineColor = isUp ? '#34d399' : '#fb7185';
       const fillColor = isUp ? 'rgba(52, 211, 153, 0.12)' : 'rgba(251, 113, 133, 0.12)';
 
       const ctx = document.getElementById('asset-history-chart').getContext('2d');
-      if (historyChartInstance) {
-        historyChartInstance.destroy();
-      }
-
+      if (historyChartInstance) historyChartInstance.destroy();
       historyChartInstance = new Chart(ctx, {
         type: 'line',
         data: {
           labels,
-          datasets: [{
-            label: asset.nome,
-            data: values,
-            borderColor: lineColor,
-            backgroundColor: fillColor,
-            borderWidth: 2,
-            pointRadius: 2,
-            pointHoverRadius: 4,
-            fill: true,
-            tension: 0.25
-          }]
+          datasets: [{ label: asset.nome, data: values, borderColor: lineColor, backgroundColor: fillColor, borderWidth: 2, pointRadius: 2, pointHoverRadius: 4, fill: true, tension: 0.25 }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          plugins: {
-            legend: { display: false },
-            tooltip: {
-              callbacks: {
-                label: (context) => `Chiusura: ${formatPrice(context.parsed.y)}`
-              }
-            }
-          },
+          plugins: { legend: { display: false } },
           scales: {
-            x: {
-              ticks: { color: '#94a3b8', maxTicksLimit: 6, font: { size: 10 } },
-              grid: { color: 'rgba(31, 41, 55, 0.5)' }
-            },
-            y: {
-              ticks: {
-                color: '#94a3b8',
-                font: { size: 10 },
-                callback: (val) => formatPrice(val)
-              },
-              grid: { color: 'rgba(31, 41, 55, 0.5)' }
-            }
+            x: { ticks: { color: '#94a3b8', maxTicksLimit: 6, font: { size: 10 } }, grid: { color: 'rgba(31, 41, 55, 0.5)' } },
+            y: { ticks: { color: '#94a3b8', font: { size: 10 }, callback: (val) => formatPrice(val) }, grid: { color: 'rgba(31, 41, 55, 0.5)' } }
           }
         }
       });
@@ -737,32 +759,17 @@
       const tbody = document.getElementById('watchlist-body');
       const catFilter = document.getElementById('category-filter').value;
       const searchText = document.getElementById('asset-search').value.trim().toLowerCase();
-
       const items = (Array.isArray(watchlist) ? watchlist : []).filter((item) => {
         const matchesCat = catFilter === 'TUTTE' || item.categoria === catFilter;
-        const matchesSearch =
-          !searchText ||
-          (item.nome || '').toLowerCase().includes(searchText) ||
-          (item.ticker || '').toLowerCase().includes(searchText);
+        const matchesSearch = !searchText || (item.nome || '').toLowerCase().includes(searchText) || (item.ticker || '').toLowerCase().includes(searchText);
         return matchesCat && matchesSearch;
       });
-
       tbody.innerHTML = '';
-
       if (items.length === 0) {
-        tbody.innerHTML = `
-          <tr>
-            <td colspan="5" class="py-6 px-3 text-center text-slate-400">
-              Nessun asset trovato con i filtri selezionati.
-            </td>
-          </tr>
-        `;
+        tbody.innerHTML = `<tr><td colspan="5" class="py-6 px-3 text-center text-slate-400">Nessun asset trovato con i filtri selezionati.</td></tr>`;
         return;
       }
-
-      if (!selectedTicker && items.length > 0) {
-        renderAssetChart(items[0]);
-      }
+      if (!selectedTicker && items.length > 0) renderAssetChart(items[0]);
 
       items.forEach((item) => {
         const pct = item.variazione_pct;
@@ -770,43 +777,20 @@
         if (pct !== null && pct !== undefined && !Number.isNaN(Number(pct))) {
           const numPct = Number(pct);
           const sign = numPct > 0 ? '+' : '';
-          const colorClass =
-            numPct > 0
-              ? 'text-emerald-400 bg-emerald-950/60 border-emerald-700/50'
-              : numPct < 0
-              ? 'text-rose-400 bg-rose-950/60 border-rose-700/50'
-              : 'text-slate-300 bg-slate-800 border-slate-700';
-          const alertIcon = item.alert_soglia ? ' ⚡' : '';
-          pctHtml = `<span class="inline-block px-2 py-0.5 rounded border text-xs font-semibold ${colorClass}">${sign}${nf2.format(numPct)}%${alertIcon}</span>`;
+          const colorClass = numPct > 0 ? 'text-emerald-400 bg-emerald-950/60 border-emerald-700/50' : numPct < 0 ? 'text-rose-400 bg-rose-950/60 border-rose-700/50' : 'text-slate-300 bg-slate-800 border-slate-700';
+          pctHtml = `<span class="inline-block px-2 py-0.5 rounded border text-xs font-semibold ${colorClass}">${sign}${nf2.format(numPct)}%${item.alert_soglia ? ' ⚡' : ''}</span>`;
         }
-
         const valuta = item.valuta ? `<span class="text-[11px] text-slate-400 ml-1">${item.valuta}</span>` : '';
-        const isSelected = item.ticker === selectedTicker;
-
         const tr = document.createElement('tr');
-        tr.className = `cursor-pointer transition ${isSelected ? 'bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
+        tr.className = `cursor-pointer transition ${item.ticker === selectedTicker ? 'bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
         tr.innerHTML = `
-          <td class="py-3 px-3">
-            <div class="font-medium text-white">${item.nome || item.ticker}</div>
-            <div class="font-mono text-[11px] text-slate-400">${item.ticker}</div>
-          </td>
-          <td class="py-3 px-3">
-            <span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">
-              ${item.categoria || 'Asset'}
-            </span>
-          </td>
-          <td class="py-3 px-3 text-right font-mono font-semibold text-white">
-            ${formatPrice(item.prezzo)}${valuta}
-          </td>
+          <td class="py-3 px-3"><div class="font-medium text-white">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
+          <td class="py-3 px-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">${item.categoria || 'Asset'}</span></td>
+          <td class="py-3 px-3 text-right font-mono font-semibold text-white">${formatPrice(item.prezzo)}${valuta}</td>
           <td class="py-3 px-3 text-right">${pctHtml}</td>
-          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">
-            ${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}
-          </td>
+          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
         `;
-        tr.addEventListener('click', () => {
-          renderAssetChart(item);
-          renderWatchlist(watchlist);
-        });
+        tr.addEventListener('click', () => { renderAssetChart(item); renderWatchlist(watchlist); });
         tbody.appendChild(tr);
       });
     }
@@ -816,7 +800,6 @@
       document.getElementById('exp-indices').textContent = exp.indici_azioni || '—';
       document.getElementById('exp-rates').textContent = exp.tassi_banche_centrali || '—';
       document.getElementById('exp-fx').textContent = exp.valute_materie_prime || '—';
-
       const concept = newsAi?.concetto_del_giorno || {};
       document.getElementById('concept-term').textContent = concept.termine || 'Concetto del Giorno';
       document.getElementById('concept-explanation').textContent = concept.spiegazione || '—';
@@ -827,42 +810,25 @@
       const grid = document.getElementById('deals-grid');
       grid.innerHTML = '';
       const list = Array.isArray(deals) ? deals : [];
-
       if (list.length === 0) {
-        grid.innerHTML = `
-          <div class="col-span-full rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-xs text-slate-400">
-            Nessuna operazione aziendale straordinaria rilevata nelle ultime notizie.
-          </div>
-        `;
+        grid.innerHTML = `<div class="col-span-full rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-xs text-slate-400">Nessuna operazione aziendale straordinaria rilevata nelle ultime notizie.</div>`;
         return;
       }
-
       list.forEach((d) => {
+        const safeLink = d.link && (d.link.startsWith('https://') || d.link.startsWith('http://')) ? d.link : '#';
         const card = document.createElement('article');
         card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 p-4 flex flex-col justify-between';
-        const safeLink = d.link && (d.link.startsWith('https://') || d.link.startsWith('http://')) ? d.link : '#';
-
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
-              <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-orange-950 text-orange-300 border border-orange-800/60">
-                ${d.tipo || 'Operazione'}
-              </span>
-              <span class="text-[10px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(d.impatto_atteso)}">
-                ${d.impatto_atteso || 'Neutro'}
-              </span>
+              <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-orange-950 text-orange-300 border border-orange-800/60">${d.tipo || 'Operazione'}</span>
+              <span class="text-[10px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(d.impatto_atteso)}">${d.impatto_atteso || 'Neutro'}</span>
             </div>
             <div class="text-xs font-bold text-amber-300 mb-1">${d.societa || ''}</div>
-            <h3 class="text-sm font-semibold text-white leading-snug mb-2">
-              <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
-                ${d.titolo || ''}
-              </a>
-            </h3>
+            <h3 class="text-sm font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${d.titolo || ''}</a></h3>
             <p class="text-xs text-slate-300 leading-relaxed mb-3">${d.dettagli || ''}</p>
           </div>
-          <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-xs text-sky-400 hover:underline font-medium">
-            Approfondisci →
-          </a>
+          <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-xs text-sky-400 hover:underline font-medium">Approfondisci →</a>
         `;
         grid.appendChild(card);
       });
@@ -872,69 +838,38 @@
       const grid = document.getElementById('news-grid');
       const summaryEl = document.getElementById('ai-summary');
       const countBadge = document.getElementById('news-count-badge');
-
       const allNews = Array.isArray(newsAi?.notizie) ? newsAi.notizie : [];
       const punti = Array.isArray(newsAi?.quadro_punti) ? newsAi.quadro_punti : [];
 
-      if (punti.length > 0) {
-        summaryEl.innerHTML = punti
-          .map((p) => `<p><strong class="text-white">${p.ambito || 'Punto'}:</strong> ${p.testo || ''}</p>`)
-          .join('');
-      } else {
-        summaryEl.textContent = newsAi?.sintesi_giornata || 'Sintesi non disponibile.';
-      }
+      summaryEl.innerHTML = punti.length > 0
+        ? punti.map((p) => `<p><strong class="text-white">${p.ambito || 'Punto'}:</strong> ${p.testo || ''}</p>`).join('')
+        : (newsAi?.sintesi_giornata || 'Sintesi non disponibile.');
 
       countBadge.textContent = `${allNews.length} notizie selezionate`;
-
-      const filtered = allNews.filter((n) => {
-        if (selectedNewsCategory === 'TUTTE') return true;
-        return n.categoria === selectedNewsCategory;
-      });
-
+      const filtered = selectedNewsCategory === 'TUTTE' ? allNews : allNews.filter((n) => n.categoria === selectedNewsCategory);
       grid.innerHTML = '';
 
       if (filtered.length === 0) {
-        grid.innerHTML = `
-          <div class="col-span-full rounded-xl border border-slate-800 bg-slate-900/60 p-6 text-center text-sm text-slate-400">
-            Nessuna notizia in questa categoria al momento.
-          </div>
-        `;
+        grid.innerHTML = `<div class="col-span-full rounded-xl border border-slate-800 bg-slate-900/60 p-6 text-center text-sm text-slate-400">Nessuna notizia in questa categoria al momento.</div>`;
         return;
       }
 
       filtered.forEach((n) => {
+        const safeLink = n.link && (n.link.startsWith('https://') || n.link.startsWith('http://')) ? n.link : '#';
         const card = document.createElement('article');
         card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
-
-        const safeLink = n.link && (n.link.startsWith('https://') || n.link.startsWith('http://')) ? n.link : '#';
-
         card.innerHTML = `
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
-                ${n.categoria || 'Economia'}
-              </span>
-              <span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">
-                ${n.sentiment || 'Neutro'}
-              </span>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'Economia'}</span>
+              <span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment || 'Neutro'}</span>
             </div>
-
-            <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2">
-              <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">
-                ${n.titolo || 'Senza titolo'}
-              </a>
-            </h3>
-
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
-              ${n.riassunto || ''}
-            </p>
+            <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${n.titolo || 'Senza titolo'}</a></h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">${n.riassunto || ''}</p>
           </div>
-
           <div class="pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
             <span class="truncate max-w-[65%]">${n.fonte || 'Fonte'} · ${n.area || ''}</span>
-            <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">
-              Leggi →
-            </a>
+            <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
           </div>
         `;
         grid.appendChild(card);
@@ -945,9 +880,7 @@
       hideAlert();
       try {
         const resp = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (!resp.ok) {
-          throw new Error(`HTTP ${resp.status}`);
-        }
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const data = await resp.json();
 
         const setText = (id, txt) => {
@@ -955,21 +888,14 @@
           if (el) el.textContent = txt;
         };
 
-        setText("ts-globale", `Run: ${data.aggiornato_roma || "—"}`);
-        setText("ts-mercati", `Mercati/FRED: ${data.mercati_aggiornato_roma || data.aggiornato_roma || "—"}`);
-        setText("ts-meteo", `Meteo: ${data.meteo_aggiornato_roma || data.aggiornato_roma || "—"}`);
-        setText("ts-ai", `Sintesi AI: ${data.news_ai_aggiornato_roma || "mai aggiornata"}`);
+        setText('ts-globale', `Run: ${data.aggiornato_roma || '—'}`);
+        setText('ts-mercati', `Mercati/FRED: ${data.mercati_aggiornato_roma || data.aggiornato_roma || '—'}`);
+        setText('ts-meteo', `Meteo: ${data.meteo_aggiornato_roma || data.aggiornato_roma || '—'}`);
+        setText('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_roma || 'mai aggiornata'}`);
 
         dashboardData = data;
-
         if (data.aggiornato_roma) {
           document.getElementById('last-update').textContent = `Ultimo aggiornamento (Roma): ${data.aggiornato_roma}`;
-        } else if (data.aggiornato_alle) {
-          const dt = new Date(data.aggiornato_alle);
-          const formatted = Number.isNaN(dt.getTime())
-            ? data.aggiornato_alle
-            : dt.toLocaleString('it-IT', { dateStyle: 'medium', timeStyle: 'short' });
-          document.getElementById('last-update').textContent = `Ultimo aggiornamento: ${formatted}`;
         }
 
         renderIndices(data.indici);
@@ -982,14 +908,23 @@
         renderCorporateDeals(data.news_ai?.operazioni_evidenza);
         renderNews(data.news_ai);
       } catch (err) {
-        showAlert(`Impossibile leggere data.json (${err.message}). Esegui prima build_dashboard.py e avvia la dashboard tramite server web locale.`);
+        showAlert(`Impossibile leggere data.json (${err.message}).`);
       }
     }
 
-    document.getElementById('refresh-btn').addEventListener('click', loadDashboard);
+    document.querySelectorAll('.page-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab') || 'macro'));
+    });
+
+    document.getElementById('refresh-btn').addEventListener('click', () => {
+      if (activeTab === 'macro') loadDashboard();
+      else loadTopicTab(activeTab, true);
+    });
+
     document.getElementById('category-filter').addEventListener('change', () => {
       if (dashboardData) renderWatchlist(dashboardData.watchlist);
     });
+
     document.getElementById('asset-search').addEventListener('input', () => {
       if (dashboardData) renderWatchlist(dashboardData.watchlist);
     });
