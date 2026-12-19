@@ -1,10 +1,10 @@
 {
-  "aggiornato_alle": "2026-12-19T17:46:06.865756+00:00",
-  "aggiornato_roma": "19/12/2026 18:46",
-  "mercati_aggiornato_roma": "19/12/2026 18:46",
-  "meteo_aggiornato_roma": "19/12/2026 18:46",
-  "news_ai_aggiornato_alle": null,
-  "news_ai_aggiornato_roma": null,
+  "aggiornato_alle": "2026-12-19T19:01:01.136752+00:00",
+  "aggiornato_roma": "19/12/2026 20:01",
+  "mercati_aggiornato_roma": "19/12/2026 20:01",
+  "meteo_aggiornato_roma": "19/12/2026 20:01",
+  "news_ai_aggiornato_alle": "2026-12-19T19:01:01.136752+00:00",
+  "news_ai_aggiornato_roma": "19/12/2026 20:01",
   "giorno_settimana": "Sabato",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
@@ -15,19 +15,19 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 8.0,
+      "temperatura_c": 8.8,
       "percepita_c": 6.7,
-      "umidita_pct": 99,
-      "pioggia_mm": 0.0,
-      "vento_kmh": 5.4,
+      "umidita_pct": 95,
+      "pioggia_mm": 0.1,
+      "vento_kmh": 11.1,
       "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-19",
-        "temp_min": 8.0,
+        "temp_min": 8.1,
         "temp_max": 9.8,
-        "precipitazioni_mm": 3.4,
+        "precipitazioni_mm": 3.6,
         "prob_pioggia_pct": 98,
         "weather_code": 80
       },
@@ -35,7 +35,7 @@
         "data": "2026-12-20",
         "temp_min": 7.9,
         "temp_max": 11.8,
-        "precipitazioni_mm": 9.58,
+        "precipitazioni_mm": 13.8,
         "prob_pioggia_pct": 98,
         "weather_code": 80
       },
@@ -141,36 +141,11 @@
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": 4.99,
-        "variazione_pt": 0.09,
-        "data_rilevazione": "2026-12-17",
-        "storico_breve": [
-          5.15,
-          5.12,
-          5.1,
-          5.07,
-          5.04,
-          4.92,
-          4.92,
-          4.91,
-          4.85,
-          4.94,
-          4.93,
-          5.06,
-          5.07,
-          5.08,
-          5.01,
-          5.01,
-          5.01,
-          4.92,
-          4.93,
-          4.88,
-          4.86,
-          4.84,
-          4.9,
-          4.99
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
       }
     ],
     "spread_btp_bund_bps": null,
@@ -1558,41 +1533,96 @@
   "news_ai": {
     "quadro_punti": [
       {
-        "ambito": "Mercati & Borse",
-        "testo": "Analisi AI non disponibile in questo ciclo (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 38m0.500620427s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '2280s'}]}})."
+        "ambito": "Mercati & Azionario",
+        "testo": "L'ultima ottava si chiude con un deciso orientamento al rischio sui principali listini internazionali, evidenziato dai forti guadagni a Wall Street con l'S&P 500 salito all'1,46% e il Nasdaq 100 in rialzo dell'1,53% guidati dai colossi tecnologici Apple e Nvidia. In Europa i mercati hanno archiviato la seduta in territorio nettamente positivo con il FTSE MIB a 49.774 punti (+1,08%) ed Euro Stoxx 50 a +1,15%, accompagnati da un crollo della volatilità testimoniato dal VIX sceso del 14,67% a quota 17,39."
       },
       {
-        "ambito": "Macro & Tassi",
-        "testo": "Monitorare l'andamento dei rendimenti governativi e lo spread BTP-Bund."
+        "ambito": "Macro & Banche Centrali",
+        "testo": "Il livello del Fed Funds rate ancorato al 4,14% consolida le prospettive di una politica monetaria gradualmente neutrale senza shock imminenti sulla liquidità globale. Questo assetto ha favorito un rafforzamento del dollaro contro le principali valute, portando il cambio EUR/USD sotto pressione a 1,0669 e innescando prese di beneficio sui beni rifugio come l'oro e l'argento in calo di oltre l'1%."
       },
       {
-        "ambito": "Focus Operativo",
-        "testo": "Verificare i prossimi appuntamenti macroeconomici in calendario."
+        "ambito": "Driver & Riapertura",
+        "testo": "Alla riapertura dei mercati l'attenzione degli operatori convergerà sulla tenuta delle catene di approvvigionamento globali con la progressiva ripresa dei transiti attraverso il canale di Suez e l'impatto atteso sui costi di trasporto marittimo. Sul fronte industriale e domestico, saranno monitorati gli sviluppi sui piani di investimento energetici e di riconversione siderurgica in Italia, fondamentali per la fiducia del comparto manifatturiero europeo."
       }
     ],
-    "riepilogo_settimana": null,
+    "riepilogo_settimana": {
+      "titolo": "Settimana di rally per l'azionario globale, dollaro forte e distensione sui rischi logistici",
+      "punti_chiave": [
+        "I listini azionari globali hanno consolidato nuovi massimi guidati dal rally del settore tech e dalla contrazione dell'indice di volatilità VIX sotto quota 18 punti.",
+        "Sul fronte industriale italiano, sono emersi importanti progetti strategici tra cui il piano di investimenti da 5,8 miliardi di Arvedi su Ex Ilva e la crescita delle risorse dedicate alla R&S da parte di STMicroelectronics.",
+        "La logistica internazionale registra segnali di allentamento delle tensioni con l'incremento del traffico merci nel canale di Suez, che preannuncia una flessione dei noli marittimi e minori spinte inflazionistiche importate.",
+        "Il settore manifatturiero e delle fonderie ha evidenziato un rallentamento congiunturale nel terzo trimestre a causa dei costi energetici, pur preservando aspettative di ripresa.",
+        "Il mercato valutario ha visto un rinnovato vigore del dollaro sostenuto dal tasso di riferimento Fed Funds al 4,14%, penalizzando le quotazioni di oro e materie prime preziose."
+      ],
+      "bilancio_mercati": "La settimana ha visto una solida sovraperformance dell'azionario globale, con Milano (+1,08%) e i listini statunitensi (Nasdaq +1,53%) sostenuti dal calo generalizzato della volatilità. Il dollaro USA ha guadagnato terreno portando l'EUR/USD a 1,0669 e USD/JPY sopra 161,49. Al contempo i metalli preziosi hanno subito ritracciamenti tecnici, con l'oro in arretramento a 3.677,90 dollari l'oncia."
+    },
     "notizie": [
       {
-        "titolo": "Fonderie, frenano produzione e ricavi nel terzo trimestre",
-        "riassunto": "Indagine congiunturale Assofond: pesano incertezza e costi energetici. Ma le imprese rimangono fiduciose per il 2027",
+        "titolo": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
+        "riassunto": "Il piano industriale per Acciaierie d'Italia prevede una prima fase da 2,8 miliardi per un nuovo forno elettrico con tecnologia proprietaria, avviando la decarbonizzazione del polo siderurgico.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
+      },
+      {
+        "titolo": "StMicroelectronics potenzia la rete italiana della ricerca",
+        "riassunto": "Il gruppo italo-francese dei semiconduttori espande i propri centri e la cooperazione universitaria in Italia per rafforzare la leadership tecnologica sui chip ad alta efficienza.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
+      },
+      {
+        "titolo": "Canale di Suez: sale il traffico commerciale e scendono i costi dei noli",
+        "riassunto": "Un report Coface segnala la ripresa dei passaggi attraverso Suez a tre anni dalle crisi marittime, con un impatto deflazionistico atteso sulla catena globale delle forniture.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
+      },
+      {
+        "titolo": "Nucleare, filiera italiana pronta con 500 imprese per la svolta",
+        "riassunto": "Secondo le stime di settore, centinaia di aziende italiane sono pronte a sostenere una roadmap decennale sulla produzione energetica pulita in attesa del quadro legislativo 2027.",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+      },
+      {
+        "titolo": "Zes Mezzogiorno: a Caserta sbloccati investimenti per 660 milioni",
+        "riassunto": "La Zona Economica Speciale Unica attiva progetti industriali strategici in Campania, alimentando lo sviluppo produttivo del Sud a dispetto delle incertezze sui fondi di coesione.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
+      },
+      {
+        "titolo": "Fonderie italiane in frenata nel terzo trimestre per incertezza e costi energetici",
+        "riassunto": "L'indagine Assofond rileva una flessione di volumi e ricavi dovuta ai costi energetici ancora elevati, sebbene le aspettative imprenditoriali per il 2027 mostrino tenuta.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Negativo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC"
       },
       {
-        "titolo": "Pubblicità, Massimo Ghedini lascia Discovery Media",
-        "riassunto": "Cambio al vertice della concessionaria pubblicitaria che in questi anni ha avuto il compito di tradurre in ricavi le ambizioni da terzo polo della Tv italiana del gruppo Discovery. Massimo...",
-        "categoria": "Economia",
+        "titolo": "Banca MPS, accordo sindacale: premio di risultato sale a 2.500 euro",
+        "riassunto": "L'intesa siglata tra i vertici di Monte dei Paschi e le organizzazioni sindacali aumenta di mille euro il bonus per 16.500 dipendenti, confermando la solida ripresa reddituale dell'istituto.",
+        "categoria": "Operazioni Aziendali",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
+        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
       },
       {
-        "titolo": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
-        "riassunto": "La piattaforma è già online come punto di riferimento informativo. Dalla fine di gennaio 2027 sarà possibile registrarsi e presentare le richieste di rimborso per i viaggi effettuati dal 1° gennaio 2027",
+        "titolo": "Autostrade, al via Flowais per i rimborsi automatici agli automobilisti",
+        "riassunto": "Le concessionarie lanciano il portale operativo unificato per monitorare i disagi della rete e richiedere i rimborsi tariffari a partire da fine gennaio 2027.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1600,152 +1630,116 @@
         "link": "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC"
       },
       {
-        "titolo": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
-        "riassunto": "Tornare a produrre energia nucleare in Italia entro dieci anni è un obiettivo raggiungibile, ma richiede una roadmap nazionale che faccia del 2027 l’anno della svolta, passando dalle scelte legislative...",
-        "categoria": "Economia",
+        "titolo": "Discovery Media, Massimo Ghedini lascia la guida della concessionaria",
+        "riassunto": "Avvicendamento al vertice della struttura pubblicitaria del gruppo televisivo Warner Bros Discovery al termine di una fase di espansione sul mercato italiano.",
+        "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Neutro",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+        "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
       },
       {
-        "titolo": "Suez, il traffico sale e si prefigura una riduzione dei noli",
-        "riassunto": "Il traffico navale nel canale di Suez, a tre anni dall’inizio della deviazione delle rotte commerciali dal Mar Rosso, sta aumentando; e un’analisi di Coface (player mondiale nell’assicurazione del credito...",
-        "categoria": "Economia",
+        "titolo": "Sky Wifi raggiunge 1 milione di utenze fisse e rafforza i contenuti di Tv8",
+        "riassunto": "La divisione broadband di Sky consolida quote di mercato nella connettività ultralarga in Italia accelerando contestualmente gli investimenti sui palinsesti televisivi in chiaro.",
+        "categoria": "Operazioni Aziendali",
         "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
-      },
-      {
-        "titolo": "Della Gatta: A Caserta al via investimenti per 660 milioni autorizzati dalla Zes",
-        "riassunto": "«L’Europa così com’è oggi non è all’altezza delle sfide». «I tagli ai fondi di coesione ci preoccupano». «Soprattutto si teme per il Mezzogiorno proprio ora che gli investimenti crescono nonostante...",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
-      },
-      {
-        "titolo": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
-        "riassunto": "Il piano Arvedi per Acciaierie d’Italia, l’ex Ilva, ha due step di investimenti. Il primo, da 2,8 miliardi, prevede un nuovo forno elettrico integrato con una linea ESP - la...",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
-      },
-      {
-        "titolo": "Sky Wifi a quota un milione di famiglie. E su Tv8 arriva anche Sciarelli",
-        "riassunto": "Per trovare un operatore di telecomunicazioni che nell’ultimo anno abbia guadagnato quote di mercato nella banda ultralarga fissa in Italia quanto Sky bisogna andare a cercare fra i francesi di...",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
       },
       {
-        "titolo": "Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro",
-        "riassunto": "Accordo con i sindacati sul premio di risultato che quest’anno è stato aumentato e sarà uguale per tutti, a parità di orario",
+        "titolo": "Società Igea mette a valore un patrimonio immobiliare di 3.700 beni",
+        "riassunto": "Parte il piano di valorizzazione e rigenerazione di migliaia di terreni e fabbricati storici e industriali dismessi gestiti dalla società in bonifica.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
         "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC"
+      },
+      {
+        "titolo": "Settore media e adv: revisione delle strategie e stop ai contenuti fotocopia",
+        "riassunto": "Il comparto pubblicitario e della comunicazione riorienta i budget verso campagne mirate e qualità per contrastare l'eccesso di offerta e il calo dell'attenzione del pubblico.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/e-l-ora-selezione-comunicazione-taglia-contenuti-fotocopia-AJJ1efgC"
+      }
+    ],
+    "operazioni_evidenza": [
+      {
+        "societa": "Gruppo Arvedi / Acciaierie d'Italia (ex Ilva)",
+        "tipo": "Strategia / Governance",
+        "titolo": "Piano industriale e di rilancio da 5,8 miliardi di euro",
+        "dettagli": "L'operazione prevede una prima fase da 2,8 miliardi per l'introduzione di forni elettrici a tecnologia proprietaria ESP per rilanciare la competitività siderurgica nazionale.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
+      },
+      {
+        "societa": "STMicroelectronics",
+        "tipo": "Strategia / Governance",
+        "titolo": "Rafforzamento della presenza e della rete R&S in Italia",
+        "dettagli": "Espansione delle sedi di ricerca e delle partnership universitarie per consolidare la leadership nel silicio e nella microelettronica avanzata.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
+      },
+      {
+        "societa": "Banca Monte dei Paschi di Siena",
+        "tipo": "Strategia / Governance",
+        "titolo": "Accordo sindacale sul premio di risultato a 2.500 euro",
+        "dettagli": "L'intesa assegna un incremento di 1.000 euro per dipendente, sancendo il pieno recupero della redditività operativa del gruppo bancario senese.",
+        "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
       },
       {
-        "titolo": "Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono",
-        "riassunto": "Un’attestazione volontaria per le imprese che promuovono la partecipazione dei lavoratori, una commissione tecnica regionale con sindacati e organizzazioni datoriali e un albo pubblico delle aziende che ottengono il riconoscimento....",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/partecipazione-lavoratori-scelte-d-impresa-sicilia-bollino-aziende-che-prevedono-AJLcO6oC"
-      },
-      {
-        "titolo": "Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027",
-        "riassunto": "Presentati i dati preconsuntivi del gruppo della Gdo: incremento superiore alla media di mercato. Accelera la strategia di specializzazione",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
-      },
-      {
-        "titolo": "Made in Italy il 54% dei superyacht nel portafoglio ordini mondiale",
-        "riassunto": "Formenti (Confindustria nautica): «Il dato segna +2% rispetto all’anno precedente». Meloni: «Puntiamo su meno burocrazia e sostegno agli investimenti»",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
-      },
-      {
-        "titolo": "La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti” - la Repubblica",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5\" target=\"_blank\">La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti”</a>&nbsp;&nbsp;<font col",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5"
-      },
-      {
-        "titolo": "Bank of Japan alza i tassi e segue Fed e Bce: la stretta globale può continuare - Quotidiano Nazionale",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5\" target=\"_blank\">Bank of Japan alza i tassi e segue Fed e Bce: la stretta globale può",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Quotidiano Nazionale",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5"
-      },
-      {
-        "titolo": "L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi - Forbes Italia",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5\" target=\"_blank\">L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes Italia</font>",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Forbes Italia",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
-      },
-      {
-        "titolo": "La Bce lascia i tassi d'interesse invariati: depositi al 2,50% - Sky TG24",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5\" target=\"_blank\">La Bce lascia i tassi d'interesse invariati: depositi al 2,50%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky TG24</font>",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Sky TG24",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
-      },
-      {
-        "titolo": "Banche centrali, inizia una nuova era: la apre Kevin Warsh alla Fed. E la Bce lo studia - Corriere della Sera",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPR2h1dDg5bEREYUJKd29UTnFHRmhKQjkwdWE4eWUzNmtLZ1ZpMHUySFdJbUkxbTFnamtEbGRvUGZ4bXFRY1VlZFFMaTV0NFhNeXlXUHNqZEJPb3JaZTZZOHd0akRIUDlOR2hWS2R0QkRQei1SUlJMT2JUYTEzeDBVeFpySFVHOUE1eFl6dEVPQS01TVVsb05wdGpaeUd5czdZX1BHM3VyYjM1R1RNWWZTSUUwRTFuTi1UYnA4MlhzR254TkJMemE2Ymw0M1gxbllubldtV3JpRHVaay1JZzNoSjEyX2NiUXNmVlFfdnUya09RMzFJSDlNX2l4enZUNmQ3S0FnV0",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Corriere della Sera",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPR2h1dDg5bEREYUJKd29UTnFHRmhKQjkwdWE4eWUzNmtLZ1ZpMHUySFdJbUkxbTFnamtEbGRvUGZ4bXFRY1VlZFFMaTV0NFhNeXlXUHNqZEJPb3JaZTZZOHd0akRIUDlOR2hWS2R0QkRQei1SUlJMT2JUYTEzeDBVeFpySFVHOUE1eFl6dEVPQS01TVVsb05wdGpaeUd5czdZX1BHM3VyYjM1R1RNWWZTSUUwRTFuTi1UYnA4MlhzR254TkJMemE2Ymw0M1gxbllubldtV3JpRHVaay1JZzNoSjEyX2NiUXNmVlFfdnUya09RMzFJSDlNX2l4enZUNmQ3S0FnV0Y0elc3a1V4emdr0gGUAkFVX3lxTE9Uc3o0ZVNMWExuMFVtSlVhanZSWVVMbHdYOWtZcGdldkd0M0J1YTY0NG4yTWEyQW9TUktGelNBSXRraVZEb2hzQkhBZG1iNk1YTmlEeENlZktqOFVfX2NpQ01sRnRPNU5TWWJ6ZFM3WnRndGNhd2phTzA1Wjc2YTRnczFMbktGU2h2UGNsN2kzTmRGRW1sbEs2ZDNmU1hTNFZBck1rVzdydEVfbEJNWkdqaDRXU1NHQklYY2RlMlJOQnpBTVlmcURyRGhubEY2Tms0X0swZlYwdUtaR3VSdkh2LTE3Vk5uTFQxcWNqRDVjQ0k2YmJaY2g1RG5YX1NKZnF6bURiZ1UybkQ0VXlxSExnQUJDUw?oc=5"
-      },
-      {
-        "titolo": "Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026 - Investing.com",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5\" target=\"_blank\">Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Investing.com",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5"
+        "societa": "Warner Bros Discovery / Discovery Media",
+        "tipo": "Strategia / Governance",
+        "titolo": "Uscita del Managing Director Massimo Ghedini",
+        "dettagli": "Cambio di leadership alla guida della raccolta pubblicitaria del network radiotelevisivo dopo il completamento della fase di espansione sul mercato italiano.",
+        "impatto_atteso": "Neutro",
+        "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
       }
     ],
-    "operazioni_evidenza": [],
-    "appuntamenti_macro": [],
+    "appuntamenti_macro": [
+      {
+        "periodo": "Prossimi giorni",
+        "area": "USA",
+        "evento": "Monitoraggio condizioni di liquidità e tasso effettivo Fed Funds",
+        "importanza": "Alta",
+        "perche_conta": "Un tasso Fed Funds stabile al 4,14% condiziona l'appetito per il rischio globale e la traiettoria del dollaro."
+      },
+      {
+        "periodo": "Prossimi giorni",
+        "area": "Eurozona",
+        "evento": "Rilevazioni indici di fiducia economica e manifatturiera di fine anno",
+        "importanza": "Alta",
+        "perche_conta": "I dati forniranno indicazioni sulla velocità del rallentamento industriale e sulle future mosse di allentamento della BCE."
+      },
+      {
+        "periodo": "Prossima settimana",
+        "area": "Mondo",
+        "evento": "Aggiornamento indici dei noli marittimi e traffico Suez-Mar Rosso",
+        "importanza": "Media",
+        "perche_conta": "La normalizzazione dei costi logistici impatta direttamente le aspettative sull'inflazione 'goods' a livello globale."
+      },
+      {
+        "periodo": "Questa settimana",
+        "area": "Italia",
+        "evento": "Stato di avanzamento cantieri e autorizzazioni ZES Unica",
+        "importanza": "Media",
+        "perche_conta": "L'effettiva esecuzione della spesa per investimenti produttivi sostiene la crescita del PIL nelle aree periferiche."
+      }
+    ],
     "aspettative_mercato": {
-      "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
-      "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
-      "valute_materie_prime": "Dati di consenso non disponibili in questo ciclo."
+      "indici_azioni": "Il sentiment complessivo sull'azionario rimane marcatamente positivo alla luce della discesa del VIX sotto i 18 punti e dei record stabiliti da S&P 500 e Nasdaq. I gestori mantengono un'esposizione favorevole al comparto tech e bancario, pur monitorando possibili prese di beneficio in vista della chiusura dell'esercizio.",
+      "tassi_banche_centrali": "Il mercato prezza una politica monetaria prudente con un costo del denaro USA al 4,14% che lascia spazio a manovre accomodanti solo in caso di deterioramento dell'occupazione. Per l'Eurozona le attese restano orientate a un graduale sostegno all'economia reale, compatibilmente con la traiettoria di rientro dell'inflazione core.",
+      "valute_materie_prime": "Il biglietto verde si mantiene solido favorendo la tenuta dell'area 1,0650 su EUR/USD e spingendo verso l'alto USD/JPY oltre 161,50. Sul comparto commodity, l'oro e l'argento scontano una fase di consolidamento discendente condizionata dal minor appeal dei beni rifugio a fronte del calo della volatilità sistemica."
     },
     "concetto_del_giorno": {
-      "termine": "Tasso di Interesse Reale",
-      "spiegazione": "Il tasso di interesse reale misura il rendimento effettivo di un investimento o il costo reale del denaro al netto dell'inflazione. Secondo l'equazione di Fisher, è approssimato dalla differenza tra il tasso nominale e il tasso di inflazione attesa o corrente.",
-      "collegamento_oggi": "Permette di valutare se la politica monetaria di BCE e Fed è effettivamente restrittiva."
-    }
+      "termine": "Noli Marittimi e Inflazione Importata (Freight Cost Inflation)",
+      "spiegazione": "I noli marittimi rappresentano il prezzo applicato per il trasporto marittimo di container e merci sfuse su scala transoceanica. Variazioni marcate di questi tassi tariffari influenzano la componente dei costi marginali della catena logistica internazionale e si trasmettono rapidamente ai prezzi dei beni intermedi e finali. In un quadro di shock della supply chain, l'aumento dei noli agisce come uno shock d'offerta negativo con effetti inflattivi sull'indice dei prezzi al consumo.",
+      "collegamento_oggi": "Il dato sull'incremento del traffico nel canale di Suez analizzato da Coface anticipa un calo strutturale dei noli, mitigando i timori di nuova inflazione importata per l'Europa."
+    },
+    "ai_ok": true
   }
 }
