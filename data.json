@@ -1,10 +1,10 @@
 {
-  "aggiornato_alle": "2026-12-19T20:44:32.923864+00:00",
-  "aggiornato_roma": "19/12/2026 21:44",
-  "mercati_aggiornato_roma": "19/12/2026 21:44",
-  "meteo_aggiornato_roma": "19/12/2026 21:44",
-  "news_ai_aggiornato_alle": "2026-12-19T19:01:01.136752+00:00",
-  "news_ai_aggiornato_roma": "19/12/2026 20:01",
+  "aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
+  "aggiornato_roma": "19/12/2026 23:05",
+  "mercati_aggiornato_roma": "19/12/2026 23:05",
+  "meteo_aggiornato_roma": "19/12/2026 23:05",
+  "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
+  "news_ai_aggiornato_roma": "19/12/2026 23:05",
   "giorno_settimana": "Sabato",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
@@ -16,10 +16,10 @@
     },
     "attuale": {
       "temperatura_c": 9.1,
-      "percepita_c": 5.6,
-      "umidita_pct": 95,
+      "percepita_c": 5.3,
+      "umidita_pct": 94,
       "pioggia_mm": 0.0,
-      "vento_kmh": 20.7,
+      "vento_kmh": 22.8,
       "weather_code": 61
     },
     "previsioni_5_giorni": [
@@ -27,41 +27,41 @@
         "data": "2026-12-19",
         "temp_min": 8.1,
         "temp_max": 9.8,
-        "precipitazioni_mm": 2.9,
-        "prob_pioggia_pct": 98,
+        "precipitazioni_mm": 3.4,
+        "prob_pioggia_pct": 100,
         "weather_code": 80
       },
       {
         "data": "2026-12-20",
-        "temp_min": 8.8,
-        "temp_max": 11.8,
-        "precipitazioni_mm": 14.9,
+        "temp_min": 8.6,
+        "temp_max": 11.7,
+        "precipitazioni_mm": 6.8,
         "prob_pioggia_pct": 98,
         "weather_code": 63
       },
       {
         "data": "2026-12-21",
-        "temp_min": 4.7,
+        "temp_min": 4.5,
         "temp_max": 10.7,
-        "precipitazioni_mm": 1.5,
-        "prob_pioggia_pct": 55,
+        "precipitazioni_mm": 0.2,
+        "prob_pioggia_pct": 60,
         "weather_code": 80
       },
       {
         "data": "2026-12-22",
-        "temp_min": 3.8,
-        "temp_max": 9.4,
+        "temp_min": 3.2,
+        "temp_max": 9.1,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 14,
+        "prob_pioggia_pct": 36,
         "weather_code": 45
       },
       {
         "data": "2026-12-23",
-        "temp_min": 3.1,
-        "temp_max": 10.7,
+        "temp_min": 1.7,
+        "temp_max": 6.6,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 13,
-        "weather_code": 3
+        "prob_pioggia_pct": 10,
+        "weather_code": 45
       }
     ]
   },
@@ -72,47 +72,47 @@
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR"
+        "valore_pct": 2.5,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-18",
+        "storico_breve": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
+        "errore": null
       },
       {
         "id": "DFF",
         "nome": "Fed Funds Rate",
         "area": "USA",
         "nota": "Tasso effettivo Federal Reserve",
-        "valore_pct": 4.14,
-        "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-17",
-        "storico_breve": [
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
       },
       {
         "id": "IRLTLT01ITM156N",
@@ -130,11 +130,36 @@
         "nome": "Bund 10 Anni (Rendimento)",
         "area": "Germania",
         "nota": "Benchmark decennale area Euro",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01DEM156N"
+        "valore_pct": 3.296,
+        "variazione_pt": -0.12,
+        "data_rilevazione": "2026-11-01",
+        "storico_breve": [
+          2.179,
+          2.484,
+          2.405,
+          2.741,
+          2.51,
+          2.563,
+          2.519,
+          2.631,
+          2.673,
+          2.693,
+          2.618,
+          2.658,
+          2.814,
+          2.807,
+          2.745,
+          2.91,
+          3.001,
+          3.046,
+          2.964,
+          3.07,
+          3.186,
+          3.474,
+          3.416,
+          3.296
+        ],
+        "errore": null
       },
       {
         "id": "DGS10",
@@ -153,7 +178,7 @@
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": null,
+        "tasso_nominale_pct": 2.5,
         "inflazione_yoy_pct": null,
         "data_inflazione": null,
         "tasso_reale_pct": null
@@ -161,10 +186,10 @@
       {
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
-        "tasso_nominale_pct": 4.14,
+        "tasso_nominale_pct": null,
         "inflazione_yoy_pct": 3.73,
         "data_inflazione": "2026-11-01",
-        "tasso_reale_pct": 0.41
+        "tasso_reale_pct": null
       }
     ]
   },
@@ -1533,33 +1558,42 @@
   "news_ai": {
     "quadro_punti": [
       {
-        "ambito": "Mercati & Azionario",
-        "testo": "L'ultima ottava si chiude con un deciso orientamento al rischio sui principali listini internazionali, evidenziato dai forti guadagni a Wall Street con l'S&P 500 salito all'1,46% e il Nasdaq 100 in rialzo dell'1,53% guidati dai colossi tecnologici Apple e Nvidia. In Europa i mercati hanno archiviato la seduta in territorio nettamente positivo con il FTSE MIB a 49.774 punti (+1,08%) ed Euro Stoxx 50 a +1,15%, accompagnati da un crollo della volatilità testimoniato dal VIX sceso del 14,67% a quota 17,39."
+        "ambito": "Mercati & Borse",
+        "testo": "I listini internazionali hanno chiuso l'ultima ottava su livelli record, con l'S&P 500 a 7.301,33 punti (+1,46%), il Nasdaq 100 in rialzo dell'1,53% e il FTSE MIB salito a 49.774 punti (+1,08%). Il netto calo dell'indice di volatilità VIX a quota 17,39 (-14,67%) segnala un robusto ritorno della propensione al rischio, sostenuto dall'ottima performance del comparto tecnologico guidato da Apple (+2,75%) e Nvidia (+2,50%)."
       },
       {
-        "ambito": "Macro & Banche Centrali",
-        "testo": "Il livello del Fed Funds rate ancorato al 4,14% consolida le prospettive di una politica monetaria gradualmente neutrale senza shock imminenti sulla liquidità globale. Questo assetto ha favorito un rafforzamento del dollaro contro le principali valute, portando il cambio EUR/USD sotto pressione a 1,0669 e innescando prese di beneficio sui beni rifugio come l'oro e l'argento in calo di oltre l'1%."
+        "ambito": "Macro & Tassi",
+        "testo": "Sul fronte monetario si conferma la divergenza tra la cautela delle banche centrali occidentali e l'avanzata delle strette in Asia, testimoniata dalla recente mossa restrittiva della Bank of Japan. In Europa il Bund decennale si attesta al 3,296% con tasso sui depositi BCE fermo al 2,50%, mentre il dollaro consolida la propria forza spingendo il cambio EUR/USD verso 1,0669."
       },
       {
-        "ambito": "Driver & Riapertura",
-        "testo": "Alla riapertura dei mercati l'attenzione degli operatori convergerà sulla tenuta delle catene di approvvigionamento globali con la progressiva ripresa dei transiti attraverso il canale di Suez e l'impatto atteso sui costi di trasporto marittimo. Sul fronte industriale e domestico, saranno monitorati gli sviluppi sui piani di investimento energetici e di riconversione siderurgica in Italia, fondamentali per la fiducia del comparto manifatturiero europeo."
+        "ambito": "Focus Riapertura",
+        "testo": "Alla riapertura di lunedì gli operatori monitoreranno la tenuta dei massimi azionari e le pressioni sulle materie prime, dopo la correzione registrata dai futures su oro (-1,52%) e argento (-1,33%). L'attenzione delle imprese resta focalizzata sui costi energetici e sull'evoluzione delle rotte logistiche globali, a fronte dei primi segnali di normalizzazione dei noli marittimi."
       }
     ],
     "riepilogo_settimana": {
-      "titolo": "Settimana di rally per l'azionario globale, dollaro forte e distensione sui rischi logistici",
+      "titolo": "Settimana di rally azionario globale, strette monetarie in Asia e piani industriali strategici in Italia",
       "punti_chiave": [
-        "I listini azionari globali hanno consolidato nuovi massimi guidati dal rally del settore tech e dalla contrazione dell'indice di volatilità VIX sotto quota 18 punti.",
-        "Sul fronte industriale italiano, sono emersi importanti progetti strategici tra cui il piano di investimenti da 5,8 miliardi di Arvedi su Ex Ilva e la crescita delle risorse dedicate alla R&S da parte di STMicroelectronics.",
-        "La logistica internazionale registra segnali di allentamento delle tensioni con l'incremento del traffico merci nel canale di Suez, che preannuncia una flessione dei noli marittimi e minori spinte inflazionistiche importate.",
-        "Il settore manifatturiero e delle fonderie ha evidenziato un rallentamento congiunturale nel terzo trimestre a causa dei costi energetici, pur preservando aspettative di ripresa.",
-        "Il mercato valutario ha visto un rinnovato vigore del dollaro sostenuto dal tasso di riferimento Fed Funds al 4,14%, penalizzando le quotazioni di oro e materie prime preziose."
+        "I principali indici azionari mondiali hanno toccato nuovi massimi storici con forte spinta dei giganti tech USA e solida tenuta di Piazza Affari vicina ai 50.000 punti.",
+        "La Bank of Japan ha proceduto a un ulteriore rialzo dei tassi d'interesse per contenere la fiammata inflazionistica, allineandosi alle politiche restrittive globali.",
+        "In ambito industriale italiano, Arvedi ha presentato un piano di rilancio per gli stabilimenti dell'ex Ilva con investimenti previsti fino a 5,8 miliardi di euro.",
+        "Nuove spinte per l'innovazione e la manifattura: STMicroelectronics espande i propri centri di ricerca in Italia, mentre per l'area ZES di Caserta sono stati sbloccati investimenti per 660 milioni.",
+        "Sul fronte dei trasporti e della logistica internazionale si registra una graduale ripresa del traffico attraverso il Canale di Suez, con prospettive di allentamento delle tariffe dei noli container."
       ],
-      "bilancio_mercati": "La settimana ha visto una solida sovraperformance dell'azionario globale, con Milano (+1,08%) e i listini statunitensi (Nasdaq +1,53%) sostenuti dal calo generalizzato della volatilità. Il dollaro USA ha guadagnato terreno portando l'EUR/USD a 1,0669 e USD/JPY sopra 161,49. Al contempo i metalli preziosi hanno subito ritracciamenti tecnici, con l'oro in arretramento a 3.677,90 dollari l'oncia."
+      "bilancio_mercati": "L'ottava si è conclusa con un deciso appetito per le attività di rischio: Wall Street e i listini europei hanno registrato consistenti guadagni sostenuti dal settore tecnologico e bancario, con la volatilità VIX in forte flessione. Il mercato obbligazionario vede rendimenti governativi elevati (Bund a 3,30%), mentre il dollaro ha confermato la sua supremazia sul paniere delle divise G10, deprimendo i corsi di oro e metalli preziosi."
     },
     "notizie": [
       {
-        "titolo": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
-        "riassunto": "Il piano industriale per Acciaierie d'Italia prevede una prima fase da 2,8 miliardi per un nuovo forno elettrico con tecnologia proprietaria, avviando la decarbonizzazione del polo siderurgico.",
+        "titolo": "Bank of Japan alza i tassi: la stretta monetaria globale prosegue",
+        "riassunto": "La banca centrale giapponese ha varato un nuovo ritocco verso l'alto del costo del denaro per contrastare le persistenti pressioni sui prezzi interni. La decisione impatta sul carry trade globale e stabilizza parzialmente lo yen nei confronti delle principali valute.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Quotidiano Nazionale",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5"
+      },
+      {
+        "titolo": "Ex Ilva: Arvedi prepara un piano di investimenti fino a 5,8 miliardi",
+        "riassunto": "Il progetto per Acciaierie d'Italia prevede una prima fase da 2,8 miliardi di euro per la realizzazione di un nuovo forno elettrico integrato con tecnologia ESP. L'intervento punta a garantire la decarbonizzazione e la continuità industriale del polo siderurgico.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1567,8 +1601,8 @@
         "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
       },
       {
-        "titolo": "StMicroelectronics potenzia la rete italiana della ricerca",
-        "riassunto": "Il gruppo italo-francese dei semiconduttori espande i propri centri e la cooperazione universitaria in Italia per rafforzare la leadership tecnologica sui chip ad alta efficienza.",
+        "titolo": "STMicroelectronics amplia la presenza della ricerca e sviluppo in Italia",
+        "riassunto": "Il colosso italo-francese dei semiconduttori rafforza i propri laboratori e le partnership accademiche nazionali per sostenere la competitività tecnologica. L'operazione mira ad accelerare l'innovazione sui microchip di potenza e sui componenti per l'automotive.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1576,8 +1610,8 @@
         "link": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
       },
       {
-        "titolo": "Canale di Suez: sale il traffico commerciale e scendono i costi dei noli",
-        "riassunto": "Un report Coface segnala la ripresa dei passaggi attraverso Suez a tre anni dalle crisi marittime, con un impatto deflazionistico atteso sulla catena globale delle forniture.",
+        "titolo": "Canale di Suez: crescono i transiti e si profila un ribasso dei noli",
+        "riassunto": "Secondo un report di Coface, i passaggi commerciali lungo la direttrice del Mar Rosso mostrano segnali di ripresa con un conseguente alleggerimento dei costi di spedizione marittima. La riduzione delle tariffe cargo potrebbe attenuare i costi di importazione per le imprese europee.",
         "categoria": "Economia",
         "area": "Europa / Mondo",
         "sentiment": "Positivo",
@@ -1585,26 +1619,26 @@
         "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
       },
       {
-        "titolo": "Nucleare, filiera italiana pronta con 500 imprese per la svolta",
-        "riassunto": "Secondo le stime di settore, centinaia di aziende italiane sono pronte a sostenere una roadmap decennale sulla produzione energetica pulita in attesa del quadro legislativo 2027.",
+        "titolo": "Sviluppo Mezzogiorno: autorizzati 660 milioni di euro per la ZES a Caserta",
+        "riassunto": "Confindustria Caserta evidenzia l'avvio di cospicui investimenti produttivi agevolati dalla Zona Economica Speciale Unica, sollecitando la tutela dei fondi europei di coesione. L'afflusso di capitali sosterrà la capacità industriale e occupazionale del territorio.",
         "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
-      },
-      {
-        "titolo": "Zes Mezzogiorno: a Caserta sbloccati investimenti per 660 milioni",
-        "riassunto": "La Zona Economica Speciale Unica attiva progetti industriali strategici in Campania, alimentando lo sviluppo produttivo del Sud a dispetto delle incertezze sui fondi di coesione.",
-        "categoria": "Politica Essenziale",
         "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
       },
       {
-        "titolo": "Fonderie italiane in frenata nel terzo trimestre per incertezza e costi energetici",
-        "riassunto": "L'indagine Assofond rileva una flessione di volumi e ricavi dovuta ai costi energetici ancora elevati, sebbene le aspettative imprenditoriali per il 2027 mostrino tenuta.",
+        "titolo": "Filiera nucleare: fino a 500 imprese italiane pronte per il rilancio",
+        "riassunto": "Uno studio di settore stima che il tessuto industriale italiano disponga già delle competenze per partecipare attivamente alla filiera dei reattori di nuova generazione. Per raggiungere l'obiettivo produttivo entro un decennio si richiede una roadmap legislativa chiara a partire dal 2027.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+      },
+      {
+        "titolo": "Settore fonderie: produzione e ricavi in calo nel terzo trimestre",
+        "riassunto": "I dati congiunturali elaborati da Assofond registrano una contrazione dei volumi produttivi imputabile alla debolezza della domanda e all'incertezza sui costi dell'energia. Ciononostante, gli imprenditori mantengono aspettative favorevoli per una ripresa dell'attività nel 2027.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Negativo",
@@ -1612,8 +1646,8 @@
         "link": "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC"
       },
       {
-        "titolo": "Banca MPS, accordo sindacale: premio di risultato sale a 2.500 euro",
-        "riassunto": "L'intesa siglata tra i vertici di Monte dei Paschi e le organizzazioni sindacali aumenta di mille euro il bonus per 16.500 dipendenti, confermando la solida ripresa reddituale dell'istituto.",
+        "titolo": "Banca MPS: accordo sindacale sul premio di risultato fino a 2.500 euro",
+        "riassunto": "L'istituto di credito senese ha definito un'intesa che incrementa il bonus per 16.500 dipendenti di mille euro rispetto all'anno precedente. La misura riflette il miglioramento della redditività operativa e della solidità patrimoniale della banca.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
@@ -1621,17 +1655,17 @@
         "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
       },
       {
-        "titolo": "Autostrade, al via Flowais per i rimborsi automatici agli automobilisti",
-        "riassunto": "Le concessionarie lanciano il portale operativo unificato per monitorare i disagi della rete e richiedere i rimborsi tariffari a partire da fine gennaio 2027.",
+        "titolo": "Infrastrutture autostradali: arriva Flowais per le richieste di rimborso",
+        "riassunto": "Le concessionarie autostradali hanno attivato un portale digitale unitario per rendere trasparente la gestione dei reclami e degli indennizzi per i viaggiatori a decorrere da inizio 2027. L'iniziativa punta a semplificare i risarcimenti per disservizi e cantieri sulla rete.",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Neutro",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC"
       },
       {
-        "titolo": "Discovery Media, Massimo Ghedini lascia la guida della concessionaria",
-        "riassunto": "Avvicendamento al vertice della struttura pubblicitaria del gruppo televisivo Warner Bros Discovery al termine di una fase di espansione sul mercato italiano.",
+        "titolo": "Discovery Media: cambio al vertice con l'uscita di Massimo Ghedini",
+        "riassunto": "La concessionaria pubblicitaria del gruppo televisivo registra un avvicendamento al comando dopo gli anni di crescita della raccolta e consolidamento sul mercato italiano. La mossa prelude a un riassetto strategico per intercettare i nuovi trend dell'advertising digitale.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1639,17 +1673,8 @@
         "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
       },
       {
-        "titolo": "Sky Wifi raggiunge 1 milione di utenze fisse e rafforza i contenuti di Tv8",
-        "riassunto": "La divisione broadband di Sky consolida quote di mercato nella connettività ultralarga in Italia accelerando contestualmente gli investimenti sui palinsesti televisivi in chiaro.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
-      },
-      {
-        "titolo": "Società Igea mette a valore un patrimonio immobiliare di 3.700 beni",
-        "riassunto": "Parte il piano di valorizzazione e rigenerazione di migliaia di terreni e fabbricati storici e industriali dismessi gestiti dalla società in bonifica.",
+        "titolo": "Patrimonio pubblico: la società Igea valorizza 3.700 immobili e terreni",
+        "riassunto": "La società ha avviato il censimento e il piano di dismissione e riqualificazione per un ampio compendio immobiliare composto da aree ex minerarie, strutture storiche e terreni. L'operazione punta a rigenerare asset territoriali attraendo nuovi capitali privati.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
@@ -1657,88 +1682,74 @@
         "link": "https://www.ilsole24ore.com/art/dai-terreni-palazzine-societa-igea-patrimonio-immobiliare-3700-pezzi-AJPPAOrC"
       },
       {
-        "titolo": "Settore media e adv: revisione delle strategie e stop ai contenuti fotocopia",
-        "riassunto": "Il comparto pubblicitario e della comunicazione riorienta i budget verso campagne mirate e qualità per contrastare l'eccesso di offerta e il calo dell'attenzione del pubblico.",
-        "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
+        "titolo": "Sky Wifi raggiunge 1 milione di utenze e amplia l'offerta commerciale",
+        "riassunto": "La divisione telecomunicazioni di Sky consolida le quote di mercato nella connettività ultralarga fissa in Italia raggiungendo il traguardo del milione di clienti residenziali. La crescita testimonia la forte concorrenza tra operatori televisivi e telco nelle offerte convergenti.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/e-l-ora-selezione-comunicazione-taglia-contenuti-fotocopia-AJJ1efgC"
+        "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
       }
     ],
     "operazioni_evidenza": [
       {
-        "societa": "Gruppo Arvedi / Acciaierie d'Italia (ex Ilva)",
+        "societa": "Acciaierie d'Italia (ex Ilva) / Gruppo Arvedi",
         "tipo": "Strategia / Governance",
-        "titolo": "Piano industriale e di rilancio da 5,8 miliardi di euro",
-        "dettagli": "L'operazione prevede una prima fase da 2,8 miliardi per l'introduzione di forni elettrici a tecnologia proprietaria ESP per rilanciare la competitività siderurgica nazionale.",
+        "titolo": "Piano industriale per l'ex Ilva con investimenti fino a 5,8 miliardi",
+        "dettagli": "Il piano articolato da Arvedi stanzia una prima tranche di 2,8 miliardi di euro per la transizione verso forni elettrici e tecnologia ESP integrata. L'intervento è cruciale per la salvaguardia produttiva della siderurgia strategica nazionale.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
       },
       {
         "societa": "STMicroelectronics",
         "tipo": "Strategia / Governance",
-        "titolo": "Rafforzamento della presenza e della rete R&S in Italia",
-        "dettagli": "Espansione delle sedi di ricerca e delle partnership universitarie per consolidare la leadership nel silicio e nella microelettronica avanzata.",
+        "titolo": "Potenziamento dei poli di ricerca e innovazione in Italia",
+        "dettagli": "Il gruppo leader nei chip intensifica la presenza dei propri laboratori di ricerca sul territorio italiano attraverso nuove sedi e accordi con atenei. L'investimento consolida il posizionamento europeo nella catena dei semiconduttori avanzati.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/stmicroelectronics-potenzia-rete-italiana-ricerca-AJVN9HqC"
       },
       {
-        "societa": "Banca Monte dei Paschi di Siena",
+        "societa": "Banca Monte dei Paschi di Siena (MPS)",
         "tipo": "Strategia / Governance",
-        "titolo": "Accordo sindacale sul premio di risultato a 2.500 euro",
-        "dettagli": "L'intesa assegna un incremento di 1.000 euro per dipendente, sancendo il pieno recupero della redditività operativa del gruppo bancario senese.",
+        "titolo": "Intesa sindacale per l'aumento del premio di risultato a 2.500 euro",
+        "dettagli": "L'accordo riconosce un incremento di 1.000 euro nel bonus per tutti i 16.500 dipendenti del gruppo bancario. La decisione riflette il consistente recupero di margini e profittabilità raggiunto dall'istituto.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
       },
       {
-        "societa": "Warner Bros Discovery / Discovery Media",
+        "societa": "Discovery Media",
         "tipo": "Strategia / Governance",
-        "titolo": "Uscita del Managing Director Massimo Ghedini",
-        "dettagli": "Cambio di leadership alla guida della raccolta pubblicitaria del network radiotelevisivo dopo il completamento della fase di espansione sul mercato italiano.",
+        "titolo": "Avvicendamento al vertice: Massimo Ghedini lascia la concessionaria",
+        "dettagli": "Si conclude la guida manageriale di Massimo Ghedini a capo della struttura pubblicitaria del gruppo Discovery in Italia. L'avvicendamento si colloca in una fase di profonda trasformazione del mercato pubblicitario tra lineare e streaming.",
         "impatto_atteso": "Neutro",
         "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Prossimi giorni",
-        "area": "USA",
-        "evento": "Monitoraggio condizioni di liquidità e tasso effettivo Fed Funds",
-        "importanza": "Alta",
-        "perche_conta": "Un tasso Fed Funds stabile al 4,14% condiziona l'appetito per il rischio globale e la traiettoria del dollaro."
-      },
-      {
-        "periodo": "Prossimi giorni",
-        "area": "Eurozona",
-        "evento": "Rilevazioni indici di fiducia economica e manifatturiera di fine anno",
-        "importanza": "Alta",
-        "perche_conta": "I dati forniranno indicazioni sulla velocità del rallentamento industriale e sulle future mosse di allentamento della BCE."
-      },
-      {
-        "periodo": "Prossima settimana",
-        "area": "Mondo",
-        "evento": "Aggiornamento indici dei noli marittimi e traffico Suez-Mar Rosso",
-        "importanza": "Media",
-        "perche_conta": "La normalizzazione dei costi logistici impatta direttamente le aspettative sull'inflazione 'goods' a livello globale."
-      },
-      {
-        "periodo": "Questa settimana",
+        "periodo": "Fine gennaio 2027",
         "area": "Italia",
-        "evento": "Stato di avanzamento cantieri e autorizzazioni ZES Unica",
+        "evento": "Avvio operativo della piattaforma Flowais per i rimborsi autostradali",
         "importanza": "Media",
-        "perche_conta": "L'effettiva esecuzione della spesa per investimenti produttivi sostiene la crescita del PIL nelle aree periferiche."
+        "perche_conta": "Segna l'entrata in vigore del sistema unitario per i reclami sui disservizi della rete in concessione per i viaggiatori del nuovo anno."
+      },
+      {
+        "periodo": "Prossime settimane",
+        "area": "Mondo",
+        "evento": "Verifica della trasmissione del rialzo tassi Bank of Japan sul mercato obbligazionario",
+        "importanza": "Alta",
+        "perche_conta": "L'aumento dei tassi nipponici incide sui flussi globali di capitale e sulle posizioni speculative in carry trade sullo yen."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Il sentiment complessivo sull'azionario rimane marcatamente positivo alla luce della discesa del VIX sotto i 18 punti e dei record stabiliti da S&P 500 e Nasdaq. I gestori mantengono un'esposizione favorevole al comparto tech e bancario, pur monitorando possibili prese di beneficio in vista della chiusura dell'esercizio.",
-      "tassi_banche_centrali": "Il mercato prezza una politica monetaria prudente con un costo del denaro USA al 4,14% che lascia spazio a manovre accomodanti solo in caso di deterioramento dell'occupazione. Per l'Eurozona le attese restano orientate a un graduale sostegno all'economia reale, compatibilmente con la traiettoria di rientro dell'inflazione core.",
-      "valute_materie_prime": "Il biglietto verde si mantiene solido favorendo la tenuta dell'area 1,0650 su EUR/USD e spingendo verso l'alto USD/JPY oltre 161,50. Sul comparto commodity, l'oro e l'argento scontano una fase di consolidamento discendente condizionata dal minor appeal dei beni rifugio a fronte del calo della volatilità sistemica."
+      "indici_azioni": "Il sentiment sui mercati azionari rimane marcatamente costruttivo, sorretto dalla resilienza degli utili societari e dalla rinnovata spinta sui titoli tech legati all'intelligenza artificiale. I principali rischi per gli indici risiedono nella tenuta dei multipli di valutazione e nell'eventuale ripresa di pressioni sui costi energetici e industriali.",
+      "tassi_banche_centrali": "Gli operatori incorporano uno scenario in cui i tassi di riferimento rimarranno su livelli restrittivi più a lungo per prevenire ritorni inflattivi nel 2027. La Federal Reserve e la BCE mantengono un approccio strettamente vincolato all'evoluzione dei dati, mentre la Bank of Japan persegue la normalizzazione monetaria.",
+      "valute_materie_prime": "Il biglietto verde si mantiene forte sostenuto dal differenziale di rendimento, confinando l'euro sotto quota 1,07 e condizionando le coppie con lo yen. L'oro e i metalli preziosi registrano prese di beneficio nel breve termine ma conservano una solida domanda di fondo a fini di copertura strategica."
     },
     "concetto_del_giorno": {
-      "termine": "Noli Marittimi e Inflazione Importata (Freight Cost Inflation)",
-      "spiegazione": "I noli marittimi rappresentano il prezzo applicato per il trasporto marittimo di container e merci sfuse su scala transoceanica. Variazioni marcate di questi tassi tariffari influenzano la componente dei costi marginali della catena logistica internazionale e si trasmettono rapidamente ai prezzi dei beni intermedi e finali. In un quadro di shock della supply chain, l'aumento dei noli agisce come uno shock d'offerta negativo con effetti inflattivi sull'indice dei prezzi al consumo.",
-      "collegamento_oggi": "Il dato sull'incremento del traffico nel canale di Suez analizzato da Coface anticipa un calo strutturale dei noli, mitigando i timori di nuova inflazione importata per l'Europa."
+      "termine": "Carry Trade Valutario",
+      "spiegazione": "Strategia d'investimento finanziario che consiste nel prendere a prestito capitali in una valuta caratterizzata da bassi tassi d'interesse (valuta di funding, come storicamente lo yen) per impiegarli in attività denominate in una divisa con rendimenti attesi superiori. Il rendimento della strategia deriva dal differenziale dei tassi al netto delle oscillazioni del tasso di cambio. Tuttavia, una stretta monetaria imprevista da parte della banca centrale del paese di funding può innescare un rapido apprezzamento della divisa, costringendo gli investitori a chiudere le posizioni e generando turbolenze sui mercati internazionali.",
+      "collegamento_oggi": "La decisione della Bank of Japan di alzare ulteriormente i tassi d'interesse riduce il differenziale rispetto a dollaro ed euro, inducendo un riaggiustamento del carry trade globale che ha influenzato i corsi di cross valutari come EUR/JPY (172,30) e USD/JPY (161,50)."
     },
     "ai_ok": true
   }
