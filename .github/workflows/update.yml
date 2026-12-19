@@ -1,24 +1,25 @@
-name: Aggiorna Dashboard Macro e News AI
+name: Aggiorna Dashboard Macro
 
 on:
   schedule:
-    # 1. Mercati, Tassi & Meteo: ogni 30 minuti
-    - cron: "*/30 * * * *"
-    # 2. Tematici giornalieri (AI, Scienza, Agricoltura, Energia): ogni giorno alle 06:30 UTC (07:30 IT)
-    - cron: "30 6 * * *"
-    # 3. Normative, Fisco & Bandi Veneto: ogni lunedì alle 07:00 UTC (08:00 IT)
-    - cron: "0 7 * * 1"
+    # fast: ogni 30 minuti (0 chiamate AI)
+    - cron: '*/30 * * * *'
+    # daily: ogni giorno alle 06:30 UTC (4 chiamate AI)
+    - cron: '30 6 * * *'
+    # weekly: ogni lunedì alle 07:00 UTC (2 chiamate AI)
+    - cron: '0 7 * * 1'
   workflow_dispatch:
     inputs:
       mode:
-        description: "Modalità aggiornamento (fast, daily, weekly, all)"
-        required: false
-        default: "all"
-
-      workflow_dispatch:
-
-
-    # Consente avvio manuale dalla scheda Actions di GitHub
+        description: "Modalità di aggiornamento"
+        required: true
+        default: "fast"
+        type: choice
+        options:
+          - fast
+          - daily
+          - weekly
+          - all
 
 permissions:
   contents: write
@@ -35,24 +36,19 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
 
       - name: Installa dipendenze
         run: |
-          python -m pip install --upgrade pip
+          pip install --upgrade pip
           pip install -r requirements.txt
-
-      - name: Esegui raccolta dati e filtro AI
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python build_dashboard.py
 
       - name: Esegui build_dashboard.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ github.event.inputs.mode || 'all' }}"
+            MODE="${{ github.event.inputs.mode || 'fast' }}"
           elif [ "${{ github.event.schedule }}" = "0 7 * * 1" ]; then
             MODE="weekly"
           elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then
@@ -60,18 +56,19 @@ jobs:
           else
             MODE="fast"
           fi
+
           echo "Modalità attiva: $MODE"
-          python build_dashboard.py --mode "$MODE"
+          python -u build_dashboard.py --mode "$MODE"
 
-
-      - name: Commit e push di data.json se aggiornato
+      - name: Commit e push dei file JSON aggiornati
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add data*.json
-          if git diff --staged --quiet; then
-            echo "Nessuna modifica in data.json"
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica ai JSON da committare."
           else
-            git commit -m "Aggiorna data.json [skip ci]"
+            git commit -m "Aggiornamento dati dashboard (${{ github.event_name }})"
             git push
           fi
