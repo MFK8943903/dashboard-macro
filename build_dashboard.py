@@ -800,8 +800,9 @@ Notizie grezze:
 
     resp = None
     ultimo_err = None
+    quota_esaurita = False
 
-    for tentativo in range(4):
+    for tentativo in range(3):
         try:
             resp = client.models.generate_content(
                 model=GEMINI_MODEL,
@@ -813,22 +814,42 @@ Notizie grezze:
             ultimo_err = e
             codice = getattr(e, "code", None)
             msg = str(e)
+            msg_low = msg.lower()
+
+            is_daily_quota = (
+                codice == 429
+                and (
+                    "per day limit exceeded" in msg_low
+                    or "quota exceeded" in msg_low
+                    or "resource_exhausted" in msg_low
+                )
+            )
+            if is_daily_quota:
+                quota_esaurita = True
+                print(f"[{tema}] Quota giornaliera 429 esaurita su {GEMINI_MODEL}, nessun retry.", flush=True)
+                break
+
             is_transient = (
-                codice in (429, 500, 503, 504)
+                codice in (500, 503, 504)
                 or "503" in msg
                 or "UNAVAILABLE" in msg
-                or "429" in msg
-                or "RESOURCE_EXHAUSTED" in msg
             )
             if not is_transient:
                 raise
+
             attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
-            print(f"[{tema}] {GEMINI_MODEL} temporaneamente non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...")
+            print(f"[{tema}] {GEMINI_MODEL} non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...", flush=True)
             time.sleep(attesa)
 
     if resp is None:
-        print(f"[{tema}] Chiamata AI fallita su {GEMINI_MODEL} ({ultimo_err}), uso fallback vuoto.")
-        return {"quadro_giornata": f"Servizio AI temporaneamente non disponibile per {tema}.", "notizie": []}
+        stato = "Quota giornaliera AI esaurita" if quota_esaurita else "Servizio AI temporaneamente non disponibile"
+        print(f"[{tema}] Chiamata AI fallita su {GEMINI_MODEL} ({ultimo_err}).", flush=True)
+        return {
+            "ai_ok": False,
+            "stato_ai": stato,
+            "quadro_giornata": f"{stato} per {tema}.",
+            "notizie": [],
+        }
 
     testo = (resp.text or "").strip()
     if testo.startswith("```"):
@@ -837,17 +858,37 @@ Notizie grezze:
     try:
         data = json.loads(testo)
         if not isinstance(data, dict):
-            return {"quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
+            return {"ai_ok": False, "stato_ai": "Risposta AI non valida", "quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
         if "notizie" not in data or not isinstance(data["notizie"], list):
             data["notizie"] = []
+        data["ai_ok"] = True
+        data["stato_ai"] = "ok"
         return data
     except Exception:
-        return {"quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
+        return {"ai_ok": False, "stato_ai": "Errore parsing AI", "quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
+
+# ==============================================================================
+# ==============================================================================
+
+
+
+def carica_json_esistente(path: str) -> dict | None:
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else None
+    except Exception:
+        return None
+
 
 
 # ==============================================================================
 # 8. ESECUZIONE E SALVATAGGIO IN data.json
 # ==============================================================================
+
+
 
 
 def main() -> None:
@@ -859,18 +900,63 @@ def main() -> None:
     now_utc = datetime.now(timezone.utc)
     now_rome = now_utc.astimezone(ZoneInfo(TIMEZONE))
     oggi_str = now_rome.strftime("%Y-%m-%d")
+    aggiornato_roma_str = now_rome.strftime("%d/%m/%Y %H:%M")
+
 
     giorni_it = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
     weekday_idx = now_rome.weekday()
     giorno_settimana_it = giorni_it[weekday_idx]
     is_weekend = weekday_idx in (5, 6)
 
+    def esegui_jobs_tematici(jobs, label):
+    for filename, tema, feeds, cats in jobs:
+        print(f"[{tema}] Fetch RSS...", flush=True)
+        raw = fetch_rss_news(feeds, max_items=35)
+        print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
+        dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
+
+        prev = carica_json_esistente(filename)
+        if dati.get("ai_ok") or prev is None:
+            payload = {
+                "aggiornato_alle": now_utc.isoformat(),
+                "aggiornato_roma": aggiornato_roma_str,
+                "tema": tema,
+                **dati,
+            }
+            with open(filename, "w", encoding="utf-8") as f:
+                json.dump(payload, f, ensure_ascii=False, indent=2)
+            print(f"Aggiornato {filename} ({aggiornato_roma_str})", flush=True)
+        else:
+            print(
+                f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai')})",
+                flush=True,
+            )
+        time.sleep(2)
+
+
+
     # 1. FAST: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
-    if mode in ("fast", "all"):
-        meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
-        tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
-        indici = fetch_market_indices(MARKET_INDICES)
-        watchlist = fetch_watchlist(WATCHLIST_TICKERS)
+  if mode in ("fast", "all"):
+    prev_data = carica_json_esistente("data.json") or {}
+    meteo = fetch_meteo(ALONTE_LAT, ALONTE_LON, TIMEZONE)
+    tassi = fetch_tassi_e_reali(FRED_RATES_SERIES, FRED_INFLATION_SERIES)
+    indici = fetch_market_indices(MARKET_INDICES)
+    watchlist = fetch_watchlist(WATCHLIST_TICKERS)
+
+    if mode == "fast":
+        # Niente chiamata Gemini in fast per rispettare i 20 RPD del Free Tier
+        ai_output = prev_data.get("news_ai") or {
+            "quadro_punti": [],
+            "riepilogo_settimana": None,
+            "notizie": [],
+            "operazioni_evidenza": [],
+            "appuntamenti_macro": [],
+            "aspettative_mercato": {},
+            "concetto_del_giorno": {},
+        }
+        news_ai_aggiornato_alle = prev_data.get("news_ai_aggiornato_alle")
+        news_ai_aggiornato_roma = prev_data.get("news_ai_aggiornato_roma")
+    else:
         raw_news = fetch_rss_news(RSS_FEEDS, max_items=MAX_RAW_ITEMS)
         market_context = build_market_context_summary(indici, tassi, watchlist)
         ai_output = analizza_con_gemini(
@@ -880,21 +966,30 @@ def main() -> None:
             is_weekend=is_weekend,
             market_context=market_context,
         )
-        output = {
-            "aggiornato_alle": now_utc.isoformat(),
-            "giorno_settimana": giorno_settimana_it,
-            "is_weekend": is_weekend,
-            "soglia_alert_pct": ALERT_THRESHOLD_PCT,
-            "meteo": meteo,
-            "tassi": tassi,
-            "indici": indici,
-            "watchlist": watchlist,
-            "news_ai": ai_output,
-        }
-        with open("data.json", "w", encoding="utf-8") as f:
-            json.dump(output, f, ensure_ascii=False, indent=2)
-        print("Aggiornato data.json (mode fast)")
-        time.sleep(2)
+        news_ai_aggiornato_alle = now_utc.isoformat()
+        news_ai_aggiornato_roma = aggiornato_roma_str
+
+    output = {
+        "aggiornato_alle": now_utc.isoformat(),
+        "aggiornato_roma": aggiornato_roma_str,
+        "mercati_aggiornato_roma": aggiornato_roma_str,
+        "meteo_aggiornato_roma": aggiornato_roma_str,
+        "news_ai_aggiornato_alle": news_ai_aggiornato_alle,
+        "news_ai_aggiornato_roma": news_ai_aggiornato_roma,
+        "giorno_settimana": giorno_settimana_it,
+        "is_weekend": is_weekend,
+        "soglia_alert_pct": ALERT_THRESHOLD_PCT,
+        "meteo": meteo,
+        "tassi": tassi,
+        "indici": indici,
+        "watchlist": watchlist,
+        "news_ai": ai_output,
+    }
+    with open("data.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+    print(f"Aggiornato data.json (mode={mode}, AI={'no' if mode == 'fast' else 'si'})", flush=True)
+    time.sleep(2)
+
 
     # 2. DAILY: AI, Scienza, Agricoltura, Energia
     if mode in ("daily", "all"):
@@ -904,15 +999,7 @@ def main() -> None:
             ("data_agricoltura.json", "Agricoltura & Viticoltura", RSS_AGRICOLTURA, ["Viticoltura & Vino", "Fitofarmaci & Difesa", "Mercati Agricoli", "Agritech"]),
             ("data_energia.json", "Energia, Fotovoltaico & Agrivoltaico", RSS_ENERGIA, ["Prezzi PUN/PSV", "Fotovoltaico", "Agrivoltaico", "Incentivi & CER"]),
         ]
-        for filename, tema, feeds, cats in daily_jobs:
-            print(f"[{tema}] Fetch RSS...", flush=True)
-            raw = fetch_rss_news(feeds, max_items=35)
-            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
-            dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
-            with open(filename, "w", encoding="utf-8") as f:
-                json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
-            print(f"Aggiornato {filename}", flush=True)
-            time.sleep(2)
+        esegui_jobs_tematici(daily_jobs, "daily")
 
     # 3. WEEKLY: Normative/Fisco e Bandi Veneto
     if mode in ("weekly", "all"):
@@ -920,15 +1007,7 @@ def main() -> None:
             ("data_normative.json", "Normative & Fisco", RSS_NORMATIVE, ["Regime Forfettario", "IVA & Fisco Agricolo", "PAC & IAP", "Circolari AdE"]),
             ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"]),
         ]
-        for filename, tema, feeds, cats in weekly_jobs:
-            print(f"[{tema}] Fetch RSS...", flush=True)
-            raw = fetch_rss_news(feeds, max_items=35)
-            print(f"[{tema}] Analisi Gemini ({len(raw)} notizie)...", flush=True)
-            dati = analizza_sezione_tematica(raw, tema=tema, categorie_ammesse=cats, oggi_str=oggi_str)
-            with open(filename, "w", encoding="utf-8") as f:
-                json.dump({"aggiornato_alle": now_utc.isoformat(), "tema": tema, **dati}, f, ensure_ascii=False, indent=2)
-            print(f"Aggiornato {filename}", flush=True)
-            time.sleep(2)
+       esegui_jobs_tematici(weekly_jobs, "weekly")
 
 if __name__ == "__main__":
   main()
