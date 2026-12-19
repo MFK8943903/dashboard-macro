@@ -1,5 +1,10 @@
 {
-  "aggiornato_alle": "2026-12-19T07:20:50.511348+00:00",
+  "aggiornato_alle": "2026-12-19T08:51:12.652070+00:00",
+  "aggiornato_roma": "19/12/2026 09:51",
+  "mercati_aggiornato_roma": "19/12/2026 09:51",
+  "meteo_aggiornato_roma": "19/12/2026 09:51",
+  "news_ai_aggiornato_alle": null,
+  "news_ai_aggiornato_roma": null,
   "giorno_settimana": "Sabato",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
@@ -11,18 +16,18 @@
     },
     "attuale": {
       "temperatura_c": 8.6,
-      "percepita_c": 6.8,
-      "umidita_pct": 92,
+      "percepita_c": 7.5,
+      "umidita_pct": 95,
       "pioggia_mm": 0.0,
-      "vento_kmh": 8.0,
-      "weather_code": 3
+      "vento_kmh": 3.3,
+      "weather_code": 45
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-19",
-        "temp_min": 8.4,
-        "temp_max": 10.3,
-        "precipitazioni_mm": 10.3,
+        "temp_min": 8.3,
+        "temp_max": 10.4,
+        "precipitazioni_mm": 9.3,
         "prob_pioggia_pct": 98,
         "weather_code": 80
       },
@@ -30,7 +35,7 @@
         "data": "2026-12-20",
         "temp_min": 8.8,
         "temp_max": 11.1,
-        "precipitazioni_mm": 33.2,
+        "precipitazioni_mm": 34.5,
         "prob_pioggia_pct": 98,
         "weather_code": 95
       },
@@ -78,11 +83,36 @@
         "nome": "Fed Funds Rate",
         "area": "USA",
         "nota": "Tasso effettivo Federal Reserve",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
+        "valore_pct": 4.14,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-17",
+        "storico_breve": [
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.88,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          3.89,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14,
+          4.14
+        ],
+        "errore": null
       },
       {
         "id": "IRLTLT01ITM156N",
@@ -111,11 +141,36 @@
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+        "valore_pct": 4.99,
+        "variazione_pt": 0.09,
+        "data_rilevazione": "2026-12-17",
+        "storico_breve": [
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.04,
+          4.92,
+          4.92,
+          4.91,
+          4.85,
+          4.94,
+          4.93,
+          5.06,
+          5.07,
+          5.08,
+          5.01,
+          5.01,
+          5.01,
+          4.92,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.9,
+          4.99
+        ],
+        "errore": null
       }
     ],
     "spread_btp_bund_bps": null,
@@ -131,10 +186,10 @@
       {
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
-        "tasso_nominale_pct": null,
-        "inflazione_yoy_pct": null,
-        "data_inflazione": null,
-        "tasso_reale_pct": null
+        "tasso_nominale_pct": 4.14,
+        "inflazione_yoy_pct": 3.73,
+        "data_inflazione": "2026-11-01",
+        "tasso_reale_pct": 0.41
       }
     ]
   },
@@ -681,20 +736,16 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.545,
-      "variazione_pct": 2.21,
-      "variazione_assoluta": 0.12,
+      "prezzo": 5.611,
+      "variazione_pct": 1.19,
+      "variazione_assoluta": 0.066,
       "valuta": "EUR",
-      "capitalizzazione": 97076852570.688,
+      "capitalizzazione": 97076853626.66748,
       "volume": 171391182,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-06",
-          "chiusura": 5.9467
-        },
         {
           "data": "2026-11-09",
           "chiusura": 6.1161
@@ -810,6 +861,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 5.545
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 5.611
         }
       ],
       "errore": null
