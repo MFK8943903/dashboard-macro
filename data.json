@@ -1,5 +1,5 @@
 {
-  "aggiornato_alle": "2026-12-19T01:57:58.069239+00:00",
+  "aggiornato_alle": "2026-12-19T07:20:50.511348+00:00",
   "giorno_settimana": "Sabato",
   "is_weekend": true,
   "soglia_alert_pct": 2.0,
@@ -10,52 +10,52 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 9.2,
+      "temperatura_c": 8.6,
       "percepita_c": 6.8,
-      "umidita_pct": 93,
+      "umidita_pct": 92,
       "pioggia_mm": 0.0,
-      "vento_kmh": 13.2,
-      "weather_code": 61
+      "vento_kmh": 8.0,
+      "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-19",
-        "temp_min": 8.0,
-        "temp_max": 9.8,
-        "precipitazioni_mm": 3.6,
+        "temp_min": 8.4,
+        "temp_max": 10.3,
+        "precipitazioni_mm": 10.3,
         "prob_pioggia_pct": 98,
         "weather_code": 80
       },
       {
         "data": "2026-12-20",
-        "temp_min": 8.2,
-        "temp_max": 10.8,
-        "precipitazioni_mm": 20.68,
+        "temp_min": 8.8,
+        "temp_max": 11.1,
+        "precipitazioni_mm": 33.2,
         "prob_pioggia_pct": 98,
         "weather_code": 95
       },
       {
         "data": "2026-12-21",
-        "temp_min": 4.0,
-        "temp_max": 9.4,
-        "precipitazioni_mm": 4.4,
-        "prob_pioggia_pct": 23,
+        "temp_min": 4.1,
+        "temp_max": 10.3,
+        "precipitazioni_mm": 4.2,
+        "prob_pioggia_pct": 43,
         "weather_code": 95
       },
       {
         "data": "2026-12-22",
-        "temp_min": 2.2,
-        "temp_max": 8.0,
-        "precipitazioni_mm": 1.7,
-        "prob_pioggia_pct": 38,
-        "weather_code": 61
+        "temp_min": 2.0,
+        "temp_max": 9.5,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 28,
+        "weather_code": 45
       },
       {
         "data": "2026-12-23",
-        "temp_min": 5.3,
-        "temp_max": 12.6,
-        "precipitazioni_mm": 1.0,
-        "prob_pioggia_pct": 40,
+        "temp_min": 5.2,
+        "temp_max": 11.7,
+        "precipitazioni_mm": 0.8,
+        "prob_pioggia_pct": 28,
         "weather_code": 61
       }
     ]
@@ -78,36 +78,11 @@
         "nome": "Fed Funds Rate",
         "area": "USA",
         "nota": "Tasso effettivo Federal Reserve",
-        "valore_pct": 4.14,
-        "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-17",
-        "storico_breve": [
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.88,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          3.89,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14,
-          4.14
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF"
       },
       {
         "id": "IRLTLT01ITM156N",
@@ -125,72 +100,22 @@
         "nome": "Bund 10 Anni (Rendimento)",
         "area": "Germania",
         "nota": "Benchmark decennale area Euro",
-        "valore_pct": 3.296,
-        "variazione_pt": -0.12,
-        "data_rilevazione": "2026-11-01",
-        "storico_breve": [
-          2.179,
-          2.484,
-          2.405,
-          2.741,
-          2.51,
-          2.563,
-          2.519,
-          2.631,
-          2.673,
-          2.693,
-          2.618,
-          2.658,
-          2.814,
-          2.807,
-          2.745,
-          2.91,
-          3.001,
-          3.046,
-          2.964,
-          3.07,
-          3.186,
-          3.474,
-          3.416,
-          3.296
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01DEM156N"
       },
       {
         "id": "DGS10",
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": 4.99,
-        "variazione_pt": 0.09,
-        "data_rilevazione": "2026-12-17",
-        "storico_breve": [
-          5.15,
-          5.12,
-          5.1,
-          5.07,
-          5.04,
-          4.92,
-          4.92,
-          4.91,
-          4.85,
-          4.94,
-          4.93,
-          5.06,
-          5.07,
-          5.08,
-          5.01,
-          5.01,
-          5.01,
-          4.92,
-          4.93,
-          4.88,
-          4.86,
-          4.84,
-          4.9,
-          4.99
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
       }
     ],
     "spread_btp_bund_bps": null,
@@ -206,10 +131,10 @@
       {
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
-        "tasso_nominale_pct": 4.14,
-        "inflazione_yoy_pct": 3.73,
-        "data_inflazione": "2026-11-01",
-        "tasso_reale_pct": 0.41
+        "tasso_nominale_pct": null,
+        "inflazione_yoy_pct": null,
+        "data_inflazione": null,
+        "tasso_reale_pct": null
       }
     ]
   },
@@ -218,11 +143,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 49244.0,
-      "variazione_pct": 2.04,
+      "prezzo": 49774.0,
+      "variazione_pct": 1.08,
       "regime_vix": null,
       "storico_breve": [
-        49276.0,
         49294.0,
         49936.0,
         50428.0,
@@ -236,18 +160,18 @@
         49258.0,
         48686.0,
         48261.0,
-        49244.0
+        49244.0,
+        49774.0
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6051.28,
-      "variazione_pct": 1.72,
+      "prezzo": 6120.59,
+      "variazione_pct": 1.15,
       "regime_vix": null,
       "storico_breve": [
-        6089.2,
         6092.09,
         6137.36,
         6210.59,
@@ -261,7 +185,8 @@
         6075.15,
         6008.3,
         5948.72,
-        6051.28
+        6051.28,
+        6120.59
       ]
     },
     {
@@ -345,20 +270,16 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 328.73,
-      "variazione_pct": 0.66,
-      "variazione_assoluta": 2.16,
+      "prezzo": 337.76,
+      "variazione_pct": 2.75,
+      "variazione_assoluta": 9.03,
       "valuta": "USD",
-      "capitalizzazione": 4908389792320.0,
-      "volume": 145365100,
+      "capitalizzazione": 4908389934235.84,
+      "volume": 146100300,
       "min_52w": 245.8435,
       "max_52w": 358.54,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 343.9087
-        },
         {
           "data": "2026-11-06",
           "chiusura": 342.11
@@ -474,6 +395,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 328.73
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 337.76
         }
       ],
       "errore": null
@@ -482,20 +407,16 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 137.77,
-      "variazione_pct": 11.75,
-      "variazione_assoluta": 14.49,
+      "prezzo": 141.22,
+      "variazione_pct": 2.5,
+      "variazione_assoluta": 3.45,
       "valuta": "USD",
-      "capitalizzazione": 3389280000000.0,
-      "volume": 375444553,
+      "capitalizzazione": 3389280029296.875,
+      "volume": 377201600,
       "min_52w": 119.22,
       "max_52w": 238.8582,
       "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 181.3102
-        },
         {
           "data": "2026-11-06",
           "chiusura": 186.3422
@@ -611,6 +532,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 137.77
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 141.22
         }
       ],
       "errore": null
@@ -619,20 +544,16 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 259.43,
-      "variazione_pct": 3.65,
-      "variazione_assoluta": 9.14,
+      "prezzo": 264.38,
+      "variazione_pct": 1.91,
+      "variazione_assoluta": 4.95,
       "valuta": "USD",
-      "capitalizzazione": 2858777505340.28,
-      "volume": 89533887,
+      "capitalizzazione": 2858777558138.8066,
+      "volume": 89609600,
       "min_52w": 198.79,
       "max_52w": 284.02,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-05",
-          "chiusura": 260.21
-        },
         {
           "data": "2026-11-06",
           "chiusura": 259.3
@@ -748,6 +669,10 @@
         {
           "data": "2026-12-17",
           "chiusura": 259.43
+        },
+        {
+          "data": "2026-12-18",
+          "chiusura": 264.38
         }
       ],
       "errore": null
@@ -893,20 +818,16 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0731,
-      "variazione_pct": 0.55,
-      "variazione_assoluta": 0.0059,
+      "prezzo": 1.0669,
+      "variazione_pct": -0.58,
+      "variazione_assoluta": -0.0062,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0672,
+      "min_52w": 1.0669,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-09",
-          "chiusura": 1.1147
-        },
         {
           "data": "2026-11-10",
           "chiusura": 1.1222
@@ -1022,6 +943,10 @@
         {
           "data": "2026-12-18",
           "chiusura": 1.0731
+        },
+        {
+          "data": "2026-12-19",
+          "chiusura": 1.0669
         }
       ],
       "errore": null
@@ -1030,20 +955,16 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.286,
-      "variazione_pct": 0.15,
-      "variazione_assoluta": 0.255,
+      "prezzo": 172.305,
+      "variazione_pct": -0.57,
+      "variazione_assoluta": -0.981,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 173.031,
+      "min_52w": 172.305,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-09",
-          "chiusura": 176.448
-        },
         {
           "data": "2026-11-10",
           "chiusura": 177.295
@@ -1159,6 +1080,10 @@
         {
           "data": "2026-12-18",
           "chiusura": 173.286
+        },
+        {
+          "data": "2026-12-19",
+          "chiusura": 172.305
         }
       ],
       "errore": null
@@ -1304,12 +1229,12 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3675.1001,
-      "variazione_pct": -1.59,
-      "variazione_assoluta": -59.5,
+      "prezzo": 3677.8999,
+      "variazione_pct": -1.52,
+      "variazione_assoluta": -56.7002,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 102032,
+      "volume": 114616,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1432,7 +1357,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 3675.1001
+          "chiusura": 3677.8999
         }
       ],
       "errore": null
@@ -1441,12 +1366,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 43.105,
-      "variazione_pct": -0.5,
-      "variazione_assoluta": -0.217,
+      "prezzo": 42.746,
+      "variazione_pct": -1.33,
+      "variazione_assoluta": -0.576,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 31263,
+      "volume": 84,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1569,7 +1494,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 43.105
+          "chiusura": 42.746
         }
       ],
       "errore": null
@@ -1579,7 +1504,7 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "Analisi AI non disponibile in questo ciclo (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h51.823595918s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21651s'}]}})."
+        "testo": "Analisi AI non disponibile in questo ciclo (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 38m0.500620427s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '2280s'}]}})."
       },
       {
         "ambito": "Macro & Tassi",
@@ -1592,6 +1517,15 @@
     ],
     "riepilogo_settimana": null,
     "notizie": [
+      {
+        "titolo": "Fonderie, frenano produzione e ricavi nel terzo trimestre",
+        "riassunto": "Indagine congiunturale Assofond: pesano incertezza e costi energetici. Ma le imprese rimangono fiduciose per il 2027",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/fonderie-frenano-produzione-e-ricavi-terzo-trimestre-AJ1HjkqC"
+      },
       {
         "titolo": "Pubblicità, Massimo Ghedini lascia Discovery Media",
         "riassunto": "Cambio al vertice della concessionaria pubblicitaria che in questi anni ha avuto il compito di tradurre in ricavi le ambizioni da terzo polo della Tv italiana del gruppo Discovery. Massimo...",
@@ -1692,13 +1626,13 @@
         "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
       },
       {
-        "titolo": "Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti",
-        "riassunto": "L’esposizione economica potenziale può arrivare a 486 mensilità di retribuzione, oltre a oneri contributivi, interessi, rivalutazione monetaria e spese processuali",
+        "titolo": "La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti” - la Repubblica",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5\" target=\"_blank\">La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti”</a>&nbsp;&nbsp;<font col",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC"
+        "fonte": "la Repubblica",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5"
       },
       {
         "titolo": "Bank of Japan alza i tassi e segue Fed e Bce: la stretta globale può continuare - Quotidiano Nazionale",
@@ -1708,15 +1642,6 @@
         "sentiment": "Neutro",
         "fonte": "Quotidiano Nazionale",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5"
-      },
-      {
-        "titolo": "La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti” - la Repubblica",
-        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5\" target=\"_blank\">La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti”</a>&nbsp;&nbsp;<font col",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5"
       },
       {
         "titolo": "L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi - Forbes Italia",
