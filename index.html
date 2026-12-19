@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Macro, Tassi &amp; Mercati — Dashboard</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <script src="[https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js](https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js)"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -25,22 +25,23 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
     }
     .card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.ts-badge {
-  font-size: 0.8rem;
-  color: #555;
-  background: #f1f3f5;
-  border: 1px solid #dde2e7;
-  border-radius: 999px;
-  padding: 2px 10px;
-  white-space: nowrap;
-}
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .ts-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.75rem;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 2px 10px;
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body class="bg-slatebg text-slate-100 min-h-screen antialiased">
@@ -52,10 +53,12 @@
         <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-white">
           Dashboard Macro, Tassi &amp; Mercati
         </h1>
-        <span id="ts-globale" class="ts-badge">Ultimo run: —</span>
-        <p id="last-update" class="text-xs text-slate-400 mt-0.5">
-          In attesa dei dati...
-        </p>
+        <div class="flex flex-wrap items-center gap-2 mt-1">
+          <span id="ts-globale" class="ts-badge">Run: —</span>
+          <p id="last-update" class="text-xs text-slate-400">
+            In attesa dei dati...
+          </p>
+        </div>
       </div>
       <div class="flex items-center gap-2">
         <button
@@ -87,11 +90,13 @@
       <!-- METEO ALONTE -->
       <div class="lg:col-span-5 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
         <div>
-          <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center justify-between gap-2 mb-3">
             <div>
               <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Meteo Locale</span>
               <h2 id="meteo-location" class="text-lg font-semibold text-white">Alonte (VI)</h2>
-              <span id="ts-meteo" class="ts-badge">Meteo: —</span>
+              <div class="mt-1">
+                <span id="ts-meteo" class="ts-badge">Meteo: —</span>
+              </div>
             </div>
             <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
               Open-Meteo
@@ -115,26 +120,51 @@
       <!-- SINTESI GIORNATA AI -->
       <div class="lg:col-span-7 rounded-2xl bg-cardbg border border-bordercard p-5 flex flex-col justify-between">
         <div>
-          <div class="flex items-center justify-between mb-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
             <span class="text-xs uppercase tracking-wider text-emerald-400 font-semibold">Briefing AI</span>
-            <span id="news-count-badge" class="text-xs text-slate-400">0 notizie selezionate</span>
+            <div class="flex items-center gap-2">
+              <span id="ts-ai" class="ts-badge">Sintesi AI: —</span>
+              <span id="news-count-badge" class="text-xs text-slate-400">0 notizie selezionate</span>
+            </div>
           </div>
           <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
-          <p id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <div id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed space-y-2">
             Caricamento sintesi...
-          </p>
+          </div>
         </div>
 
         <!-- LINK RAPIDI ISTITUZIONALI -->
         <div class="mt-4 pt-3 border-t border-bordercard flex flex-wrap items-center gap-2 text-xs">
           <span class="text-slate-400 font-medium">Fonti ufficiali:</span>
-          <a href="https://www.ecb.europa.eu/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">BCE</a>
-          <a href="https://www.federalreserve.gov/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Federal Reserve</a>
-          <a href="https://www.bancaditalia.it/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Banca d'Italia</a>
-          <a href="https://ec.europa.eu/eurostat" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Eurostat</a>
-          <a href="https://www.borsaitaliana.it/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Borsa Italiana</a>
-          <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">FRED Data</a>
+          <a href="[https://www.ecb.europa.eu/](https://www.ecb.europa.eu/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">BCE</a>
+          <a href="[https://www.federalreserve.gov/](https://www.federalreserve.gov/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Federal Reserve</a>
+          <a href="[https://www.bancaditalia.it/](https://www.bancaditalia.it/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Banca d'Italia</a>
+          <a href="[https://ec.europa.eu/eurostat](https://ec.europa.eu/eurostat)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Eurostat</a>
+          <a href="[https://www.borsaitaliana.it/](https://www.borsaitaliana.it/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">Borsa Italiana</a>
+          <a href="[https://fred.stlouisfed.org/](https://fred.stlouisfed.org/)" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 transition">FRED Data</a>
         </div>
+      </div>
+    </section>
+
+    <!-- RIEPILOGO SETTIMANALE WEEKEND (VISIBILE SOLO SABATO/DOMENICA SE PRESENTE) -->
+    <section id="weekend-summary-section" class="hidden rounded-2xl bg-gradient-to-br from-slate-900 via-cardbg to-sky-950/30 border border-sky-800/50 p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Speciale Weekend · Bilancio Settimanale</span>
+          <h2 id="weekend-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">Bilancio della Settimana</h2>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full bg-sky-950/80 text-sky-300 border border-sky-700/60">
+          Mercati chiusi
+        </span>
+      </div>
+
+      <ul id="weekend-points" class="space-y-2 text-sm text-slate-200 list-disc list-inside">
+        <!-- Popolato via JS -->
+      </ul>
+
+      <div class="pt-3 border-t border-slate-800">
+        <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1">Bilancio Mercati</h3>
+        <p id="weekend-markets" class="text-sm text-slate-300 leading-relaxed">—</p>
       </div>
     </section>
 
@@ -148,7 +178,9 @@
             <div>
               <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Politica Monetaria &amp; Obbligazioni</span>
               <h2 class="text-lg font-semibold text-white">Tassi di Riferimento e Rendimenti</h2>
-              <span id="ts-mercati" class="ts-badge">Mercati/FRED: —</span>
+              <div class="mt-1">
+                <span id="ts-mercati" class="ts-badge">Mercati/FRED: —</span>
+              </div>
             </div>
             <div id="spread-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-300">
               Spread BTP-Bund: <strong class="text-white">-- pb</strong>
@@ -485,6 +517,30 @@
       });
     }
 
+    function renderWeekendSummary(data) {
+      const section = document.getElementById('weekend-summary-section');
+      const riepilogo = data?.news_ai?.riepilogo_settimana;
+      if (!data?.is_weekend || !riepilogo) {
+        section.classList.add('hidden');
+        return;
+      }
+
+      section.classList.remove('hidden');
+      document.getElementById('weekend-title').textContent = riepilogo.titolo || 'Bilancio della Settimana';
+
+      const ul = document.getElementById('weekend-points');
+      ul.innerHTML = '';
+      const punti = Array.isArray(riepilogo.punti_chiave) ? riepilogo.punti_chiave : [];
+      punti.forEach((pt) => {
+        const li = document.createElement('li');
+        li.className = 'leading-relaxed';
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+
+      document.getElementById('weekend-markets').textContent = riepilogo.bilancio_mercati || '—';
+    }
+
     function renderTassi(tassiData) {
       const grid = document.getElementById('rates-grid');
       const realGrid = document.getElementById('real-rates-grid');
@@ -807,7 +863,16 @@
       const countBadge = document.getElementById('news-count-badge');
 
       const allNews = Array.isArray(newsAi?.notizie) ? newsAi.notizie : [];
-      summaryEl.textContent = newsAi?.sintesi_giornata || 'Sintesi non disponibile.';
+      const punti = Array.isArray(newsAi?.quadro_punti) ? newsAi.quadro_punti : [];
+
+      if (punti.length > 0) {
+        summaryEl.innerHTML = punti
+          .map((p) => `<p><strong class="text-white">${p.ambito || 'Punto'}:</strong> ${p.testo || ''}</p>`)
+          .join('');
+      } else {
+        summaryEl.textContent = newsAi?.sintesi_giornata || 'Sintesi non disponibile.';
+      }
+
       countBadge.textContent = `${allNews.length} notizie selezionate`;
 
       const filtered = allNews.filter((n) => {
@@ -875,19 +940,20 @@
         const data = await resp.json();
 
         const setText = (id, txt) => {
-  const el = document.getElementById(id);
-  if (el) el.textContent = txt;
-};
+          const el = document.getElementById(id);
+          if (el) el.textContent = txt;
+        };
 
-setText("ts-globale", `Run: ${data.aggiornato_roma || "—"}`);
-setText("ts-mercati", `Mercati/FRED: ${data.mercati_aggiornato_roma || data.aggiornato_roma || "—"}`);
-setText("ts-meteo", `Meteo: ${data.meteo_aggiornato_roma || data.aggiornato_roma || "—"}`);
-setText("ts-ai", `Sintesi AI: ${data.news_ai_aggiornato_roma || "mai aggiornata"}`);
+        setText("ts-globale", `Run: ${data.aggiornato_roma || "—"}`);
+        setText("ts-mercati", `Mercati/FRED: ${data.mercati_aggiornato_roma || data.aggiornato_roma || "—"}`);
+        setText("ts-meteo", `Meteo: ${data.meteo_aggiornato_roma || data.aggiornato_roma || "—"}`);
+        setText("ts-ai", `Sintesi AI: ${data.news_ai_aggiornato_roma || "mai aggiornata"}`);
 
-        
         dashboardData = data;
 
-        if (data.aggiornato_alle) {
+        if (data.aggiornato_roma) {
+          document.getElementById('last-update').textContent = `Ultimo aggiornamento (Roma): ${data.aggiornato_roma}`;
+        } else if (data.aggiornato_alle) {
           const dt = new Date(data.aggiornato_alle);
           const formatted = Number.isNaN(dt.getTime())
             ? data.aggiornato_alle
@@ -897,6 +963,7 @@ setText("ts-ai", `Sintesi AI: ${data.news_ai_aggiornato_roma || "mai aggiornata"
 
         renderIndices(data.indici);
         renderMeteo(data.meteo);
+        renderWeekendSummary(data);
         renderTassi(data.tassi);
         renderAppuntamentiMacro(data.news_ai?.appuntamenti_macro);
         renderWatchlist(data.watchlist);
