@@ -1,0 +1,91 @@
+{
+  "aggiornato_alle": "2026-12-19T01:51:46.593456+00:00",
+  "tema": "Intelligenza Artificiale",
+  "quadro_giornata": "1. Cresce la pressione legale e regolatoria negli Stati Uniti: quattro Stati citano in giudizio OpenAI, Anthropic, Google e Meta sui rischi dei modelli avanzati, mentre le stesse aziende invocano limiti di legge alla superintelligenza. 2. Continua la corsa frenetica ai rilasci con OpenAI e Anthropic che presentano GPT-6 e Opus 5.5, mentre Google risponde rinnovando la propria gamma con Gemini Helium, Titanium e Carbon. 3. Anthropic segna la scena economica e della sicurezza con l'annuncio dell'IPO record sul Nasdaq, affiancata da misure cautelative e rinvii strategici nello sviluppo dei modelli di frontiera.",
+  "notizie": [
+    {
+      "titolo": "Anthropic prepara l'IPO record sul Nasdaq con valutazione fino a 1.400 miliardi",
+      "sintesi": "La società punta a una quotazione storica sui mercati statunitensi escludendo gli investitori cinesi. Il debutto segna un punto di svolta per la capitalizzazione del settore dell'intelligenza artificiale.",
+      "categoria": "AI Act & Business",
+      "fonte": "Borsa Italiana",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNGc2OEs4WFlBUlFJYXZrQTlieE9KbVlnX2M2d1Q2N0JTSWxZLXVJWFVveGE5WEU0YzJfbnd3UmZKUHE4eTIyRjFYSUQtV2hjNjlrQVhSdzZzcWo1QUpVblZIcWE1NlZrYVgteHhBV0R6bzk0cVZNRTdobS1HaTZGZkxhaWhrc1E4cnJILU93aXdYbUNkN20yLWVfV0puVWJQWXZCNlpWcHpDb2FsdjZudE5GUURvTi1wYkdnc0Y3OURtdDd3eS1hWkI2elhYOXM2V3BHMnVJWk5XcHY1VHIwdXh4V3UzU2REOGNmemJNeVRJS1llOHUwckdVN2NQc044YnNIN1JMNzhTM2h3WEIwVTVhWVJySTY2dFB3Zkhnaw?oc=5"
+    },
+    {
+      "titolo": "Quattro Stati USA fanno causa a OpenAI, Anthropic, Google e Meta",
+      "sintesi": "I procuratori generali hanno avviato un'azione legale contro i giganti del settore per contrastare la diffusione incontrollata di sistemi IA ad alto rischio. La causa mira a imporre maggiori tutele sui rischi sistemici e sulla trasparenza algoritmica.",
+      "categoria": "AI Act & Business",
+      "fonte": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX25jUXcteDdwbzVrelNGSlFyTGhBcElZcXlTRFE3WlR0Q3dXQms4cjJxbjB0c0hqaVdJWDdqTXhUV0t1WWVaQndGT2YxdzJOTWVXRE0xTF9UVmFjZTdrcGtkM1d0cUdoX3o3OTVnY2NpeVpaa2hZM1JfZjU0ZE52RkR3?oc=5"
+    },
+    {
+      "titolo": "OpenAI e Anthropic invocano paletti normativi per l'IA superintelligente",
+      "sintesi": "I due principali laboratori di sviluppo hanno sollecitato i legislatori a fissare limiti vincolanti per governare i modelli di nuova generazione. La richiesta punta a evitare scenari di perdita di controllo con l'aumento dell'autonomia decisionale.",
+      "categoria": "AI Act & Business",
+      "fonte": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE5lMlU5Z3JDYndtZFV0S1o3b0Q5V3lEMFR6di15TzdYSmtKenZCdnhfMmhwZ2RSTmpWdS1FNElZX3BLUlhwUWFKZ2V0ZG5nTk9qemtaTzdRWTJackpuTDdQNzhrYjFEdjlXMWNVdnAxTXpRMXZnWEZUZUI2d19QUWZ0eGhsNWthQmNVVEp2LUNLanpSYWdacUVJVHFfZXdCTkE?oc=5"
+    },
+    {
+      "titolo": "La CIA condivide intelligence con i vertici dell'industria AI americana",
+      "sintesi": "L'agenzia di intelligence statunitense ha avviato un canale di condivisione di informazioni classificate con OpenAI, Anthropic, Google, Meta e xAI. L'iniziativa punta a rafforzare la sicurezza nazionale e monitorare le minacce globali legate alle tecnologie avanzate.",
+      "categoria": "AI Act & Business",
+      "fonte": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkVuY2ZfeUVNUkdDS1JUMEhMWDdUOGkyeEZtQmxYRVhzWTJ1aFdNVDZPQ0FpZGsyZWszNm4tTDRxYVBfTFFxcXhyN3pmN0hzRFo0OUVTMURNUE80ck5Fb2l4aDVGVEJrUlo5MFdYZENRMjRZNnFVcWlWZmhMNVhLZk5mblFaVnJ2eTZ1ZTZHQklxRmZ2ZVJQcnpWNjhPNVdUMDVSSWkzU0FHQXky?oc=5"
+    },
+    {
+      "titolo": "OpenAI e Anthropic accelerano: arrivano GPT-6 e Claude Opus 5.5",
+      "sintesi": "I due colossi rilasciano nuove generazioni di modelli dotati di capacità di ragionamento superiori e maggiore autonomia operativa. I benchmark mostrano balzi prestazionali significativi nelle attività complesse di programmazione e problem solving.",
+      "categoria": "Modelli & Release",
+      "fonte": "la Repubblica",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUdIcm4tSGZrcW5oY3BnYS1JOVE1ekEtZEk4QnlwMnN1dXZ4T255ZHYyWVkyazNaR1dKVi1TZXhyTlFwZnVpdHpQclN5a1ljWHJmd1lBa29lcmJxLUVUZmFSZ1F5eVVJckphU1V6cDJsYlEzY1JYZ0hqWklsRENyY0RGYWhNaVhmZ00yaGlUZGF2a3VjcUxZaldZb09NRzQ5VXRTTTFURGN4Nks1OEZQR0tqN0Vaa28?oc=5"
+    },
+    {
+      "titolo": "Google lancia Gemini Helium: efficienza e benchmark migliorati",
+      "sintesi": "Google introduce il nuovo modello Gemini Helium per sostituire la precedente architettura Hydrogen, offrendo maggiore velocità di elaborazione e costi operativi ridotti. Il sistema è ottimizzato per carichi di lavoro intensivi e integrazioni enterprise.",
+      "categoria": "Modelli & Release",
+      "fonte": "AI4Business",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3F0dzc5Y1Y2ZTluNjJuQWpaNVdIanptdDFyYk1kaVltdzlhY1lrUDlHbEdONXR4VC1IRkp0c04yM1NNZ0tfTDNRX2lGN2Q0ZHFQNlQ3Z3o1U29BNjFxZDltbThsUndiSXFodjZYdzBWN3Uya3I0RGhDUW9PdVVEenYyc2VBNkpZN2pveVRNZmNUbmdHdUljTzZBVjJvU1V2MDc1U0lxU3BMOU9uOXp6WnVJTXFLSmVZUVBaOQ?oc=5"
+    },
+    {
+      "titolo": "Gemini Titanium: l'IA di Google specializzata nella scoperta di vulnerabilità",
+      "sintesi": "Addestrato specificamente per la cybersicurezza, il modello ha già identificato oltre 100 falle software prima del rilascio pubblico. Lo strumento offre analisi predittiva del codice e assistenza automatizzata per il patch management.",
+      "categoria": "Modelli & Release",
+      "fonte": "TuttoAndroid",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjdMM3pZNlh2bXZHQW4zbHo4clBrVzdDa1V5ZWVhQmVSUURrN3F0WXNWbGdLWmljZjR6bTNTMnhlOThhb2thc2hSanpVSmZiZ0N4aDN4WDNfS0Z3dHVSNGpOSTlhWjNFVWdKZjluSk94NkJ6ZTlieUNXa0RWZTc3QUdOc0MwTHBfdzNSM08yWmYteFpUNW9kRzdRSHJGWHdYcTU3bVlGTkplMTJ2NDR2RWg2XzZRUld0?oc=5"
+    },
+    {
+      "titolo": "Anthropic rinvia il nuovo modello di frontiera per motivi di allineamento e sicurezza",
+      "sintesi": "L'azienda ha scelto di congelare temporaneamente il debutto della nuova architettura in attesa di test più approfonditi sui rischi non controllati. La decisione riflette la politica interna di imporre periodi di sicurezza prima dell'impiego operativo di sistemi di frontiera.",
+      "categoria": "Modelli & Release",
+      "fonte": "Il Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGN0OU1VbjVIM29fMnEwSXI4M2dtUDJwc1pKTWtXZWJZV3ZielpmWksxNEdqcFhZWUtKX0hCRGhRTHR6Y3NJano2SWJ6VWxyak5nWHhIZk9Vbzl6YXRmTHQxU2YxTVhvdWdoRUh1T1k2ZDdpcUp5UExwMjJ1azdLV2ZnRE4ybEU?oc=5"
+    },
+    {
+      "titolo": "Google svela Gemini 4 Carbon e supera i benchmark concorrenti",
+      "sintesi": "Presentato come la nuova soluzione ad alte prestazioni di Google, Gemini 4 Carbon ottiene punteggi di vertice rispetto alle controparti di OpenAI e Anthropic. Il modello eccelle in ragionamento matematico e analisi multimodale complessa.",
+      "categoria": "Modelli & Release",
+      "fonte": "Forbes Italia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGhaT2J3bGJ0MnJzS0F5U1A3UUlsbjg1UG41WDhxZUppeWY0dEFKMThEMGZuNzJ5QzMyODhrbW4xbVRqYUxqS3B4Q05ERjhwa3VXVEp6QldlUktla3BBSlFXcjVmTU5GQ0QxNkdxOHY5WkhKX2lKclJwWHN5SkVWSGZwQXc0Zw?oc=5"
+    },
+    {
+      "titolo": "Debutta Gemini Live Duplex 1 per interazioni vocali in tempo reale",
+      "sintesi": "Google introduce un motore vocale a bassissima latenza in grado di gestire conversazioni bidirezionali fluide e contestualizzate. La tecnologia è studiata per integrarsi con i dispositivi mobili e gli assistenti aziendali di supporto al cliente.",
+      "categoria": "Modelli & Release",
+      "fonte": "MRW.it",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEhvUTlFMUJHb1BOd1BfZEVwRkotTnB2QkplTjV3OFFBYW5kTWxBQmF4WlR3eUJGQ1pZdl91ZENCTVl2c0pSX05aMmVFcHhyOThxN1FwTl92OWlLcGxrOTlyTkxxellYU09RYmNqc2w5Q2dEMzkwcjBQRlQwTDB5NmpndEhEOHM?oc=5"
+    },
+    {
+      "titolo": "Google Gemini Agent arriva nelle aziende e apre all'integrazione con Claude e OpenAI",
+      "sintesi": "La piattaforma aziendale di Google evolve verso l'orchestrazione agenziale supportando anche modelli concorrenti di OpenAI e Anthropic all'interno dei flussi operativi. Questa apertura multipiattaforma facilita l'automazione end-to-end nei processi di business.",
+      "categoria": "Strumenti & App",
+      "fonte": "HDblog.it",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORk1HSWxhNG5FQzVGSEt2dThVc0N1dTNjVFFseC0zcXlpRHFmNlMtNlVFZ3pIbDVjeGZCdm15eEowREEyZmJJUnpSOTJxdV96b3VIa0dPdGVNUTdicl9GbGxGeUxrTkE0a0p4RUlGal9KZXNUS2tQYWZtQ3hlblBYN3lmYnZ6OHlYYXF0Tw?oc=5"
+    },
+    {
+      "titolo": "Claude Artifacts consente la creazione e l'installazione diretta di app su desktop",
+      "sintesi": "La nuova funzione permette agli utenti di convertire prototipi e codice generati da Claude in applicazioni autonome funzionanti su PC e Mac. Lo strumento semplifica il deploy di micro-software personalizzati senza richiedere configurazioni complesse.",
+      "categoria": "Strumenti & App",
+      "fonte": "Fastweb",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb25ZcDh2S0ZhanVxelBhMTJwVVVFcC1kVG5taUFOOGpBU1p2QkRXcU9qcHVlVUNZUlJmYllNamYwWmpseVNrRDU4a3pqY2R2c0QwdlZCTFhNS3Fxa0tMa2FrdDVfaW1hbDJFemMzQ3ZfNjY3eVZHWVFrSGRfd1VqaFJGd1RGRXUzaWEyRW1fNk0yT0RyZ1NQMEJaUlhSRk5tT2FwMmE0a0owRXExTmdfYTAxcFhqRXNuQ0FRTUI5XzBBRDYwTXFhVDZyajBidw?oc=5"
+    }
+  ]
+}

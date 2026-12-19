@@ -1,7 +1,7 @@
 {
-  "aggiornato_alle": "2026-12-18T14:40:09.735711+00:00",
-  "giorno_settimana": "Venerdì",
-  "is_weekend": false,
+  "aggiornato_alle": "2026-12-19T01:57:58.069239+00:00",
+  "giorno_settimana": "Sabato",
+  "is_weekend": true,
   "soglia_alert_pct": 2.0,
   "meteo": {
     "localita": "Alonte (VI)",
@@ -10,53 +10,53 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 9.4,
-      "percepita_c": 7.4,
-      "umidita_pct": 90,
-      "pioggia_mm": 0.3,
-      "vento_kmh": 10.0,
+      "temperatura_c": 9.2,
+      "percepita_c": 6.8,
+      "umidita_pct": 93,
+      "pioggia_mm": 0.0,
+      "vento_kmh": 13.2,
       "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-18",
-        "temp_min": 7.3,
-        "temp_max": 10.2,
-        "precipitazioni_mm": 19.7,
-        "prob_pioggia_pct": 100,
-        "weather_code": 63
-      },
-      {
         "data": "2026-12-19",
-        "temp_min": 7.8,
-        "temp_max": 9.7,
-        "precipitazioni_mm": 6.8,
-        "prob_pioggia_pct": 100,
+        "temp_min": 8.0,
+        "temp_max": 9.8,
+        "precipitazioni_mm": 3.6,
+        "prob_pioggia_pct": 98,
         "weather_code": 80
       },
       {
         "data": "2026-12-20",
-        "temp_min": 8.6,
-        "temp_max": 10.9,
-        "precipitazioni_mm": 18.65,
-        "prob_pioggia_pct": 93,
-        "weather_code": 80
+        "temp_min": 8.2,
+        "temp_max": 10.8,
+        "precipitazioni_mm": 20.68,
+        "prob_pioggia_pct": 98,
+        "weather_code": 95
       },
       {
         "data": "2026-12-21",
-        "temp_min": 5.8,
-        "temp_max": 11.2,
-        "precipitazioni_mm": 5.6,
-        "prob_pioggia_pct": 56,
-        "weather_code": 80
+        "temp_min": 4.0,
+        "temp_max": 9.4,
+        "precipitazioni_mm": 4.4,
+        "prob_pioggia_pct": 23,
+        "weather_code": 95
       },
       {
         "data": "2026-12-22",
-        "temp_min": 5.6,
-        "temp_max": 9.1,
-        "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 43,
-        "weather_code": 45
+        "temp_min": 2.2,
+        "temp_max": 8.0,
+        "precipitazioni_mm": 1.7,
+        "prob_pioggia_pct": 38,
+        "weather_code": 61
+      },
+      {
+        "data": "2026-12-23",
+        "temp_min": 5.3,
+        "temp_max": 12.6,
+        "precipitazioni_mm": 1.0,
+        "prob_pioggia_pct": 40,
+        "weather_code": 61
       }
     ]
   },
@@ -67,36 +67,11 @@
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
-        "valore_pct": 2.5,
-        "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-18",
-        "storico_breve": [
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR"
       },
       {
         "id": "DFF",
@@ -105,7 +80,7 @@
         "nota": "Tasso effettivo Federal Reserve",
         "valore_pct": 4.14,
         "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-16",
+        "data_rilevazione": "2026-12-17",
         "storico_breve": [
           3.88,
           3.88,
@@ -113,7 +88,6 @@
           3.88,
           3.88,
           3.88,
-          3.88,
           3.89,
           3.89,
           3.89,
@@ -124,6 +98,7 @@
           3.89,
           3.89,
           3.89,
+          4.14,
           4.14,
           4.14,
           4.14,
@@ -139,36 +114,11 @@
         "nome": "BTP 10 Anni (Rendimento)",
         "area": "Italia",
         "nota": "Titolo di Stato decennale italiano",
-        "valore_pct": 4.68,
-        "variazione_pt": 0.318,
-        "data_rilevazione": "2026-10-01",
-        "storico_breve": [
-          3.569,
-          3.321,
-          3.676,
-          3.575,
-          3.887,
-          3.712,
-          3.629,
-          3.501,
-          3.537,
-          3.538,
-          3.559,
-          3.442,
-          3.459,
-          3.552,
-          3.492,
-          3.388,
-          3.733,
-          3.818,
-          3.839,
-          3.734,
-          3.881,
-          3.986,
-          4.362,
-          4.68
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01ITM156N"
       },
       {
         "id": "IRLTLT01DEM156N",
@@ -211,11 +161,10 @@
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": 4.9,
-        "variazione_pt": 0.06,
-        "data_rilevazione": "2026-12-16",
+        "valore_pct": 4.99,
+        "variazione_pt": 0.09,
+        "data_rilevazione": "2026-12-17",
         "storico_breve": [
-          5.1,
           5.15,
           5.12,
           5.1,
@@ -238,20 +187,21 @@
           4.88,
           4.86,
           4.84,
-          4.9
+          4.9,
+          4.99
         ],
         "errore": null
       }
     ],
-    "spread_btp_bund_bps": 138,
+    "spread_btp_bund_bps": null,
     "tassi_reali": [
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": 2.5,
-        "inflazione_yoy_pct": 3.63,
-        "data_inflazione": "2026-11-01",
-        "tasso_reale_pct": -1.13
+        "tasso_nominale_pct": null,
+        "inflazione_yoy_pct": null,
+        "data_inflazione": null,
+        "tasso_reale_pct": null
       },
       {
         "area": "USA",
@@ -268,10 +218,11 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 49472.69,
-      "variazione_pct": 0.46,
+      "prezzo": 49244.0,
+      "variazione_pct": 2.04,
       "regime_vix": null,
       "storico_breve": [
+        49276.0,
         49294.0,
         49936.0,
         50428.0,
@@ -285,18 +236,18 @@
         49258.0,
         48686.0,
         48261.0,
-        49244.0,
-        49472.69
+        49244.0
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6086.79,
-      "variazione_pct": 0.59,
+      "prezzo": 6051.28,
+      "variazione_pct": 1.72,
       "regime_vix": null,
       "storico_breve": [
+        6089.2,
         6092.09,
         6137.36,
         6210.59,
@@ -310,16 +261,15 @@
         6075.15,
         6008.3,
         5948.72,
-        6051.28,
-        6086.79
+        6051.28
       ]
     },
     {
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": 7200.21,
-      "variazione_pct": 0.05,
+      "prezzo": 7301.33,
+      "variazione_pct": 1.46,
       "regime_vix": null,
       "storico_breve": [
         7344.73,
@@ -336,15 +286,15 @@
         6893.46,
         6974.08,
         7196.6,
-        7200.21
+        7301.33
       ]
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 27361.73,
-      "variazione_pct": -0.16,
+      "prezzo": 27826.76,
+      "variazione_pct": 1.53,
       "regime_vix": null,
       "storico_breve": [
         27065.43,
@@ -361,15 +311,15 @@
         25728.48,
         26252.68,
         27406.29,
-        27361.73
+        27826.76
       ]
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 20.19,
-      "variazione_pct": -0.93,
+      "prezzo": 17.39,
+      "variazione_pct": -14.67,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
         21.96,
@@ -386,7 +336,7 @@
         25.4,
         23.77,
         20.38,
-        20.19
+        17.39
       ]
     }
   ],
@@ -395,16 +345,20 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 326.6748,
-      "variazione_pct": -0.63,
-      "variazione_assoluta": -2.0552,
+      "prezzo": 328.73,
+      "variazione_pct": 0.66,
+      "variazione_assoluta": 2.16,
       "valuta": "USD",
-      "capitalizzazione": 4747297716533.203,
-      "volume": 11601566,
+      "capitalizzazione": 4908389792320.0,
+      "volume": 145365100,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
       "storico_30d": [
+        {
+          "data": "2026-11-05",
+          "chiusura": 343.9087
+        },
         {
           "data": "2026-11-06",
           "chiusura": 342.11
@@ -520,10 +474,6 @@
         {
           "data": "2026-12-17",
           "chiusura": 328.73
-        },
-        {
-          "data": "2026-12-18",
-          "chiusura": 326.6748
         }
       ],
       "errore": null
@@ -532,16 +482,20 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 136.0,
-      "variazione_pct": -1.28,
-      "variazione_assoluta": -1.77,
+      "prezzo": 137.77,
+      "variazione_pct": 11.75,
+      "variazione_assoluta": 14.49,
       "valuta": "USD",
-      "capitalizzazione": 3264000000000.0,
-      "volume": 49816075,
+      "capitalizzazione": 3389280000000.0,
+      "volume": 375444553,
       "min_52w": 119.22,
       "max_52w": 238.8582,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
+        {
+          "data": "2026-11-05",
+          "chiusura": 181.3102
+        },
         {
           "data": "2026-11-06",
           "chiusura": 186.3422
@@ -657,10 +611,6 @@
         {
           "data": "2026-12-17",
           "chiusura": 137.77
-        },
-        {
-          "data": "2026-12-18",
-          "chiusura": 136.0
         }
       ],
       "errore": null
@@ -669,16 +619,20 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 259.88,
-      "variazione_pct": 0.17,
-      "variazione_assoluta": 0.45,
+      "prezzo": 259.43,
+      "variazione_pct": 3.65,
+      "variazione_assoluta": 9.14,
       "valuta": "USD",
-      "capitalizzazione": 2810118435761.8066,
-      "volume": 8170010,
+      "capitalizzazione": 2858777505340.28,
+      "volume": 89533887,
       "min_52w": 198.79,
       "max_52w": 284.02,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
+        {
+          "data": "2026-11-05",
+          "chiusura": 260.21
+        },
         {
           "data": "2026-11-06",
           "chiusura": 259.3
@@ -794,10 +748,6 @@
         {
           "data": "2026-12-17",
           "chiusura": 259.43
-        },
-        {
-          "data": "2026-12-18",
-          "chiusura": 259.88
         }
       ],
       "errore": null
@@ -806,16 +756,20 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.586,
-      "variazione_pct": 0.74,
-      "variazione_assoluta": 0.041,
+      "prezzo": 5.545,
+      "variazione_pct": 2.21,
+      "variazione_assoluta": 0.12,
       "valuta": "EUR",
-      "capitalizzazione": 96644322781.49954,
-      "volume": 33388133,
+      "capitalizzazione": 97076852570.688,
+      "volume": 171391182,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
+        {
+          "data": "2026-11-06",
+          "chiusura": 5.9467
+        },
         {
           "data": "2026-11-09",
           "chiusura": 6.1161
@@ -931,10 +885,6 @@
         {
           "data": "2026-12-17",
           "chiusura": 5.545
-        },
-        {
-          "data": "2026-12-18",
-          "chiusura": 5.586
         }
       ],
       "errore": null
@@ -943,9 +893,9 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0685,
-      "variazione_pct": 0.12,
-      "variazione_assoluta": 0.0013,
+      "prezzo": 1.0731,
+      "variazione_pct": 0.55,
+      "variazione_assoluta": 0.0059,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1071,7 +1021,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 1.0685
+          "chiusura": 1.0731
         }
       ],
       "errore": null
@@ -1080,13 +1030,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.684,
-      "variazione_pct": -0.2,
-      "variazione_assoluta": -0.347,
+      "prezzo": 173.286,
+      "variazione_pct": 0.15,
+      "variazione_assoluta": 0.255,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 172.684,
+      "min_52w": 173.031,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1208,7 +1158,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 172.684
+          "chiusura": 173.286
         }
       ],
       "errore": null
@@ -1217,9 +1167,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.648,
-      "variazione_pct": -0.31,
-      "variazione_assoluta": -0.496,
+      "prezzo": 161.496,
+      "variazione_pct": -0.4,
+      "variazione_assoluta": -0.648,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1345,7 +1295,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 161.648
+          "chiusura": 161.496
         }
       ],
       "errore": null
@@ -1354,15 +1304,15 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3659.7,
-      "variazione_pct": -2.01,
-      "variazione_assoluta": -74.9001,
+      "prezzo": 3675.1001,
+      "variazione_pct": -1.59,
+      "variazione_assoluta": -59.5,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 62180,
+      "volume": 102032,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
-      "alert_soglia": true,
+      "alert_soglia": false,
       "storico_30d": [
         {
           "data": "2026-11-06",
@@ -1482,7 +1432,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 3659.7
+          "chiusura": 3675.1001
         }
       ],
       "errore": null
@@ -1491,12 +1441,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 42.525,
-      "variazione_pct": -1.84,
-      "variazione_assoluta": -0.797,
+      "prezzo": 43.105,
+      "variazione_pct": -0.5,
+      "variazione_assoluta": -0.217,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 18072,
+      "volume": 31263,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1619,7 +1569,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 42.525
+          "chiusura": 43.105
         }
       ],
       "errore": null
@@ -1628,217 +1578,194 @@
   "news_ai": {
     "quadro_punti": [
       {
-        "ambito": "Mercati & Azionario",
-        "testo": "I listini europei archiviano la seduta in territorio positivo guidati dal FTSE MIB a 49.472,69 punti (+0,46%) e dall'Euro Stoxx 50 (+0,59%), mentre Wall Street si muove contrastata con l'S&P 500 piatto (+0,05%) e il Nasdaq in lieve flessione (-0,16%). La tenuta del settore bancario, esemplificata da Intesa Sanpaolo a +0,74%, compensa la debolezza dei giganti tecnologici statunitensi come Nvidia (-1,28%) e Apple (-0,63%) in un clima di volatilità contenuta con il VIX a 20,19 punti."
+        "ambito": "Mercati & Borse",
+        "testo": "Analisi AI non disponibile in questo ciclo (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h51.823595918s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.8-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21651s'}]}})."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "Sul fronte obbligazionario i rendimenti governativi restano elevati con il Treasury decennale al 4,90% e il BTP a 10 anni al 4,68%, mantenendo lo spread col Bund tedesco (3,30%) fermo a 138 punti base. Lo scenario dei tassi riflette la cautela di BCE (tasso depositi al 2,50%) e Federal Reserve (4,14%), alle prese con persistenti pressioni sui prezzi e la recente mossa restrittiva a sorpresa della Bank of Japan."
+        "testo": "Monitorare l'andamento dei rendimenti governativi e lo spread BTP-Bund."
       },
       {
-        "ambito": "Focus Merci & Riaperture",
-        "testo": "Sulle materie prime si registra una netta correzione dei metalli preziosi, con l'oro in ribasso del 2,01% a 3.659,7 dollari e l'argento in calo dell'1,84% a 42,52 dollari. Parallelamente, il graduale ripristino dei transiti commerciali nel canale di Suez prefigura una discesa dei noli marittimi mondiali, alleviando parzialmente i colli di bottiglia logistici per le catene industriali."
-      },
-      {
-        "ambito": "Macro & Tassi",
-        "testo": ""
+        "ambito": "Focus Operativo",
+        "testo": "Verificare i prossimi appuntamenti macroeconomici in calendario."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "titolo": "Bank of Japan alza i tassi di interesse allineandosi a Fed e BCE",
-        "riassunto": "La banca centrale nipponica ha varato un incremento del costo del denaro proseguendo l'uscita dai tassi negativi. La mossa conferma un orientamento globale ancora prudente contro i rischi inflattivi.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
+        "titolo": "Pubblicità, Massimo Ghedini lascia Discovery Media",
+        "riassunto": "Cambio al vertice della concessionaria pubblicitaria che in questi anni ha avuto il compito di tradurre in ricavi le ambizioni da terzo polo della Tv italiana del gruppo Discovery. Massimo...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/pubblicita-massimo-ghedini-lascia-discovery-media-AJHWqhqC"
+      },
+      {
+        "titolo": "Nasce Flowais, la piattaforma unica delle concessionarie per informazioni e rimborsi agli automobilisti",
+        "riassunto": "La piattaforma è già online come punto di riferimento informativo. Dalla fine di gennaio 2027 sarà possibile registrarsi e presentare le richieste di rimborso per i viaggi effettuati dal 1° gennaio 2027",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nasce-flowais-piattaforma-unica-concessionarie-informazioni-e-rimborsi-automobilisti-AJ25CYqC"
+      },
+      {
+        "titolo": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
+        "riassunto": "Tornare a produrre energia nucleare in Italia entro dieci anni è un obiettivo raggiungibile, ma richiede una roadmap nazionale che faccia del 2027 l’anno della svolta, passando dalle scelte legislative...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+      },
+      {
+        "titolo": "Suez, il traffico sale e si prefigura una riduzione dei noli",
+        "riassunto": "Il traffico navale nel canale di Suez, a tre anni dall’inizio della deviazione delle rotte commerciali dal Mar Rosso, sta aumentando; e un’analisi di Coface (player mondiale nell’assicurazione del credito...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
+      },
+      {
+        "titolo": "Della Gatta: A Caserta al via investimenti per 660 milioni autorizzati dalla Zes",
+        "riassunto": "«L’Europa così com’è oggi non è all’altezza delle sfide». «I tagli ai fondi di coesione ci preoccupano». «Soprattutto si teme per il Mezzogiorno proprio ora che gli investimenti crescono nonostante...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
+      },
+      {
+        "titolo": "Ex Ilva, da Arvedi investimenti fino a 5,8 miliardi",
+        "riassunto": "Il piano Arvedi per Acciaierie d’Italia, l’ex Ilva, ha due step di investimenti. Il primo, da 2,8 miliardi, prevede un nuovo forno elettrico integrato con una linea ESP - la...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
+      },
+      {
+        "titolo": "Sky Wifi a quota un milione di famiglie. E su Tv8 arriva anche Sciarelli",
+        "riassunto": "Per trovare un operatore di telecomunicazioni che nell’ultimo anno abbia guadagnato quote di mercato nella banda ultralarga fissa in Italia quanto Sky bisogna andare a cercare fra i francesi di...",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
+      },
+      {
+        "titolo": "Mps, mille euro in più nel bonus dei 16.500 bancari: arriverà a 2.500 euro",
+        "riassunto": "Accordo con i sindacati sul premio di risultato che quest’anno è stato aumentato e sarà uguale per tutti, a parità di orario",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
+      },
+      {
+        "titolo": "Partecipazione lavoratori nell’impresa, in Sicilia bollino alle aziende che la prevedono",
+        "riassunto": "Un’attestazione volontaria per le imprese che promuovono la partecipazione dei lavoratori, una commissione tecnica regionale con sindacati e organizzazioni datoriali e un albo pubblico delle aziende che ottengono il riconoscimento....",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/partecipazione-lavoratori-scelte-d-impresa-sicilia-bollino-aziende-che-prevedono-AJLcO6oC"
+      },
+      {
+        "titolo": "Ricavi in crescita del 4% per Conad. Investimenti per 870 milioni nel 2027",
+        "riassunto": "Presentati i dati preconsuntivi del gruppo della Gdo: incremento superiore alla media di mercato. Accelera la strategia di specializzazione",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
+      },
+      {
+        "titolo": "Made in Italy il 54% dei superyacht nel portafoglio ordini mondiale",
+        "riassunto": "Formenti (Confindustria nautica): «Il dato segna +2% rispetto all’anno precedente». Meloni: «Puntiamo su meno burocrazia e sostegno agli investimenti»",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
+      },
+      {
+        "titolo": "Aeffe, per il Tribunale di Rimini sono illegittimi 21 licenziamenti",
+        "riassunto": "L’esposizione economica potenziale può arrivare a 486 mensilità di retribuzione, oltre a oneri contributivi, interessi, rivalutazione monetaria e spese processuali",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC"
+      },
+      {
+        "titolo": "Bank of Japan alza i tassi e segue Fed e Bce: la stretta globale può continuare - Quotidiano Nazionale",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5\" target=\"_blank\">Bank of Japan alza i tassi e segue Fed e Bce: la stretta globale può",
+        "categoria": "Economia",
+        "area": "Italia",
         "sentiment": "Neutro",
         "fonte": "Quotidiano Nazionale",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaG1CaFM5THZhX1JHbGE2ck41bjlDVTgtS0RiNWdVWnlxVW1mT0UtNnJjanhkQktBNnExd2FENXFDRHlFYTJxV2tKelJRMzFBWjIwTlFmQUJUTm04M1JZdW51bUVVOEg0aW9LeTc0RWdMb255OWlTai1jelRmY3lmWWczOWxMMjZZN3FsLVIyUWJWMDZNUlJnbzVGcnpWVnJzUUctelBZSHdYajZ3NjRyYWtfWXhxd003SFFNM3lWb3M?oc=5"
       },
       {
-        "titolo": "Canale di Suez: risale il traffico navale e calano i noli marittimi",
-        "riassunto": "Secondo un report di Coface, il transito marittimo attraverso Suez sta registrando una ripresa a tre anni dalle deviazioni di rotta. Il ritorno dei flussi commerciali favorisce una distensione dei costi di spedizione internazionale.",
+        "titolo": "La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti” - la Repubblica",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5\" target=\"_blank\">La Bce alza i tassi al 2,75% e avverte sull’inflazione: “Nel 2027 prezzi più alti”</a>&nbsp;&nbsp;<font col",
         "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/suez-traffico-sale-e-si-prefigura-riduzione-noli-AJf0tRpC"
-      },
-      {
-        "titolo": "Ex Ilva: piano di Arvedi con investimenti industriali fino a 5,8 miliardi",
-        "riassunto": "Il gruppo Arvedi ha delineato un progetto di rilancio per il polo siderurgico articolato in due fasi, con un primo step da 2,8 miliardi per un forno elettrico innovativo. L'operazione punta a coniugare transizione green e salvaguardia produttiva.",
-        "categoria": "Operazioni Aziendali",
         "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
-      },
-      {
-        "titolo": "BCE: Lane sottolinea cautela sui tassi e impatto dei costi energetici",
-        "riassunto": "Il capoeconomista Philip Lane ha ribadito che il rallentamento dell'inflazione non azzera i rischi legati all'energia. L'Eurotower conferma un approccio dipendente dai dati senza automatismi di allentamento monetario.",
-        "categoria": "Tassi & Politica Monetaria",
-        "area": "Europa / Mondo",
         "sentiment": "Neutro",
-        "fonte": "Quotidiano Nazionale",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVhtc3MzaUxVNHZUZE5LREtPekxwcUx4MFVUOEhaT2RpaWlfZGRLV3J2cTl1YUJQU08zb25TZ09KVWhzT0FMTVdFV2xnYUdPcnBlRkhDU21vUFgyOEhQRHZ1MFFjeTBJdVR0WGpBaUhUVkxDaF9MNU0xOUJXNHpFV2xBdmYySVBfeE5aVXNoRWhxeUFkTWJ0Y3VIanBwOUtYQlEzckpiTURod3UtQ09UZEVaWkhZRi1aZTRQSG9aZWFDb0E2QU9OekRwTTZTWnBONE1SNWMxSF81VXJlVXZsY29rOGs5czh0UVE?oc=5"
+        "fonte": "la Repubblica",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazU2ZTJwOUZoOGZoVGJYa2lZaTNtY20zUWlzanAybmEzVk5FRTBReXM5Vnk2ZkREb3dSbGlEbU0taV9KdndMcjlfMGJheFBnNGx3bXltM1JUWWw5bE9yeEEwR212SXpJZFl2UElpdFRsNmZ3TzFtVFRLUWlrMUZKTTBjV0lrd1k3Z09DZUdYdG8xQW4zU1R6Tms4dlJkcmFpTmRF?oc=5"
       },
       {
-        "titolo": "Banca MPS: accordo con i sindacati per aumentare il premio a 2.500 euro",
-        "riassunto": "Raggiunta l'intesa con le organizzazioni sindacali per incrementare di 1.000 euro il premio di risultato destinato a 16.500 dipendenti. La misura riflette il miglioramento della redditività operativa dell'istituto senese.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
-      },
-      {
-        "titolo": "Filiera nucleare italiana: pronte fino a 500 imprese industriali",
-        "riassunto": "Uno studio di settore evidenzia che 500 aziende italiane posseggono le competenze tecnologiche per entrare nella catena di fornitura dell'atomo. L'obiettivo decennale richiederà però un quadro normativo definito a partire dal 2027.",
+        "titolo": "L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi - Forbes Italia",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5\" target=\"_blank\">L’inflazione continua a correre, ma Fed e Bce dovrebbero lasciare fermi i tassi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes Italia</font>",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/nucleare-in-italia-fino-500-aziende-pronte-la-filiera-AJkx1HpC"
+        "sentiment": "Neutro",
+        "fonte": "Forbes Italia",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXBZMnB3QUlhQnF4N3A3LUw1VVBtaXFXY2hxUFJDZ1ZwbFZQanRjTWM3Nms0SWgyVzduZzBLcnRrQTBzcUVaWGwzLVgzQkxQU25SR29ZRmJKVzJVREhYVldsTWhkQlJuTHA2SURtNmpMdlMtMUlvRHhfNnpOOW1JRzV3?oc=5"
       },
       {
-        "titolo": "Conad: fatturato in rialzo del 4% e investimenti per 870 milioni",
-        "riassunto": "Il consorzio leader della GDO chiude l'anno sopra la media di mercato e annuncia un corposo piano pluriennale di ammodernamento della rete. Gli investimenti mirano a potenziare digitalizzazione e canali di vendita specializzati.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
-      },
-      {
-        "titolo": "ZES Unica: a Caserta sbloccati investimenti produttivi per 660 milioni",
-        "riassunto": "Confindustria Caserta annuncia l'autorizzazione di progetti industriali agevolati, pur esprimendo timori sui futuri fondi di coesione UE. I capitali sosterranno la manifattura e l'occupazione nel Mezzogiorno.",
+        "titolo": "La Bce lascia i tassi d'interesse invariati: depositi al 2,50% - Sky TG24",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5\" target=\"_blank\">La Bce lascia i tassi d'interesse invariati: depositi al 2,50%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sky TG24</font>",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/della-gatta-caserta-via-investimenti-660-milioni-autorizzati-zes-AJTzZQpC"
+        "sentiment": "Neutro",
+        "fonte": "Sky TG24",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMURFN3ZJWWRLNDJVOVFwZTM1V3hLbjlTWTBlV2gtODNiZ0lUN0tQRW9tQzkwYUVKMHZJM1Q3dVRQRXg0aGozU3NiN0FJVkVCbDd3azJVZFBhcXJkbDdLOHpJLTFHRHZXRDFzNTB2MA?oc=5"
       },
       {
-        "titolo": "Sky Wifi raggiunge 1 milione di clienti nella connettività fissa",
-        "riassunto": "La controllata italiana di Comcast consolida la propria quota di mercato nella banda ultralarga raggiungendo un importante traguardo commerciale. Continua l'espansione integrata tra servizi tlc e contenuti televisivi.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
-      },
-      {
-        "titolo": "Nautica: l'Italia detiene il 54% degli ordini mondiali di superyacht",
-        "riassunto": "I cantieri navali italiani confermano la leadership globale con una quota in ulteriore espansione del 2% su base annua. Il comparto traina l'export dell'alto di gamma manifatturiero nazionale.",
+        "titolo": "Banche centrali, inizia una nuova era: la apre Kevin Warsh alla Fed. E la Bce lo studia - Corriere della Sera",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPR2h1dDg5bEREYUJKd29UTnFHRmhKQjkwdWE4eWUzNmtLZ1ZpMHUySFdJbUkxbTFnamtEbGRvUGZ4bXFRY1VlZFFMaTV0NFhNeXlXUHNqZEJPb3JaZTZZOHd0akRIUDlOR2hWS2R0QkRQei1SUlJMT2JUYTEzeDBVeFpySFVHOUE1eFl6dEVPQS01TVVsb05wdGpaeUd5czdZX1BHM3VyYjM1R1RNWWZTSUUwRTFuTi1UYnA4MlhzR254TkJMemE2Ymw0M1gxbllubldtV3JpRHVaay1JZzNoSjEyX2NiUXNmVlFfdnUya09RMzFJSDlNX2l4enZUNmQ3S0FnV0",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/made-italy-54percento-superyacht-portafoglio-ordini-mondiale-AJAjRtoC"
+        "sentiment": "Neutro",
+        "fonte": "Corriere della Sera",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPR2h1dDg5bEREYUJKd29UTnFHRmhKQjkwdWE4eWUzNmtLZ1ZpMHUySFdJbUkxbTFnamtEbGRvUGZ4bXFRY1VlZFFMaTV0NFhNeXlXUHNqZEJPb3JaZTZZOHd0akRIUDlOR2hWS2R0QkRQei1SUlJMT2JUYTEzeDBVeFpySFVHOUE1eFl6dEVPQS01TVVsb05wdGpaeUd5czdZX1BHM3VyYjM1R1RNWWZTSUUwRTFuTi1UYnA4MlhzR254TkJMemE2Ymw0M1gxbllubldtV3JpRHVaay1JZzNoSjEyX2NiUXNmVlFfdnUya09RMzFJSDlNX2l4enZUNmQ3S0FnV0Y0elc3a1V4emdr0gGUAkFVX3lxTE9Uc3o0ZVNMWExuMFVtSlVhanZSWVVMbHdYOWtZcGdldkd0M0J1YTY0NG4yTWEyQW9TUktGelNBSXRraVZEb2hzQkhBZG1iNk1YTmlEeENlZktqOFVfX2NpQ01sRnRPNU5TWWJ6ZFM3WnRndGNhd2phTzA1Wjc2YTRnczFMbktGU2h2UGNsN2kzTmRGRW1sbEs2ZDNmU1hTNFZBck1rVzdydEVfbEJNWkdqaDRXU1NHQklYY2RlMlJOQnpBTVlmcURyRGhubEY2Tms0X0swZlYwdUtaR3VSdkh2LTE3Vk5uTFQxcWNqRDVjQ0k2YmJaY2g1RG5YX1NKZnF6bURiZ1UybkQ0VXlxSExnQUJDUw?oc=5"
       },
       {
-        "titolo": "Difesa: l'industria italiana cresce del 9,5% a 24,2 miliardi di fatturato",
-        "riassunto": "Il comparto nazionale dell'aerospazio e difesa supera il ritmo di crescita di Germania e Francia e accelera nelle operazioni straordinarie. La forte domanda estera sostiene ricavi e portafoglio ordini dei player nazionali.",
+        "titolo": "Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026 - Investing.com",
+        "riassunto": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5\" target=\"_blank\">Calendario BCE e FED: prossime riunioni, tassi, previsioni 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
         "categoria": "Economia",
         "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/difesa-l-italia-cresce-piu-francia-e-germania-e-guida-acquisizioni-AJgdXioC"
-      },
-      {
-        "titolo": "Esselunga: rinnovato contratto integrativo per 28mila dipendenti",
-        "riassunto": "Sottoscritto l'accordo aziendale che introduce la settimana lavorativa distribuita su 5 giorni, premi incrementati e tutele per il part-time. L'intesa segna un nuovo standard per le relazioni industriali nella grande distribuzione.",
-        "categoria": "Economia",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/esselunga-l-integrativo-natale-settimana-5-giorni-premio-maggiorazioni-festivi-e-part-time-lungo-AJk3xqoC"
-      },
-      {
-        "titolo": "Allianz Trade: attesa nuova fiammata inflattiva entro inizio 2027",
-        "riassunto": "L'analisi previsionale evidenzia il rischio di rinnovate spinte sui prezzi legate a fattori geopolitici e costi di approvvigionamento industriale. Una dinamica che obbligherebbe le banche centrali a prorogare la stretta monetaria.",
-        "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Negativo",
-        "fonte": "Be Bankers",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDVpN2UwWXFhRXd6X0NXaFcxdkZneTY1cksycGdXaXpKNnNaaWppZk4xQUpCMUZNdkFGZU9iNkhtb3JWV3k4OTVQaW9GUGVnZmhMb2owU0p0RGdCeVF1TDFzMVVUVW5scnloazBTcXl0bXV1VTJlbS1zWkstNXQ0Y0dESU5ZZVVwQ084eld3RW5jNUExZ2JqcF9JZw?oc=5"
-      },
-      {
-        "titolo": "Aeffe: annullati dal Tribunale 21 licenziamenti con forti impatti contabili",
-        "riassunto": "La decisione della magistratura impone al gruppo della moda oneri fino a 486 mensilità risarcitorie oltre contributi e spese legali. La sentenza peserà sulle voci di costo e sul bilancio del gruppo quotato.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Negativo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/aeffe-il-tribunale-rimini-sono-illegittimi-21-licenziamenti-AJ3JoooC"
+        "sentiment": "Neutro",
+        "fonte": "Investing.com",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IY3VHSEFNdjJmZENHM1EyQzBXdTlTcFZKeWRyNmFjX2M4Q3Z1Ulk2ZmVtTGU5alJXRHotYnllNzBOZ2NNNUo1YmpuMHd5bjViT1A3bVRBa3dfajVfNTJuLTlaLUVkeGUwWThHT2habWc0aE11TVVTWQ?oc=5"
       }
     ],
-    "operazioni_evidenza": [
-      {
-        "societa": "Gruppo Arvedi / Acciaierie d'Italia (Ex Ilva)",
-        "tipo": "Strategia / Governance",
-        "titolo": "Piano industriale Arvedi fino a 5,8 miliardi per Ex Ilva",
-        "dettagli": "Il progetto prevede 2,8 miliardi iniziali per un nuovo impianto elettrico ESP e investimenti complessivi per 5,8 miliardi per completare la decarbonizzazione.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/ex-ilva-arvedi-investimenti-fino-58-miliardi-AJKOsVpC"
-      },
-      {
-        "societa": "Banca Monte dei Paschi di Siena (MPS)",
-        "tipo": "Strategia / Governance",
-        "titolo": "Accordo sindacale su premio di risultato potenziato",
-        "dettagli": "L'istituto riconosce 2.500 euro a dipendente con un aumento di 1.000 euro rispetto all'anno precedente, consolidando il recupero di profittabilità e stabilità interna.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/mps-mille-euro-piu-bonus-16500-bancari-arrivera-2500-euro-AJG629oC"
-      },
-      {
-        "societa": "Conad",
-        "tipo": "Strategia / Governance",
-        "titolo": "Piano investimenti 2027 da 870 milioni di euro",
-        "dettagli": "La cooperativa distributiva archivia un fatturato a +4% e finanzia un programma di modernizzazione logistica e rete di vendita al dettaglio.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/ricavi-crescita-4percento-conad-investimenti-870-milioni-2027-AJ1YERoC"
-      },
-      {
-        "societa": "Sky Italia / Comcast",
-        "tipo": "Strategia / Governance",
-        "titolo": "Sky Wifi raggiunge la soglia di 1 milione di utenze",
-        "dettagli": "Raggiunto il milione di clienti nella connettività ultralarga fissa in Italia, attestando la società come primario operatore alternativo nei servizi integrati.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/sky-wifi-quota-milione-famiglie-e-tv8-arriva-anche-sciarelli-AJCmvQpC"
-      }
-    ],
-    "appuntamenti_macro": [
-      {
-        "periodo": "Prossime settimane",
-        "area": "USA",
-        "evento": "Riunione FOMC Federal Reserve sui tassi",
-        "importanza": "Alta",
-        "perche_conta": "Chiarirà l'orientamento della Fed sui tassi guida fermi al 4,14% a fronte di crescita solida e inflazione resiliente."
-      },
-      {
-        "periodo": "Prossime settimane",
-        "area": "Eurozona",
-        "evento": "Consiglio Direttivo BCE su politica monetaria",
-        "importanza": "Alta",
-        "perche_conta": "Determinerà se mantenere il tasso depositi al 2,50% o adeguare la restrizione alle dinamiche salariali ed energetiche."
-      },
-      {
-        "periodo": "Prossimi giorni",
-        "area": "Mondo",
-        "evento": "Monitoraggio flussi commerciali e noli Suez-Mar Rosso",
-        "importanza": "Media",
-        "perche_conta": "La normalizzazione del transito canale incide direttamente su tariffe container e inflazione importata."
-      }
-    ],
+    "operazioni_evidenza": [],
+    "appuntamenti_macro": [],
     "aspettative_mercato": {
-      "indici_azioni": "Il sentiment sull'azionario resta impostato a una moderata propensione al rischio, con le piazze europee favorite dal recupero dei consumi e dei titoli finanziari. Resta tuttavia prudenza sul settore tech americano a causa dei multipli elevati e della rigidità dei rendimenti sovrani a lungo termine.",
-      "tassi_banche_centrali": "Gli operatori incorporano un prolungato scenario di tassi fermi nel breve termine per Fed e BCE, rispettivamente attorno al 4,14% e 2,50%. Eventuali tagli vengono posticipati a fine 2027 a causa della persistenza dell'inflazione core e delle mosse restrittive della Bank of Japan.",
-      "valute_materie_prime": "Il cambio EUR/USD oscilla in area 1,068 in bilico tra il differenziale di rendimento favorevole al dollaro e la resilienza europea, mentre lo yen resta volatile contro le valute occidentali. Le materie prime vedono prese di beneficio sui metalli preziosi dopo i massimi storici e una pressione ribassista sui noli navali."
+      "indici_azioni": "Dati di consenso non disponibili in questo ciclo.",
+      "tassi_banche_centrali": "Dati di consenso non disponibili in questo ciclo.",
+      "valute_materie_prime": "Dati di consenso non disponibili in questo ciclo."
     },
     "concetto_del_giorno": {
-      "termine": "Noli Marittimi e Inflazione da Costi (Supply Chain Pressure)",
-      "spiegazione": "I noli marittimi rappresentano il costo unitario per il trasporto merci via container su rotte commerciali marittime. Variazioni marcate di queste tariffe, causate da strozzature logistiche o deviazioni geopolitiche (come la chiusura di stretti e canali), impattano direttamente i costi marginali di produzione dei beni intermedi e finali. Nei modelli macroeconomici, uno shock positivo sui noli genera uno spostamento verso l'alto della curva di offerta aggregata (inflazione da costi), riducendo l'output e ponendo le banche centrali di fronte a un trade-off tra controllo dei prezzi e sostegno all'attività economica.",
-      "collegamento_oggi": "Il dato della risalita dei transiti nel canale di Suez prospettato da Coface prefigura una discesa dei noli marittimi, attenuando le spinte inflazionistiche sui beni scambiati a livello globale."
+      "termine": "Tasso di Interesse Reale",
+      "spiegazione": "Il tasso di interesse reale misura il rendimento effettivo di un investimento o il costo reale del denaro al netto dell'inflazione. Secondo l'equazione di Fisher, è approssimato dalla differenza tra il tasso nominale e il tasso di inflazione attesa o corrente.",
+      "collegamento_oggi": "Permette di valutare se la politica monetaria di BCE e Fed è effettivamente restrittiva."
     }
   }
 }
