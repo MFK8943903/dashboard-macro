@@ -1,8 +1,8 @@
 {
-  "aggiornato_alle": "2026-12-20T02:56:30.483843+00:00",
-  "aggiornato_roma": "20/12/2026 03:56",
-  "mercati_aggiornato_roma": "20/12/2026 03:56",
-  "meteo_aggiornato_roma": "20/12/2026 03:56",
+  "aggiornato_alle": "2026-12-20T08:56:56.386456+00:00",
+  "aggiornato_roma": "20/12/2026 09:56",
+  "mercati_aggiornato_roma": "20/12/2026 09:56",
+  "meteo_aggiornato_roma": "20/12/2026 09:56",
   "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
   "news_ai_aggiornato_roma": "19/12/2026 23:05",
   "giorno_settimana": "Domenica",
@@ -15,50 +15,50 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 9.9,
-      "percepita_c": 6.4,
+      "temperatura_c": 10.6,
+      "percepita_c": 9.1,
       "umidita_pct": 94,
-      "pioggia_mm": 0.0,
-      "vento_kmh": 22.3,
-      "weather_code": 3
+      "pioggia_mm": 0.2,
+      "vento_kmh": 9.4,
+      "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-20",
-        "temp_min": 8.0,
-        "temp_max": 12.0,
-        "precipitazioni_mm": 9.5,
+        "temp_min": 8.4,
+        "temp_max": 11.6,
+        "precipitazioni_mm": 4.3,
         "prob_pioggia_pct": 98,
         "weather_code": 80
       },
       {
         "data": "2026-12-21",
-        "temp_min": 6.0,
-        "temp_max": 11.2,
-        "precipitazioni_mm": 0.0,
+        "temp_min": 7.4,
+        "temp_max": 10.2,
+        "precipitazioni_mm": 0.1,
         "prob_pioggia_pct": 60,
         "weather_code": 80
       },
       {
         "data": "2026-12-22",
-        "temp_min": 3.2,
-        "temp_max": 9.1,
+        "temp_min": 2.7,
+        "temp_max": 8.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 36,
-        "weather_code": 45
+        "weather_code": 80
       },
       {
         "data": "2026-12-23",
-        "temp_min": 1.7,
-        "temp_max": 6.6,
+        "temp_min": -0.6,
+        "temp_max": 6.0,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 10,
         "weather_code": 45
       },
       {
         "data": "2026-12-24",
-        "temp_min": -0.2,
-        "temp_max": 5.2,
+        "temp_min": -1.5,
+        "temp_max": 5.8,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
@@ -1087,7 +1087,7 @@
           "chiusura": 173.286
         },
         {
-          "data": "2026-12-19",
+          "data": "2026-12-20",
           "chiusura": 172.305
         }
       ],
@@ -1239,7 +1239,7 @@
       "variazione_assoluta": -56.7002,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 114616,
+      "volume": 102037,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1371,12 +1371,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 42.746,
-      "variazione_pct": -1.33,
-      "variazione_assoluta": -0.576,
+      "prezzo": 43.139,
+      "variazione_pct": -0.42,
+      "variazione_assoluta": -0.183,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 84,
+      "volume": 31263,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1499,7 +1499,7 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 42.746
+          "chiusura": 43.139
         }
       ],
       "errore": null
