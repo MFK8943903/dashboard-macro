@@ -1,8 +1,8 @@
 {
-  "aggiornato_alle": "2026-12-20T19:26:22.680331+00:00",
-  "aggiornato_roma": "20/12/2026 20:26",
-  "mercati_aggiornato_roma": "20/12/2026 20:26",
-  "meteo_aggiornato_roma": "20/12/2026 20:26",
+  "aggiornato_alle": "2026-12-20T22:38:25.378743+00:00",
+  "aggiornato_roma": "20/12/2026 23:38",
+  "mercati_aggiornato_roma": "20/12/2026 23:38",
+  "meteo_aggiornato_roma": "20/12/2026 23:38",
   "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
   "news_ai_aggiornato_roma": "19/12/2026 23:05",
   "giorno_settimana": "Domenica",
@@ -16,16 +16,16 @@
     },
     "attuale": {
       "temperatura_c": 8.2,
-      "percepita_c": 7.2,
-      "umidita_pct": 100,
+      "percepita_c": 6.6,
+      "umidita_pct": 93,
       "pioggia_mm": 0.0,
-      "vento_kmh": 3.9,
-      "weather_code": 45
+      "vento_kmh": 6.0,
+      "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-20",
-        "temp_min": 7.1,
+        "temp_min": 8.0,
         "temp_max": 11.6,
         "precipitazioni_mm": 5.6,
         "prob_pioggia_pct": 100,
@@ -34,33 +34,33 @@
       {
         "data": "2026-12-21",
         "temp_min": 6.4,
-        "temp_max": 10.9,
-        "precipitazioni_mm": 0.2,
-        "prob_pioggia_pct": 58,
+        "temp_max": 10.1,
+        "precipitazioni_mm": 0.6,
+        "prob_pioggia_pct": 55,
         "weather_code": 80
       },
       {
         "data": "2026-12-22",
         "temp_min": 2.7,
-        "temp_max": 7.6,
+        "temp_max": 7.4,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 15,
+        "prob_pioggia_pct": 20,
         "weather_code": 45
       },
       {
         "data": "2026-12-23",
-        "temp_min": 0.0,
-        "temp_max": 6.8,
+        "temp_min": 1.6,
+        "temp_max": 3.1,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-24",
-        "temp_min": -1.4,
-        "temp_max": 5.5,
+        "temp_min": -0.5,
+        "temp_max": 2.8,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 3,
+        "prob_pioggia_pct": 0,
         "weather_code": 45
       }
     ]
@@ -72,11 +72,36 @@
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR"
+        "valore_pct": 2.5,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-18",
+        "storico_breve": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
+        "errore": null
       },
       {
         "id": "DFF",
@@ -203,7 +228,7 @@
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": null,
+        "tasso_nominale_pct": 2.5,
         "inflazione_yoy_pct": null,
         "data_inflazione": null,
         "tasso_reale_pct": null
@@ -212,9 +237,9 @@
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
         "tasso_nominale_pct": 4.14,
-        "inflazione_yoy_pct": null,
-        "data_inflazione": null,
-        "tasso_reale_pct": null
+        "inflazione_yoy_pct": 3.73,
+        "data_inflazione": "2026-11-01",
+        "tasso_reale_pct": 0.41
       }
     ]
   },
@@ -898,13 +923,13 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0669,
-      "variazione_pct": -0.58,
-      "variazione_assoluta": -0.0062,
+      "prezzo": 1.0676,
+      "variazione_pct": -0.51,
+      "variazione_assoluta": -0.0055,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0669,
+      "min_52w": 1.0672,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
@@ -1025,8 +1050,8 @@
           "chiusura": 1.0731
         },
         {
-          "data": "2026-12-19",
-          "chiusura": 1.0669
+          "data": "2026-12-20",
+          "chiusura": 1.0676
         }
       ],
       "errore": null
@@ -1035,13 +1060,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.356,
-      "variazione_pct": -0.54,
-      "variazione_assoluta": -0.93,
+      "prezzo": 172.516,
+      "variazione_pct": -0.44,
+      "variazione_assoluta": -0.77,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 172.356,
+      "min_52w": 172.516,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1163,7 +1188,7 @@
         },
         {
           "data": "2026-12-20",
-          "chiusura": 172.356
+          "chiusura": 172.516
         }
       ],
       "errore": null
@@ -1172,9 +1197,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.496,
-      "variazione_pct": -0.4,
-      "variazione_assoluta": -0.648,
+      "prezzo": 161.642,
+      "variazione_pct": 0.09,
+      "variazione_assoluta": 0.146,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1182,10 +1207,6 @@
       "max_52w": 163.864,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-09",
-          "chiusura": 158.292
-        },
         {
           "data": "2026-11-10",
           "chiusura": 157.983
@@ -1301,6 +1322,10 @@
         {
           "data": "2026-12-18",
           "chiusura": 161.496
+        },
+        {
+          "data": "2026-12-20",
+          "chiusura": 161.642
         }
       ],
       "errore": null
