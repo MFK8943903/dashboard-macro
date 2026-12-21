@@ -1,8 +1,8 @@
 {
-  "aggiornato_alle": "2026-12-21T15:58:36.971625+00:00",
-  "aggiornato_roma": "21/12/2026 16:58",
-  "mercati_aggiornato_roma": "21/12/2026 16:58",
-  "meteo_aggiornato_roma": "21/12/2026 16:58",
+  "aggiornato_alle": "2026-12-21T18:02:12.650642+00:00",
+  "aggiornato_roma": "21/12/2026 19:02",
+  "mercati_aggiornato_roma": "21/12/2026 19:02",
+  "meteo_aggiornato_roma": "21/12/2026 19:02",
   "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
   "news_ai_aggiornato_roma": "19/12/2026 23:05",
   "giorno_settimana": "Lunedì",
@@ -15,50 +15,50 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 8.0,
-      "percepita_c": 6.4,
-      "umidita_pct": 95,
+      "temperatura_c": 7.3,
+      "percepita_c": 6.2,
+      "umidita_pct": 100,
       "pioggia_mm": 0.0,
-      "vento_kmh": 5.8,
-      "weather_code": 80
+      "vento_kmh": 2.6,
+      "weather_code": 45
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-21",
-        "temp_min": 6.9,
+        "temp_min": 6.7,
         "temp_max": 9.2,
-        "precipitazioni_mm": 2.8,
+        "precipitazioni_mm": 3.5,
         "prob_pioggia_pct": 85,
         "weather_code": 80
       },
       {
         "data": "2026-12-22",
-        "temp_min": 4.3,
-        "temp_max": 8.5,
-        "precipitazioni_mm": 0.0,
+        "temp_min": 4.6,
+        "temp_max": 9.0,
+        "precipitazioni_mm": 0.1,
         "prob_pioggia_pct": 13,
-        "weather_code": 45
+        "weather_code": 80
       },
       {
         "data": "2026-12-23",
-        "temp_min": 2.7,
-        "temp_max": 5.8,
+        "temp_min": 2.2,
+        "temp_max": 6.4,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-24",
-        "temp_min": -0.5,
-        "temp_max": 4.1,
+        "temp_min": -0.1,
+        "temp_max": 4.5,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-25",
-        "temp_min": 0.1,
-        "temp_max": 10.6,
+        "temp_min": 0.4,
+        "temp_max": 8.6,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 3,
         "weather_code": 45
@@ -72,11 +72,36 @@
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR"
+        "valore_pct": 2.5,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-21",
+        "storico_breve": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
+        "errore": null
       },
       {
         "id": "DFF",
@@ -105,22 +130,72 @@
         "nome": "Bund 10 Anni (Rendimento)",
         "area": "Germania",
         "nota": "Benchmark decennale area Euro",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01DEM156N"
+        "valore_pct": 3.296,
+        "variazione_pt": -0.12,
+        "data_rilevazione": "2026-11-01",
+        "storico_breve": [
+          2.179,
+          2.484,
+          2.405,
+          2.741,
+          2.51,
+          2.563,
+          2.519,
+          2.631,
+          2.673,
+          2.693,
+          2.618,
+          2.658,
+          2.814,
+          2.807,
+          2.745,
+          2.91,
+          3.001,
+          3.046,
+          2.964,
+          3.07,
+          3.186,
+          3.474,
+          3.416,
+          3.296
+        ],
+        "errore": null
       },
       {
         "id": "DGS10",
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
-        "valore_pct": null,
-        "variazione_pt": null,
-        "data_rilevazione": null,
-        "storico_breve": [],
-        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+        "valore_pct": 4.99,
+        "variazione_pt": 0.09,
+        "data_rilevazione": "2026-12-17",
+        "storico_breve": [
+          5.15,
+          5.12,
+          5.1,
+          5.07,
+          5.04,
+          4.92,
+          4.92,
+          4.91,
+          4.85,
+          4.94,
+          4.93,
+          5.06,
+          5.07,
+          5.08,
+          5.01,
+          5.01,
+          5.01,
+          4.92,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.9,
+          4.99
+        ],
+        "errore": null
       }
     ],
     "spread_btp_bund_bps": null,
@@ -128,7 +203,7 @@
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": null,
+        "tasso_nominale_pct": 2.5,
         "inflazione_yoy_pct": null,
         "data_inflazione": null,
         "tasso_reale_pct": null
@@ -137,8 +212,8 @@
         "area": "USA",
         "tasso_nominale_nome": "Fed Funds",
         "tasso_nominale_pct": null,
-        "inflazione_yoy_pct": 3.73,
-        "data_inflazione": "2026-11-01",
+        "inflazione_yoy_pct": null,
+        "data_inflazione": null,
         "tasso_reale_pct": null
       }
     ]
@@ -148,7 +223,7 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 50335.65,
+      "prezzo": 50336.17,
       "variazione_pct": 1.13,
       "regime_vix": null,
       "storico_breve": [
@@ -166,15 +241,15 @@
         48261.0,
         49244.0,
         49774.0,
-        50335.65
+        50336.17
       ]
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6151.92,
-      "variazione_pct": 0.51,
+      "prezzo": 6160.26,
+      "variazione_pct": 0.65,
       "regime_vix": null,
       "storico_breve": [
         6137.36,
@@ -191,15 +266,15 @@
         5948.72,
         6051.28,
         6120.59,
-        6151.92
+        6160.26
       ]
     },
     {
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": 7358.55,
-      "variazione_pct": 0.78,
+      "prezzo": 7339.52,
+      "variazione_pct": 0.52,
       "regime_vix": null,
       "storico_breve": [
         7404.2,
@@ -216,15 +291,15 @@
         6974.08,
         7196.6,
         7301.33,
-        7358.55
+        7339.52
       ]
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 27840.4,
-      "variazione_pct": 0.05,
+      "prezzo": 27813.38,
+      "variazione_pct": -0.05,
       "regime_vix": null,
       "storico_breve": [
         27523.77,
@@ -241,15 +316,15 @@
         26252.68,
         27406.29,
         27826.76,
-        27840.4
+        27813.38
       ]
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 17.26,
-      "variazione_pct": -0.75,
+      "prezzo": 17.34,
+      "variazione_pct": -0.29,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
         19.26,
@@ -266,7 +341,7 @@
         23.77,
         20.38,
         17.39,
-        17.26
+        17.34
       ]
     }
   ],
@@ -275,12 +350,12 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 341.5602,
-      "variazione_pct": 1.13,
-      "variazione_assoluta": 3.8002,
+      "prezzo": 340.83,
+      "variazione_pct": 0.91,
+      "variazione_assoluta": 3.07,
       "valuta": "USD",
-      "capitalizzazione": 4963615152850.037,
-      "volume": 9191983,
+      "capitalizzazione": 4953003395925.721,
+      "volume": 14769109,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
@@ -403,7 +478,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 341.5602
+          "chiusura": 340.83
         }
       ],
       "errore": null
@@ -412,12 +487,12 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 142.73,
-      "variazione_pct": 1.07,
-      "variazione_assoluta": 1.51,
+      "prezzo": 142.06,
+      "variazione_pct": 0.59,
+      "variazione_assoluta": 0.84,
       "valuta": "USD",
-      "capitalizzazione": 3425519897460.9375,
-      "volume": 100836373,
+      "capitalizzazione": 3409439941406.25,
+      "volume": 143045606,
       "min_52w": 119.22,
       "max_52w": 238.8582,
       "alert_soglia": false,
@@ -540,7 +615,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 142.73
+          "chiusura": 142.06
         }
       ],
       "errore": null
@@ -549,12 +624,12 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 268.26,
-      "variazione_pct": 1.47,
-      "variazione_assoluta": 3.88,
+      "prezzo": 268.39,
+      "variazione_pct": 1.52,
+      "variazione_assoluta": 4.01,
       "valuta": "USD",
-      "capitalizzazione": 2900732587564.614,
-      "volume": 9941730,
+      "capitalizzazione": 2902138348342.921,
+      "volume": 16207088,
       "min_52w": 198.79,
       "max_52w": 284.02,
       "alert_soglia": false,
@@ -677,7 +752,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 268.26
+          "chiusura": 268.39
         }
       ],
       "errore": null
@@ -686,12 +761,12 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.669,
-      "variazione_pct": 1.03,
-      "variazione_assoluta": 0.058,
+      "prezzo": 5.661,
+      "variazione_pct": 0.89,
+      "variazione_assoluta": 0.05,
       "valuta": "EUR",
-      "capitalizzazione": 98080322877.50198,
-      "volume": 18630239,
+      "capitalizzazione": 97941907067.16367,
+      "volume": 31716856,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
       "alert_soglia": false,
@@ -814,7 +889,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 5.669
+          "chiusura": 5.661
         }
       ],
       "errore": null
@@ -823,9 +898,9 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0712,
-      "variazione_pct": -0.17,
-      "variazione_assoluta": -0.0018,
+      "prezzo": 1.0702,
+      "variazione_pct": -0.27,
+      "variazione_assoluta": -0.0029,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -951,7 +1026,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 1.0712
+          "chiusura": 1.0702
         }
       ],
       "errore": null
@@ -960,13 +1035,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.173,
-      "variazione_pct": -0.07,
-      "variazione_assoluta": -0.113,
+      "prezzo": 172.929,
+      "variazione_pct": -0.21,
+      "variazione_assoluta": -0.357,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 173.031,
+      "min_52w": 172.929,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1088,7 +1163,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 173.173
+          "chiusura": 172.929
         }
       ],
       "errore": null
@@ -1097,9 +1172,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.701,
-      "variazione_pct": 0.13,
-      "variazione_assoluta": 0.205,
+      "prezzo": 161.631,
+      "variazione_pct": 0.08,
+      "variazione_assoluta": 0.135,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1225,7 +1300,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 161.701
+          "chiusura": 161.631
         }
       ],
       "errore": null
@@ -1234,12 +1309,12 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3641.3999,
-      "variazione_pct": -0.99,
-      "variazione_assoluta": -36.5,
+      "prezzo": 3640.3,
+      "variazione_pct": -1.02,
+      "variazione_assoluta": -37.5999,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 66456,
+      "volume": 75512,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1362,7 +1437,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 3641.3999
+          "chiusura": 3640.3
         }
       ],
       "errore": null
@@ -1371,12 +1446,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 42.29,
-      "variazione_pct": -1.07,
-      "variazione_assoluta": -0.456,
+      "prezzo": 42.31,
+      "variazione_pct": -1.02,
+      "variazione_assoluta": -0.436,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 22325,
+      "volume": 25176,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1499,7 +1574,7 @@
         },
         {
           "data": "2026-12-21",
-          "chiusura": 42.29
+          "chiusura": 42.31
         }
       ],
       "errore": null
