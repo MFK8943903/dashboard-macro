@@ -1,6 +1,94 @@
 {
-  "aggiornato_alle": "2026-12-19T07:15:31.558606+00:00",
+  "aggiornato_alle": "2026-12-21T16:30:43.595033+00:00",
+  "aggiornato_roma": "21/12/2026 17:30",
   "tema": "Normative & Fisco",
-  "quadro_giornata": "Servizio AI temporaneamente non disponibile per Normative & Fisco.",
-  "notizie": []
+  "quadro_giornata": "1. Definizione e fruibilità del credito d'imposta ZES Unica per il comparto agricolo: aggiornate le percentuali spettanti, chiarita l'ammissibilità per le imprese a reddito catastale e rese note le scadenze della comunicazione integrativa e l'utilizzo in F24. 2. Compatibilità e cause ostative tra attività agricola e Regime Forfettario: l'adozione di regimi speciali IVA/agricoli preclude il forfettario per la seconda attività autonoma, salvo specifiche condizioni di applicabilità. 3. Novità su fiscalità agraria e adempimenti: chiariti i limiti del reddito agrario per la produzione fotovoltaica prevalente, la detraibilità dell'imposta nel regime speciale IVA e la proroga dei versamenti al 20 luglio con il D.L. n. 89/2026.",
+  "notizie": [
+    {
+      "titolo": "Il regime agevolato in agricoltura preclude il forfettario per l’altra attività",
+      "sintesi": "L'applicazione di un regime speciale IVA o forfettario del settore agricolo funge da causa ostativa per l'accesso o il mantenimento del regime forfettario per una contestuale attività professionale o d'impresa.",
+      "categoria": "Regime Forfettario",
+      "fonte": "Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2tzV0c2Q0VTU2xENWROejhVdVprMzdleWpBd1FOWldTSmU5VW4tb00tTjNleUpWMExQT1lvTDhoNXlsVktmY2VtNktONFJCejBQMzJrWm5oVmJRTjlUVTgzWHpJX2JJRkRXTVFPdmQ5Vmp0Q1FGQktscUhKQVZDSFNrWlZCRDN1Z3g2b3BFVEZVTGxGS3RPTlRqRTRwYno5TVRHUGlCMVF6aXF2dlBWbzFjNFRkbzFG?oc=5"
+    },
+    {
+      "titolo": "Regime forfettario con attività agricola: condizioni per l'applicabilità",
+      "sintesi": "Vengono delineate le condizioni e le casistiche che consentono la coesistenza tra partita IVA individuale forfettaria e svolgimento di attività agricole entro i limiti del reddito agrario.",
+      "categoria": "Regime Forfettario",
+      "fonte": "QuotidianoPiù",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONEc3VnRyLTdjSGNMMHJKc1lwNnVBWFRWRG44UHpNRkFIc1kyaHB5YVlRdjBRRzVvc2ltNkctTDZIeGQtYlNmaFpVeUFIcHRfcWRBZVl5NWtfSDRIUnNZY0dQTURKYWJqbDhveVREM1g1VW5raUJTM2l2aWhmbE9vblhBaHBBVDV5UWN0Tnh3RHN5dHBBRlBLYUtqRkV3N0psTGwydzlrd2xaYzZsSmNSV25YX1MydFlwTUE?oc=5"
+    },
+    {
+      "titolo": "D.L. n. 89/2026: proroga dei versamenti al 20 luglio per contribuenti ISA e forfetari",
+      "sintesi": "Il decreto introduce il differimento al 20 luglio dei versamenti tributari per i soggetti che applicano gli ISA e per i contribuenti forfetari, unitamente a disposizioni per il settore agricolo e autotrasporto.",
+      "categoria": "Regime Forfettario",
+      "fonte": "Finanza & Fisco",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlJTZ2M1RTFyTjBQUEFqeTdWdU8wNXRqVXhkYzVCakZkZnQyMmhVZjV5dmFBanpDd3JFdVBBZlZOT0JrLV9MZXgyekItczlGaWJoUlpCSUEtVFV5SDlRaFZVNWs5QVNPMVhkOTFRaXVIRy1ETDlObVlYLWRQRUhFdVVyYk0yckNxSzg0bV80SUotWGVTR256V1hQbm1jSk14N1A4TjNYa2ZKNHdVaGFZdW9ZOF9CbXJPV0FUYnFuWVJjaWpkVVNTZ1hYd1F6Q0xzbUhycGxZMTVGQkg1Wl9qSEE3VzhuTmNacnp1OUlPYVlVbXN0ZlNmOEhVeU9od2plNGc?oc=5"
+    },
+    {
+      "titolo": "ZES unica agricoltura: percentuali rivalutate e credito spendibile in F24",
+      "sintesi": "L'Agenzia delle Entrate ha aggiornato i plafond nel cassetto fiscale, consentendo ai soggetti beneficiari l'immediata compensazione del credito ZES Unica tramite modello F24.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "Finanza & Fisco",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPTzRFQnd4Q3NFMFhuMHl1bmd2V1N1MXpLcUgydlZnM2FkUk5ydU0zNkQ5a0dmeTg3bU1lcDBiZUxYNUVPSl9OTjdhSW8xTlkzZXFjemJreUI4ajJmZ05nQUx6a3pGUGp0VUxMSUxSOGRvTjZHRjRhT2VLdGlkanFiWGhybTB0S0w1emJERG1uNFltY2NlVXRocWZya1RxNVUtcjJTMWY2N3EzMnlxSGR3UFBDUjhDbU4tSnZTbWl5SzlFQmROZ3RGanZpVHZkTVpuSUhHLVVDbGdjQ1JDVEcxeGtEWmw5Wi1KOTJTcjBMMHpLSVhLbTFjSGVGb0RzQlZ5T3Fod21lS0c1UG5VNzlwUW9tU2w1NHNTYV9KUUlmVm1LMlM5dXBDWXlFMThBNm9rb2c?oc=5"
+    },
+    {
+      "titolo": "Credito d’imposta ZES Unica agricola 2026: scadenze della comunicazione integrativa",
+      "sintesi": "Definiti i termini operativi per l'invio della documentazione integrativa necessaria a confermare l'effettuazione degli investimenti e a consolidare la fruizione del tax credit.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "Fisco e Tasse",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOHlqN1g4dXB0MTZDTW8zZDVERi1FYnZELWFnem5IdUxfcURaT244MnRwQ0ROUUZVdkxEVGJRbVlpUnh2aWJuTTRuLVZJRzloSm95MUVQZVpXdjA5QXZrd2ZRcDNTeHVWMG83cnAwMlF6X3JFcFhEUGhpaFU4MlNSQ19wTmNRLXAxNFBFM0w1OUxaYUp4czlqRXRMTndZWWtuNVZZNF85UDY1S2IwYXhmUGJweUZpLUJMWjJQRmdsQUE2Zw?oc=5"
+    },
+    {
+      "titolo": "Credito ZES per le imprese agricole in semplificata con reddito su base catastale",
+      "sintesi": "Viene confermata l'ammissibilità all'agevolazione ZES anche per gli imprenditori agricoli in contabilità semplificata che determinano il reddito imponibile secondo le tariffe catastali.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "QuotidianoPiù",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQME1zWUg2QkYwNHRINk00eGhVTDBTV1V1RFZKQ2lRRzBjcDROM0c0WTBQdGVQQzBIOUlzY0pJNzBiUTg3THFLSmRNVUlXQWFfRHdKbVpXaXdtRkRBM0w2NTFkNEZ2MGdXNXZfaEh4MDlKeGZ2dXNBTDF1OGV2dXZsbjlTYlVXVEtfR2ZnRmMtalBxY2Z3b3BnSEpDRUJ5THp3LUpza1poblNnMHJtX2thSnJ4WXhTdWJkLXlLVHY1TkxObEpGQVVFNQ?oc=5"
+    },
+    {
+      "titolo": "La prevalenza del fotovoltaico esclude la tassazione su reddito agrario",
+      "sintesi": "Qualora l'energia prodotta da impianti fotovoltaici su fondi agricoli superi i criteri di connessione e prevalenza rispetto alla coltivazione, i proventi confluiscono nel reddito d'impresa ordinario.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "Fisco Oggi",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc01pYlFsVHRPZUVtY2lrdTBkdnhXTDFfSFB3eTFsSkdWdUltdmg5SGNNMXBHVC13NmhGTFVwRmowVHg4NjA4dkR3NDQ2MEI5N1ZUdlRyWkxGUjZtZ3R5ZzZhcFI2M1RWanMtbzJnLWYwUmh0REJMMGZEeU9KU25CYllHS2txSlo5TV9tZ0VseHN5N3RpUTFV?oc=5"
+    },
+    {
+      "titolo": "Regime speciale IVA agricolo: detraibilità dell'imposta sugli acquisti",
+      "sintesi": "Analisi sul funzionamento delle percentuali di compensazione forfettarie e sulle condizioni di detrazione dell'IVA a credito assolta a monte per le cessioni agricole.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "QuotidianoPiù",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbjhWTXJfYXJLMXBjLUJYamZYdUUtd2g1WE5NTUs1aHROeWs2X3NEYThVaTRoU3hEWU8tRmRpUlV5Y3l0b0ZlWVpsYWhPVjJIbU0xb3ZWREk0NWJTYy1vTWMzUzhXa1BYRWtNV0VmajZ6YUVGZmttR3BvcG12RE1SUHNZUy1vVHBXcGhFZ1BRdGFmcnJFTi1md1k4OG5wUkM0WEZOM3M1V3dwN3Y5dHpTdEo4RzFaWHlrb3Q4eVl5WjhQems1UzBMRQ?oc=5"
+    },
+    {
+      "titolo": "Professionista e agricoltore: condizioni di compatibilità fiscale",
+      "sintesi": "Guida alla gestione della doppia qualifica fiscale di lavoratore autonomo e titolare di partita IVA agricola, con focus sulla corretta imputazione dei costi e dei regimi contabili.",
+      "categoria": "IVA & Fisco Agricolo",
+      "fonte": "OmniTrattore.it",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemptRUlJOW9mUFliRjFNeU5oT25KMXFpdlBUSF9hWUtVeThBaS1YNDVod0ZiMEd0bVZmc0FIVmYwQjlRV1FxQWM3Y2dhRWowY1k5UUZ4aDhrZFZ5MU5qbjlhRHQxekhWeWdrZE9tc0tKaXdDaE5IcmpsallPbFM2YXFfaFItLVppMkR5dXVoakxDdU9PS3VEVW1HUUpPUQ?oc=5"
+    },
+    {
+      "titolo": "Chiarimenti delle Entrate a Telefisco su controlli e interpelli",
+      "sintesi": "L'Agenzia delle Entrate fornisce chiarimenti interpretativi su concordato preventivo biennale, regimi contabili e adempimenti per le attività professionali e d'impresa.",
+      "categoria": "Circolari AdE",
+      "fonte": "Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHNlVW5qQW9OaDlLYTNUb3k5MDlqcHhOQnBfb1E0YjRrT1E0azMtTXNNQUhQV09Eamt4OTl5WDF2MGY5MS04bm10azFFWElUbWNCb2ZkS0YxVEg2T2NSampXenIxVFppVHB2YXdkQkt5YVBFakF0OTdYeVREMl9VeUoyS0NlU1JMSFdRWnBfSnZ4cm9GRC13V3Rtd25YYXdVTGVKeUZ1cnVwVWNQ?oc=5"
+    },
+    {
+      "titolo": "Agevolazioni fiscali per l’imprenditoria giovanile e primo insediamento IAP",
+      "sintesi": "Pubblicate in Gazzetta Ufficiale le misure per sostenere il ricambio generazionale, con agevolazioni tributarie su imposte d'atto e contributi per i giovani imprenditori agricoli.",
+      "categoria": "PAC & IAP",
+      "fonte": "Finanza & Fisco",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWtYWGo3TnJXV1JDMERHRkxwcHNxUlpkbGtSUkQ0MXN0bXFKZ0N1Z0hPS0ZuYVpuaS04YWJWQTNsbkU1MFd6U3lmNFBTY1hvc3ptQW5qU2t6Y3M5QnFfUzRtOWZKTy0xbUtfLWNzaFhXYmppdU55c0hjV2NNby1tRlB0YlE?oc=5"
+    },
+    {
+      "titolo": "Nuovo obbligo di tracciabilità dei prodotti agricoli",
+      "sintesi": "Entrano in vigore i nuovi requisiti operativi per la tracciabilità delle produzioni di filiera, con impatto diretto sui registri aziendali e sulle verifiche di conformità per gli aiuti PAC.",
+      "categoria": "PAC & IAP",
+      "fonte": "Sistema Ratio - Centro Studi Castelli",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmEtRnVQUW1nd0Y0Y1laLU5ZYi02QjhzbHhick5PR1dWc1NKVHItSWgzRXZ3NVNubDlOb3FIZWVKQm4wLXBxdmN1TGVpR0dVM2NxdDRzVkQ4cGRUOElMeVA5OGRfdExXT2g0UGVzbnRHQXZDQy0zX1BHczdfeHhEUkZWeFpNOVRMal9uNUVZR0JEdw?oc=5"
+    }
+  ],
+  "ai_ok": true,
+  "stato_ai": "ok"
 }
