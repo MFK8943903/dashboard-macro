@@ -1,12 +1,12 @@
 {
-  "aggiornato_alle": "2026-12-20T22:38:25.378743+00:00",
-  "aggiornato_roma": "20/12/2026 23:38",
-  "mercati_aggiornato_roma": "20/12/2026 23:38",
-  "meteo_aggiornato_roma": "20/12/2026 23:38",
+  "aggiornato_alle": "2026-12-21T01:44:24.669528+00:00",
+  "aggiornato_roma": "21/12/2026 02:44",
+  "mercati_aggiornato_roma": "21/12/2026 02:44",
+  "meteo_aggiornato_roma": "21/12/2026 02:44",
   "news_ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
   "news_ai_aggiornato_roma": "19/12/2026 23:05",
-  "giorno_settimana": "Domenica",
-  "is_weekend": true,
+  "giorno_settimana": "Lunedì",
+  "is_weekend": false,
   "soglia_alert_pct": 2.0,
   "meteo": {
     "localita": "Alonte (VI)",
@@ -15,34 +15,26 @@
       "lon": 11.454
     },
     "attuale": {
-      "temperatura_c": 8.2,
-      "percepita_c": 6.6,
-      "umidita_pct": 93,
+      "temperatura_c": 8.7,
+      "percepita_c": 7.2,
+      "umidita_pct": 96,
       "pioggia_mm": 0.0,
-      "vento_kmh": 6.0,
+      "vento_kmh": 7.1,
       "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-20",
-        "temp_min": 8.0,
-        "temp_max": 11.6,
-        "precipitazioni_mm": 5.6,
-        "prob_pioggia_pct": 100,
-        "weather_code": 80
-      },
-      {
         "data": "2026-12-21",
-        "temp_min": 6.4,
-        "temp_max": 10.1,
-        "precipitazioni_mm": 0.6,
+        "temp_min": 6.7,
+        "temp_max": 10.5,
+        "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 55,
-        "weather_code": 80
+        "weather_code": 45
       },
       {
         "data": "2026-12-22",
-        "temp_min": 2.7,
-        "temp_max": 7.4,
+        "temp_min": 3.6,
+        "temp_max": 7.8,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 20,
         "weather_code": 45
@@ -50,7 +42,7 @@
       {
         "data": "2026-12-23",
         "temp_min": 1.6,
-        "temp_max": 3.1,
+        "temp_max": 3.2,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
@@ -59,6 +51,14 @@
         "data": "2026-12-24",
         "temp_min": -0.5,
         "temp_max": 2.8,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 0,
+        "weather_code": 45
+      },
+      {
+        "data": "2026-12-25",
+        "temp_min": -1.8,
+        "temp_max": 3.2,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
@@ -72,36 +72,11 @@
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
-        "valore_pct": 2.5,
-        "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-18",
-        "storico_breve": [
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.5
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR"
       },
       {
         "id": "DFF",
@@ -155,36 +130,11 @@
         "nome": "Bund 10 Anni (Rendimento)",
         "area": "Germania",
         "nota": "Benchmark decennale area Euro",
-        "valore_pct": 3.296,
-        "variazione_pt": -0.12,
-        "data_rilevazione": "2026-11-01",
-        "storico_breve": [
-          2.179,
-          2.484,
-          2.405,
-          2.741,
-          2.51,
-          2.563,
-          2.519,
-          2.631,
-          2.673,
-          2.693,
-          2.618,
-          2.658,
-          2.814,
-          2.807,
-          2.745,
-          2.91,
-          3.001,
-          3.046,
-          2.964,
-          3.07,
-          3.186,
-          3.474,
-          3.416,
-          3.296
-        ],
-        "errore": null
+        "valore_pct": null,
+        "variazione_pt": null,
+        "data_rilevazione": null,
+        "storico_breve": [],
+        "errore": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01DEM156N"
       },
       {
         "id": "DGS10",
@@ -228,7 +178,7 @@
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": 2.5,
+        "tasso_nominale_pct": null,
         "inflazione_yoy_pct": null,
         "data_inflazione": null,
         "tasso_reale_pct": null
@@ -923,9 +873,9 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0676,
-      "variazione_pct": -0.51,
-      "variazione_assoluta": -0.0055,
+      "prezzo": 1.0692,
+      "variazione_pct": -0.36,
+      "variazione_assoluta": -0.0039,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1050,8 +1000,8 @@
           "chiusura": 1.0731
         },
         {
-          "data": "2026-12-20",
-          "chiusura": 1.0676
+          "data": "2026-12-21",
+          "chiusura": 1.0692
         }
       ],
       "errore": null
@@ -1060,13 +1010,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.516,
-      "variazione_pct": -0.44,
-      "variazione_assoluta": -0.77,
+      "prezzo": 172.774,
+      "variazione_pct": -0.3,
+      "variazione_assoluta": -0.512,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 172.516,
+      "min_52w": 172.774,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1187,8 +1137,8 @@
           "chiusura": 173.286
         },
         {
-          "data": "2026-12-20",
-          "chiusura": 172.516
+          "data": "2026-12-21",
+          "chiusura": 172.774
         }
       ],
       "errore": null
@@ -1197,9 +1147,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.642,
+      "prezzo": 161.641,
       "variazione_pct": 0.09,
-      "variazione_assoluta": 0.146,
+      "variazione_assoluta": 0.145,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1324,8 +1274,8 @@
           "chiusura": 161.496
         },
         {
-          "data": "2026-12-20",
-          "chiusura": 161.642
+          "data": "2026-12-21",
+          "chiusura": 161.641
         }
       ],
       "errore": null
@@ -1334,20 +1284,16 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3677.8999,
-      "variazione_pct": -1.52,
-      "variazione_assoluta": -56.7002,
+      "prezzo": 3694.3,
+      "variazione_pct": 0.45,
+      "variazione_assoluta": 16.4001,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 102037,
+      "volume": 8882,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-06",
-          "chiusura": 4074.8999
-        },
         {
           "data": "2026-11-09",
           "chiusura": 4114.5
@@ -1463,6 +1409,10 @@
         {
           "data": "2026-12-18",
           "chiusura": 3677.8999
+        },
+        {
+          "data": "2026-12-20",
+          "chiusura": 3694.3
         }
       ],
       "errore": null
@@ -1471,20 +1421,16 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 43.139,
-      "variazione_pct": -0.42,
-      "variazione_assoluta": -0.183,
+      "prezzo": 43.555,
+      "variazione_pct": 1.89,
+      "variazione_assoluta": 0.809,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 31263,
+      "volume": 3959,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-06",
-          "chiusura": 51.803
-        },
         {
           "data": "2026-11-09",
           "chiusura": 52.564
@@ -1599,7 +1545,11 @@
         },
         {
           "data": "2026-12-18",
-          "chiusura": 43.139
+          "chiusura": 42.746
+        },
+        {
+          "data": "2026-12-20",
+          "chiusura": 43.555
         }
       ],
       "errore": null
