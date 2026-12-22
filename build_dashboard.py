@@ -655,26 +655,103 @@ Notizie in ingresso:
 {json.dumps(raw_news, ensure_ascii=False)}
 """
 
-    try:
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=RisultatoAnalisiAI,
-                temperature=0.25,
-            ),
-        )
-        parsed_result = RisultatoAnalisiAI.model_validate_json(response.text)
-        data = parsed_result.model_dump()
-        if not is_weekend:
-            data["riepilogo_settimana"] = None
-        data["ai_ok"] = True
-        return data
-    except Exception as exc:
-        fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({exc})."
+       resp = None
+    ultimo_err = None
+    quota_esaurita = False
+    max_retry_budget_sec = 90.0
+
+    for tentativo in range(3):
+        try:
+            resp = client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=RisultatoAnalisiAI,
+                    temperature=0.25,
+                ),
+            )
+            break
+        except errors.APIError as e:
+            ultimo_err = e
+            codice = getattr(e, "code", None)
+            msg = str(e)
+
+            if codice == 429:
+                tipo_429, retry_sec = _classifica_429(e)
+                if tipo_429 == "daily":
+                    quota_esaurita = True
+                    print(
+                        f"[Macro/Home] 429 giornaliero su {GEMINI_MODEL} (retry~{retry_sec}s), nessun retry.",
+                        flush=True,
+                    )
+                    break
+
+                if retry_sec is not None and retry_sec <= max_retry_budget_sec:
+                    attesa = max(2.0, retry_sec + 1.0)
+                else:
+                    attesa = min(30.0, (2 ** tentativo) * 5.0 + tentativo)
+
+                print(
+                    f"[Macro/Home] 429 temporaneo su {GEMINI_MODEL} (retry_api={retry_sec}s), attendo {attesa:.1f}s (tentativo {tentativo + 1}/3)...",
+                    flush=True,
+                )
+                time.sleep(attesa)
+                continue
+
+            is_transient = (
+                codice in (500, 503, 504)
+                or "503" in msg
+                or "UNAVAILABLE" in msg
+            )
+            if not is_transient:
+                fallback_punti[0]["testo"] = f"Analisi AI non disponibile in questo ciclo ({e})."
+                return {
+                    "ai_ok": False,
+                    "stato_ai": f"Errore API ({codice})",
+                    "quadro_punti": fallback_punti,
+                    "riepilogo_settimana": None,
+                    "notizie": [
+                        {
+                            "titolo": n["titolo"],
+                            "riassunto": n["estratto"] or n["titolo"],
+                            "categoria": "Economia",
+                            "area": "Italia",
+                            "sentiment": "Neutro",
+                            "fonte": n["fonte"],
+                            "link": n["link"],
+                        }
+                        for n in raw_news[:MAX_OUTPUT_NEWS]
+                    ],
+                    "operazioni_evidenza": [],
+                    "appuntamenti_macro": [],
+                    "aspettative_mercato": fallback_aspettative,
+                    "concetto_del_giorno": fallback_concetto,
+                }
+
+            attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
+            print(
+                f"[Macro/Home] {GEMINI_MODEL} non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...",
+                flush=True,
+            )
+            time.sleep(attesa)
+        except Exception as exc:
+            ultimo_err = exc
+            print(f"[Macro/Home] Errore inatteso: {exc}", flush=True)
+            break
+
+    if resp is None:
+        if quota_esaurita:
+            stato = "Quota giornaliera AI esaurita"
+        elif ultimo_err is not None and getattr(ultimo_err, "code", None) == 429:
+            stato = "Rate limit AI temporaneo (429)"
+        else:
+            stato = "Servizio AI temporaneamente non disponibile"
+
+        fallback_punti[0]["testo"] = f"{stato} ({ultimo_err})."
         return {
             "ai_ok": False,
+            "stato_ai": stato,
             "quadro_punti": fallback_punti,
             "riepilogo_settimana": None,
             "notizie": [
@@ -694,6 +771,14 @@ Notizie in ingresso:
             "aspettative_mercato": fallback_aspettative,
             "concetto_del_giorno": fallback_concetto,
         }
+
+    parsed_result = RisultatoAnalisiAI.model_validate_json(resp.text)
+    data = parsed_result.model_dump()
+    if not is_weekend:
+        data["riepilogo_settimana"] = None
+    data["ai_ok"] = True
+    data["stato_ai"] = "ok"
+    return data
 
 
 RSS_AI = [
@@ -731,6 +816,42 @@ RSS_BANDI_VENETO = [
 # ==============================================================================
 # ANALISI SEZIONI TEMATICHE
 # ==============================================================================
+
+def _classifica_429(err: errors.APIError) -> tuple[str, float | None]:
+    """
+    Ritorna (tipo, retry_seconds):
+      - "daily": quota giornaliera esaurita (nessun retry nello stesso run)
+      - "transient": rate limit / burst temporaneo (retry con backoff/retryDelay)
+    """
+    msg = str(err)
+    msg_low = msg.lower()
+
+    # Cerca retryDelay in secondi (es. "retryDelay': '1484s'" o "retry in 24m...")
+    retry_sec: float | None = None
+    m_sec = re.search(r"retrydelay['\"]?\s*:\s*['\"]?(\d+(?:\.\d+)?)s", msg_low)
+    if m_sec:
+        retry_sec = float(m_sec.group(1))
+    else:
+        m_min = re.search(r"retry in\s+(?:(\d+)h)?(?:(\d+)m)?(\d+(?:\.\d+)?)s", msg_low)
+        if m_min:
+            h = float(m_min.group(1) or 0)
+            m = float(m_min.group(2) or 0)
+            s = float(m_min.group(3) or 0)
+            retry_sec = h * 3600 + m * 60 + s
+
+    # Segnali espliciti di limite giornaliero
+    explicit_daily = (
+        "per day" in msg_low
+        or "daily" in msg_low
+        or "rpd" in msg_low
+        or "requestsperday" in msg_low.replace(" ", "")
+    )
+
+    # Se il retry richiesto è > 2 ore (7200s), non ha senso riprovare in un workflow da 8-15 min
+    if explicit_daily or (retry_sec is not None and retry_sec > 7200):
+        return "daily", retry_sec
+
+    return "transient", retry_sec
 
 
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str):
@@ -772,9 +893,10 @@ Notizie grezze:
 {elenco}
 """
 
-    resp = None
+        resp = None
     ultimo_err = None
     quota_esaurita = False
+    max_retry_budget_sec = 90.0  # tetto massimo di attesa per singolo tema in un run
 
     for tentativo in range(3):
         try:
@@ -788,20 +910,29 @@ Notizie grezze:
             ultimo_err = e
             codice = getattr(e, "code", None)
             msg = str(e)
-            msg_low = msg.lower()
 
-            is_daily_quota = (
-                codice == 429
-                and (
-                    "per day limit exceeded" in msg_low
-                    or "quota exceeded" in msg_low
-                    or "resource_exhausted" in msg_low
+            if codice == 429:
+                tipo_429, retry_sec = _classifica_429(e)
+                if tipo_429 == "daily":
+                    quota_esaurita = True
+                    print(
+                        f"[{tema}] 429 giornaliero su {GEMINI_MODEL} (retry~{retry_sec}s), nessun retry.",
+                        flush=True,
+                    )
+                    break
+
+                # 429 temporaneo (RPM / burst / finestra breve): rispetta un backoff contenuto
+                if retry_sec is not None and retry_sec <= max_retry_budget_sec:
+                    attesa = max(2.0, retry_sec + 1.0)
+                else:
+                    attesa = min(30.0, (2 ** tentativo) * 5.0 + tentativo)
+
+                print(
+                    f"[{tema}] 429 temporaneo su {GEMINI_MODEL} (retry_api={retry_sec}s), attendo {attesa:.1f}s (tentativo {tentativo + 1}/3)...",
+                    flush=True,
                 )
-            )
-            if is_daily_quota:
-                quota_esaurita = True
-                print(f"[{tema}] Quota giornaliera 429 esaurita su {GEMINI_MODEL}, nessun retry.", flush=True)
-                break
+                time.sleep(attesa)
+                continue
 
             is_transient = (
                 codice in (500, 503, 504)
@@ -812,11 +943,20 @@ Notizie grezze:
                 raise
 
             attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
-            print(f"[{tema}] {GEMINI_MODEL} non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...", flush=True)
+            print(
+                f"[{tema}] {GEMINI_MODEL} non disponibile ({codice or 'APIError'}), riprovo tra {attesa:.1f}s...",
+                flush=True,
+            )
             time.sleep(attesa)
 
+
     if resp is None:
-        stato = "Quota giornaliera AI esaurita" if quota_esaurita else "Servizio AI temporaneamente non disponibile"
+        if quota_esaurita:
+            stato = "Quota giornaliera AI esaurita"
+        elif ultimo_err is not None and getattr(ultimo_err, "code", None) == 429:
+            stato = "Rate limit AI temporaneo (429)"
+        else:
+            stato = "Servizio AI temporaneamente non disponibile"
         print(f"[{tema}] Chiamata AI fallita su {GEMINI_MODEL} ({ultimo_err}).", flush=True)
         return {
             "ai_ok": False,
@@ -895,10 +1035,11 @@ def main() -> None:
                     json.dump(payload, f, ensure_ascii=False, indent=2)
                 print(f"Aggiornato {filename} ({aggiornato_roma_str})", flush=True)
             else:
-                print(
-                    f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai')})",
+                                print(
+                    f"Mantengo news_ai di data.json invariato (ultimo agg. valido: {news_ai_aggiornato_roma or 'n/d'} | motivo: {nuovo_ai.get('stato_ai', 'n/d')})",
                     flush=True,
                 )
+
             time.sleep(2)
 
 # 1. FAST / DAILY / ALL: data.json (Macro, Tassi, Indici, Watchlist, Meteo)
