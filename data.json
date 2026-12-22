@@ -1,26 +1,26 @@
 {
-  "aggiornato_alle": "2026-12-22T20:50:37.762826+00:00",
-  "aggiornato_roma": "22/12/2026 21:50",
+  "aggiornato_alle": "2026-12-22T20:55:52.810916+00:00",
+  "aggiornato_roma": "22/12/2026 21:55",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-22T20:50:37.762826+00:00",
+      "scaricato_alle": "2026-12-22T20:55:52.810916+00:00",
       "riferito_a": "2026-12-22T21:45:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-22T20:50:37.762826+00:00",
-      "riferito_a": "2026-12-22T21:50:36+01:00",
+      "scaricato_alle": "2026-12-22T20:55:52.810916+00:00",
+      "riferito_a": "2026-12-22T21:55:49+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-22T20:50:37.762826+00:00",
-      "riferito_a": "2026-12-22T20:50:36+00:00",
-      "stato": "parziale",
+      "scaricato_alle": "2026-12-22T20:55:52.810916+00:00",
+      "riferito_a": "2026-12-22T20:55:52+00:00",
+      "stato": "ok",
       "mercato_aperto": true
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-22T20:50:37.762826+00:00",
-      "riferito_a": "2026-12-22T20:50:37+00:00",
+      "scaricato_alle": "2026-12-22T20:55:52.810916+00:00",
+      "riferito_a": "2026-12-22T20:55:52+00:00",
       "stato": "ok"
     }
   },
@@ -210,9 +210,9 @@
         "nota": "Benchmark decennale area Euro",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 3.239,
-        "variazione_pt": 0.012,
-        "data_rilevazione": "2026-12-22T21:50:36+01:00",
+        "valore_pct": 3.24,
+        "variazione_pt": 0.013,
+        "data_rilevazione": "2026-12-22T21:55:49+01:00",
         "storico_breve": [
           2.179,
           2.484,
@@ -281,7 +281,7 @@
       }
     ],
     "spread_btp_bund_bps": 105,
-    "spread_data": "2026-12-22T21:50:36+01:00",
+    "spread_data": "2026-12-22T21:55:49+01:00",
     "spread_frequenza": "giornaliera",
     "tassi_reali": [
       {
@@ -361,19 +361,35 @@
       "ticker": "^GSPC",
       "nome": "S&P 500",
       "area": "USA",
-      "prezzo": null,
-      "variazione_pct": null,
+      "prezzo": 7319.51,
+      "variazione_pct": -0.4,
       "regime_vix": null,
-      "storico_breve": [],
-      "quotazione_alle": null,
-      "mercato_aperto": null
+      "storico_breve": [
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33,
+        7349.16,
+        7319.51
+      ],
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
+      "mercato_aperto": true
     },
     {
       "ticker": "^NDX",
       "nome": "Nasdaq 100",
       "area": "USA",
-      "prezzo": 27491.31,
-      "variazione_pct": -1.46,
+      "prezzo": 27535.58,
+      "variazione_pct": -1.3,
       "regime_vix": null,
       "storico_breve": [
         27367.56,
@@ -390,17 +406,17 @@
         27406.29,
         27826.76,
         27897.92,
-        27491.31
+        27535.58
       ],
-      "quotazione_alle": "2026-12-22T20:50:36+00:00",
+      "quotazione_alle": "2026-12-22T20:55:51+00:00",
       "mercato_aperto": true
     },
     {
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 17.42,
-      "variazione_pct": 2.47,
+      "prezzo": 17.38,
+      "variazione_pct": 2.24,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
         18.38,
@@ -417,9 +433,9 @@
         20.38,
         17.39,
         17.0,
-        17.42
+        17.38
       ],
-      "quotazione_alle": "2026-12-22T20:35:31+00:00",
+      "quotazione_alle": "2026-12-22T20:40:46+00:00",
       "mercato_aperto": true
     }
   ],
@@ -428,12 +444,12 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 341.985,
-      "variazione_pct": -0.01,
-      "variazione_assoluta": -0.025,
+      "prezzo": 341.56,
+      "variazione_pct": -0.13,
+      "variazione_assoluta": -0.45,
       "valuta": "USD",
-      "capitalizzazione": 4969788048396.24,
-      "volume": 20250237,
+      "capitalizzazione": 4963612048441.04,
+      "volume": 20809113,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "alert_soglia": false,
@@ -556,10 +572,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 341.985
+          "chiusura": 341.56
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:37+00:00",
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -567,12 +583,12 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 135.06,
-      "variazione_pct": -4.51,
-      "variazione_assoluta": -6.38,
+      "prezzo": 134.75,
+      "variazione_pct": -4.73,
+      "variazione_assoluta": -6.69,
       "valuta": "USD",
-      "capitalizzazione": 3241439941406.25,
-      "volume": 166059725,
+      "capitalizzazione": 3234000000000.0,
+      "volume": 169800474,
       "min_52w": 119.22,
       "max_52w": 238.8582,
       "alert_soglia": true,
@@ -695,10 +711,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 135.06
+          "chiusura": 134.75
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:36+00:00",
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -706,12 +722,12 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 272.63,
-      "variazione_pct": 1.12,
-      "variazione_assoluta": 3.01,
+      "prezzo": 272.72,
+      "variazione_pct": 1.15,
+      "variazione_assoluta": 3.1,
       "valuta": "USD",
-      "capitalizzazione": 2947985949163.3066,
-      "volume": 21440951,
+      "capitalizzazione": 2948959092011.9517,
+      "volume": 22403549,
       "min_52w": 198.79,
       "max_52w": 284.02,
       "alert_soglia": false,
@@ -834,10 +850,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 272.63
+          "chiusura": 272.72
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:36+00:00",
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -984,9 +1000,9 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0704,
-      "variazione_pct": 0.22,
-      "variazione_assoluta": 0.0024,
+      "prezzo": 1.0705,
+      "variazione_pct": 0.23,
+      "variazione_assoluta": 0.0025,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1112,10 +1128,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 1.0704
+          "chiusura": 1.0705
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:10+00:00",
+      "quotazione_alle": "2026-12-22T20:55:11+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1123,9 +1139,9 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.055,
-      "variazione_pct": 0.21,
-      "variazione_assoluta": 0.367,
+      "prezzo": 173.024,
+      "variazione_pct": 0.19,
+      "variazione_assoluta": 0.336,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1251,10 +1267,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 173.055
+          "chiusura": 173.024
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:37+00:00",
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1262,9 +1278,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.699,
-      "variazione_pct": 0.0,
-      "variazione_assoluta": 0.008,
+      "prezzo": 161.678,
+      "variazione_pct": -0.01,
+      "variazione_assoluta": -0.013,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1390,10 +1406,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 161.699
+          "chiusura": 161.678
         }
       ],
-      "quotazione_alle": "2026-12-22T20:50:37+00:00",
+      "quotazione_alle": "2026-12-22T20:55:52+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1406,7 +1422,7 @@
       "variazione_assoluta": -23.0,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 99230,
+      "volume": 99376,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1532,7 +1548,7 @@
           "chiusura": 3612.8999
         }
       ],
-      "quotazione_alle": "2026-12-22T20:40:26+00:00",
+      "quotazione_alle": "2026-12-22T20:45:49+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1540,12 +1556,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 41.52,
-      "variazione_pct": -0.97,
-      "variazione_assoluta": -0.405,
+      "prezzo": 41.545,
+      "variazione_pct": -0.91,
+      "variazione_assoluta": -0.38,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 37464,
+      "volume": 37502,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1668,10 +1684,10 @@
         },
         {
           "data": "2026-12-22",
-          "chiusura": 41.52
+          "chiusura": 41.545
         }
       ],
-      "quotazione_alle": "2026-12-22T20:40:20+00:00",
+      "quotazione_alle": "2026-12-22T20:45:51+00:00",
       "mercato_aperto": true,
       "errore": null
     }
