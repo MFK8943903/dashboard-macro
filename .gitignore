@@ -1,0 +1,9 @@
+# Segreti locali (chiavi API)
+.env
+
+# Ambiente Python
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store

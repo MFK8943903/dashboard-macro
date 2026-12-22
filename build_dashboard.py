@@ -20,6 +20,26 @@ import yfinance as yf
 # 1. CONFIGURAZIONE INIZIALE
 # ==============================================================================
 
+
+def _carica_env_locale(percorso=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")):
+    """Carica le variabili da un file .env locale (ignorato da git).
+    Le variabili già presenti nell'ambiente hanno la precedenza."""
+    if not os.path.exists(percorso):
+        return
+    with open(percorso, encoding="utf-8") as f:
+        for riga in f:
+            riga = riga.strip()
+            if not riga or riga.startswith("#") or "=" not in riga:
+                continue
+            chiave, valore = riga.split("=", 1)
+            chiave = chiave.strip()
+            valore = valore.strip().strip('"').strip("'")
+            if chiave and valore and chiave not in os.environ:
+                os.environ[chiave] = valore
+
+
+_carica_env_locale()
+
 ALONTE_LAT = 45.367
 ALONTE_LON = 11.454
 TIMEZONE = "Europe/Rome"
@@ -655,7 +675,7 @@ Notizie in ingresso:
 {json.dumps(raw_news, ensure_ascii=False)}
 """
 
-resp = None
+    resp = None
     ultimo_err = None
     quota_esaurita = False
     max_retry_budget_sec = 90.0
@@ -893,7 +913,7 @@ Notizie grezze:
 {elenco}
 """
 
-        resp = None
+    resp = None
     ultimo_err = None
     quota_esaurita = False
     max_retry_budget_sec = 90.0  # tetto massimo di attesa per singolo tema in un run
