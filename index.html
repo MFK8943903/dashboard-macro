@@ -208,7 +208,7 @@
                 <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Politica Monetaria &amp; Obbligazioni</span>
                 <h2 class="text-lg font-semibold text-white">Tassi di Riferimento e Rendimenti</h2>
                 <div class="mt-1">
-                  <span id="ts-tassi" class="ts-badge">Tassi FRED: —</span>
+                  <span id="ts-tassi" class="ts-badge">Tassi: —</span>
                 </div>
               </div>
               <div id="spread-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-300">
@@ -754,7 +754,7 @@
 
       const spread = tassiData.spread_btp_bund_bps;
       spreadBadge.innerHTML = (spread !== null && spread !== undefined && !Number.isNaN(Number(spread)))
-        ? `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>${tassiData.spread_data ? ` <span class="text-slate-500">· ${fmtMese(tassiData.spread_data)}</span>` : ''}`
+        ? `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>${tassiData.spread_data ? ` <span class="text-slate-500">· ${tassiData.spread_frequenza === 'giornaliera' ? fmtRel(tassiData.spread_data) : `${fmtMese(tassiData.spread_data)} (mensile)`}</span>` : ''}`
         : `Spread BTP-Bund: <strong class="text-slate-400">—</strong>`;
 
       (Array.isArray(tassiData.elenco) ? tassiData.elenco : []).forEach((r) => {
@@ -781,7 +781,7 @@
             <div class="text-[11px] text-slate-500 mt-0.5">${r.data_rilevazione
               ? (r.frequenza === 'mensile'
                 ? `Dato di ${fmtMese(r.data_rilevazione)} · mensile`
-                : `Dato del ${fmtCompleta(r.data_rilevazione)} · giornaliero`)
+                : `Dato ${fmtRel(r.data_rilevazione)} · giornaliero`) + (r.fonte ? ` · ${r.fonte}` : '')
               : ''}</div>
           </div>
         `;
@@ -1021,7 +1021,7 @@
         );
         badge('ts-indici', 'Indici', agg.indici, `scaricati ${fmtRel(agg.indici?.scaricato_alle)}`);
         badge('ts-watchlist', 'Quotazioni', agg.watchlist, `scaricate ${fmtRel(agg.watchlist?.scaricato_alle)}`);
-        badge('ts-tassi', 'Tassi FRED', agg.tassi, `scaricati ${fmtRel(agg.tassi?.scaricato_alle)}`);
+        badge('ts-tassi', 'Tassi', agg.tassi, `scaricati ${fmtRel(agg.tassi?.scaricato_alle)}`);
         badge('ts-meteo', 'Meteo', agg.meteo, `rilevato ${fmtRel(agg.meteo?.riferito_a || agg.meteo?.scaricato_alle)}`);
         setBadgeAggiornamento('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_alle ? fmtRel(data.news_ai_aggiornato_alle) : 'mai aggiornata'}`, {
           scaricatoAlle: data.news_ai_aggiornato_alle,

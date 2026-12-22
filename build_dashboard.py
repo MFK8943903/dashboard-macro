@@ -118,7 +118,7 @@ FRED_INFLATION_SERIES = {
 
 RSS_FEEDS = [
     "https://www.ilsole24ore.com/rss/economia.xml",
-    "https://www.ilsole24ore.com/rss/finanza-e-mercati.xml",
+    "https://www.ilsole24ore.com/rss/finanza.xml",
     "https://news.google.com/rss/search?q=economia+tassi+BCE+Fed+inflazione&hl=it&gl=IT&ceid=IT:it",
     "https://news.google.com/rss/search?q=(acquisizione+OR+fusione+OR+OPA+OR+trimestrale+OR+dividendo)+borsa+aziende&hl=it&gl=IT&ceid=IT:it",
     "https://news.google.com/rss/search?q=(governo+OR+parlamento+OR+UE+OR+dazi+OR+manovra)+economia+fisco&hl=it&gl=IT&ceid=IT:it",
@@ -364,6 +364,56 @@ def fetch_fred_rows(series_id: str) -> list[tuple[str, float]]:
     return valid_rows
 
 
+# Rendimenti decennali giornalieri (FRED li pubblica solo mensili per Italia e Germania).
+# Fonte: servizio quotazioni di CNBC, pubblico ma non documentato: se non risponde si usa il dato mensile FRED.
+CNBC_QUOTE_URL = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+RENDIMENTI_GIORNALIERI = {
+    "IRLTLT01ITM156N": "IT10Y-IT",  # BTP 10 anni
+    "IRLTLT01DEM156N": "DE10Y-DE",  # Bund 10 anni
+}
+
+
+def fetch_rendimenti_giornalieri(simboli: dict) -> dict:
+    """Ritorna {id_serie_fred: {valore_pct, variazione_pt, rilevato_alle}} per i simboli che CNBC restituisce."""
+    resp = requests.get(
+        CNBC_QUOTE_URL,
+        params={
+            "symbols": "|".join(simboli.values()),
+            "requestMethod": "itv",
+            "noform": 1,
+            "partnerId": 2,
+            "fund": 1,
+            "exthrs": 1,
+            "output": "json",
+        },
+        headers={"User-Agent": "Mozilla/5.0"},
+        timeout=HTTP_TIMEOUT_SEC,
+    )
+    resp.raise_for_status()
+    quote = resp.json()["FormattedQuoteResult"]["FormattedQuote"]
+    if isinstance(quote, dict):
+        quote = [quote]
+    per_simbolo = {q.get("symbol"): q for q in quote}
+
+    risultato = {}
+    for serie_id, simbolo in simboli.items():
+        q = per_simbolo.get(simbolo)
+        if not q:
+            continue
+        try:
+            valore = float(str(q["last"]).rstrip("%"))
+            variazione = float(str(q.get("change") or "0").rstrip("%"))
+            rilevato = datetime.strptime(q["last_time"], "%Y-%m-%dT%H:%M:%S.%f%z")
+        except (KeyError, TypeError, ValueError):
+            continue
+        risultato[serie_id] = {
+            "valore_pct": round(valore, 3),
+            "variazione_pt": round(variazione, 3),
+            "rilevato_alle": rilevato.isoformat(),
+        }
+    return risultato
+
+
 def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
     tassi = []
     by_id = {}
@@ -385,6 +435,7 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
             "area": s["area"],
             "nota": s["nota"],
             "frequenza": s.get("frequenza"),
+            "fonte": "FRED",
             "valore_pct": None,
             "variazione_pt": None,
             "data_rilevazione": None,
@@ -407,10 +458,11 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
 
         tassi.append(record)
 
-    # Spread calcolato sull'ultima data disponibile per ENTRAMBE le serie (sono mensili e
-    # FRED le pubblica in momenti diversi: usare l'ultimo valore di ciascuna mescolerebbe mesi diversi)
+    # Spread di riserva dal dato mensile FRED, calcolato sull'ultima data disponibile per ENTRAMBE
+    # le serie (FRED le pubblica in momenti diversi: l'ultimo valore di ciascuna mescolerebbe mesi diversi)
     spread_bps = None
     spread_data = None
+    spread_frequenza = None
     try:
         btp = dict(_righe("IRLTLT01ITM156N"))
         bund = dict(_righe("IRLTLT01DEM156N"))
@@ -418,8 +470,32 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
         if comuni:
             spread_data = comuni[-1]
             spread_bps = round((btp[spread_data] - bund[spread_data]) * 100)
+            spread_frequenza = "mensile"
     except Exception:
         pass
+
+    # Se disponibili, i rendimenti giornalieri sostituiscono quelli mensili (card e spread)
+    try:
+        giornalieri = fetch_rendimenti_giornalieri(RENDIMENTI_GIORNALIERI)
+    except Exception as exc:
+        print(f"[Tassi] Rendimenti giornalieri non disponibili, uso il dato mensile FRED: {exc}", flush=True)
+        giornalieri = {}
+    for record in tassi:
+        g = giornalieri.get(record["id"])
+        if g:
+            record.update({
+                "valore_pct": g["valore_pct"],
+                "variazione_pt": g["variazione_pt"],
+                "data_rilevazione": g["rilevato_alle"],
+                "frequenza": "giornaliera",
+                "fonte": "CNBC",
+            })
+    if len(giornalieri) == len(RENDIMENTI_GIORNALIERI):
+        btp_g = giornalieri["IRLTLT01ITM156N"]
+        bund_g = giornalieri["IRLTLT01DEM156N"]
+        spread_bps = round((btp_g["valore_pct"] - bund_g["valore_pct"]) * 100)
+        spread_data = max(btp_g["rilevato_alle"], bund_g["rilevato_alle"])
+        spread_frequenza = "giornaliera"
 
     tassi_reali = []
     area_rate_map = {
@@ -458,6 +534,7 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
         "elenco": tassi,
         "spread_btp_bund_bps": spread_bps,
         "spread_data": spread_data,
+        "spread_frequenza": spread_frequenza,
         "tassi_reali": tassi_reali,
     }
 
@@ -978,7 +1055,7 @@ RSS_AI = [
 
 RSS_SCIENZA = [
     "https://news.google.com/rss/search?q=(ricerca+scientifica+OR+scoperta+OR+spazio+OR+ESA+OR+NASA+OR+fisica+OR+energia)+scienza&hl=it&gl=IT&ceid=IT:it",
-    "https://www.ansa.it/sito/notizie/scienza/scienza_rss.xml",
+    "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml",
     "https://www.sciencedaily.com/rss/top/science.xml",
 ]
 
