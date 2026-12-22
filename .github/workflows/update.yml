@@ -4,7 +4,7 @@ on:
   schedule:
     # fast: ogni 30 minuti (0 chiamate AI)
     - cron: '*/30 * * * *'
-    # daily: ogni giorno alle 06:30 UTC (4 chiamate AI)
+    # daily: ogni giorno alle 06:30 UTC (5 chiamate AI: Home + 4 sezioni tematiche)
     - cron: '30 6 * * *'
     # weekly: ogni lunedì alle 07:00 UTC (2 chiamate AI)
     - cron: '0 7 * * 1'
