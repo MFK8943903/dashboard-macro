@@ -655,7 +655,7 @@ Notizie in ingresso:
 {json.dumps(raw_news, ensure_ascii=False)}
 """
 
-       resp = None
+resp = None
     ultimo_err = None
     quota_esaurita = False
     max_retry_budget_sec = 90.0
