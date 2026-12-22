@@ -42,6 +42,18 @@
       padding: 2px 10px;
       white-space: nowrap;
     }
+    /* Dato non aggiornato da più del previsto o scaricato solo in parte */
+    .ts-badge.ts-warn {
+      color: #fcd34d;
+      border-color: rgba(217, 119, 6, 0.6);
+      background: rgba(69, 26, 3, 0.6);
+    }
+    /* Ultimo download non riuscito: si vedono i dati del run precedente */
+    .ts-badge.ts-err {
+      color: #fda4af;
+      border-color: rgba(225, 29, 72, 0.6);
+      background: rgba(76, 5, 25, 0.6);
+    }
   </style>
 </head>
 <body class="bg-slatebg text-slate-100 min-h-screen antialiased">
@@ -110,6 +122,10 @@
 
       <!-- STRISCIA INDICI PRINCIPALI & VIX -->
       <section aria-label="Indici principali e volatilità">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="text-xs uppercase tracking-wider text-sky-400 font-semibold">Indici &amp; Volatilità</span>
+          <span id="ts-indici" class="ts-badge">Indici: —</span>
+        </div>
         <div id="indices-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
       </section>
 
@@ -192,7 +208,7 @@
                 <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold">Politica Monetaria &amp; Obbligazioni</span>
                 <h2 class="text-lg font-semibold text-white">Tassi di Riferimento e Rendimenti</h2>
                 <div class="mt-1">
-                  <span id="ts-mercati" class="ts-badge">Mercati/FRED: —</span>
+                  <span id="ts-tassi" class="ts-badge">Tassi: —</span>
                 </div>
               </div>
               <div id="spread-badge" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-300">
@@ -230,6 +246,9 @@
           <div>
             <span class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Mercati &amp; Asset</span>
             <h2 class="text-lg font-semibold text-white">Watchlist Personale <span class="text-xs font-normal text-slate-400">(clicca su un asset per il grafico a 30 giorni)</span></h2>
+            <div class="mt-1">
+              <span id="ts-watchlist" class="ts-badge">Watchlist: —</span>
+            </div>
           </div>
           <div class="flex flex-col sm:flex-row gap-2.5">
             <select id="category-filter" aria-label="Filtra categoria asset" class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-200">
@@ -372,6 +391,96 @@
       return d.toLocaleDateString('it-IT', { weekday: 'short', day: '2-digit', month: '2-digit' });
     }
 
+    // ---------- Date e orari (sempre nel fuso di Roma) ----------
+    const TZ = 'Europe/Rome';
+    const SOLO_DATA = /^\d{4}-\d{2}-\d{2}$/;
+
+    function toDate(val) {
+      if (!val) return null;
+      const d = new Date(SOLO_DATA.test(val) ? `${val}T12:00:00Z` : val);
+      return Number.isNaN(d.getTime()) ? null : d;
+    }
+
+    function giornoRoma(d) {
+      return d.toLocaleDateString('en-CA', { timeZone: TZ }); // YYYY-MM-DD
+    }
+
+    function oraRoma(d) {
+      return d.toLocaleTimeString('it-IT', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
+    }
+
+    // "oggi 09:15", "ieri 18:40", "3 gg fa (19/12)", "12 nov 2026"
+    function fmtRel(val, { conOra = true } = {}) {
+      const d = toDate(val);
+      if (!d) return '—';
+      const ora = conOra && !SOLO_DATA.test(val) ? ` ${oraRoma(d)}` : '';
+      const oggi = giornoRoma(new Date());
+      const giorno = giornoRoma(d);
+      const diff = Math.round((new Date(oggi) - new Date(giorno)) / 864e5);
+      if (diff <= 0) return `oggi${ora}`;
+      if (diff === 1) return `ieri${ora}`;
+      if (diff < 7) return `${diff} gg fa (${d.toLocaleDateString('it-IT', { timeZone: TZ, day: '2-digit', month: '2-digit' })})`;
+      return d.toLocaleDateString('it-IT', { timeZone: TZ, day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    function fmtCompleta(val) {
+      const d = toDate(val);
+      if (!d) return '';
+      return SOLO_DATA.test(val)
+        ? d.toLocaleDateString('it-IT', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric' })
+        : d.toLocaleString('it-IT', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    }
+
+    function fmtMese(val) {
+      const d = toDate(val);
+      return d ? d.toLocaleDateString('it-IT', { timeZone: 'UTC', month: 'short', year: 'numeric' }) : '—';
+    }
+
+    function oreDa(val) {
+      const d = toDate(val);
+      return d ? (Date.now() - d.getTime()) / 36e5 : Infinity;
+    }
+
+    // Imposta testo e colore di un badge di aggiornamento:
+    // rosso se l'ultimo download è fallito, ambra se parziale o più vecchio di 'oreMax'.
+    function setBadgeAggiornamento(id, testo, { stato, scaricatoAlle, oreMax }) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.remove('ts-warn', 'ts-err');
+      let suffisso = '';
+      if (stato === 'errore') {
+        el.classList.add('ts-err');
+        suffisso = ' · ultimo download non riuscito';
+      } else if (stato === 'parziale') {
+        el.classList.add('ts-warn');
+        suffisso = ' · dati parziali';
+      } else if (oreDa(scaricatoAlle) > oreMax) {
+        el.classList.add('ts-warn');
+      }
+      el.textContent = testo + suffisso;
+      el.title = scaricatoAlle ? `Scaricato il ${fmtCompleta(scaricatoAlle)}` : '';
+    }
+
+    // Momento a cui si riferisce un prezzo: "● in corso · 21:31" oppure "Chiusura oggi 17:35"
+    function fmtQuotazione(item) {
+      if (!item?.quotazione_alle) return '';
+      if (item.mercato_aperto) {
+        return `<span class="text-emerald-400">●</span> in corso · ${fmtRel(item.quotazione_alle)}`;
+      }
+      return `Chiusura ${fmtRel(item.quotazione_alle)}`;
+    }
+
+    // Data di una notizia, con badge "Rilevante" per quelle vecchie tenute perché importanti
+    function fmtDataNotizia(n) {
+      if (!n?.pubblicato_iso) return '';
+      return `<span title="${fmtCompleta(n.pubblicato_iso)}">${fmtRel(n.pubblicato_iso)}</span>`;
+    }
+
+    function badgeRilevante(n) {
+      if (!n?.importante) return '';
+      return `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/60" title="Notizia non recentissima, mantenuta perché ancora rilevante">Rilevante</span>`;
+    }
+
     function weatherLabel(code) {
       if (code === null || code === undefined) return 'N/D';
       if (code === 0) return 'Sereno';
@@ -452,7 +561,12 @@
         }
 
         document.getElementById('topic-title').textContent = payload.tema || cfg.label;
-        document.getElementById('topic-ts').textContent = `Aggiornato: ${payload.aggiornato_roma || '—'}`;
+        // Sezioni settimanali (normative, bandi) aggiornate una volta a settimana, le altre ogni giorno
+        const oreMaxTopic = ['normative', 'bandi'].includes(tab) ? 8 * 24 : 26;
+        setBadgeAggiornamento('topic-ts', `Aggiornato: ${payload.aggiornato_alle ? fmtRel(payload.aggiornato_alle) : (payload.aggiornato_roma || '—')}`, {
+          scaricatoAlle: payload.aggiornato_alle,
+          oreMax: oreMaxTopic,
+        });
         document.getElementById('topic-status').textContent = payload.stato_ai || (payload.ai_ok ? 'ok' : 'archivio');
         document.getElementById('topic-summary').textContent = payload.quadro_giornata || 'Sintesi non disponibile.';
 
@@ -512,9 +626,12 @@
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
-                ${n.categoria || 'Sezione'}
-              </span>
+              <div class="flex items-center gap-1.5">
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
+                  ${n.categoria || 'Sezione'}
+                </span>
+                ${badgeRilevante(n)}
+              </div>
               <span class="text-[11px] text-slate-400 truncate">${n.fonte || 'Fonte'}</span>
             </div>
             <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2">
@@ -526,7 +643,8 @@
               ${n.sintesi || n.riassunto || ''}
             </p>
           </div>
-          <div class="pt-3 border-t border-slate-800 flex justify-end text-xs">
+          <div class="pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+            <span>${fmtDataNotizia(n)}</span>
             <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
           </div>
         `;
@@ -566,6 +684,7 @@
             <span class="text-base sm:text-lg font-bold font-mono text-white">${formatPrice(idx.prezzo)}</span>
             <span class="text-xs font-mono font-semibold ${pctCls}">${pctStr}</span>
           </div>
+          <div class="text-[10px] text-slate-500 mt-1 truncate" title="${fmtCompleta(idx.quotazione_alle)}">${fmtQuotazione(idx)}</div>
         `;
         strip.appendChild(card);
       });
@@ -635,7 +754,7 @@
 
       const spread = tassiData.spread_btp_bund_bps;
       spreadBadge.innerHTML = (spread !== null && spread !== undefined && !Number.isNaN(Number(spread)))
-        ? `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>`
+        ? `Spread BTP-Bund: <strong class="text-indigo-300 font-mono">${spread} pb</strong>${tassiData.spread_data ? ` <span class="text-slate-500">· ${tassiData.spread_frequenza === 'giornaliera' ? fmtRel(tassiData.spread_data) : `${fmtMese(tassiData.spread_data)} (mensile)`}</span>` : ''}`
         : `Spread BTP-Bund: <strong class="text-slate-400">—</strong>`;
 
       (Array.isArray(tassiData.elenco) ? tassiData.elenco : []).forEach((r) => {
@@ -659,7 +778,11 @@
           </div>
           <div class="mt-2.5">
             <div class="text-lg font-bold font-mono text-white">${valStr}</div>
-            <div class="text-[11px] text-slate-500 mt-0.5">${r.data_rilevazione ? `Ril. ${r.data_rilevazione}` : ''}</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">${r.data_rilevazione
+              ? (r.frequenza === 'mensile'
+                ? `Dato di ${fmtMese(r.data_rilevazione)} · mensile`
+                : `Dato ${fmtRel(r.data_rilevazione)} · giornaliero`) + (r.fonte ? ` · ${r.fonte}` : '')
+              : ''}</div>
           </div>
         `;
         grid.appendChild(card);
@@ -675,6 +798,7 @@
           <div>
             <div class="text-xs font-semibold text-white">${rr.area} · ${rr.tasso_nominale_nome || ''}</div>
             <div class="text-[11px] text-slate-400 mt-0.5">Nominale ${nomStr} − Inflazione ${infStr}</div>
+            ${rr.data_inflazione ? `<div class="text-[10px] text-slate-500">Inflazione a ${fmtMese(rr.data_inflazione)}</div>` : ''}
           </div>
           <div class="text-right">
             <div class="text-base font-bold font-mono text-teal-300">${realStr}</div>
@@ -778,7 +902,7 @@
         tr.innerHTML = `
           <td class="py-3 px-3"><div class="font-medium text-white">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
           <td class="py-3 px-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">${item.categoria || 'Asset'}</span></td>
-          <td class="py-3 px-3 text-right font-mono font-semibold text-white">${formatPrice(item.prezzo)}${valuta}</td>
+          <td class="py-3 px-3 text-right font-mono font-semibold text-white">${formatPrice(item.prezzo)}${valuta}<div class="font-sans font-normal text-[10px] text-slate-500 whitespace-nowrap" title="${fmtCompleta(item.quotazione_alle)}">${fmtQuotazione(item)}</div></td>
           <td class="py-3 px-3 text-right">${pctHtml}</td>
           <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
         `;
@@ -816,7 +940,10 @@
               <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-orange-950 text-orange-300 border border-orange-800/60">${d.tipo || 'Operazione'}</span>
               <span class="text-[10px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(d.impatto_atteso)}">${d.impatto_atteso || 'Neutro'}</span>
             </div>
-            <div class="text-xs font-bold text-amber-300 mb-1">${d.societa || ''}</div>
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-bold text-amber-300">${d.societa || ''}</span>
+              <span class="text-[10px] text-slate-500 whitespace-nowrap">${fmtDataNotizia(d)}</span>
+            </div>
             <h3 class="text-sm font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${d.titolo || ''}</a></h3>
             <p class="text-xs text-slate-300 leading-relaxed mb-3">${d.dettagli || ''}</p>
           </div>
@@ -853,14 +980,17 @@
         card.innerHTML = `
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'Economia'}</span>
+              <div class="flex items-center gap-1.5">
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'Economia'}</span>
+                ${badgeRilevante(n)}
+              </div>
               <span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment || 'Neutro'}</span>
             </div>
             <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${n.titolo || 'Senza titolo'}</a></h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">${n.riassunto || ''}</p>
           </div>
           <div class="pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-            <span class="truncate max-w-[65%]">${n.fonte || 'Fonte'} · ${n.area || ''}</span>
+            <span class="truncate max-w-[75%]">${n.fonte || 'Fonte'}${n.area ? ` · ${n.area}` : ''}${n.pubblicato_iso ? ` · ${fmtDataNotizia(n)}` : ''}</span>
             <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
           </div>
         `;
@@ -881,9 +1011,22 @@
         };
 
         setText('ts-globale', `Run: ${data.aggiornato_roma || '—'}`);
-        setText('ts-mercati', `Mercati/FRED: ${data.mercati_aggiornato_roma || data.aggiornato_roma || '—'}`);
-        setText('ts-meteo', `Meteo: ${data.meteo_aggiornato_roma || data.aggiornato_roma || '—'}`);
-        setText('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_roma || 'mai aggiornata'}`);
+
+        // Il job "fast" gira ogni 30 minuti: oltre 2 ore senza download riuscito il badge diventa ambra
+        const agg = data.aggiornamenti || {};
+        const badge = (id, etichetta, info, testo, oreMax = 2) => setBadgeAggiornamento(
+          id,
+          `${etichetta}: ${info?.scaricato_alle ? testo : (data.aggiornato_roma || '—')}`,
+          { stato: info?.stato, scaricatoAlle: info?.scaricato_alle || data.aggiornato_alle, oreMax },
+        );
+        badge('ts-indici', 'Indici', agg.indici, `scaricati ${fmtRel(agg.indici?.scaricato_alle)}`);
+        badge('ts-watchlist', 'Quotazioni', agg.watchlist, `scaricate ${fmtRel(agg.watchlist?.scaricato_alle)}`);
+        badge('ts-tassi', 'Tassi', agg.tassi, `scaricati ${fmtRel(agg.tassi?.scaricato_alle)}`);
+        badge('ts-meteo', 'Meteo', agg.meteo, `rilevato ${fmtRel(agg.meteo?.riferito_a || agg.meteo?.scaricato_alle)}`);
+        setBadgeAggiornamento('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_alle ? fmtRel(data.news_ai_aggiornato_alle) : 'mai aggiornata'}`, {
+          scaricatoAlle: data.news_ai_aggiornato_alle,
+          oreMax: 26,
+        });
 
         dashboardData = data;
         if (data.aggiornato_roma) {

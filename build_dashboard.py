@@ -1,7 +1,7 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import csv
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import io
 import json
 import os
@@ -75,30 +75,35 @@ WATCHLIST_TICKERS = {
 FRED_RATES_SERIES = [
     {
         "id": "ECBDFR",
+        "frequenza": "giornaliera",
         "nome": "Tasso Depositi BCE",
         "area": "Eurozona",
         "nota": "Tasso di riferimento principale BCE",
     },
     {
         "id": "DFF",
+        "frequenza": "giornaliera",
         "nome": "Fed Funds Rate",
         "area": "USA",
         "nota": "Tasso effettivo Federal Reserve",
     },
     {
         "id": "IRLTLT01ITM156N",
+        "frequenza": "mensile",
         "nome": "BTP 10 Anni (Rendimento)",
         "area": "Italia",
         "nota": "Titolo di Stato decennale italiano",
     },
     {
         "id": "IRLTLT01DEM156N",
+        "frequenza": "mensile",
         "nome": "Bund 10 Anni (Rendimento)",
         "area": "Germania",
         "nota": "Benchmark decennale area Euro",
     },
     {
         "id": "DGS10",
+        "frequenza": "giornaliera",
         "nome": "US Treasury 10 Anni",
         "area": "USA",
         "nota": "Rendimento decennale governativo USA",
@@ -113,7 +118,7 @@ FRED_INFLATION_SERIES = {
 
 RSS_FEEDS = [
     "https://www.ilsole24ore.com/rss/economia.xml",
-    "https://www.ilsole24ore.com/rss/finanza-e-mercati.xml",
+    "https://www.ilsole24ore.com/rss/finanza.xml",
     "https://news.google.com/rss/search?q=economia+tassi+BCE+Fed+inflazione&hl=it&gl=IT&ceid=IT:it",
     "https://news.google.com/rss/search?q=(acquisizione+OR+fusione+OR+OPA+OR+trimestrale+OR+dividendo)+borsa+aziende&hl=it&gl=IT&ceid=IT:it",
     "https://news.google.com/rss/search?q=(governo+OR+parlamento+OR+UE+OR+dazi+OR+manovra)+economia+fisco&hl=it&gl=IT&ceid=IT:it",
@@ -125,6 +130,13 @@ RSS_FEEDS = [
 GEMINI_MODEL = "gemini-3.8-flash"
 MAX_RAW_ITEMS = 70
 MAX_OUTPUT_NEWS = 18
+
+# Recenza delle notizie della Home (Macro), in giorni:
+# - entro GIORNI_RECENTI: notizia normale
+# - tra GIORNI_RECENTI e GIORNI_MAX: solo se l'AI la marca come molto importante
+# - oltre GIORNI_MAX: scartata già in fase di raccolta RSS
+HOME_GIORNI_RECENTI = 2
+HOME_GIORNI_MAX = 7
 
 # Tempi e parallelismo.
 # Il job di GitHub Actions ha un limite di 8 minuti (incluse installazione e commit):
@@ -186,6 +198,10 @@ class RiepilogoSettimanaleWeekend(BaseModel):
 
 
 class NotiziaFiltrata(BaseModel):
+    id_fonte: int = Field(description="Numero 'id' della notizia in ingresso da cui deriva questa voce")
+    importante: bool = Field(
+        description="true SOLO se la notizia è più vecchia della finestra di recenza ma resta molto rilevante oggi"
+    )
     titolo: str = Field(description="Titolo chiaro e conciso in italiano")
     riassunto: str = Field(description="Sintesi in 1-2 frasi del fatto e dell'impatto economico")
     categoria: Literal[
@@ -201,6 +217,7 @@ class NotiziaFiltrata(BaseModel):
 
 
 class OperazioneAziendale(BaseModel):
+    id_fonte: int = Field(description="Numero 'id' della notizia in ingresso da cui deriva questa operazione")
     societa: str = Field(description="Azienda o aziende coinvolte")
     tipo: Literal["M&A / Fusione", "OPA / Offerta", "Trimestrale / Bilancio", "Strategia / Governance"]
     titolo: str = Field(description="Titolo sintetico dell'operazione")
@@ -293,9 +310,18 @@ def fetch_meteo(lat: float, lon: float, tz: str) -> dict:
                 "weather_code": daily.get("weather_code", [None])[i],
             })
 
+        # current.time è l'orario locale (fuso 'tz') a cui si riferisce la rilevazione
+        rilevato_alle = None
+        if current.get("time"):
+            try:
+                rilevato_alle = datetime.fromisoformat(current["time"]).replace(tzinfo=ZoneInfo(tz)).isoformat()
+            except ValueError:
+                pass
+
         return {
             "localita": "Alonte (VI)",
             "coordinate": {"lat": lat, "lon": lon},
+            "rilevato_alle": rilevato_alle,
             "attuale": {
                 "temperatura_c": current.get("temperature_2m"),
                 "percepita_c": current.get("apparent_temperature"),
@@ -338,6 +364,56 @@ def fetch_fred_rows(series_id: str) -> list[tuple[str, float]]:
     return valid_rows
 
 
+# Rendimenti decennali giornalieri (FRED li pubblica solo mensili per Italia e Germania).
+# Fonte: servizio quotazioni di CNBC, pubblico ma non documentato: se non risponde si usa il dato mensile FRED.
+CNBC_QUOTE_URL = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+RENDIMENTI_GIORNALIERI = {
+    "IRLTLT01ITM156N": "IT10Y-IT",  # BTP 10 anni
+    "IRLTLT01DEM156N": "DE10Y-DE",  # Bund 10 anni
+}
+
+
+def fetch_rendimenti_giornalieri(simboli: dict) -> dict:
+    """Ritorna {id_serie_fred: {valore_pct, variazione_pt, rilevato_alle}} per i simboli che CNBC restituisce."""
+    resp = requests.get(
+        CNBC_QUOTE_URL,
+        params={
+            "symbols": "|".join(simboli.values()),
+            "requestMethod": "itv",
+            "noform": 1,
+            "partnerId": 2,
+            "fund": 1,
+            "exthrs": 1,
+            "output": "json",
+        },
+        headers={"User-Agent": "Mozilla/5.0"},
+        timeout=HTTP_TIMEOUT_SEC,
+    )
+    resp.raise_for_status()
+    quote = resp.json()["FormattedQuoteResult"]["FormattedQuote"]
+    if isinstance(quote, dict):
+        quote = [quote]
+    per_simbolo = {q.get("symbol"): q for q in quote}
+
+    risultato = {}
+    for serie_id, simbolo in simboli.items():
+        q = per_simbolo.get(simbolo)
+        if not q:
+            continue
+        try:
+            valore = float(str(q["last"]).rstrip("%"))
+            variazione = float(str(q.get("change") or "0").rstrip("%"))
+            rilevato = datetime.strptime(q["last_time"], "%Y-%m-%dT%H:%M:%S.%f%z")
+        except (KeyError, TypeError, ValueError):
+            continue
+        risultato[serie_id] = {
+            "valore_pct": round(valore, 3),
+            "variazione_pt": round(variazione, 3),
+            "rilevato_alle": rilevato.isoformat(),
+        }
+    return risultato
+
+
 def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
     tassi = []
     by_id = {}
@@ -358,6 +434,8 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
             "nome": s["nome"],
             "area": s["area"],
             "nota": s["nota"],
+            "frequenza": s.get("frequenza"),
+            "fonte": "FRED",
             "valore_pct": None,
             "variazione_pt": None,
             "data_rilevazione": None,
@@ -380,9 +458,44 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
 
         tassi.append(record)
 
+    # Spread di riserva dal dato mensile FRED, calcolato sull'ultima data disponibile per ENTRAMBE
+    # le serie (FRED le pubblica in momenti diversi: l'ultimo valore di ciascuna mescolerebbe mesi diversi)
     spread_bps = None
-    if "IRLTLT01ITM156N" in by_id and "IRLTLT01DEM156N" in by_id:
-        spread_bps = round((by_id["IRLTLT01ITM156N"] - by_id["IRLTLT01DEM156N"]) * 100)
+    spread_data = None
+    spread_frequenza = None
+    try:
+        btp = dict(_righe("IRLTLT01ITM156N"))
+        bund = dict(_righe("IRLTLT01DEM156N"))
+        comuni = sorted(set(btp) & set(bund))
+        if comuni:
+            spread_data = comuni[-1]
+            spread_bps = round((btp[spread_data] - bund[spread_data]) * 100)
+            spread_frequenza = "mensile"
+    except Exception:
+        pass
+
+    # Se disponibili, i rendimenti giornalieri sostituiscono quelli mensili (card e spread)
+    try:
+        giornalieri = fetch_rendimenti_giornalieri(RENDIMENTI_GIORNALIERI)
+    except Exception as exc:
+        print(f"[Tassi] Rendimenti giornalieri non disponibili, uso il dato mensile FRED: {exc}", flush=True)
+        giornalieri = {}
+    for record in tassi:
+        g = giornalieri.get(record["id"])
+        if g:
+            record.update({
+                "valore_pct": g["valore_pct"],
+                "variazione_pt": g["variazione_pt"],
+                "data_rilevazione": g["rilevato_alle"],
+                "frequenza": "giornaliera",
+                "fonte": "CNBC",
+            })
+    if len(giornalieri) == len(RENDIMENTI_GIORNALIERI):
+        btp_g = giornalieri["IRLTLT01ITM156N"]
+        bund_g = giornalieri["IRLTLT01DEM156N"]
+        spread_bps = round((btp_g["valore_pct"] - bund_g["valore_pct"]) * 100)
+        spread_data = max(btp_g["rilevato_alle"], bund_g["rilevato_alle"])
+        spread_frequenza = "giornaliera"
 
     tassi_reali = []
     area_rate_map = {
@@ -420,6 +533,8 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
     return {
         "elenco": tassi,
         "spread_btp_bund_bps": spread_bps,
+        "spread_data": spread_data,
+        "spread_frequenza": spread_frequenza,
         "tassi_reali": tassi_reali,
     }
 
@@ -427,6 +542,35 @@ def fetch_tassi_e_reali(series_list: list[dict], inflation_map: dict) -> dict:
 # ==============================================================================
 # 5. RACCOLTA INDICI (CON MINIGRAFICO), VIX E WATCHLIST (CAP + VOLUMI)
 # ==============================================================================
+
+
+def _info_quotazione(tk, closes) -> dict:
+    """
+    Momento a cui si riferisce il prezzo, da chiamare dopo tk.history().
+    - quotazione_alle: orario (ISO, UTC) dell'ultimo prezzo secondo Yahoo
+    - mercato_aperto: True se in questo momento è in corso la seduta regolare
+    Se i metadati mancano, ripiega sulla data dell'ultima barra giornaliera.
+    """
+    info = {"quotazione_alle": None, "mercato_aperto": None}
+    try:
+        meta = tk.history_metadata or {}
+        ts = meta.get("regularMarketTime")
+        if ts is not None:
+            if isinstance(ts, (int, float)):
+                ts = datetime.fromtimestamp(ts, tz=timezone.utc)
+            info["quotazione_alle"] = ts.astimezone(timezone.utc).isoformat()
+
+        regolare = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+        inizio, fine = regolare.get("start"), regolare.get("end")
+        if inizio is not None and fine is not None:
+            adesso = datetime.now(timezone.utc)
+            info["mercato_aperto"] = bool(inizio <= adesso < fine)
+    except Exception:
+        pass
+
+    if info["quotazione_alle"] is None and closes is not None and len(closes) >= 1:
+        info["quotazione_alle"] = closes.index[-1].strftime("%Y-%m-%d")
+    return info
 
 
 def fetch_market_indices(indices_map: dict) -> list[dict]:
@@ -442,6 +586,8 @@ def _fetch_indice(symbol: str, meta: dict) -> dict:
         "variazione_pct": None,
         "regime_vix": None,
         "storico_breve": [],
+        "quotazione_alle": None,
+        "mercato_aperto": None,
     }
     try:
         tk = yf.Ticker(symbol)
@@ -452,6 +598,7 @@ def _fetch_indice(symbol: str, meta: dict) -> dict:
                 ultimo = float(closes.iloc[-1])
                 item["prezzo"] = round(ultimo, 2)
                 item["storico_breve"] = [round(float(v), 2) for v in closes.tail(15)]
+                item.update(_info_quotazione(tk, closes))
                 if len(closes) >= 2 and float(closes.iloc[-2]) != 0:
                     prev = float(closes.iloc[-2])
                     item["variazione_pct"] = round(((ultimo - prev) / prev) * 100.0, 2)
@@ -487,6 +634,8 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
         "max_52w": None,
         "alert_soglia": False,
         "storico_30d": [],
+        "quotazione_alle": None,
+        "mercato_aperto": None,
         "errore": None,
     }
     try:
@@ -509,6 +658,7 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                         if abs(pct) >= ALERT_THRESHOLD_PCT:
                             item["alert_soglia"] = True
 
+                item.update(_info_quotazione(tk, closes))
                 item["min_52w"] = round(float(closes.min()), 4)
                 item["max_52w"] = round(float(closes.max()), 4)
 
@@ -559,14 +709,46 @@ def _scarica_feed(url: str):
     return feedparser.parse(resp.content)
 
 
-def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list[dict]:
+def _con_finestra_google(url: str, giorni: int) -> str:
+    """Aggiunge l'operatore 'when:Nd' alle ricerche Google News, che così restituiscono solo articoli recenti."""
+    if "news.google.com/rss/search" not in url or "when%3A" in url or "when:" in url:
+        return url
+    return re.sub(r"([?&]q=[^&]*)", lambda m: f"{m.group(1)}+when:{giorni}d", url, count=1)
+
+
+def _data_pubblicazione(entry) -> datetime | None:
+    """Data di pubblicazione (UTC) di una voce RSS, se il feed la fornisce."""
+    for campo in ("published_parsed", "updated_parsed"):
+        t = entry.get(campo)
+        if t:
+            try:
+                return datetime(*t[:6], tzinfo=timezone.utc)
+            except (TypeError, ValueError):
+                continue
+    return None
+
+
+def fetch_rss_news(
+    feed_urls: list[str],
+    max_items: int = MAX_RAW_ITEMS,
+    giorni_max: int = HOME_GIORNI_MAX,
+    now_utc: datetime | None = None,
+) -> list[dict]:
+    """
+    Raccoglie le notizie dai feed, scarta quelle più vecchie di 'giorni_max' e le ordina
+    dalla più recente. Le notizie senza data finiscono in fondo.
+    Ogni notizia riceve un 'id' progressivo (1..n) usato dall'AI per citarla.
+    """
+    now_utc = now_utc or datetime.now(timezone.utc)
+    limite = now_utc - timedelta(days=giorni_max)
+    urls = [_con_finestra_google(u, giorni_max) for u in feed_urls]
     viste = set()
     raccolte = []
+    scartate_vecchie = 0
 
-    # Download in parallelo; l'elaborazione resta nell'ordine dei feed
-    feed_scaricati = _in_parallelo(_scarica_feed, feed_urls)
+    feed_scaricati = _in_parallelo(_scarica_feed, urls)
 
-    for url, parsed in zip(feed_urls, feed_scaricati):
+    for url, parsed in zip(urls, feed_scaricati):
         if isinstance(parsed, Exception):
             print(f"[RSS] Feed non disponibile ({url[:80]}...): {parsed}", flush=True)
             continue
@@ -580,22 +762,103 @@ def fetch_rss_news(feed_urls: list[str], max_items: int = MAX_RAW_ITEMS) -> list
                     continue
                 viste.add(chiave)
 
+                pubblicato = _data_pubblicazione(entry)
+                if pubblicato is not None and pubblicato < limite:
+                    scartate_vecchie += 1
+                    continue
+
                 raccolte.append({
                     "titolo": titolo,
                     "link": link,
                     "fonte": entry.get("source", {}).get("title")
                     if isinstance(entry.get("source"), dict)
                     else feed_title,
-                    "pubblicato": entry.get("published", ""),
+                    "pubblicato_iso": pubblicato.isoformat() if pubblicato else None,
                     "estratto": (entry.get("summary") or "")[:400],
                 })
-
-                if len(raccolte) >= max_items:
-                    return raccolte
         except Exception:
             continue
 
+    if scartate_vecchie:
+        print(f"[RSS] Scartate {scartate_vecchie} notizie più vecchie di {giorni_max} giorni", flush=True)
+
+    # Più recenti prima; quelle senza data in fondo
+    raccolte.sort(key=lambda n: n["pubblicato_iso"] or "", reverse=True)
+    raccolte = raccolte[:max_items]
+    for i, n in enumerate(raccolte, start=1):
+        n["id"] = i
     return raccolte
+
+
+def _eta_giorni(pubblicato_iso: str | None, now_utc: datetime) -> float | None:
+    if not pubblicato_iso:
+        return None
+    try:
+        return (now_utc - datetime.fromisoformat(pubblicato_iso)).total_seconds() / 86400.0
+    except ValueError:
+        return None
+
+
+def _descrivi_eta(pubblicato_iso: str | None, now_utc: datetime) -> str:
+    """Etichetta leggibile dall'AI, es. '2026-12-20 (2 giorni fa)'."""
+    eta = _eta_giorni(pubblicato_iso, now_utc)
+    if eta is None:
+        return "data sconosciuta"
+    giorni = int(eta)
+    quando = "oggi" if giorni == 0 else ("ieri" if giorni == 1 else f"{giorni} giorni fa")
+    return f"{pubblicato_iso[:10]} ({quando})"
+
+
+def _per_prompt(raw_news: list[dict], now_utc: datetime) -> list[dict]:
+    """Versione compatta delle notizie grezze da passare all'AI, con id e data leggibile."""
+    return [
+        {
+            "id": n["id"],
+            "data": _descrivi_eta(n.get("pubblicato_iso"), now_utc),
+            "titolo": n["titolo"],
+            "fonte": n["fonte"],
+            "link": n["link"],
+            "estratto": n["estratto"],
+        }
+        for n in raw_news
+    ]
+
+
+def _applica_date_e_filtra(
+    voci: list[dict],
+    raw_news: list[dict],
+    giorni_recenti: int,
+    now_utc: datetime,
+    campo_link: str = "link",
+) -> list[dict]:
+    """
+    Collega ogni voce prodotta dall'AI alla notizia grezza di origine (con 'id_fonte' o, in mancanza,
+    con il link) e ne copia la data di pubblicazione: la data non viene mai presa dall'AI.
+    Scarta le voci più vecchie di 'giorni_recenti', a meno che l'AI non le abbia marcate 'importante'.
+    Ordina dalla più recente.
+    """
+    per_id = {n["id"]: n for n in raw_news}
+    per_link = {n["link"]: n for n in raw_news if n.get("link")}
+    tenute = []
+    for v in voci:
+        if not isinstance(v, dict):
+            continue
+        fonte = per_id.get(v.get("id_fonte")) or per_link.get(v.get(campo_link) or "")
+        if fonte is not None:
+            v["pubblicato_iso"] = fonte.get("pubblicato_iso")
+            if not v.get(campo_link):
+                v[campo_link] = fonte.get("link")
+        else:
+            v.setdefault("pubblicato_iso", None)
+        v["importante"] = bool(v.get("importante"))
+
+        eta = _eta_giorni(v["pubblicato_iso"], now_utc)
+        if eta is not None and eta > giorni_recenti and not v["importante"]:
+            continue
+        tenute.append(v)
+
+    tenute.sort(key=lambda v: v.get("pubblicato_iso") or "", reverse=True)
+    return tenute
 
 
 # ==============================================================================
@@ -633,6 +896,8 @@ def analizza_con_gemini(
     is_weekend: bool,
     market_context: str,
     scadenza: float,
+    now_utc: datetime,
+    giorni_recenti: int = HOME_GIORNI_RECENTI,
 ) -> dict:
     fallback_punti = [
         {
@@ -671,18 +936,25 @@ def analizza_con_gemini(
             "stato_ai": stato,
             "quadro_punti": punti,
             "riepilogo_settimana": None,
-            "notizie": [
-                {
-                    "titolo": n["titolo"],
-                    "riassunto": n["estratto"] or n["titolo"],
-                    "categoria": "Economia",
-                    "area": "Italia",
-                    "sentiment": "Neutro",
-                    "fonte": n["fonte"],
-                    "link": n["link"],
-                }
-                for n in raw_news[:MAX_OUTPUT_NEWS]
-            ],
+            "notizie": _applica_date_e_filtra(
+                [
+                    {
+                        "id_fonte": n["id"],
+                        "importante": False,
+                        "titolo": n["titolo"],
+                        "riassunto": n["estratto"] or n["titolo"],
+                        "categoria": "Economia",
+                        "area": "Italia",
+                        "sentiment": "Neutro",
+                        "fonte": n["fonte"],
+                        "link": n["link"],
+                    }
+                    for n in raw_news
+                ],
+                raw_news,
+                giorni_recenti,
+                now_utc,
+            )[:MAX_OUTPUT_NEWS],
             "operazioni_evidenza": [],
             "appuntamenti_macro": [],
             "aspettative_mercato": fallback_aspettative,
@@ -719,17 +991,25 @@ Analizza le notizie RSS e il contesto di mercato e produci:
    - Tassi & Politica Monetaria
    - Operazioni Aziendali
    - Politica Essenziale
-   Per ciascuna scrivi un riassunto chiaro in 1-2 frasi in italiano, mantenendo esattamente il "link" originale.
+   Per ciascuna scrivi un riassunto chiaro in 1-2 frasi in italiano, mantenendo esattamente il "link" originale
+   e indicando in "id_fonte" l'id della notizia in ingresso.
+   RECENZA: ogni notizia in ingresso ha una "data". Privilegia le notizie degli ultimi {giorni_recenti} giorni.
+   Includi una notizia più vecchia SOLO se è ancora molto rilevante oggi (es. una decisione di politica monetaria,
+   una manovra, un'operazione societaria in corso) e in quel caso imposta "importante": true; altrimenti false.
+   Le notizie più vecchie di {giorni_recenti} giorni con "importante": false verranno scartate.
 4. "operazioni_evidenza": estrai fino a 4 operazioni aziendali straordinarie di grande rilevanza
-   (M&A, fusioni, acquisizioni, OPA, IPO, trimestrali fuori dalle attese o cambi ai vertici).
+   (M&A, fusioni, acquisizioni, OPA, IPO, trimestrali fuori dalle attese o cambi ai vertici),
+   preferendo le più recenti e indicando in "id_fonte" l'id della notizia in ingresso.
 5. "appuntamenti_macro": estrai fino a 6 prossimi appuntamenti macroeconomici o riunioni di banche centrali
    che risultano imminenti dalle notizie. Non inventare date se non presenti nel testo.
 6. "aspettative_mercato": sintetizza le attese e il consenso degli operatori su indici/azioni, tassi BCE/Fed e valute/materie prime.
 7. "concetto_del_giorno": scegli un concetto tecnico di economia o finanza collegato alle notizie di oggi,
    spiegalo in modo chiaro e universitario in 3-4 righe e collegalo a un fatto del giorno.
+Per quadro, aspettative e concetto basati sulle notizie usa quelle più recenti: non presentare come
+attuali fatti di giorni fa.
 
 Notizie in ingresso:
-{json.dumps(raw_news, ensure_ascii=False)}
+{json.dumps(_per_prompt(raw_news, now_utc), ensure_ascii=False)}
 """
 
     resp, stato = _chiama_gemini(
@@ -753,6 +1033,16 @@ Notizie in ingresso:
 
     if not is_weekend:
         data["riepilogo_settimana"] = None
+    data["notizie"] = _applica_date_e_filtra(data.get("notizie") or [], raw_news, giorni_recenti, now_utc)
+    # Le operazioni non hanno 'importante': restano tutte (sono già entro il limite massimo), con la loro data
+    data["operazioni_evidenza"] = _applica_date_e_filtra(
+        [dict(o, importante=True) for o in data.get("operazioni_evidenza") or []],
+        raw_news,
+        giorni_recenti,
+        now_utc,
+    )
+    for o in data["operazioni_evidenza"]:
+        o.pop("importante", None)
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
     return data
@@ -765,7 +1055,7 @@ RSS_AI = [
 
 RSS_SCIENZA = [
     "https://news.google.com/rss/search?q=(ricerca+scientifica+OR+scoperta+OR+spazio+OR+ESA+OR+NASA+OR+fisica+OR+energia)+scienza&hl=it&gl=IT&ceid=IT:it",
-    "https://www.ansa.it/sito/notizie/scienza/scienza_rss.xml",
+    "https://www.ansa.it/canale_scienza_tecnica/notizie/scienzaetecnica_rss.xml",
     "https://www.sciencedaily.com/rss/top/science.xml",
 ]
 
@@ -932,7 +1222,7 @@ def _chiama_gemini(prompt: str, config: dict, etichetta: str, scadenza: float):
     return None, stato
 
 
-def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str, scadenza):
+def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str, scadenza, now_utc, giorni_recenti):
     if not raw_news:
         return {
             "ai_ok": False,
@@ -942,8 +1232,8 @@ def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str, scade
         }
 
     elenco = "\n".join(
-        f"- [{i+1}] {n.get('titolo', '')} | Fonte: {n.get('fonte', '')} | URL: {n.get('url', n.get('link', ''))}"
-        for i, n in enumerate(raw_news)
+        f"- [{n['id']}] {n.get('titolo', '')} | Data: {_descrivi_eta(n.get('pubblicato_iso'), now_utc)} | Fonte: {n.get('fonte', '')} | URL: {n.get('link', '')}"
+        for n in raw_news
     )
     cats_str = ", ".join(categorie_ammesse)
 
@@ -953,6 +1243,8 @@ Sei un analista esperto in "{tema}". Analizza queste notizie grezze e restituisc
   "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. ... 2. ... 3. ...) basata solo sulle notizie fornite.",
   "notizie": [
     {{
+      "id_fonte": "Numero tra parentesi quadre della notizia grezza di origine (intero)",
+      "importante": "true SOLO se la notizia è più vecchia di {giorni_recenti} giorni ma ancora molto rilevante oggi, altrimenti false",
       "titolo": "Titolo in italiano chiaro e conciso",
       "sintesi": "Breve sintesi operativa di 1-2 frasi",
       "categoria": "Una sola tra: {cats_str}",
@@ -964,6 +1256,10 @@ Sei un analista esperto in "{tema}". Analizza queste notizie grezze e restituisc
 
 Regole:
 - Seleziona al massimo 12 notizie più rilevanti, evitando duplicati.
+- RECENZA: privilegia le notizie degli ultimi {giorni_recenti} giorni (vedi "Data"). Includi una notizia più vecchia
+  solo se ancora molto rilevante oggi (es. un bando ancora aperto, una norma in vigore, una scadenza imminente) e
+  marcala "importante": true. Le notizie più vecchie con "importante": false verranno scartate.
+- Il quadro_giornata deve basarsi sulle notizie più recenti: non presentare come attuali fatti di giorni fa.
 - Usa solo gli URL originali presenti nell'elenco.
 - Per bandi o normative, cita sempre codici intervento (es. SRD01, SRD03) o scadenze se presenti nel titolo.
 
@@ -998,6 +1294,15 @@ Notizie grezze:
         return {"ai_ok": False, "stato_ai": "Risposta AI non valida", "quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
     if "notizie" not in data or not isinstance(data["notizie"], list):
         data["notizie"] = []
+    for n in data["notizie"]:
+        if isinstance(n, dict):
+            try:
+                n["id_fonte"] = int(n.get("id_fonte"))
+            except (TypeError, ValueError):
+                n["id_fonte"] = None
+            imp = n.get("importante")
+            n["importante"] = imp is True or (isinstance(imp, str) and imp.strip().lower() == "true")
+    data["notizie"] = _applica_date_e_filtra(data["notizie"], raw_news, giorni_recenti, now_utc, campo_link="url")
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
     return data
@@ -1018,16 +1323,18 @@ def carica_json_esistente(path: str) -> dict | None:
 # 8. ESECUZIONE E SALVATAGGIO
 # ==============================================================================
 
+# (file, tema, feed RSS, categorie, giorni_recenti, giorni_max): vedi HOME_GIORNI_RECENTI per il significato
 DAILY_JOBS = [
-    ("data_ai.json", "Intelligenza Artificiale", RSS_AI, ["Modelli & Release", "Strumenti & App", "Hardware & Chip", "AI Act & Business"]),
-    ("data_scienza.json", "Scienza & Ricerca", RSS_SCIENZA, ["Spazio & Astronomia", "Energia & Clima", "Medicina & Biotech", "Fisica & Tecnologie"]),
-    ("data_agricoltura.json", "Agricoltura & Viticoltura", RSS_AGRICOLTURA, ["Viticoltura & Vino", "Fitofarmaci & Difesa", "Mercati Agricoli", "Agritech"]),
-    ("data_energia.json", "Energia, Fotovoltaico & Agrivoltaico", RSS_ENERGIA, ["Prezzi PUN/PSV", "Fotovoltaico", "Agrivoltaico", "Incentivi & CER"]),
+    ("data_ai.json", "Intelligenza Artificiale", RSS_AI, ["Modelli & Release", "Strumenti & App", "Hardware & Chip", "AI Act & Business"], 4, 14),
+    ("data_scienza.json", "Scienza & Ricerca", RSS_SCIENZA, ["Spazio & Astronomia", "Energia & Clima", "Medicina & Biotech", "Fisica & Tecnologie"], 4, 14),
+    ("data_agricoltura.json", "Agricoltura & Viticoltura", RSS_AGRICOLTURA, ["Viticoltura & Vino", "Fitofarmaci & Difesa", "Mercati Agricoli", "Agritech"], 4, 14),
+    ("data_energia.json", "Energia, Fotovoltaico & Agrivoltaico", RSS_ENERGIA, ["Prezzi PUN/PSV", "Fotovoltaico", "Agrivoltaico", "Incentivi & CER"], 4, 14),
 ]
 
+# Le sezioni settimanali hanno finestre più ampie: un bando o una norma restano utili per settimane
 WEEKLY_JOBS = [
-    ("data_normative.json", "Normative & Fisco", RSS_NORMATIVE, ["Regime Forfettario", "IVA & Fisco Agricolo", "PAC & IAP", "Circolari AdE"]),
-    ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"]),
+    ("data_normative.json", "Normative & Fisco", RSS_NORMATIVE, ["Regime Forfettario", "IVA & Fisco Agricolo", "PAC & IAP", "Circolari AdE"], 21, 60),
+    ("data_bandi.json", "Bandi & Incentivi Veneto", RSS_BANDI_VENETO, ["CSR Veneto", "Agriturismo & Enoturismo", "AVEPA & SRD", "OCM Vino"], 21, 60),
 ]
 
 NEWS_AI_VUOTO = {
@@ -1039,6 +1346,25 @@ NEWS_AI_VUOTO = {
     "aspettative_mercato": {},
     "concetto_del_giorno": {},
 }
+
+
+def _gruppo_aggiornato(nome, nuovi, precedenti, prev_info, now_utc, validi, totali, riferito_a, **extra):
+    """
+    Decide quali dati salvare per un gruppo (meteo, tassi, indici, watchlist) e con quale orario.
+    Ritorna (dati, info) dove info = {scaricato_alle, riferito_a, stato, ...}.
+    stato: "ok" (tutto scaricato), "parziale" (alcuni elementi mancanti), "errore" (nulla scaricato).
+    """
+    if validi == 0 and precedenti and prev_info:
+        print(f"[{nome}] Download non riuscito: mantengo i dati del {prev_info.get('scaricato_alle')}", flush=True)
+        return precedenti, {**prev_info, "stato": "errore"}
+
+    info = {
+        "scaricato_alle": now_utc.isoformat() if validi else None,
+        "riferito_a": riferito_a,
+        "stato": "ok" if validi >= totali else ("parziale" if validi else "errore"),
+        **extra,
+    }
+    return nuovi, info
 
 
 def _risultato(future, default, etichetta: str):
@@ -1090,8 +1416,11 @@ def main() -> None:
             fut_indici = ex.submit(fetch_market_indices, MARKET_INDICES)
             fut_watchlist = ex.submit(fetch_watchlist, WATCHLIST_TICKERS)
         if usa_ai_home:
-            fut_rss_home = ex.submit(fetch_rss_news, RSS_FEEDS, MAX_RAW_ITEMS)
-        fut_rss_temi = {filename: ex.submit(fetch_rss_news, feeds, 35) for filename, _, feeds, _ in jobs_tematici}
+            fut_rss_home = ex.submit(fetch_rss_news, RSS_FEEDS, MAX_RAW_ITEMS, HOME_GIORNI_MAX, now_utc)
+        fut_rss_temi = {
+            filename: ex.submit(fetch_rss_news, feeds, 35, g_max, now_utc)
+            for filename, _, feeds, _, _, g_max in jobs_tematici
+        }
 
         if esegui_home:
             meteo = _risultato(fut_meteo, {"localita": "Alonte (VI)", "errore": "Errore recupero meteo", "attuale": None, "previsioni_5_giorni": []}, "Meteo")
@@ -1109,11 +1438,40 @@ def main() -> None:
     # --------------------------------------------------------------------------
     if esegui_home:
         prev_data = carica_json_esistente("data.json") or {}
+        prev_agg = prev_data.get("aggiornamenti") or {}
+        aggiornamenti = {}
+
+        # Per ogni gruppo: se il download è fallito del tutto, si tengono i dati e l'orario
+        # del run precedente, con stato "errore", così la pagina non mostra dati vecchi come freschi.
+        meteo, aggiornamenti["meteo"] = _gruppo_aggiornato(
+            "meteo", meteo, prev_data.get("meteo"), prev_agg.get("meteo"), now_utc,
+            validi=1 if (meteo.get("attuale") or {}).get("temperatura_c") is not None else 0, totali=1,
+            riferito_a=meteo.get("rilevato_alle"),
+        )
+        tassi, aggiornamenti["tassi"] = _gruppo_aggiornato(
+            "tassi", tassi, prev_data.get("tassi"), prev_agg.get("tassi"), now_utc,
+            validi=sum(1 for r in tassi.get("elenco", []) if r.get("valore_pct") is not None),
+            totali=len(FRED_RATES_SERIES),
+            riferito_a=max((r["data_rilevazione"] for r in tassi.get("elenco", []) if r.get("data_rilevazione")), default=None),
+        )
+        indici, aggiornamenti["indici"] = _gruppo_aggiornato(
+            "indici", indici, prev_data.get("indici"), prev_agg.get("indici"), now_utc,
+            validi=sum(1 for i in indici if i.get("prezzo") is not None),
+            totali=len(MARKET_INDICES),
+            riferito_a=max((i["quotazione_alle"] for i in indici if i.get("quotazione_alle")), default=None),
+            mercato_aperto=any(i.get("mercato_aperto") for i in indici),
+        )
+        watchlist, aggiornamenti["watchlist"] = _gruppo_aggiornato(
+            "watchlist", watchlist, prev_data.get("watchlist"), prev_agg.get("watchlist"), now_utc,
+            validi=sum(1 for w in watchlist if w.get("prezzo") is not None),
+            totali=len(WATCHLIST_TICKERS),
+            riferito_a=max((w["quotazione_alle"] for w in watchlist if w.get("quotazione_alle")), default=None),
+        )
+
         output = {
             "aggiornato_alle": now_utc.isoformat(),
             "aggiornato_roma": aggiornato_roma_str,
-            "mercati_aggiornato_roma": aggiornato_roma_str,
-            "meteo_aggiornato_roma": aggiornato_roma_str,
+            "aggiornamenti": aggiornamenti,
             "news_ai_aggiornato_alle": prev_data.get("news_ai_aggiornato_alle"),
             "news_ai_aggiornato_roma": prev_data.get("news_ai_aggiornato_roma"),
             "giorno_settimana": giorno_settimana_it,
@@ -1145,15 +1503,22 @@ def main() -> None:
             is_weekend=is_weekend,
             market_context=market_context,
             scadenza=scadenza_ai,
+            now_utc=now_utc,
         )
 
-    def job_tema(filename, tema, cats):
+    def job_tema(filename, tema, cats, g_recenti):
         print(f"[AI][{tema}] Analisi Gemini ({len(raw_temi[filename])} notizie)...", flush=True)
-        return analizza_sezione_tematica(raw_temi[filename], tema=tema, categorie_ammesse=cats, oggi_str=oggi_str, scadenza=scadenza_ai)
+        return analizza_sezione_tematica(
+            raw_temi[filename], tema=tema, categorie_ammesse=cats, oggi_str=oggi_str,
+            scadenza=scadenza_ai, now_utc=now_utc, giorni_recenti=g_recenti,
+        )
 
     with ThreadPoolExecutor(max_workers=MAX_PARALLEL_AI) as ex:
         fut_home = ex.submit(job_home) if usa_ai_home else None
-        fut_temi = [(filename, tema, ex.submit(job_tema, filename, tema, cats)) for filename, tema, _, cats in jobs_tematici]
+        fut_temi = [
+            (filename, tema, ex.submit(job_tema, filename, tema, cats, g_recenti))
+            for filename, tema, _, cats, g_recenti, _ in jobs_tematici
+        ]
 
         # Home: aggiorna news_ai solo se la nuova analisi è valida (o se non c'era nulla prima)
         if fut_home is not None:
