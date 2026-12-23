@@ -1,26 +1,26 @@
 {
-  "aggiornato_alle": "2026-12-23T06:48:36.713564+00:00",
-  "aggiornato_roma": "23/12/2026 07:48",
+  "aggiornato_alle": "2026-12-23T14:13:25.026882+00:00",
+  "aggiornato_roma": "23/12/2026 15:13",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-23T06:48:36.713564+00:00",
-      "riferito_a": "2026-12-23T07:45:00+01:00",
+      "scaricato_alle": "2026-12-23T14:13:25.026882+00:00",
+      "riferito_a": "2026-12-23T15:00:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-23T06:48:36.713564+00:00",
-      "riferito_a": "2026-12-22T22:00:02+01:00",
+      "scaricato_alle": "2026-12-23T14:13:25.026882+00:00",
+      "riferito_a": "2026-12-23T15:13:27+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-23T06:48:36.713564+00:00",
-      "riferito_a": "2026-12-22T22:15:59+00:00",
+      "scaricato_alle": "2026-12-23T14:13:25.026882+00:00",
+      "riferito_a": "2026-12-23T13:58:21+00:00",
       "stato": "ok",
-      "mercato_aperto": false
+      "mercato_aperto": true
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-23T06:48:36.713564+00:00",
-      "riferito_a": "2026-12-23T06:48:36+00:00",
+      "scaricato_alle": "2026-12-23T14:13:25.026882+00:00",
+      "riferito_a": "2026-12-23T14:13:25+00:00",
       "stato": "ok"
     }
   },
@@ -35,55 +35,55 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-23T07:45:00+01:00",
+    "rilevato_alle": "2026-12-23T15:00:00+01:00",
     "attuale": {
-      "temperatura_c": 4.6,
-      "percepita_c": 3.2,
-      "umidita_pct": 99,
+      "temperatura_c": 6.7,
+      "percepita_c": 4.9,
+      "umidita_pct": 91,
       "pioggia_mm": 0.0,
-      "vento_kmh": 1.1,
-      "weather_code": 45
+      "vento_kmh": 4.6,
+      "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-23",
-        "temp_min": 3.4,
-        "temp_max": 7.2,
+        "temp_min": 3.5,
+        "temp_max": 7.4,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 80
       },
       {
         "data": "2026-12-24",
-        "temp_min": 2.3,
-        "temp_max": 4.6,
+        "temp_min": 2.4,
+        "temp_max": 4.5,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 51
       },
       {
         "data": "2026-12-25",
-        "temp_min": 0.6,
-        "temp_max": 11.2,
+        "temp_min": 2.1,
+        "temp_max": 10.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-26",
-        "temp_min": 3.0,
-        "temp_max": 9.7,
+        "temp_min": 1.1,
+        "temp_max": 10.5,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-27",
-        "temp_min": -0.1,
-        "temp_max": 8.0,
-        "precipitazioni_mm": 1.8,
+        "temp_min": -0.2,
+        "temp_max": 3.7,
+        "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 23,
-        "weather_code": 61
+        "weather_code": 45
       }
     ]
   },
@@ -96,9 +96,9 @@
         "nota": "Tasso di riferimento principale BCE",
         "frequenza": "giornaliera",
         "fonte": "FRED",
-        "valore_pct": 2.5,
-        "variazione_pt": 0.0,
-        "data_rilevazione": "2026-12-22",
+        "valore_pct": 2.75,
+        "variazione_pt": 0.25,
+        "data_rilevazione": "2026-12-23",
         "storico_breve": [
           2.5,
           2.5,
@@ -123,7 +123,7 @@
           2.5,
           2.5,
           2.5,
-          2.5
+          2.75
         ],
         "errore": null
       },
@@ -172,9 +172,9 @@
         "nota": "Titolo di Stato decennale italiano",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 4.291,
-        "variazione_pt": 0.009,
-        "data_rilevazione": "2026-12-22T18:00:59+01:00",
+        "valore_pct": 4.316,
+        "variazione_pt": 0.033,
+        "data_rilevazione": "2026-12-23T15:13:19+01:00",
         "storico_breve": [
           3.569,
           3.321,
@@ -210,9 +210,9 @@
         "nota": "Benchmark decennale area Euro",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 3.24,
-        "variazione_pt": 0.013,
-        "data_rilevazione": "2026-12-22T22:00:02+01:00",
+        "valore_pct": 3.251,
+        "variazione_pt": 0.024,
+        "data_rilevazione": "2026-12-23T15:13:27+01:00",
         "storico_breve": [
           2.179,
           2.484,
@@ -280,17 +280,17 @@
         "errore": null
       }
     ],
-    "spread_btp_bund_bps": 105,
-    "spread_data": "2026-12-22T22:00:02+01:00",
+    "spread_btp_bund_bps": 106,
+    "spread_data": "2026-12-23T15:13:27+01:00",
     "spread_frequenza": "giornaliera",
     "tassi_reali": [
       {
         "area": "Eurozona",
         "tasso_nominale_nome": "Tasso BCE",
-        "tasso_nominale_pct": 2.5,
+        "tasso_nominale_pct": 2.75,
         "inflazione_yoy_pct": 3.63,
         "data_inflazione": "2026-11-01",
-        "tasso_reale_pct": -1.13
+        "tasso_reale_pct": -0.88
       },
       {
         "area": "USA",
@@ -307,11 +307,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 50336.0,
-      "variazione_pct": 1.13,
+      "prezzo": 51152.76,
+      "variazione_pct": 1.62,
       "regime_vix": null,
       "storico_breve": [
-        49936.0,
         50428.0,
         50094.0,
         49893.0,
@@ -325,20 +324,20 @@
         48261.0,
         49244.0,
         49774.0,
-        50336.0
+        50336.0,
+        51152.76
       ],
-      "quotazione_alle": "2026-12-22T16:35:29+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-23T13:58:21+00:00",
+      "mercato_aperto": true
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6160.26,
-      "variazione_pct": 0.65,
+      "prezzo": 6231.88,
+      "variazione_pct": 1.16,
       "regime_vix": null,
       "storico_breve": [
-        6137.36,
         6210.59,
         6221.01,
         6201.54,
@@ -352,10 +351,11 @@
         5948.72,
         6051.28,
         6120.59,
-        6160.26
+        6160.26,
+        6231.88
       ],
-      "quotazione_alle": "2026-12-22T17:00:00+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-23T13:58:15+00:00",
+      "mercato_aperto": true
     },
     {
       "ticker": "^GSPC",
@@ -415,11 +415,10 @@
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 17.0,
-      "variazione_pct": -2.24,
+      "prezzo": 17.27,
+      "variazione_pct": 1.59,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        19.26,
         18.38,
         18.46,
         21.67,
@@ -433,10 +432,11 @@
         23.77,
         20.38,
         17.39,
-        17.0
+        17.0,
+        17.27
       ],
-      "quotazione_alle": "2026-12-22T21:15:01+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-23T13:58:16+00:00",
+      "mercato_aperto": true
     }
   ],
   "watchlist": [
@@ -861,24 +861,16 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.661,
-      "variazione_pct": 0.89,
-      "variazione_assoluta": 0.05,
+      "prezzo": 5.799,
+      "variazione_pct": 1.65,
+      "variazione_assoluta": 0.094,
       "valuta": "EUR",
-      "capitalizzazione": 98703162344.64,
-      "volume": 33721798,
+      "capitalizzazione": 100329468422.66382,
+      "volume": 12816821,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-10",
-          "chiusura": 6.1537
-        },
-        {
-          "data": "2026-11-11",
-          "chiusura": 6.067
-        },
         {
           "data": "2026-11-12",
           "chiusura": 6.0131
@@ -990,23 +982,31 @@
         {
           "data": "2026-12-21",
           "chiusura": 5.661
+        },
+        {
+          "data": "2026-12-22",
+          "chiusura": 5.705
+        },
+        {
+          "data": "2026-12-23",
+          "chiusura": 5.799
         }
       ],
-      "quotazione_alle": "2026-12-22T16:39:49+00:00",
-      "mercato_aperto": false,
+      "quotazione_alle": "2026-12-23T13:58:16+00:00",
+      "mercato_aperto": true,
       "errore": null
     },
     {
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0679,
-      "variazione_pct": -0.26,
-      "variazione_assoluta": -0.0027,
+      "prezzo": 1.0671,
+      "variazione_pct": -0.33,
+      "variazione_assoluta": -0.0035,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0672,
+      "min_52w": 1.0671,
       "max_52w": 1.2018,
       "alert_soglia": false,
       "storico_30d": [
@@ -1128,10 +1128,10 @@
         },
         {
           "data": "2026-12-23",
-          "chiusura": 1.0679
+          "chiusura": 1.0671
         }
       ],
-      "quotazione_alle": "2026-12-23T06:48:07+00:00",
+      "quotazione_alle": "2026-12-23T14:13:11+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1139,13 +1139,13 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.566,
-      "variazione_pct": -0.3,
-      "variazione_assoluta": -0.511,
+      "prezzo": 172.62,
+      "variazione_pct": -0.26,
+      "variazione_assoluta": -0.457,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 172.566,
+      "min_52w": 172.62,
       "max_52w": 187.558,
       "alert_soglia": false,
       "storico_30d": [
@@ -1267,10 +1267,10 @@
         },
         {
           "data": "2026-12-23",
-          "chiusura": 172.566
+          "chiusura": 172.62
         }
       ],
-      "quotazione_alle": "2026-12-23T06:48:36+00:00",
+      "quotazione_alle": "2026-12-23T14:13:25+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1278,9 +1278,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.629,
-      "variazione_pct": -0.04,
-      "variazione_assoluta": -0.063,
+      "prezzo": 161.821,
+      "variazione_pct": 0.08,
+      "variazione_assoluta": 0.129,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1406,10 +1406,10 @@
         },
         {
           "data": "2026-12-23",
-          "chiusura": 161.629
+          "chiusura": 161.821
         }
       ],
-      "quotazione_alle": "2026-12-23T06:48:36+00:00",
+      "quotazione_alle": "2026-12-23T14:13:25+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1417,12 +1417,12 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3606.8,
-      "variazione_pct": -0.01,
-      "variazione_assoluta": -0.5,
+      "prezzo": 3589.7,
+      "variazione_pct": -0.49,
+      "variazione_assoluta": -17.6001,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 16449,
+      "volume": 45382,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "alert_soglia": false,
@@ -1545,10 +1545,10 @@
         },
         {
           "data": "2026-12-23",
-          "chiusura": 3606.8
+          "chiusura": 3589.7
         }
       ],
-      "quotazione_alle": "2026-12-23T06:38:30+00:00",
+      "quotazione_alle": "2026-12-23T14:03:23+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1556,12 +1556,12 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 41.09,
-      "variazione_pct": 0.28,
-      "variazione_assoluta": 0.113,
+      "prezzo": 40.885,
+      "variazione_pct": -0.22,
+      "variazione_assoluta": -0.092,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 6354,
+      "volume": 17441,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "alert_soglia": false,
@@ -1684,10 +1684,10 @@
         },
         {
           "data": "2026-12-23",
-          "chiusura": 41.09
+          "chiusura": 40.885
         }
       ],
-      "quotazione_alle": "2026-12-23T06:38:32+00:00",
+      "quotazione_alle": "2026-12-23T14:03:23+00:00",
       "mercato_aperto": true,
       "errore": null
     }
