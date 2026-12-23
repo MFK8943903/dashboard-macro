@@ -54,6 +54,17 @@
       border-color: rgba(225, 29, 72, 0.6);
       background: rgba(76, 5, 25, 0.6);
     }
+    /* Watchlist: tabella scorrevole in orizzontale con la colonna Asset bloccata a sinistra.
+       La cella bloccata ha sfondo opaco (colore della card + colore della riga) per coprire le colonne che scorrono sotto. */
+    .wl-sticky {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      background: #111827;
+      box-shadow: 6px 0 6px -6px rgba(0, 0, 0, 0.7);
+    }
+    tr.wl-row:hover .wl-sticky { background: linear-gradient(rgba(30, 41, 59, 0.4), rgba(30, 41, 59, 0.4)), #111827; }
+    tr.wl-sel .wl-sticky, tr.wl-sel:hover .wl-sticky { background: linear-gradient(rgba(8, 47, 73, 0.4), rgba(8, 47, 73, 0.4)), #111827; }
   </style>
 </head>
 <body class="bg-slatebg text-slate-100 min-h-screen antialiased">
@@ -262,15 +273,16 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <div class="lg:col-span-7 overflow-x-auto">
-            <table class="w-full text-left border-collapse">
+          <div class="lg:col-span-7 overflow-x-auto wl-scroll">
+            <table class="w-full min-w-[640px] text-left border-collapse whitespace-nowrap">
               <thead>
                 <tr class="border-b border-bordercard text-xs uppercase tracking-wider text-slate-400">
-                  <th class="py-3 px-3">Asset</th>
+                  <th class="py-3 px-3 wl-sticky">Asset</th>
                   <th class="py-3 px-3">Categoria</th>
                   <th class="py-3 px-3 text-right">Prezzo</th>
                   <th class="py-3 px-3 text-right">Var. %</th>
-                  <th class="py-3 px-3 text-right hidden sm:table-cell">Range 52s</th>
+                  <th class="py-3 px-3 text-right">Capitaliz.</th>
+                  <th class="py-3 px-3 text-right">Range 52s</th>
                 </tr>
               </thead>
               <tbody id="watchlist-body" class="divide-y divide-bordercard/70 text-sm"></tbody>
@@ -288,6 +300,7 @@
             <div class="relative h-56 w-full">
               <canvas id="asset-history-chart"></canvas>
             </div>
+            <dl id="asset-details" class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-x-4 gap-y-2.5 text-xs"></dl>
           </div>
         </div>
       </section>
@@ -382,6 +395,23 @@
       if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
       const num = Number(val);
       return Math.abs(num) < 10 ? nf4.format(num) : nf2.format(num);
+    }
+
+    // Numeri grandi in forma compatta: 4.964 mld, 20,8 mln, 99.376
+    function formatCompatto(val) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
+      const n = Number(val), a = Math.abs(n);
+      const fmt = (x) => new Intl.NumberFormat('it-IT', { maximumFractionDigits: x >= 100 ? 0 : 1 }).format(x);
+      if (a >= 1e9) return `${fmt(n / 1e9)} mld`;
+      if (a >= 1e6) return `${fmt(n / 1e6)} mln`;
+      return new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0 }).format(n);
+    }
+
+    function formatPctColorato(val) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '<span class="text-slate-500">—</span>';
+      const n = Number(val);
+      const cls = n > 0 ? 'text-emerald-400' : n < 0 ? 'text-rose-400' : 'text-slate-300';
+      return `<span class="${cls}">${n > 0 ? '+' : ''}${nf2.format(n)}%</span>`;
     }
 
     function formatDateShort(isoDate) {
@@ -842,6 +872,7 @@
       selectedTicker = asset.ticker;
       document.getElementById('chart-asset-title').textContent = asset.nome || asset.ticker;
       document.getElementById('chart-asset-ticker').textContent = asset.ticker;
+      renderAssetDetails(asset);
       if (typeof Chart === 'undefined') return;
 
       const storico = Array.isArray(asset.storico_30d) ? asset.storico_30d : [];
@@ -871,6 +902,37 @@
       });
     }
 
+    // Riquadro sotto il grafico: dati dell'ultima seduta, volumi e performance dell'asset selezionato
+    function renderAssetDetails(a) {
+      const dl = document.getElementById('asset-details');
+      const v = a.valuta ? ` ${a.valuta}` : '';
+      const prezzo = (x) => (x === null || x === undefined ? '—' : `${formatPrice(x)}`);
+      let range52 = '—';
+      if (a.min_52w != null && a.max_52w != null && a.prezzo != null && a.max_52w > a.min_52w) {
+        const pos = Math.min(100, Math.max(0, ((a.prezzo - a.min_52w) / (a.max_52w - a.min_52w)) * 100));
+        range52 = `${formatPrice(a.min_52w)} – ${formatPrice(a.max_52w)}
+          <div class="relative mt-1 h-1 rounded bg-slate-700"><span class="absolute -top-0.5 h-2 w-0.5 bg-sky-400" style="left:${pos.toFixed(1)}%"></span></div>`;
+      }
+      // Righe da tre: seduta, scambi, fondamentali, performance
+      const celle = [
+        ['Apertura', prezzo(a.apertura)],
+        ['Min giorno', prezzo(a.min_giorno)],
+        ['Max giorno', prezzo(a.max_giorno)],
+        ['Chiusura prec.', prezzo(a.chiusura_prec)],
+        ['Volume (q.tà)', formatCompatto(a.volume)],
+        ['Vol. medio 30 gg', formatCompatto(a.volume_medio_30g)],
+        ['Capitalizzazione', a.capitalizzazione ? `${formatCompatto(a.capitalizzazione)}${v}` : '—'],
+        ['P/E (ttm)', a.pe_ttm == null ? '—' : nf2.format(a.pe_ttm)],
+        ['EPS (ttm)', a.eps_ttm == null ? '—' : `${formatPrice(a.eps_ttm)}${a.eps_valuta ? ` ${a.eps_valuta}` : ''}`],
+        ['Var. 1 mese', formatPctColorato(a.var_1m_pct)],
+        ['Var. da inizio anno', formatPctColorato(a.var_ytd_pct)],
+        ['Var. 1 anno', formatPctColorato(a.var_1y_pct)],
+      ];
+      dl.innerHTML = celle.map(([k, val]) =>
+        `<div><dt class="text-[10px] uppercase tracking-wider text-slate-500">${k}</dt><dd class="font-mono text-slate-200">${val}</dd></div>`
+      ).join('') + `<div class="col-span-3"><dt class="text-[10px] uppercase tracking-wider text-slate-500">Range 52 settimane</dt><dd class="font-mono text-slate-200">${range52}</dd></div>`;
+    }
+
     function renderWatchlist(watchlist) {
       const tbody = document.getElementById('watchlist-body');
       const catFilter = document.getElementById('category-filter').value;
@@ -882,7 +944,7 @@
       });
       tbody.innerHTML = '';
       if (items.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="5" class="py-6 px-3 text-center text-slate-400">Nessun asset trovato con i filtri selezionati.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" class="py-6 px-3 text-center text-slate-400">Nessun asset trovato con i filtri selezionati.</td></tr>`;
         return;
       }
       if (!selectedTicker && items.length > 0) renderAssetChart(items[0]);
@@ -898,13 +960,14 @@
         }
         const valuta = item.valuta ? `<span class="text-[11px] text-slate-400 ml-1">${item.valuta}</span>` : '';
         const tr = document.createElement('tr');
-        tr.className = `cursor-pointer transition ${item.ticker === selectedTicker ? 'bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
+        tr.className = `wl-row cursor-pointer transition ${item.ticker === selectedTicker ? 'wl-sel bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
         tr.innerHTML = `
-          <td class="py-3 px-3"><div class="font-medium text-white">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
+          <td class="py-3 px-3 wl-sticky whitespace-normal min-w-[8rem] max-w-[11rem]"><div class="font-medium text-white leading-snug">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
           <td class="py-3 px-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">${item.categoria || 'Asset'}</span></td>
           <td class="py-3 px-3 text-right font-mono font-semibold text-white">${formatPrice(item.prezzo)}${valuta}<div class="font-sans font-normal text-[10px] text-slate-500 whitespace-nowrap" title="${fmtCompleta(item.quotazione_alle)}">${fmtQuotazione(item)}</div></td>
           <td class="py-3 px-3 text-right">${pctHtml}</td>
-          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
+          <td class="py-3 px-3 text-right font-mono text-xs text-slate-300">${item.capitalizzazione ? `${formatCompatto(item.capitalizzazione)}<span class="text-[10px] text-slate-500 ml-1">${item.valuta || ''}</span>` : '<span class="text-slate-500">—</span>'}</td>
+          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
         `;
         tr.addEventListener('click', () => { renderAssetChart(item); renderWatchlist(watchlist); });
         tbody.appendChild(tr);

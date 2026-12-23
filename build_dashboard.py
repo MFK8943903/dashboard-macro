@@ -632,6 +632,19 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
         "volume": None,
         "min_52w": None,
         "max_52w": None,
+        # Dati dell'ultima seduta e performance (per il riquadro sotto il grafico)
+        "apertura": None,
+        "min_giorno": None,
+        "max_giorno": None,
+        "chiusura_prec": None,
+        "volume_medio_30g": None,
+        "var_1m_pct": None,
+        "var_ytd_pct": None,
+        "var_1y_pct": None,
+        # Fondamentali (solo azioni): rapporto prezzo/utili ed EPS degli ultimi 12 mesi
+        "pe_ttm": None,
+        "eps_ttm": None,
+        "eps_valuta": None,
         "alert_soglia": False,
         "storico_30d": [],
         "quotazione_alle": None,
@@ -662,6 +675,26 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 item["min_52w"] = round(float(closes.min()), 4)
                 item["max_52w"] = round(float(closes.max()), 4)
 
+                ultima = hist.loc[closes.index[-1]]
+                for campo, col in (("apertura", "Open"), ("min_giorno", "Low"), ("max_giorno", "High")):
+                    v = ultima.get(col) if col in hist.columns else None
+                    if v is not None and v == v and float(v) > 0:
+                        item[campo] = round(float(v), 4)
+                if len(closes) >= 2:
+                    item["chiusura_prec"] = round(float(closes.iloc[-2]), 4)
+
+                def _perf(base):
+                    return round((ultimo / base - 1) * 100.0, 2) if base else None
+
+                if len(closes) >= 22:
+                    item["var_1m_pct"] = _perf(float(closes.iloc[-22]))
+                if len(closes) >= 2:
+                    item["var_1y_pct"] = _perf(float(closes.iloc[0]))
+                anno = closes.index[-1].year
+                prec_anno = closes[closes.index.year < anno]
+                if len(prec_anno) >= 1:
+                    item["var_ytd_pct"] = _perf(float(prec_anno.iloc[-1]))
+
                 recent = closes.tail(30)
                 item["storico_30d"] = [
                     {"data": idx.strftime("%Y-%m-%d"), "chiusura": round(float(val), 4)}
@@ -672,6 +705,9 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 vols = hist["Volume"].dropna()
                 if len(vols) >= 1 and float(vols.iloc[-1]) > 0:
                     item["volume"] = int(vols.iloc[-1])
+                vols_pos = vols[vols > 0].tail(30)
+                if len(vols_pos) >= 5:
+                    item["volume_medio_30g"] = int(vols_pos.mean())
 
         fast = getattr(tk, "fast_info", None)
         if fast:
@@ -692,9 +728,28 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 if lvol is not None and float(lvol) > 0:
                     item["volume"] = int(lvol)
 
+        if meta.get("categoria") == "Azioni":
+            item.update(_fondamentali(tk))
+
     except Exception as exc:
         item["errore"] = str(exc)
     return item
+
+
+def _fondamentali(tk) -> dict:
+    """P/E ed EPS (ttm) da tk.info. È una chiamata in più a Yahoo: se fallisce restano vuoti."""
+    out = {}
+    try:
+        info = tk.info or {}
+        pe, eps = info.get("trailingPE"), info.get("trailingEps")
+        if isinstance(pe, (int, float)) and pe > 0:
+            out["pe_ttm"] = round(float(pe), 2)
+        if isinstance(eps, (int, float)):
+            out["eps_ttm"] = round(float(eps), 4)
+            out["eps_valuta"] = info.get("financialCurrency") or info.get("currency")
+    except Exception:
+        pass
+    return out
 
 
 # ==============================================================================

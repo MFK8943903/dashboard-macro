@@ -2,7 +2,7 @@
 
 Questo documento descrive l'architettura e il funzionamento della dashboard e spiega come installarla e mantenerla. Contiene anche il codice sorgente completo di tutti i file. La dashboard è una pagina web personale e pubblica a costo zero (0 €), aggiornata in automatico da Python, Google Gemini API (Free Tier), GitHub Actions e GitHub Pages.
 
-> Il codice riportato nella sezione 3 corrisponde alla versione del repository al 22 dicembre 2026. In caso di differenze fa fede il codice nel repository.
+> Il codice riportato nella sezione 3 corrisponde alla versione del repository al 23 dicembre 2026. In caso di differenze fa fede il codice nel repository.
 
 ## 1. Architettura del Progetto
 
@@ -706,6 +706,19 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
         "volume": None,
         "min_52w": None,
         "max_52w": None,
+        # Dati dell'ultima seduta e performance (per il riquadro sotto il grafico)
+        "apertura": None,
+        "min_giorno": None,
+        "max_giorno": None,
+        "chiusura_prec": None,
+        "volume_medio_30g": None,
+        "var_1m_pct": None,
+        "var_ytd_pct": None,
+        "var_1y_pct": None,
+        # Fondamentali (solo azioni): rapporto prezzo/utili ed EPS degli ultimi 12 mesi
+        "pe_ttm": None,
+        "eps_ttm": None,
+        "eps_valuta": None,
         "alert_soglia": False,
         "storico_30d": [],
         "quotazione_alle": None,
@@ -736,6 +749,26 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 item["min_52w"] = round(float(closes.min()), 4)
                 item["max_52w"] = round(float(closes.max()), 4)
 
+                ultima = hist.loc[closes.index[-1]]
+                for campo, col in (("apertura", "Open"), ("min_giorno", "Low"), ("max_giorno", "High")):
+                    v = ultima.get(col) if col in hist.columns else None
+                    if v is not None and v == v and float(v) > 0:
+                        item[campo] = round(float(v), 4)
+                if len(closes) >= 2:
+                    item["chiusura_prec"] = round(float(closes.iloc[-2]), 4)
+
+                def _perf(base):
+                    return round((ultimo / base - 1) * 100.0, 2) if base else None
+
+                if len(closes) >= 22:
+                    item["var_1m_pct"] = _perf(float(closes.iloc[-22]))
+                if len(closes) >= 2:
+                    item["var_1y_pct"] = _perf(float(closes.iloc[0]))
+                anno = closes.index[-1].year
+                prec_anno = closes[closes.index.year < anno]
+                if len(prec_anno) >= 1:
+                    item["var_ytd_pct"] = _perf(float(prec_anno.iloc[-1]))
+
                 recent = closes.tail(30)
                 item["storico_30d"] = [
                     {"data": idx.strftime("%Y-%m-%d"), "chiusura": round(float(val), 4)}
@@ -746,6 +779,9 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 vols = hist["Volume"].dropna()
                 if len(vols) >= 1 and float(vols.iloc[-1]) > 0:
                     item["volume"] = int(vols.iloc[-1])
+                vols_pos = vols[vols > 0].tail(30)
+                if len(vols_pos) >= 5:
+                    item["volume_medio_30g"] = int(vols_pos.mean())
 
         fast = getattr(tk, "fast_info", None)
         if fast:
@@ -766,9 +802,28 @@ def _fetch_ticker_watchlist(symbol: str, meta: dict) -> dict:
                 if lvol is not None and float(lvol) > 0:
                     item["volume"] = int(lvol)
 
+        if meta.get("categoria") == "Azioni":
+            item.update(_fondamentali(tk))
+
     except Exception as exc:
         item["errore"] = str(exc)
     return item
+
+
+def _fondamentali(tk) -> dict:
+    """P/E ed EPS (ttm) da tk.info. È una chiamata in più a Yahoo: se fallisce restano vuoti."""
+    out = {}
+    try:
+        info = tk.info or {}
+        pe, eps = info.get("trailingPE"), info.get("trailingEps")
+        if isinstance(pe, (int, float)) and pe > 0:
+            out["pe_ttm"] = round(float(pe), 2)
+        if isinstance(eps, (int, float)):
+            out["eps_ttm"] = round(float(eps), 4)
+            out["eps_valuta"] = info.get("financialCurrency") or info.get("currency")
+    except Exception:
+        pass
+    return out
 
 
 # ==============================================================================
@@ -1695,6 +1750,17 @@ if __name__ == "__main__":
       border-color: rgba(225, 29, 72, 0.6);
       background: rgba(76, 5, 25, 0.6);
     }
+    /* Watchlist: tabella scorrevole in orizzontale con la colonna Asset bloccata a sinistra.
+       La cella bloccata ha sfondo opaco (colore della card + colore della riga) per coprire le colonne che scorrono sotto. */
+    .wl-sticky {
+      position: sticky;
+      left: 0;
+      z-index: 1;
+      background: #111827;
+      box-shadow: 6px 0 6px -6px rgba(0, 0, 0, 0.7);
+    }
+    tr.wl-row:hover .wl-sticky { background: linear-gradient(rgba(30, 41, 59, 0.4), rgba(30, 41, 59, 0.4)), #111827; }
+    tr.wl-sel .wl-sticky, tr.wl-sel:hover .wl-sticky { background: linear-gradient(rgba(8, 47, 73, 0.4), rgba(8, 47, 73, 0.4)), #111827; }
   </style>
 </head>
 <body class="bg-slatebg text-slate-100 min-h-screen antialiased">
@@ -1903,15 +1969,16 @@ if __name__ == "__main__":
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          <div class="lg:col-span-7 overflow-x-auto">
-            <table class="w-full text-left border-collapse">
+          <div class="lg:col-span-7 overflow-x-auto wl-scroll">
+            <table class="w-full min-w-[640px] text-left border-collapse whitespace-nowrap">
               <thead>
                 <tr class="border-b border-bordercard text-xs uppercase tracking-wider text-slate-400">
-                  <th class="py-3 px-3">Asset</th>
+                  <th class="py-3 px-3 wl-sticky">Asset</th>
                   <th class="py-3 px-3">Categoria</th>
                   <th class="py-3 px-3 text-right">Prezzo</th>
                   <th class="py-3 px-3 text-right">Var. %</th>
-                  <th class="py-3 px-3 text-right hidden sm:table-cell">Range 52s</th>
+                  <th class="py-3 px-3 text-right">Capitaliz.</th>
+                  <th class="py-3 px-3 text-right">Range 52s</th>
                 </tr>
               </thead>
               <tbody id="watchlist-body" class="divide-y divide-bordercard/70 text-sm"></tbody>
@@ -1929,6 +1996,7 @@ if __name__ == "__main__":
             <div class="relative h-56 w-full">
               <canvas id="asset-history-chart"></canvas>
             </div>
+            <dl id="asset-details" class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-x-4 gap-y-2.5 text-xs"></dl>
           </div>
         </div>
       </section>
@@ -2023,6 +2091,23 @@ if __name__ == "__main__":
       if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
       const num = Number(val);
       return Math.abs(num) < 10 ? nf4.format(num) : nf2.format(num);
+    }
+
+    // Numeri grandi in forma compatta: 4.964 mld, 20,8 mln, 99.376
+    function formatCompatto(val) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '—';
+      const n = Number(val), a = Math.abs(n);
+      const fmt = (x) => new Intl.NumberFormat('it-IT', { maximumFractionDigits: x >= 100 ? 0 : 1 }).format(x);
+      if (a >= 1e9) return `${fmt(n / 1e9)} mld`;
+      if (a >= 1e6) return `${fmt(n / 1e6)} mln`;
+      return new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0 }).format(n);
+    }
+
+    function formatPctColorato(val) {
+      if (val === null || val === undefined || Number.isNaN(Number(val))) return '<span class="text-slate-500">—</span>';
+      const n = Number(val);
+      const cls = n > 0 ? 'text-emerald-400' : n < 0 ? 'text-rose-400' : 'text-slate-300';
+      return `<span class="${cls}">${n > 0 ? '+' : ''}${nf2.format(n)}%</span>`;
     }
 
     function formatDateShort(isoDate) {
@@ -2483,6 +2568,7 @@ if __name__ == "__main__":
       selectedTicker = asset.ticker;
       document.getElementById('chart-asset-title').textContent = asset.nome || asset.ticker;
       document.getElementById('chart-asset-ticker').textContent = asset.ticker;
+      renderAssetDetails(asset);
       if (typeof Chart === 'undefined') return;
 
       const storico = Array.isArray(asset.storico_30d) ? asset.storico_30d : [];
@@ -2512,6 +2598,37 @@ if __name__ == "__main__":
       });
     }
 
+    // Riquadro sotto il grafico: dati dell'ultima seduta, volumi e performance dell'asset selezionato
+    function renderAssetDetails(a) {
+      const dl = document.getElementById('asset-details');
+      const v = a.valuta ? ` ${a.valuta}` : '';
+      const prezzo = (x) => (x === null || x === undefined ? '—' : `${formatPrice(x)}`);
+      let range52 = '—';
+      if (a.min_52w != null && a.max_52w != null && a.prezzo != null && a.max_52w > a.min_52w) {
+        const pos = Math.min(100, Math.max(0, ((a.prezzo - a.min_52w) / (a.max_52w - a.min_52w)) * 100));
+        range52 = `${formatPrice(a.min_52w)} – ${formatPrice(a.max_52w)}
+          <div class="relative mt-1 h-1 rounded bg-slate-700"><span class="absolute -top-0.5 h-2 w-0.5 bg-sky-400" style="left:${pos.toFixed(1)}%"></span></div>`;
+      }
+      // Righe da tre: seduta, scambi, fondamentali, performance
+      const celle = [
+        ['Apertura', prezzo(a.apertura)],
+        ['Min giorno', prezzo(a.min_giorno)],
+        ['Max giorno', prezzo(a.max_giorno)],
+        ['Chiusura prec.', prezzo(a.chiusura_prec)],
+        ['Volume (q.tà)', formatCompatto(a.volume)],
+        ['Vol. medio 30 gg', formatCompatto(a.volume_medio_30g)],
+        ['Capitalizzazione', a.capitalizzazione ? `${formatCompatto(a.capitalizzazione)}${v}` : '—'],
+        ['P/E (ttm)', a.pe_ttm == null ? '—' : nf2.format(a.pe_ttm)],
+        ['EPS (ttm)', a.eps_ttm == null ? '—' : `${formatPrice(a.eps_ttm)}${a.eps_valuta ? ` ${a.eps_valuta}` : ''}`],
+        ['Var. 1 mese', formatPctColorato(a.var_1m_pct)],
+        ['Var. da inizio anno', formatPctColorato(a.var_ytd_pct)],
+        ['Var. 1 anno', formatPctColorato(a.var_1y_pct)],
+      ];
+      dl.innerHTML = celle.map(([k, val]) =>
+        `<div><dt class="text-[10px] uppercase tracking-wider text-slate-500">${k}</dt><dd class="font-mono text-slate-200">${val}</dd></div>`
+      ).join('') + `<div class="col-span-3"><dt class="text-[10px] uppercase tracking-wider text-slate-500">Range 52 settimane</dt><dd class="font-mono text-slate-200">${range52}</dd></div>`;
+    }
+
     function renderWatchlist(watchlist) {
       const tbody = document.getElementById('watchlist-body');
       const catFilter = document.getElementById('category-filter').value;
@@ -2523,7 +2640,7 @@ if __name__ == "__main__":
       });
       tbody.innerHTML = '';
       if (items.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="5" class="py-6 px-3 text-center text-slate-400">Nessun asset trovato con i filtri selezionati.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" class="py-6 px-3 text-center text-slate-400">Nessun asset trovato con i filtri selezionati.</td></tr>`;
         return;
       }
       if (!selectedTicker && items.length > 0) renderAssetChart(items[0]);
@@ -2539,13 +2656,14 @@ if __name__ == "__main__":
         }
         const valuta = item.valuta ? `<span class="text-[11px] text-slate-400 ml-1">${item.valuta}</span>` : '';
         const tr = document.createElement('tr');
-        tr.className = `cursor-pointer transition ${item.ticker === selectedTicker ? 'bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
+        tr.className = `wl-row cursor-pointer transition ${item.ticker === selectedTicker ? 'wl-sel bg-sky-950/40' : 'hover:bg-slate-800/40'}`;
         tr.innerHTML = `
-          <td class="py-3 px-3"><div class="font-medium text-white">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
+          <td class="py-3 px-3 wl-sticky whitespace-normal min-w-[8rem] max-w-[11rem]"><div class="font-medium text-white leading-snug">${item.nome || item.ticker}</div><div class="font-mono text-[11px] text-slate-400">${item.ticker}</div></td>
           <td class="py-3 px-3"><span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">${item.categoria || 'Asset'}</span></td>
           <td class="py-3 px-3 text-right font-mono font-semibold text-white">${formatPrice(item.prezzo)}${valuta}<div class="font-sans font-normal text-[10px] text-slate-500 whitespace-nowrap" title="${fmtCompleta(item.quotazione_alle)}">${fmtQuotazione(item)}</div></td>
           <td class="py-3 px-3 text-right">${pctHtml}</td>
-          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400 hidden sm:table-cell">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
+          <td class="py-3 px-3 text-right font-mono text-xs text-slate-300">${item.capitalizzazione ? `${formatCompatto(item.capitalizzazione)}<span class="text-[10px] text-slate-500 ml-1">${item.valuta || ''}</span>` : '<span class="text-slate-500">—</span>'}</td>
+          <td class="py-3 px-3 text-right font-mono text-[11px] text-slate-400">${formatPrice(item.min_52w)} – ${formatPrice(item.max_52w)}</td>
         `;
         tr.addEventListener('click', () => { renderAssetChart(item); renderWatchlist(watchlist); });
         tbody.appendChild(tr);
@@ -2857,6 +2975,12 @@ Se un gruppo esce con `errore`, lo script (`_gruppo_aggiornato`) mantiene i dati
 
 Altri campi con data o fonte:
 * **Indici e watchlist:** ogni asset ha `quotazione_alle` (orario della quotazione secondo Yahoo, preso da `regularMarketTime`) e `mercato_aperto` (preso da `currentTradingPeriod`).
+* **Dettagli della watchlist** (riquadro sotto il grafico). Tutti i campi seguenti valgono per l'ultima seduta presente nello storico di Yahoo:
+  * `apertura`, `min_giorno`, `max_giorno`, `chiusura_prec`;
+  * `volume` (quantità scambiate) e `volume_medio_30g`;
+  * `capitalizzazione`;
+  * `var_1m_pct`, `var_ytd_pct`, `var_1y_pct`;
+  * solo per le azioni: `pe_ttm`, `eps_ttm`, `eps_valuta` (letti da `tk.info`).
 * **Tassi:** ogni tasso ha `data_rilevazione`, `frequenza` (`giornaliera` o `mensile`) e `fonte` (`FRED` o `CNBC`).
 * **Spread:** ha `spread_data` e `spread_frequenza`.
 * **Meteo:** ha `rilevato_alle`.
@@ -2949,6 +3073,8 @@ Nota: il workflow fa commit dei file `data*.json` su `main` ogni 30 minuti. Prim
 
 * Modifica il dizionario `WATCHLIST_TICKERS` in `build_dashboard.py` usando i simboli di Yahoo Finance (es. `ENEL.MI`, `UCG.MI`, `SWDA.MI`).
 * Modifica `ALERT_THRESHOLD_PCT = 2.0` per cambiare la soglia percentuale che attiva l'icona `⚡` accanto alla variazione giornaliera.
+* Lo script legge P/E ed EPS (ttm) solo per gli asset con `"categoria": "Azioni"`, con una chiamata in più a Yahoo per ciascuno (`_fondamentali`). Se la chiamata fallisce, i due campi restano vuoti e gli altri dati dell'asset restano validi.
+* Per valute e materie prime Yahoo non fornisce capitalizzazione, P/E ed EPS. Per le valute mancano anche le quantità scambiate. Nella pagina queste voci compaiono come "—".
 
 ### Aggiungere o modificare Indici di Riferimento
 
@@ -2985,6 +3111,12 @@ Non serve aggiungere `when:`, che lo script inserisce da solo. Se una testata ca
 * [x] **Tassi di riferimento, Spread BTP-Bund giornaliero e Tasso di interesse reale stimato.** Comprende BCE e Fed al netto dell'inflazione annua ufficiale FRED. Ogni tasso indica data, frequenza e fonte.
 * [x] **Striscia Indici Azionari & Volatilità (VIX)** con indicatore del regime di volatilità e orario della quotazione ("in corso" o "chiusura").
 * [x] **Grafici storici interattivi a 30 giorni** sulla watchlist tramite Chart.js, con soglie di variazione (`ALERT_THRESHOLD_PCT`).
+* [x] **Watchlist con capitalizzazione e dettagli del titolo.** La tabella scorre in orizzontale con la colonna Asset bloccata. Sotto il grafico ci sono:
+  * dati della seduta (apertura, minimo, massimo, chiusura precedente);
+  * volumi (ultima seduta e media a 30 giorni);
+  * fondamentali (capitalizzazione, P/E ed EPS ttm);
+  * performance a 1 mese, da inizio anno e a 1 anno;
+  * range a 52 settimane, con la posizione del prezzo.
 * [x] **Previsioni e Aspettative AI** su borse, banche centrali e valute/materie prime.
 * [x] **Box "Concetto Economico del Giorno"** con spiegazione universitaria collegata alle notizie odierne.
 * [x] **Bilancio della settimana** nel weekend.
