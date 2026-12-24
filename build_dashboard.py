@@ -11,6 +11,8 @@ import time
 from typing import Literal
 from zoneinfo import ZoneInfo
 
+import html
+
 import feedparser
 from google import genai
 from google.genai import errors, types
@@ -127,8 +129,12 @@ RSS_FEEDS = [
     "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
-GEMINI_MODEL = "gemini-3.8-flash"
-MAX_RAW_ITEMS = 70
+# Modelli Gemini in ordine di preferenza. Se un modello è sovraccarico (503), lento (timeout) o senza quota,
+# si passa al successivo; un modello che fallisce così viene saltato per il resto del run.
+# (dic 2026: gemini-3.8-flash risponde spesso 503 "high demand" o impiega >100 s; i 2.5 non esistono più)
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
+GEMINI_MODEL = GEMINI_MODELS[0]
+MAX_RAW_ITEMS = 45
 MAX_OUTPUT_NEWS = 18
 
 # Recenza delle notizie della Home (Macro), in giorni:
@@ -143,13 +149,13 @@ HOME_GIORNI_MAX = 7
 # la fase AI deve chiudersi entro AI_BUDGET_SEC dall'avvio dello script.
 HTTP_TIMEOUT_SEC = 15          # meteo, FRED
 RSS_TIMEOUT_SEC = 12           # singolo feed RSS
-GEMINI_TIMEOUT_SEC = 90        # singola chiamata Gemini
-AI_BUDGET_SEC = 300            # tempo massimo complessivo per tutte le chiamate AI
-MAX_RETRY_WAIT_SEC = 90        # attesa massima suggerita da un 429 che accettiamo di rispettare
+GEMINI_TIMEOUT_SEC = 75        # singola chiamata Gemini (oltre: si passa al modello successivo)
+AI_BUDGET_SEC = 540            # tempo massimo complessivo per tutte le chiamate AI (job: 15 minuti)
 MAX_PARALLEL_DOWNLOAD = 8      # download HTTP contemporanei
 MAX_PARALLEL_YAHOO = 6         # richieste Yahoo Finance contemporanee (evita blocchi per rate limit)
 MAX_PARALLEL_AI = 2            # chiamate Gemini contemporanee
 GEMINI_RPM_LIMIT = 5           # richieste al minuto consentite dal piano Gemini (free tier: 5)
+AUTO_ORA_AI = 6                # modalità auto: dalle 06:00 (Roma) l'analisi AI del giorno prima è scaduta
 
 
 def _in_parallelo(funzione, elementi, max_workers: int = MAX_PARALLEL_DOWNLOAD) -> list:
@@ -771,6 +777,24 @@ def _con_finestra_google(url: str, giorni: int) -> str:
     return re.sub(r"([?&]q=[^&]*)", lambda m: f"{m.group(1)}+when:{giorni}d", url, count=1)
 
 
+def _testo_pulito(testo: str | None, titolo: str = "") -> str:
+    """
+    Estratto RSS in testo semplice. Google News mette nel summary solo l'HTML del link con titolo e fonte:
+    in quel caso (testo uguale o contenuto nel titolo) restituisce stringa vuota.
+    """
+    t = html.unescape(re.sub(r"<[^>]+>", " ", testo or ""))
+    t = re.sub(r"\s+", " ", t).strip()
+
+    def norm(x: str) -> str:
+        return re.sub(r"\W+", "", x.lower())
+
+    # Google News: titolo "Notizia - Fonte", summary "Notizia Fonte"
+    titolo_base = norm(titolo.rsplit(" - ", 1)[0]) if titolo else ""
+    if not t or (titolo_base and norm(t).startswith(titolo_base) and len(t) <= len(titolo) + 60):
+        return ""
+    return t
+
+
 def _data_pubblicazione(entry) -> datetime | None:
     """Data di pubblicazione (UTC) di una voce RSS, se il feed la fornisce."""
     for campo in ("published_parsed", "updated_parsed"):
@@ -790,8 +814,8 @@ def fetch_rss_news(
     now_utc: datetime | None = None,
 ) -> list[dict]:
     """
-    Raccoglie le notizie dai feed, scarta quelle più vecchie di 'giorni_max' e le ordina
-    dalla più recente. Le notizie senza data finiscono in fondo.
+    Raccoglie le notizie dai feed, scarta quelle più vecchie di 'giorni_max' e quelle senza data
+    (non si può sapere se sono attuali) e le ordina dalla più recente.
     Ogni notizia riceve un 'id' progressivo (1..n) usato dall'AI per citarla.
     """
     now_utc = now_utc or datetime.now(timezone.utc)
@@ -800,6 +824,7 @@ def fetch_rss_news(
     viste = set()
     raccolte = []
     scartate_vecchie = 0
+    scartate_senza_data = 0
 
     feed_scaricati = _in_parallelo(_scarica_feed, urls)
 
@@ -818,7 +843,10 @@ def fetch_rss_news(
                 viste.add(chiave)
 
                 pubblicato = _data_pubblicazione(entry)
-                if pubblicato is not None and pubblicato < limite:
+                if pubblicato is None:
+                    scartate_senza_data += 1
+                    continue
+                if pubblicato < limite:
                     scartate_vecchie += 1
                     continue
 
@@ -829,16 +857,17 @@ def fetch_rss_news(
                     if isinstance(entry.get("source"), dict)
                     else feed_title,
                     "pubblicato_iso": pubblicato.isoformat() if pubblicato else None,
-                    "estratto": (entry.get("summary") or "")[:400],
+                    "estratto": _testo_pulito(entry.get("summary"), titolo)[:300],
                 })
         except Exception:
             continue
 
     if scartate_vecchie:
         print(f"[RSS] Scartate {scartate_vecchie} notizie più vecchie di {giorni_max} giorni", flush=True)
+    if scartate_senza_data:
+        print(f"[RSS] Scartate {scartate_senza_data} notizie senza data di pubblicazione", flush=True)
 
-    # Più recenti prima; quelle senza data in fondo
-    raccolte.sort(key=lambda n: n["pubblicato_iso"] or "", reverse=True)
+    raccolte.sort(key=lambda n: n["pubblicato_iso"], reverse=True)
     raccolte = raccolte[:max_items]
     for i, n in enumerate(raccolte, start=1):
         n["id"] = i
@@ -901,14 +930,17 @@ def _applica_date_e_filtra(
         fonte = per_id.get(v.get("id_fonte")) or per_link.get(v.get(campo_link) or "")
         if fonte is not None:
             v["pubblicato_iso"] = fonte.get("pubblicato_iso")
-            if not v.get(campo_link):
-                v[campo_link] = fonte.get("link")
+            # Il link viene sempre dalla notizia originale: l'AI a volte lo accorcia o lo altera
+            v[campo_link] = fonte.get("link") or v.get(campo_link)
         else:
             v.setdefault("pubblicato_iso", None)
         v["importante"] = bool(v.get("importante"))
 
         eta = _eta_giorni(v["pubblicato_iso"], now_utc)
-        if eta is not None and eta > giorni_recenti and not v["importante"]:
+        if eta is None:
+            # L'AI ha citato una notizia che non è tra quelle in ingresso: senza data non si può verificare
+            continue
+        if eta > giorni_recenti and not v["importante"]:
             continue
         tenute.append(v)
 
@@ -989,6 +1021,7 @@ def analizza_con_gemini(
         return {
             "ai_ok": False,
             "stato_ai": stato,
+            "solo_rss": True,
             "quadro_punti": punti,
             "riepilogo_settimana": None,
             "notizie": _applica_date_e_filtra(
@@ -997,10 +1030,11 @@ def analizza_con_gemini(
                         "id_fonte": n["id"],
                         "importante": False,
                         "titolo": n["titolo"],
-                        "riassunto": n["estratto"] or n["titolo"],
-                        "categoria": "Economia",
-                        "area": "Italia",
-                        "sentiment": "Neutro",
+                        "riassunto": n["estratto"],
+                        # Senza AI non c'è classificazione: categoria, area e sentiment restano vuoti
+                        "categoria": None,
+                        "area": None,
+                        "sentiment": None,
                         "fonte": n["fonte"],
                         "link": n["link"],
                     }
@@ -1067,7 +1101,7 @@ Notizie in ingresso:
 {json.dumps(_per_prompt(raw_news, now_utc), ensure_ascii=False)}
 """
 
-    resp, stato = _chiama_gemini(
+    resp, stato, modello = _chiama_gemini(
         prompt,
         {
             "response_mime_type": "application/json",
@@ -1100,6 +1134,7 @@ Notizie in ingresso:
         o.pop("importante", None)
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
+    data["modello_ai"] = modello
     return data
 
 RSS_AI = [
@@ -1196,85 +1231,116 @@ class _LimitatoreRichieste:
         return True
 
 
-_limitatore_gemini = _LimitatoreRichieste(GEMINI_RPM_LIMIT)
+# Un limitatore per modello: sul piano gratuito il limite di richieste al minuto è per modello
+_limitatori_gemini = {m: _LimitatoreRichieste(GEMINI_RPM_LIMIT) for m in GEMINI_MODELS}
+
+# Modelli che in questo run hanno dato 503, timeout o quota esaurita: le chiamate successive li saltano
+_modelli_esclusi: dict[str, str] = {}
+_modelli_lock = threading.Lock()
+
+
+def _escludi_modello(modello: str, motivo: str) -> None:
+    with _modelli_lock:
+        if modello not in _modelli_esclusi:
+            _modelli_esclusi[modello] = motivo
+            print(f"[AI] {modello} escluso per il resto del run: {motivo}", flush=True)
 
 
 def _chiama_gemini(prompt: str, config: dict, etichetta: str, scadenza: float):
     """
-    Chiama Gemini con al massimo 3 tentativi, senza mai sollevare eccezioni.
-    Rispetta un timeout per singola chiamata (GEMINI_TIMEOUT_SEC) e la scadenza
-    complessiva della fase AI (time.monotonic()).
-    Ritorna (risposta, stato): risposta è None se la chiamata non è riuscita.
+    Chiama Gemini provando i modelli di GEMINI_MODELS in ordine, senza mai sollevare eccezioni.
+    - 503 / timeout / quota esaurita: il modello viene escluso per il resto del run e si passa al successivo
+    - 429 temporaneo con attesa breve: un nuovo tentativo sullo stesso modello
+    - altri errori API (richiesta rifiutata, modello inesistente...): si passa al modello successivo
+    Rispetta la scadenza complessiva della fase AI (time.monotonic()).
+    Ritorna (risposta, stato, modello): risposta è None se nessun modello ha risposto.
     """
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         print(f"[{etichetta}] GEMINI_API_KEY mancante: salto l'analisi AI.", flush=True)
-        return None, "Chiave GEMINI_API_KEY mancante"
+        return None, "Chiave GEMINI_API_KEY mancante", None
 
     margine_sec = 15.0  # sotto questo tempo residuo non ha senso iniziare una chiamata
-    stato = "Servizio AI temporaneamente non disponibile"
+    esiti = []          # motivo del fallimento di ogni modello, per lo stato finale
 
-    for tentativo in range(3):
-        rimanente = scadenza - time.monotonic()
-        if rimanente < margine_sec:
-            print(f"[{etichetta}] Tempo massimo per la fase AI esaurito, salto.", flush=True)
-            return None, "Tempo massimo AI esaurito"
+    for modello in GEMINI_MODELS:
+        if modello in _modelli_esclusi:
+            esiti.append(f"{modello}: {_modelli_esclusi[modello]}")
+            continue
 
-        if not _limitatore_gemini.attendi_turno(scadenza - margine_sec):
-            print(f"[{etichetta}] Tempo massimo per la fase AI esaurito in attesa del turno, salto.", flush=True)
-            return None, "Tempo massimo AI esaurito"
+        for tentativo in range(2):
+            if scadenza - time.monotonic() < margine_sec:
+                print(f"[{etichetta}] Tempo massimo per la fase AI esaurito, salto.", flush=True)
+                return None, "Tempo massimo AI esaurito", None
+            if not _limitatori_gemini[modello].attendi_turno(scadenza - margine_sec):
+                print(f"[{etichetta}] Tempo massimo per la fase AI esaurito in attesa del turno, salto.", flush=True)
+                return None, "Tempo massimo AI esaurito", None
 
-        timeout_sec = min(GEMINI_TIMEOUT_SEC, scadenza - time.monotonic())
-        try:
-            client = genai.Client(
-                api_key=api_key,
-                http_options=types.HttpOptions(timeout=int(timeout_sec * 1000)),
-            )
-            resp = client.models.generate_content(
-                model=GEMINI_MODEL,
-                contents=prompt,
-                config=types.GenerateContentConfig(**config),
-            )
-            return resp, "ok"
+            timeout_sec = min(GEMINI_TIMEOUT_SEC, scadenza - time.monotonic())
+            t0 = time.monotonic()
+            try:
+                client = genai.Client(
+                    api_key=api_key,
+                    http_options=types.HttpOptions(timeout=int(timeout_sec * 1000)),
+                )
+                resp = client.models.generate_content(
+                    model=modello,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**config),
+                )
+                print(f"[{etichetta}] OK con {modello} in {time.monotonic() - t0:.1f}s", flush=True)
+                return resp, "ok", modello
 
-        except errors.APIError as e:
-            codice = getattr(e, "code", None)
-            msg = str(e)
+            except errors.APIError as e:
+                durata = time.monotonic() - t0
+                codice = getattr(e, "code", None)
+                msg = str(e)
+                print(f"[{etichetta}] {modello}: errore {codice} dopo {durata:.1f}s: {msg[:200]}", flush=True)
 
-            if codice == 429:
-                tipo_429, retry_sec = _classifica_429(e)
-                if tipo_429 == "daily":
-                    print(f"[{etichetta}] 429 giornaliero su {GEMINI_MODEL} (retry~{retry_sec}s), nessun retry.", flush=True)
-                    return None, "Quota giornaliera AI esaurita"
-                stato = "Rate limit AI temporaneo (429)"
-                if retry_sec is not None and retry_sec <= MAX_RETRY_WAIT_SEC:
-                    attesa = max(2.0, retry_sec + 1.0)
+                if codice == 429:
+                    tipo_429, retry_sec = _classifica_429(e)
+                    if tipo_429 == "transient" and retry_sec is not None and retry_sec <= 30 and tentativo == 0:
+                        time.sleep(max(2.0, retry_sec + 1.0))
+                        continue
+                    motivo = "quota giornaliera esaurita" if tipo_429 == "daily" else "limite di richieste (429)"
+                    _escludi_modello(modello, motivo)
+                elif codice in (500, 502, 503, 504) or "UNAVAILABLE" in msg:
+                    motivo = f"sovraccarico ({codice})"
+                    _escludi_modello(modello, motivo)
                 else:
-                    attesa = min(30.0, (2 ** tentativo) * 5.0 + tentativo)
-            elif codice in (500, 502, 503, 504) or "UNAVAILABLE" in msg:
-                stato = "Servizio AI temporaneamente non disponibile"
-                attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
-            else:
-                # Errori non transitori (chiave non valida, modello inesistente, richiesta rifiutata...)
-                print(f"[{etichetta}] Errore API {codice} su {GEMINI_MODEL}: {msg[:300]}", flush=True)
-                return None, f"Errore API ({codice})"
+                    motivo = f"errore API {codice}"
+                esiti.append(f"{modello}: {motivo}")
+                break
 
-        except Exception as exc:
-            # Timeout di rete, connessione interrotta, ecc.: si riprova
-            stato = "Servizio AI non raggiungibile"
-            attesa = min(10.0, 2.0 * (tentativo + 1))
-            print(f"[{etichetta}] Errore di rete/timeout: {type(exc).__name__}: {str(exc)[:200]}", flush=True)
+            except Exception as exc:
+                # Timeout di rete o connessione interrotta: il modello è troppo lento in questo momento
+                durata = time.monotonic() - t0
+                motivo = f"nessuna risposta in {durata:.0f}s" if durata >= timeout_sec - 1 else f"errore di rete ({type(exc).__name__})"
+                print(f"[{etichetta}] {modello}: {motivo}: {str(exc)[:200]}", flush=True)
+                _escludi_modello(modello, motivo)
+                esiti.append(f"{modello}: {motivo}")
+                break
 
-        if tentativo == 2:
-            break
-        if attesa > (scadenza - time.monotonic()) - margine_sec:
-            print(f"[{etichetta}] {stato}: non c'è tempo per un altro tentativo.", flush=True)
-            break
-        print(f"[{etichetta}] {stato}, attendo {attesa:.1f}s (tentativo {tentativo + 1}/3)...", flush=True)
-        time.sleep(attesa)
+    stato = "Nessun modello AI disponibile (" + "; ".join(esiti) + ")" if esiti else "Servizio AI non disponibile"
+    print(f"[{etichetta}] Chiamata AI non riuscita: {stato}", flush=True)
+    return None, stato, None
 
-    print(f"[{etichetta}] Chiamata AI non riuscita: {stato}.", flush=True)
-    return None, stato
+
+def _notizie_solo_rss(raw_news, giorni_recenti, now_utc, quante: int = 12) -> list[dict]:
+    """Notizie RSS recenti senza elaborazione AI (titolo, fonte, data): si usano quando l'AI non risponde."""
+    voci = [
+        {
+            "id_fonte": n["id"],
+            "importante": False,
+            "titolo": n["titolo"],
+            "sintesi": n["estratto"],
+            "categoria": None,
+            "fonte": n["fonte"],
+            "url": n["link"],
+        }
+        for n in raw_news
+    ]
+    return _applica_date_e_filtra(voci, raw_news, giorni_recenti, now_utc, campo_link="url")[:quante]
 
 
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str, scadenza, now_utc, giorni_recenti):
@@ -1322,19 +1388,24 @@ Notizie grezze:
 {elenco}
 """
 
-    resp, stato = _chiama_gemini(
+    resp, stato, modello = _chiama_gemini(
         prompt,
         {"response_mime_type": "application/json"},
         etichetta=tema,
         scadenza=scadenza,
     )
-    if resp is None:
+
+    def _fallito(stato_ai: str, quadro: str) -> dict:
         return {
             "ai_ok": False,
-            "stato_ai": stato,
-            "quadro_giornata": f"{stato} per {tema}.",
-            "notizie": [],
+            "stato_ai": stato_ai,
+            "solo_rss": True,
+            "quadro_giornata": quadro,
+            "notizie": _notizie_solo_rss(raw_news, giorni_recenti, now_utc),
         }
+
+    if resp is None:
+        return _fallito(stato, f"{stato} per {tema}.")
 
     testo = (resp.text or "").strip()
     if testo.startswith("```"):
@@ -1343,10 +1414,10 @@ Notizie grezze:
     try:
         data = json.loads(testo)
     except Exception:
-        return {"ai_ok": False, "stato_ai": "Errore parsing AI", "quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
+        return _fallito("Errore parsing AI", "Errore di parsing della risposta AI.")
 
     if not isinstance(data, dict):
-        return {"ai_ok": False, "stato_ai": "Risposta AI non valida", "quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
+        return _fallito("Risposta AI non valida", "Risposta AI non in formato oggetto.")
     if "notizie" not in data or not isinstance(data["notizie"], list):
         data["notizie"] = []
     for n in data["notizie"]:
@@ -1360,6 +1431,7 @@ Notizie grezze:
     data["notizie"] = _applica_date_e_filtra(data["notizie"], raw_news, giorni_recenti, now_utc, campo_link="url")
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
+    data["modello_ai"] = modello
     return data
 
 
@@ -1431,9 +1503,45 @@ def _risultato(future, default, etichetta: str):
         return default
 
 
+def _ultimo_successo_ai_tema(dati: dict | None) -> str | None:
+    """Ultima analisi AI riuscita di un file tematico (i file creati prima di 'ai_aggiornato_alle' usano aggiornato_alle)."""
+    if not dati:
+        return None
+    if "ai_aggiornato_alle" in dati:
+        return dati["ai_aggiornato_alle"]
+    return dati.get("aggiornato_alle") if dati.get("ai_ok") else None
+
+
+def _prima_di(iso: str | None, soglia: datetime) -> bool:
+    """True se l'istante 'iso' manca o è precedente alla soglia."""
+    if not iso:
+        return True
+    try:
+        return datetime.fromisoformat(iso) < soglia
+    except ValueError:
+        return True
+
+
+def _soglie_auto(now_rome: datetime) -> tuple[datetime, datetime]:
+    """
+    Soglie della modalità 'auto' (ora di Roma):
+    - giornaliera: le 06:00 di oggi (o di ieri, prima delle 06:00)
+    - settimanale: le 06:00 dell'ultimo lunedì
+    Un'analisi AI precedente alla soglia è "scaduta" e va rifatta.
+    """
+    oggi_6 = now_rome.replace(hour=AUTO_ORA_AI, minute=0, second=0, microsecond=0)
+    giornaliera = oggi_6 if now_rome >= oggi_6 else oggi_6 - timedelta(days=1)
+    lunedi_6 = oggi_6 - timedelta(days=now_rome.weekday())
+    settimanale = lunedi_6 if now_rome >= lunedi_6 else lunedi_6 - timedelta(days=7)
+    return giornaliera, settimanale
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fast", "daily", "weekly", "all"], default="all")
+    parser.add_argument(
+        "--mode", choices=["auto", "fast", "daily", "weekly", "all"], default="all",
+        help="auto: dati di mercato sempre, analisi AI solo per le sezioni con analisi scaduta o fallita",
+    )
     args = parser.parse_args()
     mode = args.mode
 
@@ -1450,7 +1558,7 @@ def main() -> None:
     giorno_settimana_it = giorni_it[weekday_idx]
     is_weekend = weekday_idx in (5, 6)
 
-    esegui_home = mode in ("fast", "daily", "all")
+    esegui_home = mode in ("auto", "fast", "daily", "all")
     usa_ai_home = mode in ("daily", "all")
     jobs_tematici = []
     if mode in ("daily", "all"):
@@ -1458,7 +1566,24 @@ def main() -> None:
     if mode in ("weekly", "all"):
         jobs_tematici += WEEKLY_JOBS
 
-    print(f"Avvio build_dashboard.py | mode={mode} | model={GEMINI_MODEL}", flush=True)
+    if mode == "auto":
+        # Gli orari dei cron di GitHub non sono affidabili (ritardi di ore, run saltati):
+        # si decide guardando quando è riuscita l'ultima analisi AI di ogni sezione.
+        soglia_g, soglia_s = _soglie_auto(now_rome)
+        usa_ai_home = _prima_di((carica_json_esistente("data.json") or {}).get("news_ai_aggiornato_alle"), soglia_g)
+        for job in DAILY_JOBS:
+            if _prima_di(_ultimo_successo_ai_tema(carica_json_esistente(job[0])), soglia_g):
+                jobs_tematici.append(job)
+        for job in WEEKLY_JOBS:
+            if _prima_di(_ultimo_successo_ai_tema(carica_json_esistente(job[0])), soglia_s):
+                jobs_tematici.append(job)
+        print(
+            f"[auto] AI home: {'sì' if usa_ai_home else 'no'} | sezioni da aggiornare: "
+            f"{', '.join(j[0] for j in jobs_tematici) or 'nessuna'}",
+            flush=True,
+        )
+
+    print(f"Avvio build_dashboard.py | mode={mode} | modelli={', '.join(GEMINI_MODELS)}", flush=True)
 
     # --------------------------------------------------------------------------
     # FASE 1: download di tutti i dati in parallelo (nessuna dipendenza dall'AI)
@@ -1527,8 +1652,12 @@ def main() -> None:
             "aggiornato_alle": now_utc.isoformat(),
             "aggiornato_roma": aggiornato_roma_str,
             "aggiornamenti": aggiornamenti,
+            # news_ai_aggiornato_*: ultima analisi AI riuscita; news_ai_ultimo_*: ultimo tentativo, anche fallito
             "news_ai_aggiornato_alle": prev_data.get("news_ai_aggiornato_alle"),
             "news_ai_aggiornato_roma": prev_data.get("news_ai_aggiornato_roma"),
+            "news_ai_ultimo_tentativo_alle": prev_data.get("news_ai_ultimo_tentativo_alle"),
+            "news_ai_ultimo_esito": prev_data.get("news_ai_ultimo_esito"),
+            "news_ai_modello": prev_data.get("news_ai_modello"),
             "giorno_settimana": giorno_settimana_it,
             "is_weekend": is_weekend,
             "soglia_alert_pct": ALERT_THRESHOLD_PCT,
@@ -1578,37 +1707,62 @@ def main() -> None:
         # Home: aggiorna news_ai solo se la nuova analisi è valida (o se non c'era nulla prima)
         if fut_home is not None:
             nuovo_ai = _risultato(fut_home, {"ai_ok": False, "stato_ai": "Errore interno analisi AI"}, "Analisi AI home")
-            if nuovo_ai.get("ai_ok") or not prev_data.get("news_ai"):
-                if "quadro_punti" in nuovo_ai:
-                    output["news_ai"] = nuovo_ai
-                    output["news_ai_aggiornato_alle"] = now_utc.isoformat()
-                    output["news_ai_aggiornato_roma"] = aggiornato_roma_str
-                    _scrivi_json("data.json", output)
-                    print(f"Aggiornato news_ai di data.json (stato AI: {nuovo_ai.get('stato_ai')})", flush=True)
+            output["news_ai_ultimo_tentativo_alle"] = now_utc.isoformat()
+            output["news_ai_ultimo_esito"] = nuovo_ai.get("stato_ai", "n/d")
+            if nuovo_ai.get("ai_ok"):
+                output["news_ai"] = {**nuovo_ai, "notizie_aggiornate_alle": now_utc.isoformat()}
+                output["news_ai_aggiornato_alle"] = now_utc.isoformat()
+                output["news_ai_aggiornato_roma"] = aggiornato_roma_str
+                output["news_ai_modello"] = nuovo_ai.get("modello_ai")
+                print(f"Aggiornato news_ai di data.json (modello: {nuovo_ai.get('modello_ai')})", flush=True)
             else:
+                # Sintesi, aspettative e concetto restano quelli dell'ultima analisi riuscita,
+                # ma l'elenco notizie viene rinnovato con le notizie RSS recenti (senza riassunto AI)
+                base = prev_data["news_ai"] if (prev_data.get("news_ai") or {}).get("quadro_punti") else nuovo_ai
+                news_ai = dict(base or NEWS_AI_VUOTO)
+                if nuovo_ai.get("notizie"):
+                    news_ai["notizie"] = nuovo_ai["notizie"]
+                    news_ai["solo_rss"] = True
+                    news_ai["notizie_aggiornate_alle"] = now_utc.isoformat()
+                output["news_ai"] = news_ai
                 print(
-                    f"Mantengo news_ai di data.json invariato (ultimo agg. valido: {output['news_ai_aggiornato_roma'] or 'n/d'} | motivo: {nuovo_ai.get('stato_ai', 'n/d')})",
+                    f"Analisi AI home non riuscita ({nuovo_ai.get('stato_ai', 'n/d')}): sintesi del "
+                    f"{output['news_ai_aggiornato_roma'] or 'n/d'}, {len(nuovo_ai.get('notizie') or [])} notizie RSS recenti",
                     flush=True,
                 )
+            _scrivi_json("data.json", output)
 
         # Sezioni tematiche: ognuna indipendente dalle altre
         for filename, tema, fut in fut_temi:
             dati = _risultato(fut, {"ai_ok": False, "stato_ai": "Errore interno analisi AI", "quadro_giornata": "", "notizie": []}, f"Analisi AI {tema}")
             prev = carica_json_esistente(filename)
+            # aggiornato_alle: ultimo rinnovo delle notizie; ai_aggiornato_alle: ultima analisi AI riuscita;
+            # ai_ultimo_tentativo_alle + stato_ai: esito dell'ultimo tentativo
+            stato_run = {"ai_ultimo_tentativo_alle": now_utc.isoformat(), "stato_ai": dati.get("stato_ai"), "ai_ok": bool(dati.get("ai_ok"))}
             if dati.get("ai_ok") or prev is None:
                 payload = {
                     "aggiornato_alle": now_utc.isoformat(),
                     "aggiornato_roma": aggiornato_roma_str,
                     "tema": tema,
+                    "solo_rss": False,
                     **dati,
+                    "ai_aggiornato_alle": now_utc.isoformat() if dati.get("ai_ok") else None,
+                    **stato_run,
                 }
-                _scrivi_json(filename, payload)
                 print(f"Aggiornato {filename} (stato AI: {dati.get('stato_ai')})", flush=True)
             else:
+                payload = {**prev, "ai_aggiornato_alle": _ultimo_successo_ai_tema(prev), **stato_run}
+                if dati.get("notizie"):
+                    payload.update(
+                        notizie=dati["notizie"], solo_rss=True,
+                        aggiornato_alle=now_utc.isoformat(), aggiornato_roma=aggiornato_roma_str,
+                    )
                 print(
-                    f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai', 'n/d')})",
+                    f"{filename}: analisi AI non riuscita ({dati.get('stato_ai', 'n/d')}), quadro del "
+                    f"{prev.get('aggiornato_roma', 'n/d')}, {len(dati.get('notizie') or [])} notizie RSS recenti",
                     flush=True,
                 )
+            _scrivi_json(filename, payload)
 
     print(f"Completato in {time.monotonic() - inizio:.1f}s", flush=True)
 

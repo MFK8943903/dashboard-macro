@@ -2,20 +2,21 @@ name: Aggiorna Dashboard Macro
 
 on:
   schedule:
-    # fast: ogni 30 minuti (0 chiamate AI)
-    - cron: '*/30 * * * *'
-    # daily: ogni giorno alle 06:30 UTC (5 chiamate AI: Home + 4 sezioni tematiche)
-    - cron: '30 6 * * *'
-    # weekly: ogni lunedì alle 07:00 UTC (2 chiamate AI)
-    - cron: '0 7 * * 1'
+    # Ogni run schedulato usa la modalità "auto": dati di mercato sempre, analisi AI solo per le sezioni
+    # la cui ultima analisi riuscita è scaduta (giornaliere: prima delle 06:00 di oggi, settimanali: prima
+    # dell'ultimo lunedì). GitHub ritarda o salta spesso i cron, quindi l'orario esatto non conta:
+    # il primo run utile dopo la soglia fa l'analisi, e se fallisce ci riprova il run successivo.
+    # Minuti diversi da :00/:30 riducono i run saltati nelle ore di punta di GitHub.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       mode:
         description: "Modalità di aggiornamento"
         required: true
-        default: "fast"
+        default: "auto"
         type: choice
         options:
+          - auto
           - fast
           - daily
           - weekly
@@ -31,7 +32,7 @@ concurrency:
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -53,13 +54,9 @@ jobs:
         run: |
           echo "Event: ${{ github.event_name }} | Schedule: ${{ github.event.schedule }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ github.event.inputs.mode || 'fast' }}"
-          elif [ "${{ github.event.schedule }}" = "0 7 * * 1" ]; then
-            MODE="weekly"
-          elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then
-            MODE="daily"
+            MODE="${{ github.event.inputs.mode || 'auto' }}"
           else
-            MODE="fast"
+            MODE="auto"
           fi
 
           echo "Modalità attiva: $MODE"

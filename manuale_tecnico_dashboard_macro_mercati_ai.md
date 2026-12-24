@@ -15,7 +15,7 @@ Il sistema separa la raccolta ed elaborazione dei dati (backend serverless sched
   * **Spread BTP-Bund:** calcolato dai rendimenti giornalieri. Se mancano, dal dato mensile FRED dell'ultimo mese disponibile per entrambi i titoli.
   * **Indici azionari, volatilità (VIX) e watchlist:** libreria `yfinance`. Per ogni prezzo si salvano l'orario esatto della quotazione e lo stato del mercato (aperto o chiuso), oltre allo storico a 30 giorni per i grafici.
   * **Notizie:** feed RSS delle testate e ricerche Google News RSS. Le notizie vengono filtrate per data (vedi 3.5).
-* **Intelligenza Artificiale (Gratuita):** Google Gemini API (`gemini-3.8-flash` su Google AI Studio Free Tier). L'analisi della Home usa *Structured Outputs* (Pydantic) per:
+* **Intelligenza Artificiale (Gratuita):** Google Gemini API su Google AI Studio Free Tier, con una catena di modelli (`GEMINI_MODELS`: `gemini-3.8-flash`, poi `gemini-3.5-flash`, poi `gemini-3.5-flash-lite`). L'analisi della Home usa *Structured Outputs* (Pydantic) per:
   * filtrare e riassumere le notizie, privilegiando quelle recenti;
   * estrarre i prossimi appuntamenti macroeconomici;
   * isolare le **Operazioni Aziendali** (M&A, OPA, trimestrali rilevanti);
@@ -25,17 +25,32 @@ Il sistema separa la raccolta ed elaborazione dei dati (backend serverless sched
 
   Le sezioni tematiche (AI, Scienza, Agricoltura, Energia, Normative, Bandi Veneto) hanno ciascuna una propria analisi con sintesi e notizie selezionate.
 * **Automazione & Hosting (Gratuiti):**
-  * **GitHub Actions:** esegue lo script in tre modalità (vedi tabella sotto) e salva i file JSON nel repository.
+  * **GitHub Actions:** esegue lo script (di norma in modalità `auto`, vedi tabella sotto) e salva i file JSON nel repository.
   * **GitHub Pages:** pubblica `index.html`, che legge i file JSON.
 
 | Modalità | Quando | Cosa aggiorna | Chiamate AI |
 |---|---|---|---|
-| `fast` | ogni 30 minuti | meteo, tassi, indici, watchlist (`data.json`) | 0 |
-| `daily` | ogni giorno alle 06:30 UTC | come `fast` + analisi AI della Home + sezioni AI, Scienza, Agricoltura, Energia | 5 |
-| `weekly` | ogni lunedì alle 07:00 UTC | sezioni Normative e Bandi Veneto | 2 |
+| `auto` | ogni run schedulato (cron `17,47 * * * *`) | dati di mercato sempre; analisi AI solo per le sezioni con analisi scaduta o fallita | 0–7 |
+| `fast` | solo a mano | meteo, tassi, indici, watchlist (`data.json`) | 0 |
+| `daily` | solo a mano | come `fast` + analisi AI della Home + sezioni AI, Scienza, Agricoltura, Energia | 5 |
+| `weekly` | solo a mano | sezioni Normative e Bandi Veneto | 2 |
 | `all` | solo a mano | tutto | 7 |
 
-Il piano gratuito di Gemini consente 5 richieste al minuto (`GEMINI_RPM_LIMIT`) e una quota giornaliera. Lo script distanzia le chiamate e si ferma entro `AI_BUDGET_SEC` secondi. Se l'AI non risponde, i dati di mercato vengono salvati comunque e le analisi AI precedenti restano invariate.
+**Perché `auto`.** GitHub non rispetta gli orari dei cron: nel dicembre 2026 il cron "ogni 30 minuti" partiva circa 5 volte al giorno, e quello delle 06:30 è partito anche alle 14:15. In modalità `auto` lo script non guarda l'orario del cron, ma l'ultima analisi AI riuscita di ogni sezione:
+* le sezioni giornaliere (Home, AI, Scienza, Agricoltura, Energia) vengono rifatte se l'ultima analisi riuscita è precedente alle 06:00 di oggi, ora di Roma (`AUTO_ORA_AI`);
+* Normative e Bandi vengono rifatte se l'ultima analisi riuscita è precedente al lunedì alle 06:00.
+
+Il primo run utile dopo la soglia fa quindi l'analisi. Se fallisce, ci riprova il run successivo.
+
+**Modelli e limiti.** Il piano gratuito consente 5 richieste al minuto per modello (`GEMINI_RPM_LIMIT`) e una quota giornaliera.
+* Se un modello risponde 503 (sovraccarico), 429 (quota) o non risponde entro `GEMINI_TIMEOUT_SEC`, si passa al successivo della catena.
+* Quel modello viene saltato per il resto del run.
+* La fase AI si chiude entro `AI_BUDGET_SEC` secondi; il job ha un limite di 15 minuti.
+
+**Se l'AI non risponde:**
+* i dati di mercato vengono salvati comunque;
+* la sintesi resta quella dell'ultima analisi riuscita;
+* l'elenco notizie viene rinnovato con le notizie RSS recenti, senza riassunti AI (`solo_rss: true`).
 
 ## 2. Struttura del Repository
 
@@ -84,6 +99,8 @@ import threading
 import time
 from typing import Literal
 from zoneinfo import ZoneInfo
+
+import html
 
 import feedparser
 from google import genai
@@ -201,8 +218,12 @@ RSS_FEEDS = [
     "https://news.google.com/rss/search?q=(bilancio+settimanale+OR+settimana+borse+OR+settimana+mercati)+finanza&hl=it&gl=IT&ceid=IT:it",
 ]
 
-GEMINI_MODEL = "gemini-3.8-flash"
-MAX_RAW_ITEMS = 70
+# Modelli Gemini in ordine di preferenza. Se un modello è sovraccarico (503), lento (timeout) o senza quota,
+# si passa al successivo; un modello che fallisce così viene saltato per il resto del run.
+# (dic 2026: gemini-3.8-flash risponde spesso 503 "high demand" o impiega >100 s; i 2.5 non esistono più)
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
+GEMINI_MODEL = GEMINI_MODELS[0]
+MAX_RAW_ITEMS = 45
 MAX_OUTPUT_NEWS = 18
 
 # Recenza delle notizie della Home (Macro), in giorni:
@@ -217,13 +238,13 @@ HOME_GIORNI_MAX = 7
 # la fase AI deve chiudersi entro AI_BUDGET_SEC dall'avvio dello script.
 HTTP_TIMEOUT_SEC = 15          # meteo, FRED
 RSS_TIMEOUT_SEC = 12           # singolo feed RSS
-GEMINI_TIMEOUT_SEC = 90        # singola chiamata Gemini
-AI_BUDGET_SEC = 300            # tempo massimo complessivo per tutte le chiamate AI
-MAX_RETRY_WAIT_SEC = 90        # attesa massima suggerita da un 429 che accettiamo di rispettare
+GEMINI_TIMEOUT_SEC = 75        # singola chiamata Gemini (oltre: si passa al modello successivo)
+AI_BUDGET_SEC = 540            # tempo massimo complessivo per tutte le chiamate AI (job: 15 minuti)
 MAX_PARALLEL_DOWNLOAD = 8      # download HTTP contemporanei
 MAX_PARALLEL_YAHOO = 6         # richieste Yahoo Finance contemporanee (evita blocchi per rate limit)
 MAX_PARALLEL_AI = 2            # chiamate Gemini contemporanee
 GEMINI_RPM_LIMIT = 5           # richieste al minuto consentite dal piano Gemini (free tier: 5)
+AUTO_ORA_AI = 6                # modalità auto: dalle 06:00 (Roma) l'analisi AI del giorno prima è scaduta
 
 
 def _in_parallelo(funzione, elementi, max_workers: int = MAX_PARALLEL_DOWNLOAD) -> list:
@@ -845,6 +866,24 @@ def _con_finestra_google(url: str, giorni: int) -> str:
     return re.sub(r"([?&]q=[^&]*)", lambda m: f"{m.group(1)}+when:{giorni}d", url, count=1)
 
 
+def _testo_pulito(testo: str | None, titolo: str = "") -> str:
+    """
+    Estratto RSS in testo semplice. Google News mette nel summary solo l'HTML del link con titolo e fonte:
+    in quel caso (testo uguale o contenuto nel titolo) restituisce stringa vuota.
+    """
+    t = html.unescape(re.sub(r"<[^>]+>", " ", testo or ""))
+    t = re.sub(r"\s+", " ", t).strip()
+
+    def norm(x: str) -> str:
+        return re.sub(r"\W+", "", x.lower())
+
+    # Google News: titolo "Notizia - Fonte", summary "Notizia Fonte"
+    titolo_base = norm(titolo.rsplit(" - ", 1)[0]) if titolo else ""
+    if not t or (titolo_base and norm(t).startswith(titolo_base) and len(t) <= len(titolo) + 60):
+        return ""
+    return t
+
+
 def _data_pubblicazione(entry) -> datetime | None:
     """Data di pubblicazione (UTC) di una voce RSS, se il feed la fornisce."""
     for campo in ("published_parsed", "updated_parsed"):
@@ -864,8 +903,8 @@ def fetch_rss_news(
     now_utc: datetime | None = None,
 ) -> list[dict]:
     """
-    Raccoglie le notizie dai feed, scarta quelle più vecchie di 'giorni_max' e le ordina
-    dalla più recente. Le notizie senza data finiscono in fondo.
+    Raccoglie le notizie dai feed, scarta quelle più vecchie di 'giorni_max' e quelle senza data
+    (non si può sapere se sono attuali) e le ordina dalla più recente.
     Ogni notizia riceve un 'id' progressivo (1..n) usato dall'AI per citarla.
     """
     now_utc = now_utc or datetime.now(timezone.utc)
@@ -874,6 +913,7 @@ def fetch_rss_news(
     viste = set()
     raccolte = []
     scartate_vecchie = 0
+    scartate_senza_data = 0
 
     feed_scaricati = _in_parallelo(_scarica_feed, urls)
 
@@ -892,7 +932,10 @@ def fetch_rss_news(
                 viste.add(chiave)
 
                 pubblicato = _data_pubblicazione(entry)
-                if pubblicato is not None and pubblicato < limite:
+                if pubblicato is None:
+                    scartate_senza_data += 1
+                    continue
+                if pubblicato < limite:
                     scartate_vecchie += 1
                     continue
 
@@ -903,16 +946,17 @@ def fetch_rss_news(
                     if isinstance(entry.get("source"), dict)
                     else feed_title,
                     "pubblicato_iso": pubblicato.isoformat() if pubblicato else None,
-                    "estratto": (entry.get("summary") or "")[:400],
+                    "estratto": _testo_pulito(entry.get("summary"), titolo)[:300],
                 })
         except Exception:
             continue
 
     if scartate_vecchie:
         print(f"[RSS] Scartate {scartate_vecchie} notizie più vecchie di {giorni_max} giorni", flush=True)
+    if scartate_senza_data:
+        print(f"[RSS] Scartate {scartate_senza_data} notizie senza data di pubblicazione", flush=True)
 
-    # Più recenti prima; quelle senza data in fondo
-    raccolte.sort(key=lambda n: n["pubblicato_iso"] or "", reverse=True)
+    raccolte.sort(key=lambda n: n["pubblicato_iso"], reverse=True)
     raccolte = raccolte[:max_items]
     for i, n in enumerate(raccolte, start=1):
         n["id"] = i
@@ -975,14 +1019,17 @@ def _applica_date_e_filtra(
         fonte = per_id.get(v.get("id_fonte")) or per_link.get(v.get(campo_link) or "")
         if fonte is not None:
             v["pubblicato_iso"] = fonte.get("pubblicato_iso")
-            if not v.get(campo_link):
-                v[campo_link] = fonte.get("link")
+            # Il link viene sempre dalla notizia originale: l'AI a volte lo accorcia o lo altera
+            v[campo_link] = fonte.get("link") or v.get(campo_link)
         else:
             v.setdefault("pubblicato_iso", None)
         v["importante"] = bool(v.get("importante"))
 
         eta = _eta_giorni(v["pubblicato_iso"], now_utc)
-        if eta is not None and eta > giorni_recenti and not v["importante"]:
+        if eta is None:
+            # L'AI ha citato una notizia che non è tra quelle in ingresso: senza data non si può verificare
+            continue
+        if eta > giorni_recenti and not v["importante"]:
             continue
         tenute.append(v)
 
@@ -1063,6 +1110,7 @@ def analizza_con_gemini(
         return {
             "ai_ok": False,
             "stato_ai": stato,
+            "solo_rss": True,
             "quadro_punti": punti,
             "riepilogo_settimana": None,
             "notizie": _applica_date_e_filtra(
@@ -1071,10 +1119,11 @@ def analizza_con_gemini(
                         "id_fonte": n["id"],
                         "importante": False,
                         "titolo": n["titolo"],
-                        "riassunto": n["estratto"] or n["titolo"],
-                        "categoria": "Economia",
-                        "area": "Italia",
-                        "sentiment": "Neutro",
+                        "riassunto": n["estratto"],
+                        # Senza AI non c'è classificazione: categoria, area e sentiment restano vuoti
+                        "categoria": None,
+                        "area": None,
+                        "sentiment": None,
                         "fonte": n["fonte"],
                         "link": n["link"],
                     }
@@ -1141,7 +1190,7 @@ Notizie in ingresso:
 {json.dumps(_per_prompt(raw_news, now_utc), ensure_ascii=False)}
 """
 
-    resp, stato = _chiama_gemini(
+    resp, stato, modello = _chiama_gemini(
         prompt,
         {
             "response_mime_type": "application/json",
@@ -1174,6 +1223,7 @@ Notizie in ingresso:
         o.pop("importante", None)
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
+    data["modello_ai"] = modello
     return data
 
 RSS_AI = [
@@ -1270,85 +1320,116 @@ class _LimitatoreRichieste:
         return True
 
 
-_limitatore_gemini = _LimitatoreRichieste(GEMINI_RPM_LIMIT)
+# Un limitatore per modello: sul piano gratuito il limite di richieste al minuto è per modello
+_limitatori_gemini = {m: _LimitatoreRichieste(GEMINI_RPM_LIMIT) for m in GEMINI_MODELS}
+
+# Modelli che in questo run hanno dato 503, timeout o quota esaurita: le chiamate successive li saltano
+_modelli_esclusi: dict[str, str] = {}
+_modelli_lock = threading.Lock()
+
+
+def _escludi_modello(modello: str, motivo: str) -> None:
+    with _modelli_lock:
+        if modello not in _modelli_esclusi:
+            _modelli_esclusi[modello] = motivo
+            print(f"[AI] {modello} escluso per il resto del run: {motivo}", flush=True)
 
 
 def _chiama_gemini(prompt: str, config: dict, etichetta: str, scadenza: float):
     """
-    Chiama Gemini con al massimo 3 tentativi, senza mai sollevare eccezioni.
-    Rispetta un timeout per singola chiamata (GEMINI_TIMEOUT_SEC) e la scadenza
-    complessiva della fase AI (time.monotonic()).
-    Ritorna (risposta, stato): risposta è None se la chiamata non è riuscita.
+    Chiama Gemini provando i modelli di GEMINI_MODELS in ordine, senza mai sollevare eccezioni.
+    - 503 / timeout / quota esaurita: il modello viene escluso per il resto del run e si passa al successivo
+    - 429 temporaneo con attesa breve: un nuovo tentativo sullo stesso modello
+    - altri errori API (richiesta rifiutata, modello inesistente...): si passa al modello successivo
+    Rispetta la scadenza complessiva della fase AI (time.monotonic()).
+    Ritorna (risposta, stato, modello): risposta è None se nessun modello ha risposto.
     """
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         print(f"[{etichetta}] GEMINI_API_KEY mancante: salto l'analisi AI.", flush=True)
-        return None, "Chiave GEMINI_API_KEY mancante"
+        return None, "Chiave GEMINI_API_KEY mancante", None
 
     margine_sec = 15.0  # sotto questo tempo residuo non ha senso iniziare una chiamata
-    stato = "Servizio AI temporaneamente non disponibile"
+    esiti = []          # motivo del fallimento di ogni modello, per lo stato finale
 
-    for tentativo in range(3):
-        rimanente = scadenza - time.monotonic()
-        if rimanente < margine_sec:
-            print(f"[{etichetta}] Tempo massimo per la fase AI esaurito, salto.", flush=True)
-            return None, "Tempo massimo AI esaurito"
+    for modello in GEMINI_MODELS:
+        if modello in _modelli_esclusi:
+            esiti.append(f"{modello}: {_modelli_esclusi[modello]}")
+            continue
 
-        if not _limitatore_gemini.attendi_turno(scadenza - margine_sec):
-            print(f"[{etichetta}] Tempo massimo per la fase AI esaurito in attesa del turno, salto.", flush=True)
-            return None, "Tempo massimo AI esaurito"
+        for tentativo in range(2):
+            if scadenza - time.monotonic() < margine_sec:
+                print(f"[{etichetta}] Tempo massimo per la fase AI esaurito, salto.", flush=True)
+                return None, "Tempo massimo AI esaurito", None
+            if not _limitatori_gemini[modello].attendi_turno(scadenza - margine_sec):
+                print(f"[{etichetta}] Tempo massimo per la fase AI esaurito in attesa del turno, salto.", flush=True)
+                return None, "Tempo massimo AI esaurito", None
 
-        timeout_sec = min(GEMINI_TIMEOUT_SEC, scadenza - time.monotonic())
-        try:
-            client = genai.Client(
-                api_key=api_key,
-                http_options=types.HttpOptions(timeout=int(timeout_sec * 1000)),
-            )
-            resp = client.models.generate_content(
-                model=GEMINI_MODEL,
-                contents=prompt,
-                config=types.GenerateContentConfig(**config),
-            )
-            return resp, "ok"
+            timeout_sec = min(GEMINI_TIMEOUT_SEC, scadenza - time.monotonic())
+            t0 = time.monotonic()
+            try:
+                client = genai.Client(
+                    api_key=api_key,
+                    http_options=types.HttpOptions(timeout=int(timeout_sec * 1000)),
+                )
+                resp = client.models.generate_content(
+                    model=modello,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**config),
+                )
+                print(f"[{etichetta}] OK con {modello} in {time.monotonic() - t0:.1f}s", flush=True)
+                return resp, "ok", modello
 
-        except errors.APIError as e:
-            codice = getattr(e, "code", None)
-            msg = str(e)
+            except errors.APIError as e:
+                durata = time.monotonic() - t0
+                codice = getattr(e, "code", None)
+                msg = str(e)
+                print(f"[{etichetta}] {modello}: errore {codice} dopo {durata:.1f}s: {msg[:200]}", flush=True)
 
-            if codice == 429:
-                tipo_429, retry_sec = _classifica_429(e)
-                if tipo_429 == "daily":
-                    print(f"[{etichetta}] 429 giornaliero su {GEMINI_MODEL} (retry~{retry_sec}s), nessun retry.", flush=True)
-                    return None, "Quota giornaliera AI esaurita"
-                stato = "Rate limit AI temporaneo (429)"
-                if retry_sec is not None and retry_sec <= MAX_RETRY_WAIT_SEC:
-                    attesa = max(2.0, retry_sec + 1.0)
+                if codice == 429:
+                    tipo_429, retry_sec = _classifica_429(e)
+                    if tipo_429 == "transient" and retry_sec is not None and retry_sec <= 30 and tentativo == 0:
+                        time.sleep(max(2.0, retry_sec + 1.0))
+                        continue
+                    motivo = "quota giornaliera esaurita" if tipo_429 == "daily" else "limite di richieste (429)"
+                    _escludi_modello(modello, motivo)
+                elif codice in (500, 502, 503, 504) or "UNAVAILABLE" in msg:
+                    motivo = f"sovraccarico ({codice})"
+                    _escludi_modello(modello, motivo)
                 else:
-                    attesa = min(30.0, (2 ** tentativo) * 5.0 + tentativo)
-            elif codice in (500, 502, 503, 504) or "UNAVAILABLE" in msg:
-                stato = "Servizio AI temporaneamente non disponibile"
-                attesa = min(20.0, (2 ** tentativo) * 2.0 + tentativo)
-            else:
-                # Errori non transitori (chiave non valida, modello inesistente, richiesta rifiutata...)
-                print(f"[{etichetta}] Errore API {codice} su {GEMINI_MODEL}: {msg[:300]}", flush=True)
-                return None, f"Errore API ({codice})"
+                    motivo = f"errore API {codice}"
+                esiti.append(f"{modello}: {motivo}")
+                break
 
-        except Exception as exc:
-            # Timeout di rete, connessione interrotta, ecc.: si riprova
-            stato = "Servizio AI non raggiungibile"
-            attesa = min(10.0, 2.0 * (tentativo + 1))
-            print(f"[{etichetta}] Errore di rete/timeout: {type(exc).__name__}: {str(exc)[:200]}", flush=True)
+            except Exception as exc:
+                # Timeout di rete o connessione interrotta: il modello è troppo lento in questo momento
+                durata = time.monotonic() - t0
+                motivo = f"nessuna risposta in {durata:.0f}s" if durata >= timeout_sec - 1 else f"errore di rete ({type(exc).__name__})"
+                print(f"[{etichetta}] {modello}: {motivo}: {str(exc)[:200]}", flush=True)
+                _escludi_modello(modello, motivo)
+                esiti.append(f"{modello}: {motivo}")
+                break
 
-        if tentativo == 2:
-            break
-        if attesa > (scadenza - time.monotonic()) - margine_sec:
-            print(f"[{etichetta}] {stato}: non c'è tempo per un altro tentativo.", flush=True)
-            break
-        print(f"[{etichetta}] {stato}, attendo {attesa:.1f}s (tentativo {tentativo + 1}/3)...", flush=True)
-        time.sleep(attesa)
+    stato = "Nessun modello AI disponibile (" + "; ".join(esiti) + ")" if esiti else "Servizio AI non disponibile"
+    print(f"[{etichetta}] Chiamata AI non riuscita: {stato}", flush=True)
+    return None, stato, None
 
-    print(f"[{etichetta}] Chiamata AI non riuscita: {stato}.", flush=True)
-    return None, stato
+
+def _notizie_solo_rss(raw_news, giorni_recenti, now_utc, quante: int = 12) -> list[dict]:
+    """Notizie RSS recenti senza elaborazione AI (titolo, fonte, data): si usano quando l'AI non risponde."""
+    voci = [
+        {
+            "id_fonte": n["id"],
+            "importante": False,
+            "titolo": n["titolo"],
+            "sintesi": n["estratto"],
+            "categoria": None,
+            "fonte": n["fonte"],
+            "url": n["link"],
+        }
+        for n in raw_news
+    ]
+    return _applica_date_e_filtra(voci, raw_news, giorni_recenti, now_utc, campo_link="url")[:quante]
 
 
 def analizza_sezione_tematica(raw_news, tema, categorie_ammesse, oggi_str, scadenza, now_utc, giorni_recenti):
@@ -1396,19 +1477,24 @@ Notizie grezze:
 {elenco}
 """
 
-    resp, stato = _chiama_gemini(
+    resp, stato, modello = _chiama_gemini(
         prompt,
         {"response_mime_type": "application/json"},
         etichetta=tema,
         scadenza=scadenza,
     )
-    if resp is None:
+
+    def _fallito(stato_ai: str, quadro: str) -> dict:
         return {
             "ai_ok": False,
-            "stato_ai": stato,
-            "quadro_giornata": f"{stato} per {tema}.",
-            "notizie": [],
+            "stato_ai": stato_ai,
+            "solo_rss": True,
+            "quadro_giornata": quadro,
+            "notizie": _notizie_solo_rss(raw_news, giorni_recenti, now_utc),
         }
+
+    if resp is None:
+        return _fallito(stato, f"{stato} per {tema}.")
 
     testo = (resp.text or "").strip()
     if testo.startswith("```"):
@@ -1417,10 +1503,10 @@ Notizie grezze:
     try:
         data = json.loads(testo)
     except Exception:
-        return {"ai_ok": False, "stato_ai": "Errore parsing AI", "quadro_giornata": "Errore di parsing della risposta AI.", "notizie": []}
+        return _fallito("Errore parsing AI", "Errore di parsing della risposta AI.")
 
     if not isinstance(data, dict):
-        return {"ai_ok": False, "stato_ai": "Risposta AI non valida", "quadro_giornata": "Risposta AI non in formato oggetto.", "notizie": []}
+        return _fallito("Risposta AI non valida", "Risposta AI non in formato oggetto.")
     if "notizie" not in data or not isinstance(data["notizie"], list):
         data["notizie"] = []
     for n in data["notizie"]:
@@ -1434,6 +1520,7 @@ Notizie grezze:
     data["notizie"] = _applica_date_e_filtra(data["notizie"], raw_news, giorni_recenti, now_utc, campo_link="url")
     data["ai_ok"] = True
     data["stato_ai"] = "ok"
+    data["modello_ai"] = modello
     return data
 
 
@@ -1505,9 +1592,45 @@ def _risultato(future, default, etichetta: str):
         return default
 
 
+def _ultimo_successo_ai_tema(dati: dict | None) -> str | None:
+    """Ultima analisi AI riuscita di un file tematico (i file creati prima di 'ai_aggiornato_alle' usano aggiornato_alle)."""
+    if not dati:
+        return None
+    if "ai_aggiornato_alle" in dati:
+        return dati["ai_aggiornato_alle"]
+    return dati.get("aggiornato_alle") if dati.get("ai_ok") else None
+
+
+def _prima_di(iso: str | None, soglia: datetime) -> bool:
+    """True se l'istante 'iso' manca o è precedente alla soglia."""
+    if not iso:
+        return True
+    try:
+        return datetime.fromisoformat(iso) < soglia
+    except ValueError:
+        return True
+
+
+def _soglie_auto(now_rome: datetime) -> tuple[datetime, datetime]:
+    """
+    Soglie della modalità 'auto' (ora di Roma):
+    - giornaliera: le 06:00 di oggi (o di ieri, prima delle 06:00)
+    - settimanale: le 06:00 dell'ultimo lunedì
+    Un'analisi AI precedente alla soglia è "scaduta" e va rifatta.
+    """
+    oggi_6 = now_rome.replace(hour=AUTO_ORA_AI, minute=0, second=0, microsecond=0)
+    giornaliera = oggi_6 if now_rome >= oggi_6 else oggi_6 - timedelta(days=1)
+    lunedi_6 = oggi_6 - timedelta(days=now_rome.weekday())
+    settimanale = lunedi_6 if now_rome >= lunedi_6 else lunedi_6 - timedelta(days=7)
+    return giornaliera, settimanale
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fast", "daily", "weekly", "all"], default="all")
+    parser.add_argument(
+        "--mode", choices=["auto", "fast", "daily", "weekly", "all"], default="all",
+        help="auto: dati di mercato sempre, analisi AI solo per le sezioni con analisi scaduta o fallita",
+    )
     args = parser.parse_args()
     mode = args.mode
 
@@ -1524,7 +1647,7 @@ def main() -> None:
     giorno_settimana_it = giorni_it[weekday_idx]
     is_weekend = weekday_idx in (5, 6)
 
-    esegui_home = mode in ("fast", "daily", "all")
+    esegui_home = mode in ("auto", "fast", "daily", "all")
     usa_ai_home = mode in ("daily", "all")
     jobs_tematici = []
     if mode in ("daily", "all"):
@@ -1532,7 +1655,24 @@ def main() -> None:
     if mode in ("weekly", "all"):
         jobs_tematici += WEEKLY_JOBS
 
-    print(f"Avvio build_dashboard.py | mode={mode} | model={GEMINI_MODEL}", flush=True)
+    if mode == "auto":
+        # Gli orari dei cron di GitHub non sono affidabili (ritardi di ore, run saltati):
+        # si decide guardando quando è riuscita l'ultima analisi AI di ogni sezione.
+        soglia_g, soglia_s = _soglie_auto(now_rome)
+        usa_ai_home = _prima_di((carica_json_esistente("data.json") or {}).get("news_ai_aggiornato_alle"), soglia_g)
+        for job in DAILY_JOBS:
+            if _prima_di(_ultimo_successo_ai_tema(carica_json_esistente(job[0])), soglia_g):
+                jobs_tematici.append(job)
+        for job in WEEKLY_JOBS:
+            if _prima_di(_ultimo_successo_ai_tema(carica_json_esistente(job[0])), soglia_s):
+                jobs_tematici.append(job)
+        print(
+            f"[auto] AI home: {'sì' if usa_ai_home else 'no'} | sezioni da aggiornare: "
+            f"{', '.join(j[0] for j in jobs_tematici) or 'nessuna'}",
+            flush=True,
+        )
+
+    print(f"Avvio build_dashboard.py | mode={mode} | modelli={', '.join(GEMINI_MODELS)}", flush=True)
 
     # --------------------------------------------------------------------------
     # FASE 1: download di tutti i dati in parallelo (nessuna dipendenza dall'AI)
@@ -1601,8 +1741,12 @@ def main() -> None:
             "aggiornato_alle": now_utc.isoformat(),
             "aggiornato_roma": aggiornato_roma_str,
             "aggiornamenti": aggiornamenti,
+            # news_ai_aggiornato_*: ultima analisi AI riuscita; news_ai_ultimo_*: ultimo tentativo, anche fallito
             "news_ai_aggiornato_alle": prev_data.get("news_ai_aggiornato_alle"),
             "news_ai_aggiornato_roma": prev_data.get("news_ai_aggiornato_roma"),
+            "news_ai_ultimo_tentativo_alle": prev_data.get("news_ai_ultimo_tentativo_alle"),
+            "news_ai_ultimo_esito": prev_data.get("news_ai_ultimo_esito"),
+            "news_ai_modello": prev_data.get("news_ai_modello"),
             "giorno_settimana": giorno_settimana_it,
             "is_weekend": is_weekend,
             "soglia_alert_pct": ALERT_THRESHOLD_PCT,
@@ -1652,37 +1796,62 @@ def main() -> None:
         # Home: aggiorna news_ai solo se la nuova analisi è valida (o se non c'era nulla prima)
         if fut_home is not None:
             nuovo_ai = _risultato(fut_home, {"ai_ok": False, "stato_ai": "Errore interno analisi AI"}, "Analisi AI home")
-            if nuovo_ai.get("ai_ok") or not prev_data.get("news_ai"):
-                if "quadro_punti" in nuovo_ai:
-                    output["news_ai"] = nuovo_ai
-                    output["news_ai_aggiornato_alle"] = now_utc.isoformat()
-                    output["news_ai_aggiornato_roma"] = aggiornato_roma_str
-                    _scrivi_json("data.json", output)
-                    print(f"Aggiornato news_ai di data.json (stato AI: {nuovo_ai.get('stato_ai')})", flush=True)
+            output["news_ai_ultimo_tentativo_alle"] = now_utc.isoformat()
+            output["news_ai_ultimo_esito"] = nuovo_ai.get("stato_ai", "n/d")
+            if nuovo_ai.get("ai_ok"):
+                output["news_ai"] = {**nuovo_ai, "notizie_aggiornate_alle": now_utc.isoformat()}
+                output["news_ai_aggiornato_alle"] = now_utc.isoformat()
+                output["news_ai_aggiornato_roma"] = aggiornato_roma_str
+                output["news_ai_modello"] = nuovo_ai.get("modello_ai")
+                print(f"Aggiornato news_ai di data.json (modello: {nuovo_ai.get('modello_ai')})", flush=True)
             else:
+                # Sintesi, aspettative e concetto restano quelli dell'ultima analisi riuscita,
+                # ma l'elenco notizie viene rinnovato con le notizie RSS recenti (senza riassunto AI)
+                base = prev_data["news_ai"] if (prev_data.get("news_ai") or {}).get("quadro_punti") else nuovo_ai
+                news_ai = dict(base or NEWS_AI_VUOTO)
+                if nuovo_ai.get("notizie"):
+                    news_ai["notizie"] = nuovo_ai["notizie"]
+                    news_ai["solo_rss"] = True
+                    news_ai["notizie_aggiornate_alle"] = now_utc.isoformat()
+                output["news_ai"] = news_ai
                 print(
-                    f"Mantengo news_ai di data.json invariato (ultimo agg. valido: {output['news_ai_aggiornato_roma'] or 'n/d'} | motivo: {nuovo_ai.get('stato_ai', 'n/d')})",
+                    f"Analisi AI home non riuscita ({nuovo_ai.get('stato_ai', 'n/d')}): sintesi del "
+                    f"{output['news_ai_aggiornato_roma'] or 'n/d'}, {len(nuovo_ai.get('notizie') or [])} notizie RSS recenti",
                     flush=True,
                 )
+            _scrivi_json("data.json", output)
 
         # Sezioni tematiche: ognuna indipendente dalle altre
         for filename, tema, fut in fut_temi:
             dati = _risultato(fut, {"ai_ok": False, "stato_ai": "Errore interno analisi AI", "quadro_giornata": "", "notizie": []}, f"Analisi AI {tema}")
             prev = carica_json_esistente(filename)
+            # aggiornato_alle: ultimo rinnovo delle notizie; ai_aggiornato_alle: ultima analisi AI riuscita;
+            # ai_ultimo_tentativo_alle + stato_ai: esito dell'ultimo tentativo
+            stato_run = {"ai_ultimo_tentativo_alle": now_utc.isoformat(), "stato_ai": dati.get("stato_ai"), "ai_ok": bool(dati.get("ai_ok"))}
             if dati.get("ai_ok") or prev is None:
                 payload = {
                     "aggiornato_alle": now_utc.isoformat(),
                     "aggiornato_roma": aggiornato_roma_str,
                     "tema": tema,
+                    "solo_rss": False,
                     **dati,
+                    "ai_aggiornato_alle": now_utc.isoformat() if dati.get("ai_ok") else None,
+                    **stato_run,
                 }
-                _scrivi_json(filename, payload)
                 print(f"Aggiornato {filename} (stato AI: {dati.get('stato_ai')})", flush=True)
             else:
+                payload = {**prev, "ai_aggiornato_alle": _ultimo_successo_ai_tema(prev), **stato_run}
+                if dati.get("notizie"):
+                    payload.update(
+                        notizie=dati["notizie"], solo_rss=True,
+                        aggiornato_alle=now_utc.isoformat(), aggiornato_roma=aggiornato_roma_str,
+                    )
                 print(
-                    f"Mantengo {filename} invariato (ultimo agg. valido: {prev.get('aggiornato_roma', 'n/d')} | motivo: {dati.get('stato_ai', 'n/d')})",
+                    f"{filename}: analisi AI non riuscita ({dati.get('stato_ai', 'n/d')}), quadro del "
+                    f"{prev.get('aggiornato_roma', 'n/d')}, {len(dati.get('notizie') or [])} notizie RSS recenti",
                     flush=True,
                 )
+            _scrivi_json(filename, payload)
 
     print(f"Completato in {time.monotonic() - inizio:.1f}s", flush=True)
 
@@ -1750,6 +1919,51 @@ if __name__ == "__main__":
       border-color: rgba(225, 29, 72, 0.6);
       background: rgba(76, 5, 25, 0.6);
     }
+    /* Barra "Stato dati": una pillola per gruppo con semaforo verde / ambra / rosso */
+    .st-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.7rem;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 2px 9px 2px 7px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .st-pill:hover { border-color: #64748b; }
+    .st-pill::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #64748b;
+    }
+    .st-pill.st-ok::before { background: #34d399; }
+    .st-pill.st-warn { color: #fcd34d; border-color: rgba(217, 119, 6, 0.6); }
+    .st-pill.st-warn::before { background: #f59e0b; }
+    .st-pill.st-err { color: #fda4af; border-color: rgba(225, 29, 72, 0.6); }
+    .st-pill.st-err::before { background: #f43f5e; }
+    /* Nastro sopra i contenuti AI non aggiornati: chi legge capisce che non sono di oggi */
+    .stale-ribbon {
+      font-size: 0.75rem;
+      line-height: 1.35;
+      color: #fde68a;
+      background: repeating-linear-gradient(135deg, rgba(120, 53, 15, 0.55) 0 12px, rgba(69, 26, 3, 0.55) 12px 24px);
+      border: 1px solid rgba(217, 119, 6, 0.55);
+      border-radius: 10px;
+      padding: 6px 10px;
+      margin-bottom: 12px;
+    }
+    .stale-ribbon strong { color: #fcd34d; letter-spacing: 0.04em; }
+    .stale-ribbon.ribbon-err { color: #fecdd3; border-color: rgba(225, 29, 72, 0.55); background: repeating-linear-gradient(135deg, rgba(76, 5, 25, 0.6) 0 12px, rgba(40, 4, 15, 0.6) 12px 24px); }
+    .stale-ribbon.ribbon-err strong { color: #fda4af; }
+    .ai-stale-content { opacity: 0.72; }
+    /* Notizia più vecchia della finestra di recenza: resta visibile ma in secondo piano */
+    article.news-old { opacity: 0.5; }
+    article.news-old:hover { opacity: 0.85; }
     /* Watchlist: tabella scorrevole in orizzontale con la colonna Asset bloccata a sinistra.
        La cella bloccata ha sfondo opaco (colore della card + colore della riga) per coprire le colonne che scorrono sotto. */
     .wl-sticky {
@@ -1773,7 +1987,7 @@ if __name__ == "__main__":
           Dashboard Macro, Tassi &amp; Mercati
         </h1>
         <div class="flex flex-wrap items-center gap-2 mt-1">
-          <span id="ts-globale" class="ts-badge">Run: —</span>
+          <span id="ts-globale" class="ts-badge" title="Ultima esecuzione dello script di aggiornamento (non significa che tutti i dati siano nuovi: vedi Stato dati)">Ultimo controllo: —</span>
           <p id="last-update" class="text-xs text-slate-400">
             In attesa dei dati...
           </p>
@@ -1794,6 +2008,13 @@ if __name__ == "__main__":
     </nav>
   </header>
 
+  <!-- STATO DATI: semaforo per ogni gruppo di dati (clic per aprire la sezione) -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-4 flex flex-wrap items-center gap-1.5">
+    <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mr-1">Stato dati</span>
+    <div id="stato-dati" class="flex flex-wrap items-center gap-1.5"></div>
+    <span class="text-[10px] text-slate-500 ml-1" title="Verde: aggiornato. Ambra: più vecchio del previsto. Rosso: ultimo aggiornamento non riuscito, si vedono i dati precedenti.">● verde aggiornato · ambra vecchio · rosso non riuscito</span>
+  </div>
+
   <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
 
     <!-- BANNER ERRORE / AVVISO -->
@@ -1813,11 +2034,13 @@ if __name__ == "__main__":
           </div>
         </div>
 
-        <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+        <div id="topic-ribbon" class="stale-ribbon hidden"></div>
+        <div id="topic-summary-box" class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
           <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1.5">Quadro della Giornata</h3>
           <p id="topic-summary" class="text-sm text-slate-200 leading-relaxed whitespace-pre-line">Caricamento...</p>
         </div>
 
+        <div id="topic-news-ribbon" class="stale-ribbon hidden"></div>
         <div id="topic-filters" class="flex flex-wrap gap-2"></div>
 
         <div id="topic-news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
@@ -1873,6 +2096,7 @@ if __name__ == "__main__":
               </div>
             </div>
             <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
+            <div class="stale-ribbon hidden" data-stale="home"></div>
             <div id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed space-y-2">
               Caricamento sintesi...
             </div>
@@ -1942,6 +2166,7 @@ if __name__ == "__main__":
               </div>
               <span id="macro-events-count" class="text-xs text-slate-400">0 eventi</span>
             </div>
+            <div class="stale-ribbon hidden" data-stale="home"></div>
             <div id="macro-events-list" class="space-y-3"></div>
           </div>
         </div>
@@ -2008,6 +2233,7 @@ if __name__ == "__main__":
             <span class="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Consensus &amp; Scenario AI</span>
             <h2 class="text-lg font-semibold text-white">Previsioni e Aspettative su Borse, Tassi e Valute</h2>
           </div>
+          <div class="stale-ribbon hidden" data-stale="home"></div>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
               <h3 class="text-xs uppercase tracking-wider text-sky-400 font-semibold mb-2">Indici &amp; Azionario</h3>
@@ -2042,6 +2268,7 @@ if __name__ == "__main__":
           <span class="text-xs uppercase tracking-wider text-orange-400 font-semibold">Finanza Straordinaria &amp; Corporate</span>
           <h2 class="text-lg font-semibold text-white">Operazioni Aziendali in Evidenza (M&amp;A, OPA, Trimestrali)</h2>
         </div>
+        <div class="stale-ribbon hidden" data-stale="home"></div>
         <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
       </section>
 
@@ -2060,6 +2287,7 @@ if __name__ == "__main__":
             <button data-cat="Politica Essenziale" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Politica Essenziale</button>
           </div>
         </div>
+        <div id="home-news-ribbon" class="stale-ribbon hidden"></div>
         <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
       </section>
     </div>
@@ -2068,13 +2296,17 @@ if __name__ == "__main__":
 
   <script>
     const TOPIC_CONFIG = {
-      ai: { label: 'Intelligenza Artificiale', file: 'data_ai.json' },
-      scienza: { label: 'Scienza & Ricerca', file: 'data_scienza.json' },
-      agricoltura: { label: 'Agricoltura & Viticoltura', file: 'data_agricoltura.json' },
-      energia: { label: 'Energia, Fotovoltaico & Agrivoltaico', file: 'data_energia.json' },
-      normative: { label: 'Normative & Fisco', file: 'data_normative.json' },
-      bandi: { label: 'Bandi & Incentivi Veneto', file: 'data_bandi.json' }
+      ai: { label: 'Intelligenza Artificiale', short: 'AI', file: 'data_ai.json' },
+      scienza: { label: 'Scienza & Ricerca', short: 'Scienza', file: 'data_scienza.json' },
+      agricoltura: { label: 'Agricoltura & Viticoltura', short: 'Agricoltura', file: 'data_agricoltura.json' },
+      energia: { label: 'Energia, Fotovoltaico & Agrivoltaico', short: 'Energia', file: 'data_energia.json' },
+      normative: { label: 'Normative & Fisco', short: 'Normative', file: 'data_normative.json', settimanale: true },
+      bandi: { label: 'Bandi & Incentivi Veneto', short: 'Bandi', file: 'data_bandi.json', settimanale: true }
     };
+
+    // Soglie di freschezza (ore) e finestre di recenza delle notizie (giorni), allineate a build_dashboard.py
+    const SOGLIE_ORE = { mercati: 2, ai: 26, settimanale: 8 * 24 };
+    const GIORNI_RECENTI = { home: 2, giornaliera: 4, settimanale: 21 };
 
     let activeTab = 'macro';
     let dashboardData = null;
@@ -2169,14 +2401,14 @@ if __name__ == "__main__":
 
     // Imposta testo e colore di un badge di aggiornamento:
     // rosso se l'ultimo download è fallito, ambra se parziale o più vecchio di 'oreMax'.
-    function setBadgeAggiornamento(id, testo, { stato, scaricatoAlle, oreMax }) {
+    function setBadgeAggiornamento(id, testo, { stato, scaricatoAlle, oreMax, testoErrore = 'ultimo download non riuscito' }) {
       const el = document.getElementById(id);
       if (!el) return;
       el.classList.remove('ts-warn', 'ts-err');
       let suffisso = '';
       if (stato === 'errore') {
         el.classList.add('ts-err');
-        suffisso = ' · ultimo download non riuscito';
+        suffisso = ` · ${testoErrore}`;
       } else if (stato === 'parziale') {
         el.classList.add('ts-warn');
         suffisso = ' · dati parziali';
@@ -2198,8 +2430,123 @@ if __name__ == "__main__":
 
     // Data di una notizia, con badge "Rilevante" per quelle vecchie tenute perché importanti
     function fmtDataNotizia(n) {
-      if (!n?.pubblicato_iso) return '';
+      if (!n?.pubblicato_iso) return '<span class="text-slate-500" title="Data di pubblicazione non disponibile">data n/d</span>';
       return `<span title="${fmtCompleta(n.pubblicato_iso)}">${fmtRel(n.pubblicato_iso)}</span>`;
+    }
+
+    // Notizia fuori dalla finestra di recenza (o senza data): la card resta visibile ma in grigio
+    function eVecchia(n, giorni) {
+      if (!n?.pubblicato_iso) return true;
+      if (n.importante) return false;
+      return oreDa(n.pubblicato_iso) > giorni * 24;
+    }
+
+    function escHtml(t) {
+      return String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    // ---------- Freschezza dei contenuti AI ----------
+    // ultimoOk: ultima analisi riuscita; tentativo/esito: ultimo tentativo (anche fallito).
+    // stato: 'ok' (entro la soglia), 'warn' (più vecchio del previsto), 'err' (ultimo tentativo fallito o mai riuscito)
+    function freschezzaAI({ ultimoOk, tentativo, esitoOk, oreMax }) {
+      const fallito = !!tentativo && !esitoOk && (!ultimoOk || toDate(tentativo) > toDate(ultimoOk));
+      let stato = 'ok';
+      if (!ultimoOk || fallito) stato = 'err';
+      else if (oreDa(ultimoOk) > oreMax) stato = 'warn';
+      return { ultimoOk, tentativo, fallito, stato };
+    }
+
+    function freschezzaTopic(tab, payload) {
+      const cfg = TOPIC_CONFIG[tab] || {};
+      return freschezzaAI({
+        ultimoOk: payload.ai_aggiornato_alle !== undefined ? payload.ai_aggiornato_alle : (payload.ai_ok ? payload.aggiornato_alle : null),
+        tentativo: payload.ai_ultimo_tentativo_alle,
+        esitoOk: !!payload.ai_ok,
+        oreMax: cfg.settimanale ? SOGLIE_ORE.settimanale : SOGLIE_ORE.ai,
+      });
+    }
+
+    // Nastro "ARCHIVIO" sopra un contenuto AI non aggiornato; il contenuto successivo viene attenuato
+    function setRibbon(el, f, nome, esito, attenua = true) {
+      if (!el) return;
+      const next = attenua ? el.nextElementSibling : null;
+      if (f.stato === 'ok') {
+        el.classList.add('hidden');
+        next?.classList.remove('ai-stale-content');
+        return;
+      }
+      const quando = f.ultimoOk ? `del ${fmtCompleta(f.ultimoOk)}` : 'non ancora disponibile';
+      let testo = `<strong>ARCHIVIO</strong> · ${nome} ${quando}: non è l'analisi di oggi.`;
+      testo += f.fallito
+        ? ` Ultimo tentativo ${fmtRel(f.tentativo)} non riuscito${esito ? ` (${escHtml(esito)})` : ''}.`
+        : ' Il prossimo aggiornamento automatico non è ancora arrivato.';
+      el.innerHTML = testo;
+      el.classList.toggle('ribbon-err', f.stato === 'err');
+      el.classList.remove('hidden');
+      next?.classList.add('ai-stale-content');
+    }
+
+    // Nastro informativo per l'elenco notizie preso direttamente dai feed RSS (AI non disponibile)
+    function setRibbonRss(el, soloRss, aggiornateAlle) {
+      if (!el) return;
+      if (!soloRss) { el.classList.add('hidden'); return; }
+      el.innerHTML = `<strong>SOLO RSS</strong> · Notizie aggiornate ${fmtRel(aggiornateAlle)} direttamente dai feed, senza selezione e riassunti AI (l'analisi AI non è riuscita).`;
+      el.classList.remove('ribbon-err', 'hidden');
+    }
+
+    // ---------- Barra "Stato dati" ----------
+    const statoDati = {};
+    const ORDINE_PILLOLE = ['indici', 'watchlist', 'tassi', 'meteo', 'home_ai', ...Object.keys(TOPIC_CONFIG)];
+
+    function setPillola(chiave, info) {
+      statoDati[chiave] = info;
+      const box = document.getElementById('stato-dati');
+      box.innerHTML = '';
+      ORDINE_PILLOLE.filter((k) => statoDati[k]).forEach((k) => {
+        const i = statoDati[k];
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `st-pill st-${i.stato}`;
+        b.textContent = `${i.etichetta} · ${i.testo}`;
+        b.title = i.title || '';
+        b.addEventListener('click', () => switchTab(i.tab || 'macro'));
+        box.appendChild(b);
+      });
+    }
+
+    function pillolaTopic(tab, payload) {
+      const cfg = TOPIC_CONFIG[tab];
+      const f = freschezzaTopic(tab, payload);
+      let title = f.ultimoOk ? `Sintesi AI del ${fmtCompleta(f.ultimoOk)}` : 'Sintesi AI mai prodotta';
+      if (f.fallito) title += ` · ultimo tentativo ${fmtCompleta(f.tentativo)} non riuscito: ${payload.stato_ai || 'n/d'}`;
+      if (payload.solo_rss) title += ` · notizie RSS aggiornate ${fmtCompleta(payload.aggiornato_alle)}`;
+      setPillola(tab, {
+        etichetta: cfg.short,
+        testo: f.ultimoOk ? fmtRel(f.ultimoOk) : 'mai',
+        stato: f.stato,
+        title,
+        tab,
+      });
+      return f;
+    }
+
+    async function caricaJsonTopic(tab, forceReload = false) {
+      if (topicCache[tab] && !forceReload) return topicCache[tab];
+      const resp = await fetch(`./${TOPIC_CONFIG[tab].file}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      topicCache[tab] = await resp.json();
+      return topicCache[tab];
+    }
+
+    // Pillole delle sezioni tematiche (una richiesta per file, in parallelo)
+    async function aggiornaPilloleTopic() {
+      await Promise.all(Object.keys(TOPIC_CONFIG).map(async (tab) => {
+        try {
+          pillolaTopic(tab, await caricaJsonTopic(tab, true));
+        } catch (err) {
+          setPillola(tab, { etichetta: TOPIC_CONFIG[tab].short, testo: 'n/d', stato: 'err', title: `File non disponibile (${err.message})`, tab });
+        }
+      }));
     }
 
     function badgeRilevante(n) {
@@ -2278,28 +2625,32 @@ if __name__ == "__main__":
       document.getElementById('topic-news-grid').innerHTML = '';
 
       try {
-        let payload = topicCache[tab];
-        if (!payload || forceReload) {
-          const resp = await fetch(`./${cfg.file}?t=${Date.now()}`, { cache: 'no-store' });
-          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-          payload = await resp.json();
-          topicCache[tab] = payload;
-        }
+        const payload = await caricaJsonTopic(tab, forceReload);
 
         document.getElementById('topic-title').textContent = payload.tema || cfg.label;
         // Sezioni settimanali (normative, bandi) aggiornate una volta a settimana, le altre ogni giorno
-        const oreMaxTopic = ['normative', 'bandi'].includes(tab) ? 8 * 24 : 26;
-        setBadgeAggiornamento('topic-ts', `Aggiornato: ${payload.aggiornato_alle ? fmtRel(payload.aggiornato_alle) : (payload.aggiornato_roma || '—')}`, {
+        const oreMaxTopic = cfg.settimanale ? SOGLIE_ORE.settimanale : SOGLIE_ORE.ai;
+        setBadgeAggiornamento('topic-ts', `Notizie: ${payload.aggiornato_alle ? fmtRel(payload.aggiornato_alle) : (payload.aggiornato_roma || '—')}`, {
           scaricatoAlle: payload.aggiornato_alle,
           oreMax: oreMaxTopic,
         });
-        document.getElementById('topic-status').textContent = payload.stato_ai || (payload.ai_ok ? 'ok' : 'archivio');
+        const f = pillolaTopic(tab, payload);
+        setBadgeAggiornamento('topic-status', `Sintesi AI: ${f.ultimoOk ? fmtRel(f.ultimoOk) : 'mai prodotta'}`, {
+          stato: f.fallito ? 'errore' : undefined,
+          scaricatoAlle: f.ultimoOk,
+          oreMax: oreMaxTopic,
+          testoErrore: 'ultimo tentativo non riuscito',
+        });
+        if (f.fallito) document.getElementById('topic-status').title = `Ultimo tentativo ${fmtCompleta(f.tentativo)}: ${payload.stato_ai || 'n/d'}`;
+        else if (payload.modello_ai) document.getElementById('topic-status').title = `Sintesi del ${fmtCompleta(f.ultimoOk)} · modello ${payload.modello_ai}`;
+        setRibbon(document.getElementById('topic-ribbon'), f, 'Quadro della giornata', payload.stato_ai);
+        setRibbonRss(document.getElementById('topic-news-ribbon'), payload.solo_rss, payload.aggiornato_alle);
         document.getElementById('topic-summary').textContent = payload.quadro_giornata || 'Sintesi non disponibile.';
 
         const items = Array.isArray(payload.notizie) ? payload.notizie : [];
         const categories = ['TUTTE', ...new Set(items.map((n) => n.categoria).filter(Boolean))];
         renderTopicFilters(tab, categories);
-        renderTopicNews(items);
+        renderTopicNews(items, cfg.settimanale ? GIORNI_RECENTI.settimanale : GIORNI_RECENTI.giornaliera);
       } catch (err) {
         document.getElementById('topic-status').textContent = 'non disponibile';
         document.getElementById('topic-summary').textContent = `File ${cfg.file} non ancora disponibile (${err.message}). Esegui il job corrispondente in GitHub Actions.`;
@@ -2322,13 +2673,13 @@ if __name__ == "__main__":
           const payload = topicCache[tab];
           const items = Array.isArray(payload?.notizie) ? payload.notizie : [];
           renderTopicFilters(tab, categories);
-          renderTopicNews(items);
+          renderTopicNews(items, TOPIC_CONFIG[tab]?.settimanale ? GIORNI_RECENTI.settimanale : GIORNI_RECENTI.giornaliera);
         });
         container.appendChild(btn);
       });
     }
 
-    function renderTopicNews(items) {
+    function renderTopicNews(items, giorniRecenti = GIORNI_RECENTI.giornaliera) {
       const grid = document.getElementById('topic-news-grid');
       const filtered = activeTopicCategory === 'TUTTE'
         ? items
@@ -2348,13 +2699,15 @@ if __name__ == "__main__":
         const rawUrl = n.url || n.link || '#';
         const safeLink = rawUrl.startsWith('https://') || rawUrl.startsWith('http://') ? rawUrl : '#';
         const card = document.createElement('article');
-        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
+        const vecchia = eVecchia(n, giorniRecenti);
+        card.className = `rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition${vecchia ? ' news-old' : ''}`;
+        if (vecchia) card.title = n.pubblicato_iso ? `Notizia di più di ${giorniRecenti} giorni fa` : 'Data di pubblicazione non disponibile';
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <div class="flex items-center gap-1.5">
                 <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
-                  ${n.categoria || 'Sezione'}
+                  ${n.categoria || 'RSS'}
                 </span>
                 ${badgeRilevante(n)}
               </div>
@@ -2723,7 +3076,7 @@ if __name__ == "__main__":
         ? punti.map((p) => `<p><strong class="text-white">${p.ambito || 'Punto'}:</strong> ${p.testo || ''}</p>`).join('')
         : (newsAi?.sintesi_giornata || 'Sintesi non disponibile.');
 
-      countBadge.textContent = `${allNews.length} notizie selezionate`;
+      countBadge.textContent = newsAi?.solo_rss ? `${allNews.length} notizie dai feed RSS` : `${allNews.length} notizie selezionate`;
       const filtered = selectedNewsCategory === 'TUTTE' ? allNews : allNews.filter((n) => n.categoria === selectedNewsCategory);
       grid.innerHTML = '';
 
@@ -2735,21 +3088,23 @@ if __name__ == "__main__":
       filtered.forEach((n) => {
         const safeLink = n.link && (n.link.startsWith('https://') || n.link.startsWith('http://')) ? n.link : '#';
         const card = document.createElement('article');
-        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
+        const vecchia = eVecchia(n, GIORNI_RECENTI.home);
+        card.className = `rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition${vecchia ? ' news-old' : ''}`;
+        if (vecchia) card.title = n.pubblicato_iso ? `Notizia di più di ${GIORNI_RECENTI.home} giorni fa` : 'Data di pubblicazione non disponibile';
         card.innerHTML = `
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
               <div class="flex items-center gap-1.5">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'Economia'}</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'RSS'}</span>
                 ${badgeRilevante(n)}
               </div>
-              <span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment || 'Neutro'}</span>
+              ${n.sentiment ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment}</span>` : ''}
             </div>
             <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${n.titolo || 'Senza titolo'}</a></h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">${n.riassunto || ''}</p>
           </div>
           <div class="pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-            <span class="truncate max-w-[75%]">${n.fonte || 'Fonte'}${n.area ? ` · ${n.area}` : ''}${n.pubblicato_iso ? ` · ${fmtDataNotizia(n)}` : ''}</span>
+            <span class="truncate max-w-[75%]">${n.fonte || 'Fonte'}${n.area ? ` · ${n.area}` : ''} · ${fmtDataNotizia(n)}</span>
             <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
           </div>
         `;
@@ -2769,7 +3124,7 @@ if __name__ == "__main__":
           if (el) el.textContent = txt;
         };
 
-        setText('ts-globale', `Run: ${data.aggiornato_roma || '—'}`);
+        setText('ts-globale', `Ultimo controllo: ${data.aggiornato_alle ? fmtRel(data.aggiornato_alle) : (data.aggiornato_roma || '—')}`);
 
         // Il job "fast" gira ogni 30 minuti: oltre 2 ore senza download riuscito il badge diventa ambra
         const agg = data.aggiornamenti || {};
@@ -2782,10 +3137,52 @@ if __name__ == "__main__":
         badge('ts-watchlist', 'Quotazioni', agg.watchlist, `scaricate ${fmtRel(agg.watchlist?.scaricato_alle)}`);
         badge('ts-tassi', 'Tassi', agg.tassi, `scaricati ${fmtRel(agg.tassi?.scaricato_alle)}`);
         badge('ts-meteo', 'Meteo', agg.meteo, `rilevato ${fmtRel(agg.meteo?.riferito_a || agg.meteo?.scaricato_alle)}`);
-        setBadgeAggiornamento('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_alle ? fmtRel(data.news_ai_aggiornato_alle) : 'mai aggiornata'}`, {
-          scaricatoAlle: data.news_ai_aggiornato_alle,
-          oreMax: 26,
+
+        // Pillole della barra "Stato dati" per i gruppi scaricati a ogni run
+        const statoGruppo = (info, oreMax) => {
+          if (!info?.scaricato_alle || info.stato === 'errore') return 'err';
+          return info.stato === 'parziale' || oreDa(info.scaricato_alle) > oreMax ? 'warn' : 'ok';
+        };
+        [['indici', 'Indici'], ['watchlist', 'Quotazioni'], ['tassi', 'Tassi'], ['meteo', 'Meteo']].forEach(([k, etichetta]) => {
+          const info = agg[k];
+          setPillola(k, {
+            etichetta,
+            testo: info?.scaricato_alle ? fmtRel(info.scaricato_alle) : 'n/d',
+            stato: statoGruppo(info, SOGLIE_ORE.mercati),
+            title: info?.scaricato_alle
+              ? `Scaricato il ${fmtCompleta(info.scaricato_alle)}${info.stato === 'errore' ? ' · ultimo download non riuscito' : info.stato === 'parziale' ? ' · dati parziali' : ''}`
+              : 'Mai scaricato',
+          });
         });
+
+        // Sintesi AI della Home: ultima analisi riuscita e, se diverso, ultimo tentativo fallito
+        const fHome = freschezzaAI({
+          ultimoOk: data.news_ai_aggiornato_alle,
+          tentativo: data.news_ai_ultimo_tentativo_alle,
+          esitoOk: data.news_ai_ultimo_esito === 'ok',
+          oreMax: SOGLIE_ORE.ai,
+        });
+        setBadgeAggiornamento('ts-ai', `Sintesi AI: ${fHome.ultimoOk ? fmtRel(fHome.ultimoOk) : 'mai aggiornata'}`, {
+          stato: fHome.fallito ? 'errore' : undefined,
+          scaricatoAlle: fHome.ultimoOk,
+          oreMax: SOGLIE_ORE.ai,
+          testoErrore: 'ultimo tentativo non riuscito',
+        });
+        let titoloAi = fHome.ultimoOk ? `Sintesi del ${fmtCompleta(fHome.ultimoOk)}${data.news_ai_modello ? ` · modello ${data.news_ai_modello}` : ''}` : 'Sintesi mai prodotta';
+        if (fHome.fallito) titoloAi += ` · ultimo tentativo ${fmtCompleta(fHome.tentativo)} non riuscito: ${data.news_ai_ultimo_esito}`;
+        document.getElementById('ts-ai').title = titoloAi;
+        setPillola('home_ai', {
+          etichetta: 'Sintesi AI',
+          testo: fHome.ultimoOk ? fmtRel(fHome.ultimoOk) : 'mai',
+          stato: fHome.stato,
+          title: titoloAi,
+        });
+        document.querySelectorAll('[data-stale="home"]').forEach((el, i) => setRibbon(
+          el, fHome, i === 0 ? 'Sintesi AI' : 'Contenuto della sintesi AI', i === 0 ? data.news_ai_ultimo_esito : null,
+        ));
+        const newsRibbon = document.getElementById('home-news-ribbon');
+        if (data.news_ai?.solo_rss) setRibbonRss(newsRibbon, true, data.news_ai.notizie_aggiornate_alle);
+        else setRibbon(newsRibbon, fHome, 'Selezione notizie AI', null, false); // le card vecchie sono già in grigio una per una
 
         dashboardData = data;
         if (data.aggiornato_roma) {
@@ -2804,6 +3201,7 @@ if __name__ == "__main__":
       } catch (err) {
         showAlert(`Impossibile leggere data.json (${err.message}).`);
       }
+      aggiornaPilloleTopic();
     }
 
     document.querySelectorAll('.page-tab-btn').forEach((btn) => {
@@ -2844,20 +3242,21 @@ name: Aggiorna Dashboard Macro
 
 on:
   schedule:
-    # fast: ogni 30 minuti (0 chiamate AI)
-    - cron: '*/30 * * * *'
-    # daily: ogni giorno alle 06:30 UTC (5 chiamate AI: Home + 4 sezioni tematiche)
-    - cron: '30 6 * * *'
-    # weekly: ogni lunedì alle 07:00 UTC (2 chiamate AI)
-    - cron: '0 7 * * 1'
+    # Ogni run schedulato usa la modalità "auto": dati di mercato sempre, analisi AI solo per le sezioni
+    # la cui ultima analisi riuscita è scaduta (giornaliere: prima delle 06:00 di oggi, settimanali: prima
+    # dell'ultimo lunedì). GitHub ritarda o salta spesso i cron, quindi l'orario esatto non conta:
+    # il primo run utile dopo la soglia fa l'analisi, e se fallisce ci riprova il run successivo.
+    # Minuti diversi da :00/:30 riducono i run saltati nelle ore di punta di GitHub.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       mode:
         description: "Modalità di aggiornamento"
         required: true
-        default: "fast"
+        default: "auto"
         type: choice
         options:
+          - auto
           - fast
           - daily
           - weekly
@@ -2873,7 +3272,7 @@ concurrency:
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -2895,13 +3294,9 @@ jobs:
         run: |
           echo "Event: ${{ github.event_name }} | Schedule: ${{ github.event.schedule }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ github.event.inputs.mode || 'fast' }}"
-          elif [ "${{ github.event.schedule }}" = "0 7 * * 1" ]; then
-            MODE="weekly"
-          elif [ "${{ github.event.schedule }}" = "30 6 * * *" ]; then
-            MODE="daily"
+            MODE="${{ github.event.inputs.mode || 'auto' }}"
           else
-            MODE="fast"
+            MODE="auto"
           fi
 
           echo "Modalità attiva: $MODE"
@@ -2944,7 +3339,8 @@ Le finestre di Normative e Bandi sono più ampie perché un bando aperto o una n
 1. **Raccolta (`fetch_rss_news`):**
    * Alle ricerche Google News viene aggiunto `when:Nd` (con N = `giorni_max`), quindi il feed restituisce solo articoli recenti.
    * Le notizie più vecchie di `giorni_max` vengono scartate.
-   * Le altre vengono ordinate dalla più recente e numerate con un `id`. Quelle senza data finiscono in fondo.
+   * Vengono scartate anche le notizie senza data, perché non si può sapere se sono attuali.
+   * Le altre vengono ordinate dalla più recente e numerate con un `id`.
 2. **Analisi AI:**
    * L'AI riceve ogni notizia con la data, per esempio `2026-12-20 (2 giorni fa)`.
    * Ha l'istruzione di privilegiare gli ultimi `giorni_recenti` giorni.
@@ -2953,7 +3349,7 @@ Le finestre di Normative e Bandi sono più ampie perché un bando aperto o una n
 3. **Post-filtro (`_applica_date_e_filtra`):**
    * Il codice ricollega ogni notizia al feed originale tramite `id_fonte`, o tramite il link se l'id è sbagliato.
    * Da lì copia `pubblicato_iso`: la data **non** viene mai scritta dall'AI, quindi non può essere inventata.
-   * Scarta le notizie più vecchie di `giorni_recenti` che non sono `importante`.
+   * Scarta le notizie più vecchie di `giorni_recenti` che non sono `importante`, e quelle che non si riesce a ricollegare a una notizia del feed (senza data).
    * Ordina dalla più recente.
 
    Lo stesso filtro vale per le operazioni aziendali, che ricevono la data ma non vengono scartate. Vale anche quando l'AI non risponde e la Home mostra le notizie grezze.
@@ -2985,17 +3381,52 @@ Altri campi con data o fonte:
 * **Spread:** ha `spread_data` e `spread_frequenza`.
 * **Meteo:** ha `rilevato_alle`.
 
+#### Stato delle analisi AI
+
+In `data.json`:
+
+| Campo | Significato |
+|---|---|
+| `news_ai_aggiornato_alle` | ultima analisi AI della Home riuscita |
+| `news_ai_ultimo_tentativo_alle` | ultimo tentativo, anche fallito |
+| `news_ai_ultimo_esito` | `ok` oppure il motivo del fallimento |
+| `news_ai_modello` | modello che ha prodotto la sintesi |
+| `news_ai.solo_rss` | le notizie vengono dai feed RSS, senza AI |
+| `news_ai.notizie_aggiornate_alle` | ultimo rinnovo dell'elenco notizie |
+
+In ogni `data_*.json`:
+
+| Campo | Significato |
+|---|---|
+| `aggiornato_alle` | ultimo rinnovo delle notizie |
+| `ai_aggiornato_alle` | ultima analisi AI riuscita |
+| `ai_ultimo_tentativo_alle` | ultimo tentativo, anche fallito |
+| `ai_ok`, `stato_ai` | esito dell'ultimo tentativo |
+| `modello_ai` | modello usato |
+| `solo_rss` | le notizie vengono dai feed RSS, senza AI |
+
+#### Barra "Stato dati" e nastri
+
+Sotto l'intestazione, la barra **Stato dati** ha una pillola per ogni gruppo: indici, quotazioni, tassi, meteo, sintesi AI e ogni sezione tematica.
+* **Verde:** aggiornato.
+* **Ambra:** più vecchio della soglia.
+* **Rosso:** ultimo tentativo non riuscito, oppure mai riuscito.
+
+Il tooltip della pillola mostra data completa, modello ed eventuale motivo del fallimento. Un clic apre la sezione.
+
+Sopra ogni contenuto AI non aggiornato compare un nastro a righe **ARCHIVIO** con la data dell'analisi e l'esito dell'ultimo tentativo; il contenuto sotto il nastro viene attenuato. Un nastro **SOLO RSS** indica che l'elenco notizie viene direttamente dai feed. Le notizie oltre la finestra di recenza, o senza data, sono in grigio.
+
 #### Badge nella pagina
 
 Ogni gruppo ha un badge con l'orario del download. Ogni prezzo, tasso e notizia mostra il momento a cui si riferisce, per esempio "● in corso · oggi 21:32", "Chiusura oggi 17:35" o "Dato di ott 2026 · mensile".
 
 Colori dei badge:
-* **Grigio:** dato fresco.
+* **Grigio:** dato fresco (badge "Ultimo controllo" = ultima esecuzione dello script, non ultimo dato nuovo).
 * **Ambra:** dati parziali, oppure nessun download riuscito da più del previsto:
   * 2 ore per mercati, tassi e meteo;
   * 26 ore per la sintesi AI e le sezioni giornaliere;
   * 8 giorni per Normative e Bandi.
-* **Rosso:** l'ultimo download non è riuscito e la pagina mostra i dati del run precedente.
+* **Rosso:** l'ultimo download (o tentativo AI) non è riuscito e la pagina mostra i dati precedenti.
 
 ## 4. Procedura Operativa di Installazione e Deploy
 

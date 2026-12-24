@@ -54,6 +54,51 @@
       border-color: rgba(225, 29, 72, 0.6);
       background: rgba(76, 5, 25, 0.6);
     }
+    /* Barra "Stato dati": una pillola per gruppo con semaforo verde / ambra / rosso */
+    .st-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.7rem;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 2px 9px 2px 7px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .st-pill:hover { border-color: #64748b; }
+    .st-pill::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #64748b;
+    }
+    .st-pill.st-ok::before { background: #34d399; }
+    .st-pill.st-warn { color: #fcd34d; border-color: rgba(217, 119, 6, 0.6); }
+    .st-pill.st-warn::before { background: #f59e0b; }
+    .st-pill.st-err { color: #fda4af; border-color: rgba(225, 29, 72, 0.6); }
+    .st-pill.st-err::before { background: #f43f5e; }
+    /* Nastro sopra i contenuti AI non aggiornati: chi legge capisce che non sono di oggi */
+    .stale-ribbon {
+      font-size: 0.75rem;
+      line-height: 1.35;
+      color: #fde68a;
+      background: repeating-linear-gradient(135deg, rgba(120, 53, 15, 0.55) 0 12px, rgba(69, 26, 3, 0.55) 12px 24px);
+      border: 1px solid rgba(217, 119, 6, 0.55);
+      border-radius: 10px;
+      padding: 6px 10px;
+      margin-bottom: 12px;
+    }
+    .stale-ribbon strong { color: #fcd34d; letter-spacing: 0.04em; }
+    .stale-ribbon.ribbon-err { color: #fecdd3; border-color: rgba(225, 29, 72, 0.55); background: repeating-linear-gradient(135deg, rgba(76, 5, 25, 0.6) 0 12px, rgba(40, 4, 15, 0.6) 12px 24px); }
+    .stale-ribbon.ribbon-err strong { color: #fda4af; }
+    .ai-stale-content { opacity: 0.72; }
+    /* Notizia più vecchia della finestra di recenza: resta visibile ma in secondo piano */
+    article.news-old { opacity: 0.5; }
+    article.news-old:hover { opacity: 0.85; }
     /* Watchlist: tabella scorrevole in orizzontale con la colonna Asset bloccata a sinistra.
        La cella bloccata ha sfondo opaco (colore della card + colore della riga) per coprire le colonne che scorrono sotto. */
     .wl-sticky {
@@ -77,7 +122,7 @@
           Dashboard Macro, Tassi &amp; Mercati
         </h1>
         <div class="flex flex-wrap items-center gap-2 mt-1">
-          <span id="ts-globale" class="ts-badge">Run: —</span>
+          <span id="ts-globale" class="ts-badge" title="Ultima esecuzione dello script di aggiornamento (non significa che tutti i dati siano nuovi: vedi Stato dati)">Ultimo controllo: —</span>
           <p id="last-update" class="text-xs text-slate-400">
             In attesa dei dati...
           </p>
@@ -98,6 +143,13 @@
     </nav>
   </header>
 
+  <!-- STATO DATI: semaforo per ogni gruppo di dati (clic per aprire la sezione) -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-4 flex flex-wrap items-center gap-1.5">
+    <span class="text-[11px] uppercase tracking-wider text-slate-500 font-semibold mr-1">Stato dati</span>
+    <div id="stato-dati" class="flex flex-wrap items-center gap-1.5"></div>
+    <span class="text-[10px] text-slate-500 ml-1" title="Verde: aggiornato. Ambra: più vecchio del previsto. Rosso: ultimo aggiornamento non riuscito, si vedono i dati precedenti.">● verde aggiornato · ambra vecchio · rosso non riuscito</span>
+  </div>
+
   <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
 
     <!-- BANNER ERRORE / AVVISO -->
@@ -117,11 +169,13 @@
           </div>
         </div>
 
-        <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
+        <div id="topic-ribbon" class="stale-ribbon hidden"></div>
+        <div id="topic-summary-box" class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
           <h3 class="text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1.5">Quadro della Giornata</h3>
           <p id="topic-summary" class="text-sm text-slate-200 leading-relaxed whitespace-pre-line">Caricamento...</p>
         </div>
 
+        <div id="topic-news-ribbon" class="stale-ribbon hidden"></div>
         <div id="topic-filters" class="flex flex-wrap gap-2"></div>
 
         <div id="topic-news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
@@ -177,6 +231,7 @@
               </div>
             </div>
             <h2 class="text-lg font-semibold text-white mb-2">Quadro della Giornata</h2>
+            <div class="stale-ribbon hidden" data-stale="home"></div>
             <div id="ai-summary" class="text-sm sm:text-base text-slate-300 leading-relaxed space-y-2">
               Caricamento sintesi...
             </div>
@@ -246,6 +301,7 @@
               </div>
               <span id="macro-events-count" class="text-xs text-slate-400">0 eventi</span>
             </div>
+            <div class="stale-ribbon hidden" data-stale="home"></div>
             <div id="macro-events-list" class="space-y-3"></div>
           </div>
         </div>
@@ -312,6 +368,7 @@
             <span class="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Consensus &amp; Scenario AI</span>
             <h2 class="text-lg font-semibold text-white">Previsioni e Aspettative su Borse, Tassi e Valute</h2>
           </div>
+          <div class="stale-ribbon hidden" data-stale="home"></div>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4">
               <h3 class="text-xs uppercase tracking-wider text-sky-400 font-semibold mb-2">Indici &amp; Azionario</h3>
@@ -346,6 +403,7 @@
           <span class="text-xs uppercase tracking-wider text-orange-400 font-semibold">Finanza Straordinaria &amp; Corporate</span>
           <h2 class="text-lg font-semibold text-white">Operazioni Aziendali in Evidenza (M&amp;A, OPA, Trimestrali)</h2>
         </div>
+        <div class="stale-ribbon hidden" data-stale="home"></div>
         <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
       </section>
 
@@ -364,6 +422,7 @@
             <button data-cat="Politica Essenziale" type="button" class="news-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Politica Essenziale</button>
           </div>
         </div>
+        <div id="home-news-ribbon" class="stale-ribbon hidden"></div>
         <div id="news-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
       </section>
     </div>
@@ -372,13 +431,17 @@
 
   <script>
     const TOPIC_CONFIG = {
-      ai: { label: 'Intelligenza Artificiale', file: 'data_ai.json' },
-      scienza: { label: 'Scienza & Ricerca', file: 'data_scienza.json' },
-      agricoltura: { label: 'Agricoltura & Viticoltura', file: 'data_agricoltura.json' },
-      energia: { label: 'Energia, Fotovoltaico & Agrivoltaico', file: 'data_energia.json' },
-      normative: { label: 'Normative & Fisco', file: 'data_normative.json' },
-      bandi: { label: 'Bandi & Incentivi Veneto', file: 'data_bandi.json' }
+      ai: { label: 'Intelligenza Artificiale', short: 'AI', file: 'data_ai.json' },
+      scienza: { label: 'Scienza & Ricerca', short: 'Scienza', file: 'data_scienza.json' },
+      agricoltura: { label: 'Agricoltura & Viticoltura', short: 'Agricoltura', file: 'data_agricoltura.json' },
+      energia: { label: 'Energia, Fotovoltaico & Agrivoltaico', short: 'Energia', file: 'data_energia.json' },
+      normative: { label: 'Normative & Fisco', short: 'Normative', file: 'data_normative.json', settimanale: true },
+      bandi: { label: 'Bandi & Incentivi Veneto', short: 'Bandi', file: 'data_bandi.json', settimanale: true }
     };
+
+    // Soglie di freschezza (ore) e finestre di recenza delle notizie (giorni), allineate a build_dashboard.py
+    const SOGLIE_ORE = { mercati: 2, ai: 26, settimanale: 8 * 24 };
+    const GIORNI_RECENTI = { home: 2, giornaliera: 4, settimanale: 21 };
 
     let activeTab = 'macro';
     let dashboardData = null;
@@ -473,14 +536,14 @@
 
     // Imposta testo e colore di un badge di aggiornamento:
     // rosso se l'ultimo download è fallito, ambra se parziale o più vecchio di 'oreMax'.
-    function setBadgeAggiornamento(id, testo, { stato, scaricatoAlle, oreMax }) {
+    function setBadgeAggiornamento(id, testo, { stato, scaricatoAlle, oreMax, testoErrore = 'ultimo download non riuscito' }) {
       const el = document.getElementById(id);
       if (!el) return;
       el.classList.remove('ts-warn', 'ts-err');
       let suffisso = '';
       if (stato === 'errore') {
         el.classList.add('ts-err');
-        suffisso = ' · ultimo download non riuscito';
+        suffisso = ` · ${testoErrore}`;
       } else if (stato === 'parziale') {
         el.classList.add('ts-warn');
         suffisso = ' · dati parziali';
@@ -502,8 +565,123 @@
 
     // Data di una notizia, con badge "Rilevante" per quelle vecchie tenute perché importanti
     function fmtDataNotizia(n) {
-      if (!n?.pubblicato_iso) return '';
+      if (!n?.pubblicato_iso) return '<span class="text-slate-500" title="Data di pubblicazione non disponibile">data n/d</span>';
       return `<span title="${fmtCompleta(n.pubblicato_iso)}">${fmtRel(n.pubblicato_iso)}</span>`;
+    }
+
+    // Notizia fuori dalla finestra di recenza (o senza data): la card resta visibile ma in grigio
+    function eVecchia(n, giorni) {
+      if (!n?.pubblicato_iso) return true;
+      if (n.importante) return false;
+      return oreDa(n.pubblicato_iso) > giorni * 24;
+    }
+
+    function escHtml(t) {
+      return String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    // ---------- Freschezza dei contenuti AI ----------
+    // ultimoOk: ultima analisi riuscita; tentativo/esito: ultimo tentativo (anche fallito).
+    // stato: 'ok' (entro la soglia), 'warn' (più vecchio del previsto), 'err' (ultimo tentativo fallito o mai riuscito)
+    function freschezzaAI({ ultimoOk, tentativo, esitoOk, oreMax }) {
+      const fallito = !!tentativo && !esitoOk && (!ultimoOk || toDate(tentativo) > toDate(ultimoOk));
+      let stato = 'ok';
+      if (!ultimoOk || fallito) stato = 'err';
+      else if (oreDa(ultimoOk) > oreMax) stato = 'warn';
+      return { ultimoOk, tentativo, fallito, stato };
+    }
+
+    function freschezzaTopic(tab, payload) {
+      const cfg = TOPIC_CONFIG[tab] || {};
+      return freschezzaAI({
+        ultimoOk: payload.ai_aggiornato_alle !== undefined ? payload.ai_aggiornato_alle : (payload.ai_ok ? payload.aggiornato_alle : null),
+        tentativo: payload.ai_ultimo_tentativo_alle,
+        esitoOk: !!payload.ai_ok,
+        oreMax: cfg.settimanale ? SOGLIE_ORE.settimanale : SOGLIE_ORE.ai,
+      });
+    }
+
+    // Nastro "ARCHIVIO" sopra un contenuto AI non aggiornato; il contenuto successivo viene attenuato
+    function setRibbon(el, f, nome, esito, attenua = true) {
+      if (!el) return;
+      const next = attenua ? el.nextElementSibling : null;
+      if (f.stato === 'ok') {
+        el.classList.add('hidden');
+        next?.classList.remove('ai-stale-content');
+        return;
+      }
+      const quando = f.ultimoOk ? `del ${fmtCompleta(f.ultimoOk)}` : 'non ancora disponibile';
+      let testo = `<strong>ARCHIVIO</strong> · ${nome} ${quando}: non è l'analisi di oggi.`;
+      testo += f.fallito
+        ? ` Ultimo tentativo ${fmtRel(f.tentativo)} non riuscito${esito ? ` (${escHtml(esito)})` : ''}.`
+        : ' Il prossimo aggiornamento automatico non è ancora arrivato.';
+      el.innerHTML = testo;
+      el.classList.toggle('ribbon-err', f.stato === 'err');
+      el.classList.remove('hidden');
+      next?.classList.add('ai-stale-content');
+    }
+
+    // Nastro informativo per l'elenco notizie preso direttamente dai feed RSS (AI non disponibile)
+    function setRibbonRss(el, soloRss, aggiornateAlle) {
+      if (!el) return;
+      if (!soloRss) { el.classList.add('hidden'); return; }
+      el.innerHTML = `<strong>SOLO RSS</strong> · Notizie aggiornate ${fmtRel(aggiornateAlle)} direttamente dai feed, senza selezione e riassunti AI (l'analisi AI non è riuscita).`;
+      el.classList.remove('ribbon-err', 'hidden');
+    }
+
+    // ---------- Barra "Stato dati" ----------
+    const statoDati = {};
+    const ORDINE_PILLOLE = ['indici', 'watchlist', 'tassi', 'meteo', 'home_ai', ...Object.keys(TOPIC_CONFIG)];
+
+    function setPillola(chiave, info) {
+      statoDati[chiave] = info;
+      const box = document.getElementById('stato-dati');
+      box.innerHTML = '';
+      ORDINE_PILLOLE.filter((k) => statoDati[k]).forEach((k) => {
+        const i = statoDati[k];
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `st-pill st-${i.stato}`;
+        b.textContent = `${i.etichetta} · ${i.testo}`;
+        b.title = i.title || '';
+        b.addEventListener('click', () => switchTab(i.tab || 'macro'));
+        box.appendChild(b);
+      });
+    }
+
+    function pillolaTopic(tab, payload) {
+      const cfg = TOPIC_CONFIG[tab];
+      const f = freschezzaTopic(tab, payload);
+      let title = f.ultimoOk ? `Sintesi AI del ${fmtCompleta(f.ultimoOk)}` : 'Sintesi AI mai prodotta';
+      if (f.fallito) title += ` · ultimo tentativo ${fmtCompleta(f.tentativo)} non riuscito: ${payload.stato_ai || 'n/d'}`;
+      if (payload.solo_rss) title += ` · notizie RSS aggiornate ${fmtCompleta(payload.aggiornato_alle)}`;
+      setPillola(tab, {
+        etichetta: cfg.short,
+        testo: f.ultimoOk ? fmtRel(f.ultimoOk) : 'mai',
+        stato: f.stato,
+        title,
+        tab,
+      });
+      return f;
+    }
+
+    async function caricaJsonTopic(tab, forceReload = false) {
+      if (topicCache[tab] && !forceReload) return topicCache[tab];
+      const resp = await fetch(`./${TOPIC_CONFIG[tab].file}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      topicCache[tab] = await resp.json();
+      return topicCache[tab];
+    }
+
+    // Pillole delle sezioni tematiche (una richiesta per file, in parallelo)
+    async function aggiornaPilloleTopic() {
+      await Promise.all(Object.keys(TOPIC_CONFIG).map(async (tab) => {
+        try {
+          pillolaTopic(tab, await caricaJsonTopic(tab, true));
+        } catch (err) {
+          setPillola(tab, { etichetta: TOPIC_CONFIG[tab].short, testo: 'n/d', stato: 'err', title: `File non disponibile (${err.message})`, tab });
+        }
+      }));
     }
 
     function badgeRilevante(n) {
@@ -582,28 +760,32 @@
       document.getElementById('topic-news-grid').innerHTML = '';
 
       try {
-        let payload = topicCache[tab];
-        if (!payload || forceReload) {
-          const resp = await fetch(`./${cfg.file}?t=${Date.now()}`, { cache: 'no-store' });
-          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-          payload = await resp.json();
-          topicCache[tab] = payload;
-        }
+        const payload = await caricaJsonTopic(tab, forceReload);
 
         document.getElementById('topic-title').textContent = payload.tema || cfg.label;
         // Sezioni settimanali (normative, bandi) aggiornate una volta a settimana, le altre ogni giorno
-        const oreMaxTopic = ['normative', 'bandi'].includes(tab) ? 8 * 24 : 26;
-        setBadgeAggiornamento('topic-ts', `Aggiornato: ${payload.aggiornato_alle ? fmtRel(payload.aggiornato_alle) : (payload.aggiornato_roma || '—')}`, {
+        const oreMaxTopic = cfg.settimanale ? SOGLIE_ORE.settimanale : SOGLIE_ORE.ai;
+        setBadgeAggiornamento('topic-ts', `Notizie: ${payload.aggiornato_alle ? fmtRel(payload.aggiornato_alle) : (payload.aggiornato_roma || '—')}`, {
           scaricatoAlle: payload.aggiornato_alle,
           oreMax: oreMaxTopic,
         });
-        document.getElementById('topic-status').textContent = payload.stato_ai || (payload.ai_ok ? 'ok' : 'archivio');
+        const f = pillolaTopic(tab, payload);
+        setBadgeAggiornamento('topic-status', `Sintesi AI: ${f.ultimoOk ? fmtRel(f.ultimoOk) : 'mai prodotta'}`, {
+          stato: f.fallito ? 'errore' : undefined,
+          scaricatoAlle: f.ultimoOk,
+          oreMax: oreMaxTopic,
+          testoErrore: 'ultimo tentativo non riuscito',
+        });
+        if (f.fallito) document.getElementById('topic-status').title = `Ultimo tentativo ${fmtCompleta(f.tentativo)}: ${payload.stato_ai || 'n/d'}`;
+        else if (payload.modello_ai) document.getElementById('topic-status').title = `Sintesi del ${fmtCompleta(f.ultimoOk)} · modello ${payload.modello_ai}`;
+        setRibbon(document.getElementById('topic-ribbon'), f, 'Quadro della giornata', payload.stato_ai);
+        setRibbonRss(document.getElementById('topic-news-ribbon'), payload.solo_rss, payload.aggiornato_alle);
         document.getElementById('topic-summary').textContent = payload.quadro_giornata || 'Sintesi non disponibile.';
 
         const items = Array.isArray(payload.notizie) ? payload.notizie : [];
         const categories = ['TUTTE', ...new Set(items.map((n) => n.categoria).filter(Boolean))];
         renderTopicFilters(tab, categories);
-        renderTopicNews(items);
+        renderTopicNews(items, cfg.settimanale ? GIORNI_RECENTI.settimanale : GIORNI_RECENTI.giornaliera);
       } catch (err) {
         document.getElementById('topic-status').textContent = 'non disponibile';
         document.getElementById('topic-summary').textContent = `File ${cfg.file} non ancora disponibile (${err.message}). Esegui il job corrispondente in GitHub Actions.`;
@@ -626,13 +808,13 @@
           const payload = topicCache[tab];
           const items = Array.isArray(payload?.notizie) ? payload.notizie : [];
           renderTopicFilters(tab, categories);
-          renderTopicNews(items);
+          renderTopicNews(items, TOPIC_CONFIG[tab]?.settimanale ? GIORNI_RECENTI.settimanale : GIORNI_RECENTI.giornaliera);
         });
         container.appendChild(btn);
       });
     }
 
-    function renderTopicNews(items) {
+    function renderTopicNews(items, giorniRecenti = GIORNI_RECENTI.giornaliera) {
       const grid = document.getElementById('topic-news-grid');
       const filtered = activeTopicCategory === 'TUTTE'
         ? items
@@ -652,13 +834,15 @@
         const rawUrl = n.url || n.link || '#';
         const safeLink = rawUrl.startsWith('https://') || rawUrl.startsWith('http://') ? rawUrl : '#';
         const card = document.createElement('article');
-        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
+        const vecchia = eVecchia(n, giorniRecenti);
+        card.className = `rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition${vecchia ? ' news-old' : ''}`;
+        if (vecchia) card.title = n.pubblicato_iso ? `Notizia di più di ${giorniRecenti} giorni fa` : 'Data di pubblicazione non disponibile';
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <div class="flex items-center gap-1.5">
                 <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">
-                  ${n.categoria || 'Sezione'}
+                  ${n.categoria || 'RSS'}
                 </span>
                 ${badgeRilevante(n)}
               </div>
@@ -1027,7 +1211,7 @@
         ? punti.map((p) => `<p><strong class="text-white">${p.ambito || 'Punto'}:</strong> ${p.testo || ''}</p>`).join('')
         : (newsAi?.sintesi_giornata || 'Sintesi non disponibile.');
 
-      countBadge.textContent = `${allNews.length} notizie selezionate`;
+      countBadge.textContent = newsAi?.solo_rss ? `${allNews.length} notizie dai feed RSS` : `${allNews.length} notizie selezionate`;
       const filtered = selectedNewsCategory === 'TUTTE' ? allNews : allNews.filter((n) => n.categoria === selectedNewsCategory);
       grid.innerHTML = '';
 
@@ -1039,21 +1223,23 @@
       filtered.forEach((n) => {
         const safeLink = n.link && (n.link.startsWith('https://') || n.link.startsWith('http://')) ? n.link : '#';
         const card = document.createElement('article');
-        card.className = 'rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition';
+        const vecchia = eVecchia(n, GIORNI_RECENTI.home);
+        card.className = `rounded-xl bg-slate-900/80 border border-slate-800 hover:border-slate-700 p-4 flex flex-col justify-between transition${vecchia ? ' news-old' : ''}`;
+        if (vecchia) card.title = n.pubblicato_iso ? `Notizia di più di ${GIORNI_RECENTI.home} giorni fa` : 'Data di pubblicazione non disponibile';
         card.innerHTML = `
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
               <div class="flex items-center gap-1.5">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'Economia'}</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-800/60">${n.categoria || 'RSS'}</span>
                 ${badgeRilevante(n)}
               </div>
-              <span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment || 'Neutro'}</span>
+              ${n.sentiment ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded border ${sentimentBadgeClass(n.sentiment)}">${n.sentiment}</span>` : ''}
             </div>
             <h3 class="text-sm sm:text-base font-semibold text-white leading-snug mb-2"><a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">${n.titolo || 'Senza titolo'}</a></h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">${n.riassunto || ''}</p>
           </div>
           <div class="pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-            <span class="truncate max-w-[75%]">${n.fonte || 'Fonte'}${n.area ? ` · ${n.area}` : ''}${n.pubblicato_iso ? ` · ${fmtDataNotizia(n)}` : ''}</span>
+            <span class="truncate max-w-[75%]">${n.fonte || 'Fonte'}${n.area ? ` · ${n.area}` : ''} · ${fmtDataNotizia(n)}</span>
             <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-medium">Leggi →</a>
           </div>
         `;
@@ -1073,7 +1259,7 @@
           if (el) el.textContent = txt;
         };
 
-        setText('ts-globale', `Run: ${data.aggiornato_roma || '—'}`);
+        setText('ts-globale', `Ultimo controllo: ${data.aggiornato_alle ? fmtRel(data.aggiornato_alle) : (data.aggiornato_roma || '—')}`);
 
         // Il job "fast" gira ogni 30 minuti: oltre 2 ore senza download riuscito il badge diventa ambra
         const agg = data.aggiornamenti || {};
@@ -1086,10 +1272,52 @@
         badge('ts-watchlist', 'Quotazioni', agg.watchlist, `scaricate ${fmtRel(agg.watchlist?.scaricato_alle)}`);
         badge('ts-tassi', 'Tassi', agg.tassi, `scaricati ${fmtRel(agg.tassi?.scaricato_alle)}`);
         badge('ts-meteo', 'Meteo', agg.meteo, `rilevato ${fmtRel(agg.meteo?.riferito_a || agg.meteo?.scaricato_alle)}`);
-        setBadgeAggiornamento('ts-ai', `Sintesi AI: ${data.news_ai_aggiornato_alle ? fmtRel(data.news_ai_aggiornato_alle) : 'mai aggiornata'}`, {
-          scaricatoAlle: data.news_ai_aggiornato_alle,
-          oreMax: 26,
+
+        // Pillole della barra "Stato dati" per i gruppi scaricati a ogni run
+        const statoGruppo = (info, oreMax) => {
+          if (!info?.scaricato_alle || info.stato === 'errore') return 'err';
+          return info.stato === 'parziale' || oreDa(info.scaricato_alle) > oreMax ? 'warn' : 'ok';
+        };
+        [['indici', 'Indici'], ['watchlist', 'Quotazioni'], ['tassi', 'Tassi'], ['meteo', 'Meteo']].forEach(([k, etichetta]) => {
+          const info = agg[k];
+          setPillola(k, {
+            etichetta,
+            testo: info?.scaricato_alle ? fmtRel(info.scaricato_alle) : 'n/d',
+            stato: statoGruppo(info, SOGLIE_ORE.mercati),
+            title: info?.scaricato_alle
+              ? `Scaricato il ${fmtCompleta(info.scaricato_alle)}${info.stato === 'errore' ? ' · ultimo download non riuscito' : info.stato === 'parziale' ? ' · dati parziali' : ''}`
+              : 'Mai scaricato',
+          });
         });
+
+        // Sintesi AI della Home: ultima analisi riuscita e, se diverso, ultimo tentativo fallito
+        const fHome = freschezzaAI({
+          ultimoOk: data.news_ai_aggiornato_alle,
+          tentativo: data.news_ai_ultimo_tentativo_alle,
+          esitoOk: data.news_ai_ultimo_esito === 'ok',
+          oreMax: SOGLIE_ORE.ai,
+        });
+        setBadgeAggiornamento('ts-ai', `Sintesi AI: ${fHome.ultimoOk ? fmtRel(fHome.ultimoOk) : 'mai aggiornata'}`, {
+          stato: fHome.fallito ? 'errore' : undefined,
+          scaricatoAlle: fHome.ultimoOk,
+          oreMax: SOGLIE_ORE.ai,
+          testoErrore: 'ultimo tentativo non riuscito',
+        });
+        let titoloAi = fHome.ultimoOk ? `Sintesi del ${fmtCompleta(fHome.ultimoOk)}${data.news_ai_modello ? ` · modello ${data.news_ai_modello}` : ''}` : 'Sintesi mai prodotta';
+        if (fHome.fallito) titoloAi += ` · ultimo tentativo ${fmtCompleta(fHome.tentativo)} non riuscito: ${data.news_ai_ultimo_esito}`;
+        document.getElementById('ts-ai').title = titoloAi;
+        setPillola('home_ai', {
+          etichetta: 'Sintesi AI',
+          testo: fHome.ultimoOk ? fmtRel(fHome.ultimoOk) : 'mai',
+          stato: fHome.stato,
+          title: titoloAi,
+        });
+        document.querySelectorAll('[data-stale="home"]').forEach((el, i) => setRibbon(
+          el, fHome, i === 0 ? 'Sintesi AI' : 'Contenuto della sintesi AI', i === 0 ? data.news_ai_ultimo_esito : null,
+        ));
+        const newsRibbon = document.getElementById('home-news-ribbon');
+        if (data.news_ai?.solo_rss) setRibbonRss(newsRibbon, true, data.news_ai.notizie_aggiornate_alle);
+        else setRibbon(newsRibbon, fHome, 'Selezione notizie AI', null, false); // le card vecchie sono già in grigio una per una
 
         dashboardData = data;
         if (data.aggiornato_roma) {
@@ -1108,6 +1336,7 @@
       } catch (err) {
         showAlert(`Impossibile leggere data.json (${err.message}).`);
       }
+      aggiornaPilloleTopic();
     }
 
     document.querySelectorAll('.page-tab-btn').forEach((btn) => {
