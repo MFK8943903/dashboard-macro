@@ -1,94 +1,74 @@
 {
-  "aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
-  "aggiornato_roma": "19/12/2026 23:05",
+  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "aggiornato_roma": "24/12/2026 23:21",
   "tema": "Agricoltura & Viticoltura",
-  "quadro_giornata": "1. Il comparto vitivinicolo veneto consolida la propria leadership produttiva e commerciale, guidato dalla DOC Prosecco e da una forte tenuta dell'export. 2. L'innovazione tecnologica entra nei vigneti grazie a droni, sensori e intelligenza artificiale per l'agricoltura di precisione. 3. Prosegue il focus su sostenibilità agronomica, tutela del paesaggio collinare contro gli abusi e valorizzazione delle denominazioni storiche.",
+  "solo_rss": false,
+  "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. L'acquacoltura in Veneto affronta una forte crisi con la perdita del 30% delle imprese a causa di vongole azzerate e granchio blu. 2. Sul fronte della difesa fitosanitaria, si studiano nuove tecnologie come i raggi UV-C e si conferma l'obbligo di digitalizzazione con lo stop al Qdca generalizzato nel fascicolo aziendale. 3. Proseguono le ricerche e l'innovazione scientifica in agricoltura, tra cui lo studio sulla germinazione delle spore del tartufo nero dei Berici e lo sviluppo di pratiche di agricoltura rigenerativa.)",
   "notizie": [
     {
-      "titolo": "Intelligenza artificiale e droni per il monitoraggio dei vigneti del Prosecco",
-      "sintesi": "Avviati progetti di monitoraggio avanzato tramite droni, sensori e IA per ottimizzare la gestione agronomica e lo stato vegetativo delle viti.",
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Veneto: crisi dell'acquacoltura con il 30% delle imprese perse in un anno",
+      "sintesi": "Il settore dell'acquacoltura veneta registra un crollo drastico, azzerando le vongole e subendo pesanti perdite economiche a causa del granchio blu.",
+      "categoria": "Mercati Agricoli",
+      "fonte": "OmniTrattore.it",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yZEJscFdfaUNEcldrcGZSUmNnQzRUN1BkMzBwa2RIMzZLVmlwZ2NwQ0wyNm41c3R2aHNUdmh6ampPOW44T0d5dndpbXJRQVM3SjhpQTV0XzNNV29zNTcybktNbEY5SEhPb3hQZWkxcmdCbUN3anhqQVEtT29tdw?oc=5",
+      "pubblicato_iso": "2026-12-24T11:38:07+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Scuole e ricerca al lavoro sul tartufo nero dei Berici",
+      "sintesi": "A Vicenza gli studenti studiano i meccanismi di germinazione delle spore del tartufo nero locale per approfondirne la coltivazione.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "Vicenzareport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3dPZUNHeEtkSHpOdFMwS25sUFFTbVdWMlBySWE4M2VkVkVIM3ltUnZKaFgxUExrY3pIYW1JVml0VVltZGYtMjlRb3RDNGlKeUFkRHBxbXpvTC1wY0VfbmpjdHNXdlZlUkF6T201ZHF6Vm4zY29feXFpMWtCbnFadkgtXzFiZGd0dzdPX3M4T0p5NTQ?oc=5",
+      "pubblicato_iso": "2026-12-24T06:54:42+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Difesa fitosanitaria del frutteto: dai raggi UV-C agli impianti fissi",
+      "sintesi": "Nuove prospettive tecnologiche per la protezione delle colture arboree, puntando su soluzioni innovative e sostenibili.",
+      "categoria": "Fitofarmaci & Difesa",
+      "fonte": "AgroNotizie",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWldnVFY3a09yR3VVbjFzamh0TlpkdloyY1FjWUxQVUNUWFEzbHJycU1NbXJFdldrMEYtM1REdG9fT3l4bEVHc0IydnZlb3pfQWRWd0JiX3NrdFFNT0Q1eWhpWlI4T2dVb0V5UmlTeEV1dlNFNUhLTl93VU14QjJDV2lhdWh4MDZvdDdGbmlUZHRqUHNINGZvVDliN0VlYTVWM1VZa0lYeGpvZ0pNTjV1UXFkYXQxWkVFVDNhcUt1VEEyMkhKRVprTWJYV3RDaVNoQ3lUdGJZQU5Jdw?oc=5",
+      "pubblicato_iso": "2026-12-23T17:14:02+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Colli Berici: la pergola in collina come difesa dallo shock termico",
+      "sintesi": "Analisi delle tecniche di coltivazione collinare per contrastare le ondate di calore e proteggere i vigneti.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "OmniTrattore.it",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcndwWWdxeWRxV056am5sWWFBRk1FUHBoRFFucy1uUUVoUEV0SlhRb3V1ZXpjT0dZckdTOWF3LW5GTGVtODk2azRBZnJRYVkxeUdOaTh1cWQ0OG53cVZaSTlSLU1LSnkwTTZCd3JQNFRpY0VpRHRrU3I1MGxITEdmSDl2ek9CaUlKOVdj?oc=5",
+      "pubblicato_iso": "2026-12-22T08:09:28+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": true,
+      "titolo": "Trattamenti fitosanitari: confermato l'obbligo di digitalizzazione del Qdca",
+      "sintesi": "Diventa ufficiale l'obbligo di digitalizzazione per i trattamenti fitosanitari, con lo stop al conferimento generalizzato del Quaderno di Campagna nel fascicolo aziendale.",
+      "categoria": "Fitofarmaci & Difesa",
+      "fonte": "AgroNotizie",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
+      "pubblicato_iso": "2026-12-21T13:00:03+00:00"
+    },
+    {
+      "id_fonte": 15,
+      "importante": true,
+      "titolo": "ANBI: inaugurato il nuovo Hub dell'Innovazione di Acqua Campus",
+      "sintesi": "Al via il nuovo centro dedicato all'innovazione nella gestione delle risorse idriche e irrigue in agricoltura.",
       "categoria": "Agritech",
-      "fonte": "RaiNews",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQazhXd1JlMTlTeURnNVMtNzlOZ0xaeUJoa3p5VEZCZ0p0OEdTN3prZEhyc2lrNmlQNXAtVlVndGVvck1JN19TUGlTRjhBeGlTUVYyTGlkNjVjVHBqTW9sWkJBdzIycE9RaWxZb3YwLW9wWXE4NktTUnZmSnJzemZjTi1pMTZMMmVBaHR2Z3BYLWhidkdBd3ltZFpwT05vOWYtLUlocmdwSGJSQVd2ZF9idjNYdzJuTnlzd2RReEJPNnE4SVJKcGRKSmg0ZFJ2dDNwRFlwUFNRa241NGQxV1g5b3lGM09RZEZFenZZT3JsRk1fQmRPdkhZ0gH8AUFVX3lxTFB0cG5pbEJNUklEWjlyWFFmTV84RnRESzJSZ1pJOWR4eERaOHUzRjNYYnBrS2RGMVA0cHlpR1NvZXJNbnB2c0RRV0x5ZHl3U1dMcVhpTGFDaURnN2hWdDZDS2VlRU5CNWJrQnd3ZTg4UDduZjN2ajRFQTRFRTBHZjBiYTYyVGtxbVoxeDBzb2Rmd2dPSHo1cmNYejlTWVRBN2xUN1BfREl5ZlZ1VU8wRGt5Tm5aVmlvNVUwdzQyaWw4aFVIZ3hReGhDdllPX2liSThNOTZpVWttalkxaVRZekplUFN1cjROUmllZkdncERHc1RhVjFjT01FVGpudg?oc=5"
-    },
-    {
-      "titolo": "DOC Prosecco: misure di adeguamento per il potenziale produttivo",
-      "sintesi": "Analisi e interventi tecnici sulle superfici vitate e sulla gestione del potenziale produttivo della denominazione per equilibrare l'offerta sul mercato.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "cia treviso",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnNYMFIxQkZtMmExMnJSU3NjWUdkZ1g3OEVGTmo1QzdTRUdnTzVIam9IRHVtZVVVSl9IcW05QTdoWVJHblctWXk1TmtHVHdsd3liQWw5anVMN3U0MGM4STV1QzdSLVBzU2RNRU1naHlOX3JoVmhyMTNFdjQyTEt0eHJzVkhiZw?oc=5"
-    },
-    {
-      "titolo": "Vendemmia 2026: avvio precoce e tenuta delle quotazioni del Prosecco",
-      "sintesi": "Stagione vendemmiale anticipata a metà agosto con riscontri commerciali positivi e stabilità delle vendite sui principali mercati internazionali.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "TrevisoToday",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0VaY2NKaEU1LWk4NkVya3hUQ002VGE3Q2hYZmo4a3BSMVJhUlgtSEpnRjAyVm84MzRqY1NlWG91eGFCOThBWm5pNVFYXzV5a0dVNzBoOE1oby1mU2RVY3hEbjhpYUtWUG51UVAyNWxUTTNPQTlidkFkR3dWLUIzNVplVXhBNU5EckU4ckNJb3pDOFNIMlFucjZqQ0NNeFU?oc=5"
-    },
-    {
-      "titolo": "Il vino veneto consolida il primato per produzione ed esportazioni",
-      "sintesi": "I bilanci di settore confermano il Veneto al vertice nazionale per volumi prodotti e fatturato estero, supportato dalla crescita della vendemmia.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "WineNews",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlpFRG4zRWlOVC11Wkd4RjVFVnduV1FRTzNzNmZKcDd5d2V5MXFFQmsxUDhzT3V2QXpPeVZhMVAxQ3FZSGhLY3ZXQ0xzVlhBbjhwOUZLLTgySjFzdUhLVEdaTmFpdUtaVm5Ja3BMMlZ6NDFrdFJhdk1rZzktWDRtdVR4Z1loM0hGMnllaDhwUTFUV2V0RXY3WFRrSXhOdjdyZUEwcEhiaWZheEJZY1JXQnEyM19KREgyN2E0UVpB?oc=5"
-    },
-    {
-      "titolo": "Mappatura dei vigneti veneti: dagli oltre 30.000 ettari di Prosecco alle micro-denominazioni",
-      "sintesi": "Fotografia statistica della superficie vitata regionale, evidenziando il divario tra grandi denominazioni di pianura e produzioni di collina più ridotte.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Corriere del Veneto",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQUlJDMGFoQ2tlWERUQnVDQjhwVHlwUVo2QndHeVBKY1lCQk5pNFBqdzZEbHZDMEIzbm40THhnZzdKV0V4M2hQTk9UZEVrMjFQanJUVTJCU1V6YTJKakZINXc0eGtoQWlZT0NLZ0RjcGxDMVhyaWdGbVl0MGVRNUdILUJnZFBNdFVrYlJnbFRmTmpqc18wT1hKU0dNXzhZYXkwWl9WZVBQM0d0OEoxNHBlaTdqbVJOaEpIbUJyOVZHQ0Q0RDMzWExjN2EwT1J3dk9LTm10Tm1VV2JpRjhCQWw4eVhtU0NvQ1hrSEdua1VISG5YM3NvUW9FM0RnYmpuMGFNVkY2WUZYeUhZZWdtQzRHcGJsSnZPMjNpdm93TzlneHFYUzEwME9ncHlOanNDZzjSAbQCQVVfeXFMUHdheXVlVWpfdkNaMnZrUHhTbVJiV2ZPd0plZlBzTWk4eGZ6cTc1Q0pybTBPMWhoMXpMaTljamlIS1ZRNldrT01wU0RqeU9fYmdLTVcyOWM2bFF1VWlUSDMxWkt3UFJUTU5Hcl9sTmNycXBIeEhjaUtLbC1mV0lGS1kwWnpuRHNBZUVwMksyekxrT1kxaXJ4eUdBSU9HTzZlOVg3TWJVSmRNczNIQWJIZGV5M2ZxdUFaSmtCa3JleFVZTUU2YmxxNzZRLW9wb2ZMNG5JQWlYRVJsNnlhaW5IZWczTlF6TmIwamFiRjBQc0hmWHZpdHRybzZvWGhzajBoVzkzTGxfcXFvS2hkN00wRl9nQ05yVVBqWHFvVkVYcTB0ZlJyV2tiMGE5NGp2cWFTWXhNT2w?oc=5"
-    },
-    {
-      "titolo": "Abusi edilizi sui vigneti del Prosecco: terreni confiscati e assegnati al Comune",
-      "sintesi": "Le violazioni normative sul territorio collinare portano all'esproprio di impianti vitati a tutela del vincolo paesaggistico locale.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "OggiTreviso",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHZWWFlGYmZPT0JRdVNhVDBHeVduSkUwMF9aTmdHVjgySHd2UlVyeTU3RXdUbkYxemY1UHJjTXRWZlVfN2t4ZkZBbkVlNGRyQ25KRFJKVk92c2cwTjRpM3UxcXZSZUh3a2RnR1dNNTZuZjNZbThCMVlhcXlob084U1BlY0o1dzM0bmtlWk13RWRYdWloemhOd3NXX0EzM1p6OEVsQ1QtTi1iWW1lcmZXWS1B?oc=5"
-    },
-    {
-      "titolo": "Tre Bicchieri 2027: 49 etichette venete al vertice qualitativo",
-      "sintesi": "La guida del Gambero Rosso premia le eccellenze enologiche della regione, premiando sia l'areale veronese sia le bollicine trevigiane.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Gambero Rosso",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWU4RHVDd0JiTWlRQnhucERzelBSM3IxNlNBaTZVaHZHWU8tQVlPTzB1T3Bjbzh5ZDA4QnhxT05sOHNIX1BCRFBMT2RBdVhLakgzQVRVRmpLcTRFYjlEakxlRE9wbVVFQzBmMUZnSmJhbXlwMTlWUlBlQkxtX2tTV3dBbE5sdlZrUFNGWVEtZHhqek5ST1o5ZlpB?oc=5"
-    },
-    {
-      "titolo": "Sostenibilità in vigneto: percorsi formativi per la gestione agroecologica",
-      "sintesi": "Iniziative dedicate alle pratiche agronomiche sostenibili, riduzione degli input chimici e miglioramento della biodiversità tra i filari.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "de-gustare",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hYjFYRjFEZk41WHh6ejdzQlk5Z0VxckFxMEM4b1YxWmU3eGlFQVExTWRJSjkwWDEtM1JZVnVIcllmbjhUd2Fpd01VTGZZcHNwN1dxTkNldUgyUlp5TDh3dnRGUGprcW1tX0JUcjZLcUtZVXUzeHRyNFZOYw?oc=5"
-    },
-    {
-      "titolo": "Progetto vitivinicolo diocesano a Villa Maggioni sui Colli Euganei",
-      "sintesi": "Avviato il recupero agronomico e viticolo di tenute storiche con consulenze enologiche di rilievo per valorizzare le produzioni locali.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Il Mattino di Padova",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3BHcnVXN0U5Z2Z1MVNPNjVTRnJTVWFkaFQ4NW5YeFJzNFJ1djFGRi1kX01sWjlFdVRlTm80QVZLLUY3eTJfMmxoV3NTUFk1UnU3YTNFLW0tVFlhQUE1R0FTLWhScTdiRUZwSlZ3ZlN5ZzBIVk9aQzlEQXo2c1hQQXBrMzZzaHZrYWJNOGkxSmd3U0xudHBBQVZzUWFHbUJUeFNhS0VUQ3owd1RzdGNiVjF0d2xna2xmQ1hBTFBxeHo0Y2JncWExZ213?oc=5"
-    },
-    {
-      "titolo": "Rilancio strategico del Consorzio Tutela Vini Colli Berici e Vicenza",
-      "sintesi": "Azioni di promozione territoriale e valorizzazione dei vitigni autoctoni per rafforzare l'identità vitivinicola dell'area berica.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Lavinium",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTZtQXJuc3k0anBDeDdualo0bnNhenQxZnBCbnQ3Yk51SmtycmtoeFVDM3NYN09mWC1Rdk9ZbHRzb19fRDFUMzlOSGhHbEdESVlKWXY3X1JnM0dMblhBdWxkTWMyTm5GeGI4U2hMNVRXdThQZmlZQmxmZTN2bjQtQ2owYlY3T2NiQkV6N3FfZzRQNG50c3R5cXltaks?oc=5"
-    },
-    {
-      "titolo": "Slow Wine 2027: censite le cantine virtuose del Veneto",
-      "sintesi": "La guida segnala le aziende vitivinicole regionali che si distinguono per rispetto del suolo, assenza di diserbo chimico e qualità nel bicchiere.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Slow Food",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42cWdDajN0TUZ3aV9YX0s3NkZyb3psQmxxcG54VGNrWWxLQ0l6Y2dzOS1mQWZvWWNkNmUzUDYzY1R1dHdBYjd2QmFuN2lWRkdHLWQ0WWtic3Y3ZFpDMDlNVGdmR2xZYjBBeWpsSw?oc=5"
-    },
-    {
-      "titolo": "Karvits: debutta la viticoltura eroica della Carnia con un nuovo vino frizzante",
-      "sintesi": "Nuovo progetto enologico sperimentale alle pendici dello Zoncolan, valorizzando la coltivazione della vite in contesti montani non convenzionali.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Messaggero Veneto",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlpuX21rVFlyY09JNGRseDZSZWF5TnhIZDVKYk5tS3RISmpJWXg1MVdNdG9OUTA1ZGZ5YzZ0eXZmcGE1a1AwOWRnbmUyV25hb3d1RHAwV05yREtQc09wRGtHZ0t3R2t2ZGpLbGxfbjQ2bWFNaEpnRm1JaGs4RzhhQnAzT19QQy1oNzNUcUdHcS1kX3BFUHlONnFnODhzN2JHZi1UUWFLZ1c1QUZBNEtFendJd0pDOFk?oc=5"
+      "fonte": "Affaritaliani",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVgwd3p5SzdDSnB6S01ubzl6SnpSb1psQkhMZXhTY2NlNE0zbUphWUZ3Ylo1RjNieWxHdEFYTnBtLTlydkc4ZDlIbnVDUnk5NHIwd3ZIb0djbGVQZE5VRU1sTll3Z3lkTUJfb1Zyam0zbzhMa1lDM2JRTkVIVXpXMkwyTzcySVRHdTdWYjNsNE50QVE4OWtncjhtTFU?oc=5",
+      "pubblicato_iso": "2026-12-21T10:00:30+00:00"
     }
   ],
   "ai_ok": true,
-  "stato_ai": "ok"
+  "stato_ai": "ok",
+  "modello_ai": "gemini-3.5-flash-lite",
+  "ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00"
 }

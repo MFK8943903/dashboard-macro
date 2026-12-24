@@ -1,80 +1,133 @@
 {
-  "aggiornato_alle": "2026-12-19T09:35:08.192471+00:00",
-  "aggiornato_roma": "19/12/2026 10:35",
+  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "aggiornato_roma": "24/12/2026 23:21",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "quadro_giornata": "1. Intesa tra Italia e Unione Europea sul Decreto Bollette: definito l'accordo per l'introduzione di un tetto al prezzo del gas, con l'obiettivo di ridurre fino a un quarto il costo dell'elettricità all'ingrosso, anche se i benefici strutturali e gli sconti in bolletta sono attesi a partire dal 2027. 2. Mercati energetici sotto forte tensione e volatilità: nei primi dieci mesi del 2026 l'Italia registra un PUN medio elevato a 154 €/MWh, mentre le quotazioni del gas subiscono oscillazioni rilevanti tra i picchi stagionali legati agli stoccaggi e recenti fasi di ripiegamento sotto gli 85 €/MWh al TTF di Amsterdam. 3. Pressioni sui costi invernali: famiglie e imprese affrontano livelli tariffari record per la stagione invernale, spingendo il dibattito politico e industriale sulla necessità di disaccoppiare stabilmente il prezzo dell'elettricità da quello del gas.",
   "notizie": [
     {
-      "titolo": "Accordo Italia-UE sul Decreto Bollette: verso il tetto al gas per ridurre il costo elettrico",
-      "sintesi": "Raggiunta l'intesa con Bruxelles per calmierare il prezzo dell'elettricità in Borsa con una riduzione stimata fino al 25% grazie al meccanismo di tetto sul gas.",
-      "categoria": "Prezzi PUN/PSV",
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Iperammortamento fino al 180%, il MIMIT chiarisce quando rientrano IA e magazzini automatici - Borsa Magazine",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Borsa Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSk11Y3ZHaGcydk5Wakg2MVl0Rkc1c2FPN3NFUUZkMVdvbE5IcVpfVWdFOE9qTFdhb0d2THUzZk82cGNYY1gxSXVSNV9ZWEU2c1VNUVNadXhsSHM3ckNPaGMwemZwNGd6SzRLRkJ3WFhQZU80OWwwSmdvbl9VWDdDQnRoLWd5Tk1SZ3FIcGNwVnpuWktZR0lUaWRNN2kxUTdOaUVyWF9KOGtsSjhWNGZkaA?oc=5",
+      "pubblicato_iso": "2026-12-24T12:50:00+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Decreto Bollette, via libera definitivo al tetto sul prezzo del gas. In vigore dal 1° gennaio - Associated Medias",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Associated Medias",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFUwUUE4Ync1d0Vldkd3dEZNcVlFQjlESWZkRjhpSXZvNy1PbkgyMm9HY1YxNll6Q3ROSHdrUW5keGFydTFSb0FWVUVLckc5QnNhZDRfYWhHMVVzTlpDbnJJWV84ejhjRThSVDJWWjZKU1RxRmZZaWlnUmxoNUZRY29KeGhSNlZDem05N1RoLTZpRmZQaXBjeDVxQnNnamxHSEs3UU1nMGRRakhOTzRwZDdNbUdUbTEyOHRlMDRwLXU?oc=5",
+      "pubblicato_iso": "2026-12-24T12:05:06+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Decreto Bollette bis è legge: luce più leggera solo con contratto variabile - Capitalist.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Capitalist.it",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xb0xaOUNZbG90RG5GNTA3d0NvaDVBdEtzYzVBdW5KN2ZqZFBWd3ZXd1FJZVJZTE5HdTF5STFhR1NzcHpHc1laUUNIb1hacjhOS1BYY1RETnZYckRRckFvdm9FWV9iWTFORW9rODM2RUM3dw?oc=5",
+      "pubblicato_iso": "2026-12-24T11:53:36+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Gas, scorte Ue sotto il 55%: cosa cambia per la bolletta nel 2027 - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RHMzc3dSN2o4NnFaRFZ6dlRfLXlmSXVaRjVSM1MzOW9NdWVmaTEwSFhQaWNaMHlVYl8yWEJUcFdGZS1GQy1tYVh3eDZwNkVWNjA1NDYtemdEelppV0FkOF9nR3VEaXFh?oc=5",
+      "pubblicato_iso": "2026-12-24T11:45:00+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Il decreto bollette bis è legge, tetto al gas per l’elettricità da gennaio - ADI - Agenzia delle Infrastrutture -",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ADI - Agenzia delle Infrastrutture -",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVE2LWF4MFdyRE53cDNlVXcxeDRYSFAtdUN4MnVYeV8ydXFrbHZWUzMwMnU4c0x0RXYtdU53azlDNDRYY1R4a2oyVWQydW1aUEZjcGJQQkdZRTdSSXlac0wwWXFSOFZRUU5tdDZUcXBWRnE3aHJwdGtYYTBVSHMxNUZSNWNSdXJodURaOHA0QVZYMmc0bXZLN2xmanhRa0doUWQxdDRHVnRwXzc5UlNQTEZR?oc=5",
+      "pubblicato_iso": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Energia, l’Italia diversifica ma il nodo rimane il prezzo: approvvigionamenti e nuove fonti al centro del dibattito - Zeroventiquattro.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Zeroventiquattro.it",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ0djYlRDTk5JRVFwWS1ral9JbmJ4OXNUVUhnb1NJYUlKU1B0S2hvaUU0X2hPdlU2NzBpQncyVmxuQmZHcVF2YjUycXpzSjJGeTBWcjJ3TzdwLXFYSVQ4SWNEMkd0TFlTNGZVMnZRN0NmSXVDSWpUbFI4NGZZYzZtNXRibzhFUWF1MV9GYXNocTRudWhfMzVILVdYR2VvbWducHQ1eEJRRXIwcUJURDBOWDNRTXBDa3ZIVXYwV1FRcFdMc0R4RWpWa1JrZS1XeHNtX0JEZEtXVHFKWjVmY2hQdmJ5enZEd0NvQmV2blJzZDJvOXMxTWFhMA?oc=5",
+      "pubblicato_iso": "2026-12-24T10:36:31+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Fotovoltaico, via libera a 361 MW - Batterie, autorizzati 257 MW - Staffetta Quotidiana",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Staffetta Quotidiana",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01a2RSQ3VqU2RVYTBTRXdldW5JblVpbzhtYzUwMzBuVElQM0p4a081ZEo5SXI4bzdWb2FQaGtaM1hqNmdjR25LTWdwYnJmd1Y2VXF3TWJoMHotZExBUUMxT0FENGJ2amF5MTZ2WXMxTkYzeEFKNVFMM0d4TQ?oc=5",
+      "pubblicato_iso": "2026-12-24T09:58:54+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Il gas costa come nel 2022, ma la bolletta è più cara del 46%: come è possibile e perchè succede - Businessonline.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Businessonline.it",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYlFyWlNxT2hoOHVBUmk4SVBsQXBoWG0wT25GdVpWY0tFam5vRjNXbUFOSzM0VjhPWHZ2TC16YV9rRlh2ekxONHlpLW9wVXlzSDA1c2c4S1ZJUWFrZ3B3LUZ5eHM4dFFEUVRuN09QUS1ZTkFVbDhxMVp1MHJ5R3BkV3VVWW5GeW94dENqdjJ1WmxmZUJENmtCV19iQXhqVTJGam9kQU1CNmh1dmEwd0ZtaWJjYmg3TjdubnRvUGN1NTVYQmNNNHppUmxUQmh4ZkZPT0hGcGNRaw?oc=5",
+      "pubblicato_iso": "2026-12-24T09:33:00+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "PSV gas del mercoledì 23/12/2026: 0,71106 €/Smc (-5,1%) |... - ComparaSemplice",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ComparaSemplice",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmtyQXc1SWFWUDFSZ0F6OVJQdlNDbnpLaW0xeU5iYkl3ZjlIb1o0aHFNNmh2SEVFUUg5cHoyZkRVdkR0WFczRGc3Uzk4YzJ5MGo0RDgtMXVjcUZNbWJxMURZVkFsYUxaSTVwUkVvUTlHOHNreWVFMlVSM0dPNjd2bE1JLUVBZDJLRkpfRzJzenlBY2RROGMxalhrb3dHQQ?oc=5",
+      "pubblicato_iso": "2026-12-24T08:30:36+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Transizione 5.0, i chiarimenti del Mimit - Eventi e News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Eventi e News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxa053ZHBLcDllQ1U0eXVkcERLNmltQVJJdDZ4RThKYWJYem9LVHl4cGZuNXZlcmpoVV92aFNiYTZTUUhjNmdOZzhlNDNkYWYwVU9ESUNTNkY5M1NucnFHdlFrc1k0UE1KSEloQ2NCQQ?oc=5",
+      "pubblicato_iso": "2026-12-24T08:30:00+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Prezzo del gas in lieve rialzo a 66,7 euro al Megawattora ad Amsterdam - Blasting News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Blasting News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUhCXzBJRHFEeXY0MUdwUzJrbWVfVnpsbWtDbUx0d2NvYTEzUWwwWmF6YjVKaHM4aHFJTjYyMnlSRmVoR3JBSldZcmszYk01VzhLQW9NQnZGMWRXa253ZlQteTNWZS1FWVNnWXZ3bVpBSGpJZHFqUThOd05uSXoxSzhDVFphaktRYUdHRm0ya0tpYTZ0cVdSREFHQkc2ODFDOVN1Q20tdUpPSm1UOGNIemFzMnlhNmtJN1FUOXpaSHZuTXhiWnpJetIBzgFBVV95cUxQcmV6UElsQWwxRzJuSlNESF8zblFOaVRUTnVvenhBYnpCWHZteFVNTmk0aHdTZ2ZxaW9Xa1hBZGZ3Ym5oS285U1k1ajVzVVlKSHFpTjdCbnFtQWRCSS03bVFBUEN0QWY4a1ZDYjF2elg3aFAxVlpBV3JZOEZ5ZGlfUG8wNjdPQi05WHpVdkR5MTY5TXhIbnNhQjU4NGFZMnFJLUpCUXR4Sk1INU8yM1FORlNiQmpnM0Q5azJzaU5ZelNDQXFERFNSbEVFNFljZw?oc=5",
+      "pubblicato_iso": "2026-12-24T08:02:50+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Manovra 2027, tutte le novità: dal tetto al prezzo del gas (per le bollette elettriche) ai contratti di lavoro a termine - Corriere della Sera",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORVJra3d0LXp2Zzd0RzgxLUVEM1pNX3ByS3k3UEN5SGpjNDVSTWJ2UlV0SmpRX1IzbjhKX09MMzIwaFFULVkwVkZFV1QwMzdCUzJTNlVIbVlYbldZc1NacHd4elAxRjNLMnoyeGVXYmNmU0hfdFBLQkdDaGdBU0Y3RGVuRnhUT2ctcm95NDFEZmQxWjNyVHVrU045bmN6aE5tNkhDckJBQ0FFbFNRT3MxTVRVNDNtQzVuUWhuSEk1TmxIbjNaQzlKb21Nd2dHb1dDTjIwZkdfZW1HTEpQNERSRnJta2ZZZXgyemVpY1FvYm1ZZGstTkQ0Y3hsdDVXWHBpX01ETlhBb3gwNzQwcElXSERsczlYTGtGYW0xVjdpMkYzVnZiMHo4LUpn0gGvAkFVX3lxTE9raWN4djRzZW0tSWZJRnlGRFd2aFhYQ01wMEZHbVpDeXZ3OUFoekx5N2R4X0lyX29ZTFc4SEE0RG5xMzJyOG1DcDg5eGNzbjdYb29Ld2JET09tbGI2T25pMVd3WVE5MzJzMmh1bHVpbmNNR05yeERVQ2ZsYThsODRzeFlORHZRSW81NkIxLXpaWUdpWHJTcUhxSlR3c0JOMG5CRjlqU2VfOVdENzd3QnkzbUZWckhYeEFFWE1xZ3NIUEJCYk1YWVhDcDVVV25KLXllQWdGOEdKUHhpWldPaUdtLVN6YWY1N3ZzWEM5OXQ3QkN2Mlo5dTBUMUJoN0FUVDVwTTBpMndSS1NkRHBNX05qNkxYZ2x0U0ZqQ2x1M0paX3dUOWlKMHpwR2Vyc3pFOA?oc=5"
-    },
-    {
-      "titolo": "Decreto Bollette e tetto al gas: applicazione e decorrenza degli sconti dal 2027",
-      "sintesi": "Il nuovo provvedimento fissa i criteri per il contenimento dei prezzi del gas, ma gli effetti economici diretti per i consumatori finali scatteranno a regime solo a partire dal 2027.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Sky TG24",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmdSWkNORGgyMFRFRU9EWVlWcWd3NUI1aWc3elBJMS04elFnbzRXTGd6RHlLdzY3OXJ6Vkladm53Vi1UZVdaLVBTNEhQM2tvTkhDTFNlTDh2Y3Etdkl6dHExdVpqcXNWUmNJUjN6RHMybmphNjhNaU5DSmVkRHVfR3hxYV8xTWw5OHJIZWVn?oc=5"
-    },
-    {
-      "titolo": "PUN medio a 154 €/MWh nel 2026: Italia ai vertici dei costi elettrici europei",
-      "sintesi": "Nei primi dieci mesi del 2026 il Prezzo Unico Nazionale si è attestato a 154 €/MWh, confermando l'Italia tra i mercati più onerosi nell'Unione Europea per l'energia elettrica.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Rinnovabili",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFpsQUZyTDdQZzNaRjRVZ3ducENSMmd5c1ZILXFidFBmS3VCalB6LW0wOXNTUnJSeDE2ZW5IWFlMdVNYSUFLSGpqNS04dE9jT195RlkwV1JKcnZaNUpSNEJBWnVBU2dOTnZnMzRXWk9uNjk1NWUyZldkbEdrQ0RmME5PeGdOTlk?oc=5"
-    },
-    {
-      "titolo": "Gas TTF ad Amsterdam in flessione sotto gli 85 €/MWh",
-      "sintesi": "Decisa correzione al ribasso per l'indice di riferimento europeo del gas ad Amsterdam, sceso sotto quota 85 €/MWh grazie alle prospettive di incremento delle forniture.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Borsa Italiana",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVW9EZzAtN0FmOEVYOUFYYWdOdTBranNiTHYzLUUxRDNNbEhFS1VmVExaTXpiY1ZGcExMT2VyZ1dyS0JlTWNSbENSMlBseDhldDdtYXVjaUtoYnBBb0VpY2NNMXBRc05PTGc4a2tOYWxpNF9ScmtFSnRNN1JzS3c3VldPQzR2WW81Q29vQjIycmtfMGpVa2VXMEMxTWp4cjY1b0l2XzFYRWNKWHkydlplM3h1MG5VT05HOUdWWEtYQXN5ZFhmNUQtU3lIaGVNZi1Rb0VYLUdTaDFkMllHb0k0YldSZFJLbWJIemhYUUJoVmhNSU96T3EyalpjcE0?oc=5"
-    },
-    {
-      "titolo": "GME registra un calo sull'indice nazionale del prezzo del gas",
-      "sintesi": "Il Gestore dei Mercati Energetici evidenzia una fase ribassista per l'indice di scambio del gas naturale in Italia, allineandosi alle dinamiche dei mercati all'ingrosso.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS2wtbDlFWHZETWpnY28xVlFZeFZkWGNRandVU2VVXzg4WFo4TmhNWHdyY2FKX2hacHR4a1VaN05kcms5R3B3OEowbXhuNTk0Zng5VVRKNFBwNzlmbGtNVlRPclFyZHV2Q3B3ZUdCQjcwX29zYXpDM2pIdDBnaTk0eDcxTjZEazVIZGNyU2gxVktmUHA1MW5TRm1tbkdJS1V6ZEZRaHpUVGZEdXBHTF9uLTdVWFdOaGpoeVJZdzk2NXJLR3dUVm5BTjJmYTlqN2lsT2g1WU1SZ1AxcS0z?oc=5"
-    },
-    {
-      "titolo": "PUN e PSV a metà dicembre: andamento volatile delle tariffe di luce e gas",
-      "sintesi": "Le rilevazioni giornaliere dei mercati energetici mostrano repentini cambi di direzione tra ribassi e rimbalzi a ridosso della seconda metà di dicembre.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Abbassalebollette.it",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOHZXMHU3RlJGd2lDeHJTaWdlSHpnQUl6UjlfcGVwLTV1VVpIVU9BTFZiMU11S2tjSHhFYTY3NFVlbVZBOGJ1SHFQbWh3UHhNVV9nbkhZdXFTY0NrU3ZiOHJoZXBrTnpmLVgzY1hxZ1ZkVkpyY3hfRnktSDN4YWVsbHRHd2plQW5GaW4yMng5bGhyMlJIcVJOY3dnd3VjbFlnOUJsMmYwNXNEV0VTanJhWXVB?oc=5"
-    },
-    {
-      "titolo": "Rincari su luce e gas mettono sotto pressione i bilanci invernali",
-      "sintesi": "L'inverno in corso segna livelli particolarmente elevati per i costi di riscaldamento ed elettricità, mantenendo alta la spesa energetica di famiglie e imprese.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQRzQxYnY1dDMta1B6bGpHWnBVZzBmeUZ4R0ZhRThUYkZXTXZ1UHBCeEQ2YTBXc3F1Q1lwVUZxNGpJcWRkaW8wSEMzSkxXRmF1UDdZTEJSX3h6dDA3X2dtN0VYLVAtS1ZiNnpwMHl5UVFiV2QwWmZMU0c2QmF2enduSmpiUUZ0dVB0aVF5UXpRQnBQeHZSTzVXb05rMmxVWGF6Mnc2OGZSUXdNSjBlSDc2UHg4TC1NLVk5eXN5ZldXRmJSWmU3N29maUxGcmlwbzFYa3BMejJhZTQtczBIeWRkc25kb3hyVmxHdncyVl9QQnlWNUJ6eVRYLXdEZjZDdTRhNWpyYzc4TGRhNnJ2eEk4MkduWG5WVWZDUkJhUkNXRlZwVmVNZDV3OF9iNzFiZlhydUFiODU1ZHpKdjjSAcACQVVfeXFMTmxfdEdTTHkxZjZ1OXhnbGJoeFlTX3JPU19rMElrMENOREI2X2JkLU9EVVdlQWhvUHJaWDh0WWxZVVB2a3pkbExxWlRkZWxKdjZBWjdTdjVqT1NWeDNiYWJpYnRvLTcwZDhDMzRoSkJBZUZYdzZYek9JZlhLdjBqdDdwT2VXY1I2c1NmNnB3TExzSmE1eEJOZFFYcERDWFRTemtKWUJ3aVpnNnlvcThGZG9HT212S3c0c202ZTh4TXRobFE1eFNZMS1JWDVvTkl1VkpKcFIwRW1acEw3TmtFUmJUQUtzblExOFRaam54UmFoVEVHZy1DcGZoWUZTelJ4bm16MXM5QWRUcVdwQ0hISEpiR3hvMVhBVk9QemowTkRNLVlkSGlKeEt5ZFA3RThOdTZSenBuX0FHNGk4LUNaNmE?oc=5"
-    },
-    {
-      "titolo": "Proposta di disaccoppiamento tra prezzo del kilowattora e quotazioni del gas",
-      "sintesi": "Ritorna centrale la richiesta di separare la formazione del prezzo elettrico dal marginale del gas per valorizzare l'apporto delle fonti rinnovabili a basso costo marginale.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Corriere Brescia",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQzh0bGV3azNYbXJRcW1QMHVndzc0cW9aUXlhRUN5SF9uanBoenc3WWcwZk42YXZ5WndlVzh0dl9hbjl4WDMtMkNwekpyNXQzSTZfbzVWaVU5VzJRYUhkS25KbThHYUFoUWdvYl9FWGJ1VHBZdTg1U1RELWlSSFh5LVZCVS1oYTlZZjJibnJYMXNjaXphSzFTRWthRXN4VXo1UXIzZEJHWkVaMTdZeElwSkRlUEcwcWtfYWdxUGtwVHNob2RuNFhWZnJjNnB0SGJGdmN3YTNMd3NBaFJQMEhNTVRGYllWUWlTekFnSTA1OUFHYURfVXJ6a0xKMWF2NzBmaGdDYVJkam1XUU9yNkN5ZEVXZGJ0WWo1b2hURUdNWWw0NE9fNmhTbF94Ym9Yb2tObTBIMjlpM2dUaEpuX05aWEtR0gHHAkFVX3lxTFBHRWVsX0pCUk1zaHVfdkNTYWFDYmlBbmxJYkFpZWtFeWFoR0lCOF9rTzFsM2ZKbHZsRGczbTNSVURYS1A3U0ZOSXpoSHpUQ2hOVTdGWl9XVHBKTi16T3Y4WXkxQU5HXzVRd3VMSVl5ejlNNFV1Vkc0ZU1JSl9scjVUS2hpS25vdGxobWdjazNMOEZ0WUNYd2JTemwyS19EdlZFb1JYb21ObHBZd1VCUEtpZXZoQ3l4dU13UWxqUFQyTTk0ZnB0UURsS0lBc3FEMzVqN19VOTVFLVNTUDF2dnJqdzZtLWQyRko0ZnoxSTVGUGpCOVZURG9SaFFJY0FGaWxRZWFNRjNONUw2RU0xNDJuVVpaWGRqX2tVeWVoXzYzSFY2U0ttcy0zZnBsQWdESDNoNnExNXBLcGtWT1E3cDFkTkI0X3k2QQ?oc=5"
-    },
-    {
-      "titolo": "Analisi sull'impatto reale del tetto al prezzo del gas per l'utenza finale",
-      "sintesi": "Studi di settore valutano la portata delle misure governative, evidenziando come i risparmi tangibili per gli utenti finali rischino di essere marginali nel breve periodo.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ECCO think tank",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XSE9DWDVfbXdFUFllYzQ0bzJNV0J6YnlJblRkWHpmQWloSTdRdm0xWWw4R0ZsS1N0dUVnLWl3T3lWcG51RmY2aU1ramRkR3NDRmVQRUZtZ2NvOVU3VjZuUVVQcTVaNnpUeXM3bE1sMWJfRU1vSVNSRA?oc=5"
-    },
-    {
-      "titolo": "Stoccaggi gas e tensioni di mercato: i fattori che sostengono i prezzi",
-      "sintesi": "Nonostante i livelli soddisfacenti delle riserve invernali, le dinamiche di importazione e le incertezze geopolitiche mantengono elevata la pressione sulle quotazioni del gas.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Geopop",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2RmTUZVQm1udEMxX05VU0dEdTlzQmJ0dm1BRUVWYnRSS0xYQmlYUnhkZjdHVnZnNV9JVWpvWG9STno2LTdYX3dvX3J3SGhSWlpBTmx2ZjQ5YkF0OE5QUkIyR3AxeUIwc3pBNnd1RGQ2SGtRdlQtLU5LNnFKNld2cVhxMTRPbmV3NjE0cWpqYTBIUmg4X1hVU3lsRFpCZXFuT09xTkFqU2dDVEc4OFJWczhMdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVZNRGpQa1plODJMR2EtZ293Q1F0NXdnY3BTNzV3RWZBNmo1LU5jU090WDh0SnFyT2JCMTNJdEZZTWFYbTkxWXVxdl9kOW5FUXBJN3UwRUVVRjdqTVNraXpSeUdRVHFWdm1vckVTcjJ3dk80amtjZ1VfN3M5SW1taWY4N0Fic0FEOFd6eXdPSWVNTjdvd0M0b1gzTm52bnhTSlZnWkJiM3p0U1A3b3BJaXRyYmp2QXcwUnVpY0JBOU1CRk50UVZ6MkQ4QUo2X25k0gHWAUFVX3lxTFA5RklZY3hKcXhrVkxFVTRIclU5RVpmUS04M0FjbDRSZHFTSXRFeXpPTUVTRDgtZHdmMVhqODdFSUo1UUZUUzVNSjFfWEhOcmo3dE9tRk9Md3llYzM1UC1MQWFHWHBnakhXSlpuWTQ1ZGlWczRJRlQxYWswcHM1RHZ1YVQtU1hvWmdieGpLd0tPQ040eUVERjIwa3FfYnIzOUdGc09GV3VjTE1FdDlXRDZodTFidWg0MTQtS1JEUW5FV3JJaDhrM0htV29QVEI1TFlnbDQ0eEE?oc=5",
+      "pubblicato_iso": "2026-12-24T05:57:00+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok"
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: quota giornaliera esaurita; gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
+  "ai_aggiornato_alle": "2026-12-19T09:35:08.192471+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00",
+  "solo_rss": true
 }

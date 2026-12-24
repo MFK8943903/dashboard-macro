@@ -1,94 +1,124 @@
 {
-  "aggiornato_alle": "2026-12-19T09:35:08.192471+00:00",
-  "aggiornato_roma": "19/12/2026 10:35",
+  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "aggiornato_roma": "24/12/2026 23:21",
   "tema": "Intelligenza Artificiale",
-  "quadro_giornata": "1. Google espande l'ecosistema AI annunciando Gemini Helium ad alta efficienza, il modello vocale Gemini Live Duplex 1 e Titanium per la sicurezza informatica, integrando anche modelli rivali nelle soluzioni enterprise. 2. Anthropic catalizza la scena economica e mediatica con l'IPO record al Nasdaq, l'elezione di Dario Amodei a Persona dell'Anno di Time e una rinnovata cautela sulle release dei modelli di frontiera. 3. Si intensifica la tensione normativa e di sicurezza nazionale, scandita dalla causa legale intentata da quattro Stati USA contro i colossi dell'IA e dalle collaborazioni di intelligence tra agenzie governative e laboratori.",
+  "solo_rss": false,
+  "quadro_giornata": "1. Governance e sicurezza al centro: Sam Altman propone la creazione di un'agenzia federale dedicata all'AI negli Stati Uniti, l'India valuta controlli pre-rilascio e Anthropic impone nuove severe linee guida di contenimento della ricerca. 2. Espansione dei modelli e integrazioni applicative: Microsoft arricchisce Copilot e Foundry con i più recenti modelli GPT e Claude, mentre strumenti come Google Messaggi, la to-do app Things e l'agente Devin estendono le capacità di automazione su dispositivi mobile e desktop. 3. Dinamiche di mercato e cybersecurity: Mentre Kimi K3.2 Flash scatena una nuova guerra al ribasso sui prezzi delle API e Intel guadagna terreno su Nvidia in Cina, l'aumento vertiginoso degli attacchi cyber guidati da AI spinge acquisizioni strategiche come quella di Terra Security da parte di Palo Alto Networks.",
   "notizie": [
     {
-      "titolo": "Google lancia Gemini Helium: benchmark, costi ridotti e maggiore efficienza",
-      "sintesi": "Google introduce Gemini Helium per sostituire la precedente generazione Hydrogen, offrendo una marcata riduzione nell'uso di token e prestazioni superiori a costi più competitivi.",
-      "categoria": "Modelli & Release",
-      "fonte": "AI4Business",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3F0dzc5Y1Y2ZTluNjJuQWpaNVdIanptdDFyYk1kaVltdzlhY1lrUDlHbEdONXR4VC1IRkp0c04yM1NNZ0tfTDNRX2lGN2Q0ZHFQNlQ3Z3o1U29BNjFxZDltbThsUndiSXFodjZYdzBWN3Uya3I0RGhDUW9PdVVEenYyc2VBNkpZN2pveVRNZmNUbmdHdUljTzZBVjJvU1V2MDc1U0lxU3BMOU9uOXp6WnVJTXFLSmVZUVBaOQ?oc=5"
-    },
-    {
-      "titolo": "Anthropic prepara l'IPO record sul Nasdaq con valutazione fino a 1.400 miliardi",
-      "sintesi": "La società dietro Claude pianifica lo sbarco a Wall Street con una quotazione storica, applicando restrizioni sull'accesso al capitale per gli investitori cinesi.",
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "L'India valuta l'introduzione di test obbligatori prima del rilascio dei modelli AI",
+      "sintesi": "Il governo indiano sta consultando il settore per stabilire se i modelli di frontiera debbano superare verifiche di sicurezza preventive prima della distribuzione pubblica.",
       "categoria": "AI Act & Business",
-      "fonte": "Borsa Italiana",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNGc2OEs4WFlBUlFJYXZrQTlieE9KbVlnX2M2d1Q2N0JTSWxZLXVJWFVveGE5WEU0YzJfbnd3UmZKUHE4eTIyRjFYSUQtV2hjNjlrQVhSdzZzcWo1QUpVblZIcWE1NlZrYVgteHhBV0R6bzk0cVZNRTdobS1HaTZGZkxhaWhrc1E4cnJILU93aXdYbUNkN20yLWVfV0puVWJQWXZCNlpWcHpDb2FsdjZudE5GUURvTi1wYkdnc0Y3OURtdDd3eS1hWkI2elhYOXM2V3BHMnVJWk5XcHY1VHIwdXh4V3UzU2REOGNmemJNeVRJS1llOHUwckdVN2NQc044YnNIN1JMNzhTM2h3WEIwVTVhWVJySTY2dFB3Zkhnaw?oc=5"
+      "fonte": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
+      "pubblicato_iso": "2026-12-24T16:31:28+00:00"
     },
     {
-      "titolo": "Quattro stati USA promuovono causa contro OpenAI, Anthropic, Google e Meta",
-      "sintesi": "I procuratori generali di quattro Stati americani hanno avviato un'azione giudiziaria congiunta contro i principali operatori tech per bloccare i rischi legati all'IA avanzata.",
-      "categoria": "AI Act & Business",
-      "fonte": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX25jUXcteDdwbzVrelNGSlFyTGhBcElZcXlTRFE3WlR0Q3dXQms4cjJxbjB0c0hqaVdJWDdqTXhUV0t1WWVaQndGT2YxdzJOTWVXRE0xTF9UVmFjZTdrcGtkM1d0cUdoX3o3OTVnY2NpeVpaa2hZM1JfZjU0ZE52RkR3?oc=5"
-    },
-    {
-      "titolo": "Google svela Gemini Titanium: l'IA che scova vulnerabilità informatiche",
-      "sintesi": "Pensato per la cybersicurezza difensiva, Gemini Titanium ha già permesso di identificare e mitigare oltre 100 falle critiche nei sistemi software.",
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "L'applicazione di produttività Things si integra con ChatGPT e Claude",
+      "sintesi": "La nota app di gestione attività Things introduce il supporto diretto agli assistenti di OpenAI e Anthropic per organizzare task e flussi di lavoro tramite linguaggio naturale.",
       "categoria": "Strumenti & App",
-      "fonte": "TuttoAndroid",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjdMM3pZNlh2bXZHQW4zbHo4clBrVzdDa1V5ZWVhQmVSUURrN3F0WXNWbGdLWmljZjR6bTNTMnhlOThhb2thc2hSanpVSmZiZ0N4aDN4WDNfS0Z3dHVSNGpOSTlhWjNFVWdKZjluSk94NkJ6ZTlieUNXa0RWZTc3QUdOc0MwTHBfdzNSM08yWmYteFpUNW9kRzdRSHJGWHdYcTU3bVlGTkplMTJ2NDR2RWg2XzZRUld0?oc=5"
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "pubblicato_iso": "2026-12-24T15:00:00+00:00"
     },
     {
-      "titolo": "OpenAI e Anthropic rilanciano con GPT-6 e Claude Opus 5.5",
-      "sintesi": "Le due aziende accelerano lo sviluppo tecnologico presentando architetture di nuova generazione con capacità di ragionamento e automazione avanzata.",
-      "categoria": "Modelli & Release",
-      "fonte": "la Repubblica",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUdIcm4tSGZrcW5oY3BnYS1JOVE1ekEtZEk4QnlwMnN1dXZ4T255ZHYyWVkyazNaR1dKVi1TZXhyTlFwZnVpdHpQclN5a1ljWHJmd1lBa29lcmJxLUVUZmFSZ1F5eVVJckphU1V6cDJsYlEzY1JYZ0hqWklsRENyY0RGYWhNaVhmZ00yaGlUZGF2a3VjcUxZaldZb09NRzQ5VXRTTTFURGN4Nks1OEZQR0tqN0Vaa28?oc=5"
-    },
-    {
-      "titolo": "Anthropic rinvia il nuovo modello per condurre verifiche di sicurezza",
-      "sintesi": "La società adotta una moratoria precauzionale prima del rilascio per valutare i rischi sistemici e i comportamenti non pienamente prevedibili del modello.",
-      "categoria": "Modelli & Release",
-      "fonte": "Il Post",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWGN0OU1VbjVIM29fMnEwSXI4M2dtUDJwc1pKTWtXZWJZV3ZielpmWksxNEdqcFhZWUtKX0hCRGhRTHR6Y3NJano2SWJ6VWxyak5nWHhIZk9Vbzl6YXRmTHQxU2YxTVhvdWdoRUh1T1k2ZDdpcUp5UExwMjJ1azdLV2ZnRE4ybEU?oc=5"
-    },
-    {
-      "titolo": "Google presenta Gemini Live Duplex 1 per interazioni vocali naturali",
-      "sintesi": "Annunciata la nuova interfaccia vocale basata su Gemini, pensata per dialoghi fluidi a bassa latenza e gestione autonoma delle richieste complesse.",
-      "categoria": "Modelli & Release",
-      "fonte": "MRW.it",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEhvUTlFMUJHb1BOd1BfZEVwRkotTnB2QkplTjV3OFFBYW5kTWxBQmF4WlR3eUJGQ1pZdl91ZENCTVl2c0pSX05aMmVFcHhyOThxN1FwTl92OWlLcGxrOTlyTkxxellYU09RYmNqc2w5Q2dEMzkwcjBQRlQwTDB5NmpndEhEOHM?oc=5"
-    },
-    {
-      "titolo": "Gemini Agent entra nei processi aziendali e integra i modelli di OpenAI e Claude",
-      "sintesi": "Google Workspace apre a un approccio multi-modello per le imprese, consentendo agli agenti Gemini di orchestrare flussi di lavoro interoperabili con soluzioni terze.",
-      "categoria": "Strumenti & App",
-      "fonte": "HDblog.it",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORk1HSWxhNG5FQzVGSEt2dThVc0N1dTNjVFFseC0zcXlpRHFmNlMtNlVFZ3pIbDVjeGZCdm15eEowREEyZmJJUnpSOTJxdV96b3VIa0dPdGVNUTdicl9GbGxGeUxrTkE0a0p4RUlGal9KZXNUS2tQYWZtQ3hlblBYN3lmYnZ6OHlYYXF0Tw?oc=5"
-    },
-    {
-      "titolo": "Time nomina Dario Amodei Persona dell'Anno per la leadership su Claude",
-      "sintesi": "Il fondatore di Anthropic ottiene il riconoscimento del celebre magazine per il ruolo guida nello sviluppo dei modelli frontier unito all'attenzione etica.",
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Anthropic stabilisce restrizioni interne per la sicurezza nella ricerca AI",
+      "sintesi": "Anthropic introduce protocolli e limiti stringenti per i propri team di ricerca, volti a prevenire rischi esistenziali e la perdita di controllo sui sistemi avanzati.",
       "categoria": "AI Act & Business",
       "fonte": "ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1GVFFjYWdFYVlJc2JwcFRGSWxJSVVRTF81Y09uUzV3M21meDBscWFXTEM5SlYyV2htTHJFc3FsS2hueUI3YTU2RUNtc1ByamhCbkFJdE5GUVJFbzRmOGFNVTRQZV9MaEZVTkFOMkRZd1ctdVlkTl9IV2R5ZmwzaGFaMDNCT29oTnRvNXRsd3VIaFJiODl6eXZhY3pvam13bzF1TXh5MmM1aDhQV3IwVUZ1TWF6SlZCSHhYQ3lUclZLVm9qcWdBbFNLamQ1eWphS1VmTDZjd05OVnY3ekZxMNIB5gFBVV95cUxNT05sUDBTUEFuRUtWM1h4c1JzT05pWVA4NmJKWDBIT2l5QmZQYWE4c0NvdUlDaEpILWFGaWpNYW02ajlGZ3kxYTNWTVBZUVNhUE9mX0VnUGNxZmctUWItQ1lEVlkzTG5LTG5rS2lleGdyZEZVTEV4MkZLTzQtZnZzeXFjNEJxd25DMFo2RDFLRVFXaTk1dG5vZzNhUU5Jd1VQcFhEWXNNUmFHdDdvOUVmQW5WcXRIMEhHYkZNZHBaWFltdUQtQXFxc0JpV2pwZU5laDBUMVVmeDZLSVY5enVNV3gxVkp3dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcnBPb2t3THgzY1dXblVaWEZfSlBRUVF2UzJBTXRtUGtQNExSZ1VULTA4bHg3bEozSzBIT0c5dDZvdHQ0QW12eDRFY0J4UWYtdmdWTzBob0lzXzNpcVhxQmM4d2g1aWhVNlRQTFdjQl9YSTF0ZDdVUWlqYU5oLU9DenBCSzQ4aXRicXZ0MFBCcFZFaHF4RWJzLVFwM241ZjE4STFEU0FlU09qZUhOTWRDUlowYmhHNzlOTk8xblNnVkVsRU9XWHdrR3ZIWnpWRU1idTV2SnNsb1Vqd3JGZHZLVkZwakowSWl2OTJzbGZDRmpUX0x2R1RZV2l3VmRKakVmQWtQcjN3SWtOWTdJS2JLV3lySDFVZ9IBmwJBVV95cUxOODhhdzl5QUNGSWpaTmtCdlVZM2NkT3RRLVJXYTd1MUJuYkRaZ0FWcEJ3MXVjN1k3Ym5teGhGbXRtcC1QVVRZb3hBZFJnb2RIUDlRMHBKbllJbGxOTU00ZkdDNlNhemVYV1dINlRHekF5bWM2NF9KSzJTTWNmVUltMnFSR2RhenJGblB5TjhUaFFybE11bXR2Szh6ZlVsM25aZVNiQ1EtbFVhUnpYczB6OFRfVUxJTzVQS0xXNVNkd0dWYzhaRjJBX3drcEZ5VG9zTFBFQ21lTnIxdk1jRmxiSGhJQ0hkVUdtQlp3NDZFMzZfUXpVR3dZQlRfd1pVbzk3emJ3VFZQMGNJLWJtSXg4TzVNQlNQNzJtVG5n?oc=5",
+      "pubblicato_iso": "2026-12-24T10:13:00+00:00"
     },
     {
-      "titolo": "Claude Artifacts arriva su computer per creare app desktop personalizzate",
-      "sintesi": "Anthropic aggiorna la funzionalità Artifacts, consentendo agli utenti di generare ed eseguire applicazioni e widget direttamente su macOS e PC Windows.",
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Microsoft integra GPT-Ada, GPT-6.3 Astra e Claude 5.6 su Copilot e Foundry",
+      "sintesi": "Ampliamento strategico dell'ecosistema Microsoft che rende disponibili i modelli di punta di OpenAI e Anthropic sia per gli utenti Copilot sia per gli sviluppatori enterprise.",
+      "categoria": "Modelli & Release",
+      "fonte": "HDblog.it",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2taTWtnYTdCclJBWmtUT0tKRTZDczhlU2FYbWNZSXVlUWs4Wm9OUVFTaXhnLWh0WjI5c0RyWjczSE1jeWhkRFpjOUwtZ0xzc3dHRF9wcEk5VDQ0WGhIT3pMYkNIMm1oNkU1VjBBQ0x5MGZTTWVxbVZYMGZqR1ZsdlBVMHRPNW5lU3RtNmloVHU4NDl3VWlaSHhfdkh0QWFR?oc=5",
+      "pubblicato_iso": "2026-12-24T06:45:00+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Sam Altman propone una nuova agenzia federale USA per la sicurezza dell'AI",
+      "sintesi": "Il CEO di OpenAI richiede un intervento diretto di regolamentazione federale, sostenendo che la gestione dei rischi legati all'AI eccede le capacità di autoregolamentazione dei privati.",
+      "categoria": "AI Act & Business",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "pubblicato_iso": "2026-12-23T22:19:38+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Gemini si integra in modo più profondo nell'app Google Messaggi",
+      "sintesi": "Google avvia il rilascio di funzionalità avanzate di Gemini per assistere l'utente direttamente nelle conversazioni SMS/RCS, al momento limitate a un gruppo selezionato di utenti.",
       "categoria": "Strumenti & App",
-      "fonte": "Fastweb",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb25ZcDh2S0ZhanVxelBhMTJwVVVFcC1kVG5taUFOOGpBU1p2QkRXcU9qcHVlVUNZUlJmYllNamYwWmpseVNrRDU4a3pqY2R2c0QwdlZCTFhNS3Fxa0tMa2FrdDVfaW1hbDJFemMzQ3ZfNjY3eVZHWVFrSGRfd1VqaFJGd1RGRXUzaWEyRW1fNk0yT0RyZ1NQMEJaUlhSRk5tT2FwMmE0a0owRXExTmdfYTAxcFhqRXNuQ0FRTUI5XzBBRDYwTXFhVDZyajBidw?oc=5"
+      "fonte": "TuttoAndroid",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFpTSE80a3ZOVWxTRi1qRURFU29KVlNEbFp0ejdBSXBsenY4c0h3SkJCX2U0Q2JGUmpfaGs1OE83bHlvc0ViQzBzd0FubGNXNm9ST2hLOFJTQzgySzRMb1V6cDJ2LWp0OVRVQ1l3ZDBXZDYwU3hKWnByQzdEOXNhaGtDYy0xRk92dVdtWmlvVG01MWpjd3lIS0NnWVl2MFlRZHRlRTdMdlE?oc=5",
+      "pubblicato_iso": "2026-12-23T18:21:15+00:00"
     },
     {
-      "titolo": "La CIA avvia lo scambio di intelligence riservata con i principali laboratori di IA",
-      "sintesi": "L'agenzia statunitense collabora formalmente con OpenAI, Anthropic, Google, Meta e xAI per monitorare minacce cibernetiche ed equilibri tecnologici strategici.",
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Palo Alto Networks acquisisce Terra Security contro le minacce AI",
+      "sintesi": "Operazione volta a rafforzare la suite di cybersicurezza aziendale per contrastare attacchi automatizzati e vettori di minaccia potenziati dall'intelligenza artificiale.",
       "categoria": "AI Act & Business",
-      "fonte": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkVuY2ZfeUVNUkdDS1JUMEhMWDdUOGkyeEZtQmxYRVhzWTJ1aFdNVDZPQ0FpZGsyZWszNm4tTDRxYVBfTFFxcXhyN3pmN0hzRFo0OUVTMURNUE80ck5Fb2l4aDVGVEJrUlo5MFdYZENRMjRZNnFVcWlWZmhMNVhLZk5mblFaVnJ2eTZ1ZTZHQklxRmZ2ZVJQcnpWNjhPNVdUMDVSSWkzU0FHQXky?oc=5"
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubblicato_iso": "2026-12-23T18:12:10+00:00"
     },
     {
-      "titolo": "OpenAI e Anthropic sollecitano nuove regole vincolanti per l'IA superintelligente",
-      "sintesi": "I due colossi del settore chiedono ai regolatori internazionali la definizione di parametri legali stringenti per gestire la sicurezza dei futuri sistemi autonomi di frontiera.",
+      "id_fonte": 14,
+      "importante": false,
+      "titolo": "Kimi K3.2 Flash riaccende la guerra dei prezzi nel mercato dei modelli AI",
+      "sintesi": "Il rilascio del modello ad alta efficienza K3.2 Flash scatena una nuova e aggressiva competizione tariffaria tra i provider di LLM.",
+      "categoria": "Modelli & Release",
+      "fonte": "entARABI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5",
+      "pubblicato_iso": "2026-12-23T17:31:29+00:00"
+    },
+    {
+      "id_fonte": 15,
+      "importante": false,
+      "titolo": "Cloudflare registra un incremento del 3.000% negli incidenti cyber legati all'AI",
+      "sintesi": "I dati di fine anno mostrano un'impennata nelle richieste di intervento d'emergenza causata dalla proliferazione di tecniche di hacking automatizzate via AI.",
       "categoria": "AI Act & Business",
-      "fonte": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE5lMlU5Z3JDYndtZFV0S1o3b0Q5V3lEMFR6di15TzdYSmtKenZCdnhfMmhwZ2RSTmpWdS1FNElZX3BLUlhwUWFKZ2V0ZG5nTk9qemtaTzdRWTJackpuTDdQNzhrYjFEdjlXMWNVdnAxTXpRMXZnWEZUZUI2d19QUWZ0eGhsNWthQmNVVEp2LUNLanpSYWdacUVJVHFfZXdCTkE?oc=5"
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubblicato_iso": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "id_fonte": 20,
+      "importante": false,
+      "titolo": "Intel ottiene commesse chiave per chip AI in Cina approfittando del rallentamento di Nvidia",
+      "sintesi": "Intel sigla importanti accordi per la fornitura di acceleratori AI sul mercato cinese, colmando il vuoto lasciato dai vincoli commerciali imposti a Nvidia.",
+      "categoria": "Hardware & Chip",
+      "fonte": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "pubblicato_iso": "2026-12-23T04:34:53+00:00"
+    },
+    {
+      "id_fonte": 28,
+      "importante": false,
+      "titolo": "Cognition rilascia l'agente di sviluppo software Devin su iPhone e iPad",
+      "sintesi": "L'ambiente operativo per la programmazione autonoma Devin diventa accessibile in mobilità, consentendo la gestione e revisione del codice direttamente da dispositivi iOS.",
+      "categoria": "Strumenti & App",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubblicato_iso": "2026-12-22T16:41:50+00:00"
     }
   ],
   "ai_ok": true,
-  "stato_ai": "ok"
+  "stato_ai": "ok",
+  "modello_ai": "gemini-3.8-flash",
+  "ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00"
 }

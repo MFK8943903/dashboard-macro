@@ -1,94 +1,133 @@
 {
-  "aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
-  "aggiornato_roma": "19/12/2026 23:05",
+  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
+  "aggiornato_roma": "24/12/2026 23:21",
   "tema": "Scienza & Ricerca",
   "quadro_giornata": "1. La fisica delle particelle compie passi avanti storici tra nuove misurazioni di decadimenti ultra-rari al CERN, la caccia alle glueball con BESIII e lo studio dei neutrini cosmici. 2. L'adozione dell'intelligenza artificiale ridefinisce i confini della ricerca scientifica, accelerando scoperte biologiche come sistemi affini a CRISPR ma ponendo sfide metodologiche ed etiche. 3. Cresce la cooperazione istituzionale e internazionale nei settori strategici delle tecnologie quantistiche, dell'esplorazione spaziale e dell'energia sostenibile.",
   "notizie": [
     {
-      "titolo": "CERN: individuato un decadimento rarissimo con frequenza di uno su dieci miliardi",
-      "sintesi": "I ricercatori del CERN hanno registrato un evento di decadimento estremamente raro nella fisica delle particelle. La scoperta apre nuovi scenari per verificare i limiti e le estensioni del Modello Standard.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "Università degli studi di Ferrara",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGR2NXpLOVNWeFJGRGlPeEdYWHloNi0yb1c2VFF4SnkxVC1iQnJWWjRaMy1fdDZsb2pCdmFkcW9mc19oLTVCQTd0WjItUFBfekZWeFBfa2hOOEJsNmtlT3JFcFR5blBhX256V09LblpwNkplSUtLRHJ3eWlvbDlsamVkc01CM25nWDZFYjlqTG53SEtjbURtOFlGZ09GeGF2a2VVS2JnLUxXTzJReF9EbDJNRQ?oc=5"
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "sintesi": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking ",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "pubblicato_iso": "2026-12-24T17:40:53+00:00"
     },
     {
-      "titolo": "Esperimento BESIII: progressi decisivi verso l'individuazione delle glueball",
-      "sintesi": "La collaborazione internazionale BESIII, supportata da Unife e INFN, compie progressi fondamentali nello studio degli stati legati composti unicamente da gluoni. I risultati rafforzano la comprensione della cromodinamica quantistica.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "Università degli studi di Ferrara",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZmV4dVdqVFFGREZtQllDZ19hVXh1TDlfelJ2eHhVNFB1TVgxMDh6ZjhhNTBmQk5jN2xYZDRjUDhGNG9aRjg3QzJYRnZqMWlsYm9jWnlLM2ZmNm5HWmZPR3ZYbjdZRWxMd3FkYkE5aHhLT1M2YjR4M1l0eW1VQ013WV9uNA?oc=5"
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Mistral Discovery, perché l’IA per la scienza deve superare la prova del laboratorio - DiariodelWeb.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "DiariodelWeb.it",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXNRVnJxbjJiN3NJalRjMXhCUVE0TjRTT2hjOTZxWV81a2FkUmFSMXJRdWRtNnEzbmZ4NzdxZWhlN1VBNmgzZzU5MkRUWmpoYWo1S0plelNOMlRNenpyNGZXUTQ1bG53SGRVVG1UdFN0b216TGVjWGVjUjJScFRIU2w4SnBib1dmX2czM1JSQW55a1hwZ2FJV0VCREdPUEVGenRScw?oc=5",
+      "pubblicato_iso": "2026-12-24T11:21:51+00:00"
     },
     {
-      "titolo": "L'intelligenza artificiale individua in laboratorio un sistema analogo a CRISPR",
-      "sintesi": "Modelli avanzati di intelligenza artificiale hanno permesso di identificare un nuovo meccanismo biologico di editing genomico comparabile a CRISPR. Lo sviluppo promette di ampliare notevolmente le applicazioni biomediche e terapeutiche.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "Scienza in rete",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWS1YM2RlQ0JKY2VWY3ZQek45MFhpeEltcGw0dWx3MXNuSk1sZkhINjcwaU9NbmgtTlRydlZmeGxOOHJJTEhveEVleVN3ZDBXVzhSQW5lcHduamRjZF9HV3hPNXJkZ1F6UFE2Q3d1SGVicWh3Z3RLMGRMZUZHSDJmNDN5ay1jRHg4d3JPdHZ3THdyVVE?oc=5"
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "sintesi": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "pubblicato_iso": "2026-12-24T11:11:57+00:00"
     },
     {
-      "titolo": "Cooperazione Italia-Canada: intesa rafforzata su scienza e tecnologie quantistiche",
-      "sintesi": "Italia e Canada consolidano la collaborazione bilaterale per promuovere la ricerca congiunta nel calcolo e nelle comunicazioni quantistiche. L'accordo favorisce sinergie tra università, enti pubblici e industria avanzata.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "insalutenews.it",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUtYbFZ0U19IQmRmc3dIY2dNLUJNaHBNeEdjRHIxUlNTdEUxOS12Z3NkcG00T3JpbXczTE9wdm9NMWZ5MHJzYkVyaDQ4Rmp2SWpQTlJVSGZBSjNBLVhNcE1Eb2pqdzBidW5MSnZNSGcwbXk4eW9BTkdoRm80ZElXTHc2STBBbDlKeXY5SWVwTDlVb1E2MUhOZGRrSXlGYXhxdHVsejJVeTNCWWdyY3J6Q0lqNmlRYnhZcHppQS1DdjFQaWQ1d0E?oc=5"
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "MoonFall, perché i droni della NASA non voleranno sulla Luna come sulla Terra - DiariodelWeb.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "DiariodelWeb.it",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORWk4OGFPbi1kQU00RmRRV2lrZnJvdXhyb044d1QyRlRRcnUtMnNUU19OcEJYYUZ0RGVUZjU2MWpJR2lRYTEwZFRLRktaampNaTlEdVJOV09ZdHFXOWhKbnhFX2lmbmZHNlpZdHNDbDR0Zkk0UG1uUmhjNHpzUjdBS1dDMkt5QQ?oc=5",
+      "pubblicato_iso": "2026-12-24T10:33:51+00:00"
     },
     {
-      "titolo": "Neutrini di IceCube e Nobel per la Fisica: l'analisi sui messaggeri dell'universo",
-      "sintesi": "Un focus dettagliato approfondisce le osservazioni dell'osservatorio IceCube e il loro ruolo cardine per la fisica moderna. La rivelazione di neutrini ad altissima energia consente di indagare i fenomeni astrofisici più estremi.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "Scienza in rete",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nQnR5d0FxTkdlRHI4cFZkcGMtdGhQS0xxU3dLTEhZOTBiMFQtSHNSYmQ1Smt3ZWQySEhOX0VTd284VzBmMVpnSzRwYVd5V1A3OFNJYThfRlFHcUhTN3RzekdJQS1mNm5qd3JqaHhOZGxSQy1u?oc=5"
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Scientists discover a surprisingly human trait in baboons",
+      "sintesi": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "pubblicato_iso": "2026-12-24T10:24:55+00:00"
     },
     {
-      "titolo": "Tor Vergata ospita Universeh 2026: focus su spazio e ricerca con l'astronauta Nespoli",
-      "sintesi": "L'alleanza accademica europea Universeh si riunisce a Roma per discutere le future direttrici della space economy e della formazione spaziale. L'incontro vede la partecipazione dell'astronauta ESA Paolo Nespoli.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "UniRoma2",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcEpnRkEwSHRGeGJyRDgxWnFac19PY0g1OC1NNml3TW9KT1F0T0lHc3NoeWs2VW9VQUlXYWFXRFpIcU1TMTYxeTI3UTh2cGtwLVRvWWF2UXFDYzBGTThUR1RaU0JNTlNIVzZJX0h0QnRSYnY3cFoyVkJTZjJyRzhUTFR6VjRGU1poV05Qc3NHRDZadkJlUndTSnZUdEVwWTZUUkdzcnhGTlpzdEVCLUhsc09OYnlqX29BMWxzT1ZIUFFLdlhndWc?oc=5"
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Natale con la Superluna  più spettacolare dal 2018",
+      "sintesi": "Alle ore 02:28 del 24 dicembre la Luna piena alla distanza minima",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+      "pubblicato_iso": "2026-12-24T09:02:11+00:00"
     },
     {
-      "titolo": "I 10 protagonisti del 2026 per la rivista Nature tra ricerca e cosmo",
-      "sintesi": "La rivista Nature ha stilato la lista delle dieci figure scientifiche che hanno maggiormente inciso nel corso dell'anno. La selezione abbraccia figure di spicco attive nella ricerca spaziale, nelle biotecnologie e nella fisica.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "Sky TG24",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZeW15VVc3S29RRkx0aEo2c2o4TVZMblI4MWVBNnlzeWpFWnFQbDZJUkxtel9OZi16SHY0MHFDdzlLbGwyVXBlQjVlYUtWQVZOQlJmSm5FUExJMWtmbzJnRXFNelFBSk1OTHVLTG8xLWk?oc=5"
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Il cervello delle donne è più resiliente ai cambiamenti dell'età",
+      "sintesi": "Importante tenerne conto per non ritardare la diagnosi di Alzheimer",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/24/il-cervello-delle-donne-e-piu-resiliente-ai-cambiamenti-delleta_845feee5-2417-407d-8459-eb7949ab012e.html",
+      "pubblicato_iso": "2026-12-24T07:40:29+00:00"
     },
     {
-      "titolo": "Trieste apre il confronto tra scienza e società su clima, energia e intelligenza artificiale",
-      "sintesi": "Un vertice interdisciplinare analizza le intersezioni strategiche tra mitigazione della crisi climatica, scenari di transizione energetica e applicazione dell'IA. Il dibattito mette in luce l'impatto dei modelli predittivi sulle scelte politiche.",
-      "categoria": "Energia & Clima",
-      "fonte": "NordestNews |",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS21fSGhSQzdVc3l4SEk2Q1luVlFwYkNkUWx6S1hnMVZyZndRWTlRTnFCdFRnU2Nnd3VLTFc2U1piSDFxTElGVVVQWks4aHlCMzBVb2JMNjlJQVdCbk5Fd1pYOThXN2VxNDZCWWd5c0JkY1ZadEZqS3IwejFsb1hBSllyUGZqelF3b2dQOWV6eWlwLTlvNzFKX1g0UFFDT2JWX2k3bGFrWERkV3dsTnR4eWo0aS1Fc1FJQklhdlNGNzV1SkY5ZnR2dVo2bEMwVUhRTnNzYVdjRQ?oc=5"
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Rinviato a gennaio il lancio del satellite meteo europeo Metop Sg-B1",
+      "sintesi": "Per problemi tecnici al razzo Ariane 6. Rinviato anche il lancio dei satelliti italiani Nimbus Sar di Iride",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/rinviato-a-gennaio-il-lancio-del-satellite-meteo-europeo-metop-sg-b1_afc940a4-7602-40bf-a71d-4e760655b746.html",
+      "pubblicato_iso": "2026-12-24T07:38:45+00:00"
     },
     {
-      "titolo": "ENEA presenta a Napoli 'Ponti di luce': connubio tra energia, arte e innovazione smart",
-      "sintesi": "L'iniziativa illustra soluzioni tecnologiche avanzate per l'efficienza energetica e la riqualificazione urbana intelligente. L'evento coniuga ricerca scientifica applicata e linguaggi espressivi per sensibilizzare sul tema energetico.",
-      "categoria": "Energia & Clima",
-      "fonte": "ENEA-media",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWF9SWndmY2hYc3lLTzFTWmUtOURMRG5iMDNKSURHVG9XdWtJM2JjMFNqaGNncGdmcEp4UXNZUjI5NGZRSjMtT2NDMGUxemxaSkFNSFBjdDZYVDZmQk1KSFpIS3NDSElhelBYd3JVb3lIVzZuaHFXYjJlYVBmNUJOWTVydTRUYlBLS2h2bkxHSU5OTlpxMGV6Y0tBNXRaMjd0ZW1WYnlxT0NtNGdteERSR3puRzc4VWI2QTMxcGVxMFdueXZrMjY5Nkd0MA?oc=5"
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Dal Cern nuova luce sulla materia a pochi istanti dal Big Bang",
+      "sintesi": "Grazie a una misura realizzata per la prima volta dall'esperimento Alice",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/24/dal-cern-nuova-luce-sulla-materia-a-pochi-istanti-dal-big_165a642e-2b4c-470c-bd9f-3ec1b7025ad0.html",
+      "pubblicato_iso": "2026-12-24T07:29:48+00:00"
     },
     {
-      "titolo": "Intelligenza artificiale nella ricerca: produttività potenziata e nuove criticità etiche",
-      "sintesi": "L'adozione crescente di strumenti generativi incrementa la produttività dei laboratori ma solleva questioni di riproducibilità e trasparenza scientifica. Gli esperti sollecitano linee guida rigorose per preservare la validità metodologica.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbU9YQXdweWl3SXN4X0FBX1dPc1hNbjcwUE85STllYzdSWk9aTDVReFExN2l5S1hRenVDMGR3bFNLSlhBVkQteVRvZ25tUmFqN0NwRWJ4ZHR6RXlHcnlueWZENWpwbUJxa0F0M2xOc2NfcmVKUC1odTFSSVdOSXd6SUJGdFNwem1qQU02cEo1RDdoSGkwNHFXNUtTSTU5V1A1eXpUQ2Qtb1ZPXzJtMjJ0NFRndTZRVFVNTzIza0RFU0lSQnhXOGlUVVh5SkJ3MzFjVVdnbVNDUVNGeXlPQVhQRkVFZGZaUFpOeHVJSXhUT0pKQ1U3WWtjUjFsN0wyTGd4eFZGSmtVSFlleVJMQncw0gGUAkFVX3lxTE9HR2JCSDhLMGlfUTZ3dDRjLUpXRU9jMU9NZmtseUN5TXJaNk9hR0xjeXJUSUpKbkRidTlPWE5rZlk0Ymh3ZHloOTFpcTdCYV9JdEtCMVJCVEcxazQzWDdoSnRTZDVPdC1xdDVlaHJBRG1reHNLc2xmZVE4bjJjNHlvN0lxejgxbEkzeWMtbFFTT0NLOTRFNS1RNE1Qa3JRTUNOVTFOTFp3OTJwVUVWZHE5clBoMy1nOEV1d3BYUF9mQnNIcEc0dTltTUo4Z0prZ19YWUpRNk4xS1dIOUpNX2Y2YnpJMkZncWVOTUdmbjZ6UHlEU1pzejZBY2hYZzlyN3JfS2M2WV83YXg3R08tSGZOTFpXSw?oc=5"
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Guasto sulla Iss, previste tre passeggiate spaziali per ripararlo",
+      "sintesi": "La prima uscita alla vigilia di Natale, poi il 26 dicembre e se necessario anche il 29",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/guasto-sulla-iss-previste-tre-passeggiate-spaziali-per-ripararlo-_74e4ec32-d3e9-488f-9520-f0c4410abbea.html",
+      "pubblicato_iso": "2026-12-24T06:37:20+00:00"
     },
     {
-      "titolo": "Novartis e la ricerca biomedica: strategie e investimenti per l'innovazione in Italia",
-      "sintesi": "Un bilancio sulle attività del settore farmaceutico analizza il ruolo della ricerca clinica in Italia e lo sviluppo di terapie avanzate. Viene sottolineata la centralità della collaborazione tra pubblico e privato per le scienze della vita.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "Mondosanità",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX3ZWc3hXY00tQjNfRGZRN3g2YjJ6LThBek1TRUFybEVoTjE0WkswTUp3SHlENnVuOGg0TWplQWxpNzJxOTlTNXJGZl9vSkhWT0dCM0R6REx0SDhKaWsyRFJOM0hkYnI1S3dyZXZ2QXQtUHRsdnFsamJyUXVMZXRZZXRrbm9vYkVWMDltcHJTR2FEc1VxMXltNmRhaWp2QTVHNndGUFZwVXRhNmFzUS1PWE50QUI5TldsN1pxWTV0aHFYNmlxb3FNTkJkUVlIQ1Rka0t6cGNtZlVUU3dFY3ptVWNrN3hkaGJxNWhUNmtCMjQ2dEJnMUdWSml2N1h2cmlT?oc=5"
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "sintesi": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "pubblicato_iso": "2026-12-24T05:33:48+00:00"
     },
     {
-      "titolo": "AIRC promuove la prevenzione oncologica e la cultura scientifica nelle scuole primarie",
-      "sintesi": "Il programma 'Incontro con la Ricerca' coinvolge i giovani studenti per diffondere la cultura della prevenzione e i fondamenti del metodo scientifico. L'obiettivo è favorire stili di vita sani fin dall'infanzia.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "AIRC",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEFibkxiSzhhcFQ2bExndHdfYVFMSnJBbkZibXlUSUJsWUFRcGJlcEMwQ3N6S0c0RE5sbGk3YUpUbjNNUWNxVG9EMm9QcDJXQXRTU3ktdFE4aXRISFhsQ2RvVkNXdkhnbWprb2FBX0tTNnZLWl9ITUREekFXRDdJcktrQ1JzYmxBSVVmOXl6Q0x1aVRxbXhUZFRGM2dkdTZFcUZZR1EybTItZ0NWRDBjMUVaNjZLOHhNX0hYczI0X1ZBek1kZVlKMHJ4Y0Y?oc=5"
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Scienze naturali e sociali, come lavorerà la nuova Accademia pontificia voluta da Papa Leone - Rivista SRM",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Rivista SRM",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFJ2V3dYMVA2V1Y4eFh5OWxVT2RHd3QzWmk1ZmNQWmtUWXZHSFRVekNiSEpIWHJ4TmlIMlRzMG9xS0lPVmQxOElHMGFFZlRxRFJSekU2amxwaFZxNFd5ZWFFRWdEWm9RSUdSdkNRc1dMdzRTWDJ0aGVxTUpCVWt6U3A0bllTY0ZHOUE2cjZfVDE5U3pkRm1PWW85YU0zMG1MLWtKRm5WN1FIbTNGTkZmczBhbFUzVldZOHBmYlBOYU5LNFk1NlpB?oc=5",
+      "pubblicato_iso": "2026-12-23T22:51:59+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok"
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
+  "ai_aggiornato_alle": "2026-12-19T22:05:17.986381+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00",
+  "solo_rss": true
 }
