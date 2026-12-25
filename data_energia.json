@@ -1,16 +1,16 @@
 {
-  "aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
-  "aggiornato_roma": "25/12/2026 18:25",
+  "aggiornato_alle": "2026-12-25T22:13:34.085931+00:00",
+  "aggiornato_roma": "25/12/2026 23:13",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
-  "solo_rss": true,
-  "quadro_giornata": "1. Approvato il Decreto Bollette (e Decreto Bollette bis), che introduce un tetto sul prezzo del gas per l'energia elettrica a partire dal 1° gennaio. 2. Pubblicate le nuove circolari e chiarimenti del MIMIT sul Piano Transizione 5.0, con forte attivazione di investimenti regionali e focus su fotovoltaico, accumuli e intelligenza artificiale. 3. Proseguono le autorizzazioni per il fotovoltaico e i sistemi di accumulo su scala nazionale, mentre si discute l'impatto dei prezzi del gas sulle bollette industriali e domestiche.",
+  "solo_rss": false,
+  "quadro_giornata": "1. È stato approvato definitivamente il Decreto Bollette che introduce dal 1° gennaio il tetto al prezzo del gas per la generazione elettrica, apportando benefici immediati soprattutto ai contratti a tariffa variabile. 2. I mercati energetici registrano un calo a fine anno con il PUN ai minimi degli ultimi 30 giorni e il PSV in flessione a 0,682 €/Smc, a fronte di scorte di gas in UE che scendono sotto il 55%. 3. Il Mimit ha pubblicato i chiarimenti operativi su Transizione 5.0 e Iperammortamento, definendo i criteri per gli investimenti agevolabili in fotovoltaico, sistemi di accumulo ed efficientamento aziendale.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Decreto Bollette è legge: tetto al gas per l'elettricità - QdS",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "Decreto Bollette è legge: tetto al prezzo del gas dal 1° gennaio",
+      "sintesi": "Approvato definitivamente il provvedimento che limita il prezzo del gas impiegato per la produzione elettrica. I vantaggi in bolletta si applicheranno dal 1° gennaio principalmente ai clienti con tariffe a prezzo variabile.",
+      "categoria": "Prezzi PUN/PSV",
       "fonte": "QdS",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HREU4UlBubE1wcmlteEZTV3JIVDBKaEZpd2U0b01yOE9QWVdTTFVCTktZZ2I4OG1CSzVfZVJDV0xvenRXU0VYNFV2eVhqVnpacTRqWVBUSTFrbXB0SjFEa01Gd2VCdy1IcE1WMVFVRnFsUmJRbExRRTFXbFk?oc=5",
       "pubblicato_iso": "2026-12-25T16:33:43+00:00"
@@ -18,59 +18,19 @@
     {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "PSV gas del giovedì 24/12/2026: 0,68251 €/Smc (-4,0%) |... - ComparaSemplice",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "PSV Gas in ribasso a 0,682 €/Smc (-4,0%)",
+      "sintesi": "La quotazione del gas al punto di scambio virtuale registra una contrazione del 4%, assestandosi a 0,68251 €/Smc nella giornata del 24 dicembre.",
+      "categoria": "Prezzi PUN/PSV",
       "fonte": "ComparaSemplice",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXRzN3dnLXBfU3FxQ3ZwZkJvNkpNM0FoeXhJZWJEV0hZTE0wM293R0JxUElWUjdxSTFJcFZlczJJd21OTktpRFduanZNV3ZzTlJ3bk43azZTdV9YZGRLTnUweEZZLWE1MHFfWEpQemY4U3JOU2E3WS16U1cxd3ZNeTR4d1VXLVpoMFZkVC1MVTZSWi1tYUFlVU5uWQ?oc=5",
       "pubblicato_iso": "2026-12-25T10:12:45+00:00"
     },
     {
-      "id_fonte": 3,
-      "importante": false,
-      "titolo": "Come cambia la bolletta della luce da gennaio 2027 con il tetto al gas per chi ha un prezzo fisso o variabile - AlphabetCity",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "AlphabetCity",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jMTlpekwtSl9TVVNGM2d6TG9yMzFpQktWLUlwN2NOSV9yUUVKOTFzUjVoa2hqekVHQVJHSWpnSGZNREVYQy1aNEU1eV9YaUp3QzY2dVZtM1dIS0pNRFdJOWdLX3M1M05acnFtOE9OTWJMWlZoVFZsVXVUVkY?oc=5",
-      "pubblicato_iso": "2026-12-25T09:36:22+00:00"
-    },
-    {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "Italia, decreto bollette è legge: dal 1° gennaio luce meno cara solo con il prezzo variabile - Retenews24.net",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Retenews24.net",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVVxUm5oWkN0WlNBQkJ0cFdCbFdONHpkbS1uZlRrRlowYUtrNEJ2TUwwUnEwdjEwandmc1JUMzFIMm1HSzF1SnU0WUVtNk5sdTVTcU92ak5oLXBweTVfTE01VFZTUjlfSDc0eFlJUy0zck9xRDZDNzZhWmFXeWhxWlZrM2l5QndWd3JSM1hSOUFJcHBEbWVveWdpaDNpeWt1TTRTZUFCWkt2blJNbmdGTi1Rdw?oc=5",
-      "pubblicato_iso": "2026-12-25T09:18:00+00:00"
-    },
-    {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Bollette della luce, dal 1° gennaio scatta il tetto al gas: chi ha la tariffa fissa non risparmierà nulla - Businessonline.it",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Businessonline.it",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQVZiN0llSEVDdW1WSGNmUVA5UkpucW1lNHRlZWZndUlVaURSTnlhTHE0V3UwX2pVYTUzM2VhalAwZ0hpQ1dsLTdmMkpNM3BTaHNnaE11WU5Nd2c2cnQtVFRJVjdvUENCTTZueTQtWWVLdFRkZE1nXzFRM3R6ZFFJbVB0WFJiQkZ4NjAwMVNzTTltTERselFxNG5FVWduYXpnbE43UUM0RG1uQmY4RjZya2RWQ1E5c1BMTjBjVl8ySmZwWjMzUmg0dzJlalNfclhzTV9nUUdwVTNGWER2Y3IwWDdZLVZtME1NUDhn?oc=5",
-      "pubblicato_iso": "2026-12-25T07:31:00+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Bollette, cosa cambia da gennaio 2027 con price cap a prezzo del gas? - Sky TG24",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Sky TG24",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlBhLU1LaThQUmtRSUxLb1UxanVSTWNIS2dUSFpYakR6SVpTRXNOaC1XTXhJaFd0VGtnZm1iZ1dMTGVyYmduQTJrbWxqOWJUTFdOUzVOXy05SHg1WWk2NmZHSmpwc3d5Wi0ycnNvdkI3SVE2d1h4TXZlRVZDcUFYZXBxaw?oc=5",
-      "pubblicato_iso": "2026-12-25T05:26:47+00:00"
-    },
-    {
       "id_fonte": 7,
       "importante": false,
-      "titolo": "PUN e PSV 25 dicembre: la luce ai minimi degli ultimi 30 giorni - selectra.net",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "PUN e PSV al 25 dicembre: elettricità ai minimi degli ultimi 30 giorni",
+      "sintesi": "Il prezzo unico nazionale dell'energia elettrica raggiunge i valori più bassi del mese. Il calo dei listini dell'energia offre un temporaneo sollievo ai costi delle forniture.",
+      "categoria": "Prezzi PUN/PSV",
       "fonte": "selectra.net",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HZmc2MHZTd2lzV2dYVFhDUW9OWEdjTVVmbXI5ZkdpUWsydHUxY3VxNUVqNlhIT25EVmEyRjI5clV3WFM5LUJGYVZwX0JzX21GeVdVNzNzWFFDTEtlOHFpbU5KeG9zdEFqeWJGeU1mVG1paUlOd1Fkdk51MA?oc=5",
       "pubblicato_iso": "2026-12-25T03:00:00+00:00"
@@ -78,57 +38,77 @@
     {
       "id_fonte": 8,
       "importante": false,
-      "titolo": "Gnl americano, 45 miliardi per l’Europa: cosa cambia per la bolletta - Il Politico Web",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "GNL USA all'Europa: forniture da 45 miliardi per stabilizzare i costi",
+      "sintesi": "Le importazioni di gas naturale liquefatto statunitense continuano a sostenere l'approvvigionamento europeo, con impatti diretti sulle prospettive delle bollette energetiche.",
+      "categoria": "Prezzi PUN/PSV",
       "fonte": "Il Politico Web",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCTnBrWVdhSWZwZGI5Z0FqSjA4VWJUdlFaRFJERENuR0k2Y2I2S0hTZWlmcGJpSmh4ZzBqZjFVaGtvODUtN09VUm5aSVZYdkc5VHNZWXdfVW82aEFwYUlDU0pRZGo4U0RSZXNIckozSS1iaDdfc0hqQThmWQ?oc=5",
       "pubblicato_iso": "2026-12-24T13:15:00+00:00"
     },
     {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "Decreto Bollette, via libera definitivo al tetto sul prezzo del gas. In vigore dal 1° gennaio - Associated Medias",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Associated Medias",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFUwUUE4Ync1d0Vldkd3dEZNcVlFQjlESWZkRjhpSXZvNy1PbkgyMm9HY1YxNll6Q3ROSHdrUW5keGFydTFSb0FWVUVLckc5QnNhZDRfYWhHMVVzTlpDbnJJWV84ejhjRThSVDJWWjZKU1RxRmZZaWlnUmxoNUZRY29KeGhSNlZDem05N1RoLTZpRmZQaXBjeDVxQnNnamxHSEs3UU1nMGRRakhOTzRwZDdNbUdUbTEyOHRlMDRwLXU?oc=5",
-      "pubblicato_iso": "2026-12-24T12:05:06+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Decreto Bollette bis è legge: luce più leggera solo con contratto variabile - Capitalist.it",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Capitalist.it",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xb0xaOUNZbG90RG5GNTA3d0NvaDVBdEtzYzVBdW5KN2ZqZFBWd3ZXd1FJZVJZTE5HdTF5STFhR1NzcHpHc1laUUNIb1hacjhOS1BYY1RETnZYckRRckFvdm9FWV9iWTFORW9rODM2RUM3dw?oc=5",
-      "pubblicato_iso": "2026-12-24T11:53:36+00:00"
-    },
-    {
       "id_fonte": 11,
       "importante": false,
-      "titolo": "Gas, scorte Ue sotto il 55%: cosa cambia per la bolletta nel 2027 - Il Politico Web",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "Gas, scorte UE sotto il 55%: gli effetti previsti per le bollette del 2027",
+      "sintesi": "Il calo degli stoccaggi comunitari sotto la soglia del 55% solleva interrogativi sulla tenuta dei prezzi del gas nei primi mesi del nuovo anno.",
+      "categoria": "Prezzi PUN/PSV",
       "fonte": "Il Politico Web",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RHMzc3dSN2o4NnFaRFZ6dlRfLXlmSXVaRjVSM1MzOW9NdWVmaTEwSFhQaWNaMHlVYl8yWEJUcFdGZS1GQy1tYVh3eDZwNkVWNjA1NDYtemdEelppV0FkOF9nR3VEaXFh?oc=5",
       "pubblicato_iso": "2026-12-24T11:45:00+00:00"
     },
     {
-      "id_fonte": 12,
+      "id_fonte": 20,
       "importante": false,
-      "titolo": "Il decreto bollette bis è legge, tetto al gas per l’elettricità da gennaio - ADI - Agenzia delle Infrastrutture -",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "ADI - Agenzia delle Infrastrutture -",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVE2LWF4MFdyRE53cDNlVXcxeDRYSFAtdUN4MnVYeV8ydXFrbHZWUzMwMnU4c0x0RXYtdU53azlDNDRYY1R4a2oyVWQydW1aUEZjcGJQQkdZRTdSSXlac0wwWXFSOFZRUU5tdDZUcXBWRnE3aHJwdGtYYTBVSHMxNUZSNWNSdXJodURaOHA0QVZYMmc0bXZLN2xmanhRa0doUWQxdDRHVnRwXzc5UlNQTEZR?oc=5",
-      "pubblicato_iso": "2026-12-24T11:00:00+00:00"
+      "titolo": "Transizione 5.0: dal Mimit la circolare sui chiarimenti tecnici e procedurali",
+      "sintesi": "Il Ministero delle Imprese definisce i dettagli e i criteri operativi per accedere alle agevolazioni del Piano Transizione 5.0 destinate agli investimenti in efficienza energetica.",
+      "categoria": "Incentivi & CER",
+      "fonte": "Il Giornale d'Italia",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeTF1U3JkZDZTeTBwX2liTTlHeU04RlBLQ09KeVRic2hRdEJBcGNVYi1IRUg3YnlXSFYxQXJaaFJFS090RnQ5SmJrTERXVU5LdDZXcGdKeWVXT1VaUFZuN0w3VEtFRHhoTURtaU5XVVpDRk5FeVZ3MVpvUDFaSUJPQVczUlExNTAwQ0VFNV9nNDJBSFNIVmVuUWVsM3ctQkRwSVpHazVCU1ZiSk13dlpJdW9QaGpoQVJpZnpNbWlORjhMYWtISUVidEFfQ0p2ekxxZmtFTVNhVWdJUmpua3RRdHMwZV9CR1AyTHFFMjU0OUpXZHZQdlZNeFM1OXIzMm13RTlkeWtLRQ?oc=5",
+      "pubblicato_iso": "2026-12-23T17:11:26+00:00"
+    },
+    {
+      "id_fonte": 21,
+      "importante": false,
+      "titolo": "Iperammortamento: nuova circolare su fotovoltaico, accumuli ed ESCo",
+      "sintesi": "Pubblicate le indicazioni sulle modalità di fruizione dell'iperammortamento per l'installazione di impianti fotovoltaici, sistemi di stoccaggio e interventi realizzati tramite ESCo.",
+      "categoria": "Fotovoltaico",
+      "fonte": "QualEnergia.it",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZG83OWctQXlyaEo5WnlOT1BoNzRxc2Q5ZW43X3pVOGlsV0IxQ0hveUEzUDJGSXRDWWZ4Vko3aGtfdlJ4eFJtUEMxOGhfeWtVNWxFb3ZnbWJkRVgyUVYwSEVYdG9BbjdUcUVkNTRaTkdaUkdFVTdSRXcydDJDTkdWQk9jWGtPN0FGY25ObHF6bERoSHJ3MHdhVnhidlQyLXNKZjdiRjgyMA?oc=5",
+      "pubblicato_iso": "2026-12-23T13:39:20+00:00"
+    },
+    {
+      "id_fonte": 24,
+      "importante": false,
+      "titolo": "Transizione 5.0: prenotati investimenti per 600 milioni in Trentino-Alto Adige",
+      "sintesi": "Forte adesione al piano incentivi per la transizione energetica delle imprese nella regione, a testimonianza dell'elevato interesse per le tecnologie di decarbonizzazione.",
+      "categoria": "Incentivi & CER",
+      "fonte": "agenzia giornalistica opinione",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTEZHWklZaGk0aG5TZ0RUckVJTlpHamo2VFZkT2wyT19OWm9xdFZ0WjJfTm13c1cwbWs1d1MtQVdkeVRTdFpFSklCa3JDd2ExWkdXbk40cUt6SGJHNEQ1UWZvbGtRdjVEclBMVFdncWU1dFNGOS1DVXdKM1d2cFF4SDY3eFdkLTRHZl9LQnlHTkF2UFp0TlRVQ2VBUU5Nb3pnYlp0dDJjZ1VocWxlb1U0UnZyUFFTTE9Rak5nYWFQQUY1d1ZGcEhIcXhVVU8xUUQwVmg4dlFmWU9aeVdrSWphczlmdlVzMzBF?oc=5",
+      "pubblicato_iso": "2026-12-23T09:13:55+00:00"
+    },
+    {
+      "id_fonte": 27,
+      "importante": false,
+      "titolo": "Bandi Efficientamento Energetico Aziende 2027: regole di cumulabilità",
+      "sintesi": "Analisi delle norme di sovrapposizione e cumulabilità tra i diversi contributi pubblici previsti per i progetti aziendali di risparmio energetico nel 2027.",
+      "categoria": "Incentivi & CER",
+      "fonte": "Incentivimpresa",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83S05MdmlpY0piN0tIdVFFdGN6Q18xRG5hU0VUZzZOM2hPOEVvWFpRdl9oUUNFN1hsc3hrWnp4UlB5TC1xaURabnNsRGdBYnZlQVdLQVRNdjFTMVRNVUs0UjV0cEJ5WmYwOWFib0JaSlF0ckZ3VWhoRExRUU8?oc=5",
+      "pubblicato_iso": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id_fonte": 30,
+      "importante": false,
+      "titolo": "Elettrodotto Annaba-La Spezia: nuovo cavo per l'energia dall'Algeria",
+      "sintesi": "La nuova infrastruttura di connessione elettrica con l'Algeria mira a diversificare le fonti di approvvigionamento italiane e a contenere i costi energetici per l'industria.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Il Giornale d'Italia",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQzlxNm1rVWRveWZtUmZjeFdHTUhCeEtucHhnVDYxSHVRdGxyTkZXLXA1RC1yWS13NTdTdG1kZTFYOGh0M3lmVkJDd0J1TGNheEUwalViRTVwa2ZybDRvTXpqcUZQOWFrVy1VV3NyOFRNQlNMX3pmWmdlZTNmem5CVTJRQVBSNTRoOWVxaDdBMkRYMHdlUktRekFEclJ3dnBaVFk5YzdBMmFlcHdrNV9IUFB0OGlwa0Y4eGVhNEJnVHZfd1JUbFE5VXZsV0JoME1FVmNsYmpIcTNZd051ZTFaaFg3T0lkd0hVMGR2MXU4UllrQ0RodGFoTkdQQk1UbmpyVnJzTG5BRldsQVU?oc=5",
+      "pubblicato_iso": "2026-12-23T07:05:48+00:00"
     }
   ],
-  "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
-  "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-25T02:48:11.842341+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-25T17:25:22.475508+00:00"
+  "ai_ok": true,
+  "stato_ai": "ok",
+  "modello_ai": "gemini-3.5-flash",
+  "ai_aggiornato_alle": "2026-12-25T22:13:34.085931+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-25T22:13:34.085931+00:00"
 }
