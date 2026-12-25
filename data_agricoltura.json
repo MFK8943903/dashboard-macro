@@ -1,12 +1,22 @@
 {
-  "aggiornato_alle": "2026-12-25T10:44:13.291943+00:00",
-  "aggiornato_roma": "25/12/2026 11:44",
+  "aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
+  "aggiornato_roma": "25/12/2026 18:25",
   "tema": "Agricoltura & Viticoltura",
   "solo_rss": true,
   "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. L'acquacoltura in Veneto affronta una forte crisi con la perdita del 30% delle imprese a causa di vongole azzerate e granchio blu. 2. Sul fronte della difesa fitosanitaria, si studiano nuove tecnologie come i raggi UV-C e si conferma l'obbligo di digitalizzazione con lo stop al Qdca generalizzato nel fascicolo aziendale. 3. Proseguono le ricerche e l'innovazione scientifica in agricoltura, tra cui lo studio sulla germinazione delle spore del tartufo nero dei Berici e lo sviluppo di pratiche di agricoltura rigenerativa.)",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Turismo. Il Veneto supera i 73 milioni di presenze nel 2024 con una crescita degli arrivi internazionali - Marcadoc",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Marcadoc",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXFKeFRoYmI4UmxtMElhOW1PX1gwZkNmMXpCR290RkZCWUwzRDQ0UHY0SmRNeFJDRkV0b18yZWozc1ktVWMtQmtqanlZaHROVWY1MWcxTGdwMEVUSGtGQmYybVI2QjVzZjZrNkN4V2dhcVhYYnQ0eVJyMmd2Wk5OXzlWX3VlUGs3bW9zY2VUR0dmQjdPRG81NlZNcFFGQ3RURlU2d1dvbmNxMFRpdlNIS1YtSWRIUTRqUjliNlBfazJ6SUZMMmZEbEViZ081SnFMQnFn?oc=5",
+      "pubblicato_iso": "2026-12-25T13:08:13+00:00"
+    },
+    {
+      "id_fonte": 2,
       "importante": false,
       "titolo": "L’uomo di Neanderthal sui Berici. «Era presente 290 mila anni fa» - Il Giornale di Vicenza",
       "sintesi": "",
@@ -16,7 +26,7 @@
       "pubblicato_iso": "2026-12-25T04:03:31+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 3,
       "importante": false,
       "titolo": "Tartufo nero dei Berici: a Vicenza la scuola studia come germinano le spore - Vicenzareport",
       "sintesi": "",
@@ -26,7 +36,7 @@
       "pubblicato_iso": "2026-12-24T06:54:42+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 4,
       "importante": false,
       "titolo": "La rivoluzione dei biomateriali e dell’agricoltura rigenerativa nell’attualità del 2026 - Padova24Ore",
       "sintesi": "",
@@ -36,7 +46,7 @@
       "pubblicato_iso": "2026-12-23T21:24:15+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 5,
       "importante": false,
       "titolo": "Tartufo nero dei Colli Berici, due classi del Boscardin studiano come cresce - ViPiù",
       "sintesi": "",
@@ -46,7 +56,7 @@
       "pubblicato_iso": "2026-12-23T20:32:12+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 6,
       "importante": false,
       "titolo": "Acqua a Nogara, Valdegamberi chiede al Veneto di rivedere il canone della concessione Coca-Cola - ViPiù",
       "sintesi": "",
@@ -56,7 +66,7 @@
       "pubblicato_iso": "2026-12-23T17:35:04+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 7,
       "importante": false,
       "titolo": "Dai raggi UV-C agli impianti fissi: la difesa del futuro in frutteto - AgroNotizie",
       "sintesi": "",
@@ -66,7 +76,7 @@
       "pubblicato_iso": "2026-12-23T17:14:02+00:00"
     },
     {
-      "id_fonte": 7,
+      "id_fonte": 8,
       "importante": false,
       "titolo": "Ippoterapia nei LEA, il Consiglio veneto chiede un confronto con il ministero - ViPiù",
       "sintesi": "",
@@ -76,7 +86,7 @@
       "pubblicato_iso": "2026-12-23T15:02:08+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 9,
       "importante": false,
       "titolo": "Lavori pubblici in Veneto, gare per 388 milioni e aggiudicazioni in calo - ViPiù",
       "sintesi": "",
@@ -86,7 +96,7 @@
       "pubblicato_iso": "2026-12-23T11:00:42+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Natale e Santo Stefano in Veneto: mercatini, presepi, feste ed eventi del 24, 25 e 26 dicembre 2026 - TViWeb",
       "sintesi": "",
@@ -96,7 +106,7 @@
       "pubblicato_iso": "2026-12-22T09:15:00+00:00"
     },
     {
-      "id_fonte": 10,
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Shock caldo 2026 nei Colli Berici: perché la pergola in collina può cambiare le regole del gioco - OmniTrattore.it",
       "sintesi": "",
@@ -104,31 +114,11 @@
       "fonte": "OmniTrattore.it",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcndwWWdxeWRxV056am5sWWFBRk1FUHBoRFFucy1uUUVoUEV0SlhRb3V1ZXpjT0dZckdTOWF3LW5GTGVtODk2azRBZnJRYVkxeUdOaTh1cWQ0OG53cVZaSTlSLU1LSnkwTTZCd3JQNFRpY0VpRHRrU3I1MGxITEdmSDl2ek9CaUlKOVdj?oc=5",
       "pubblicato_iso": "2026-12-22T08:09:28+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "I Vini di Veronelli 2027: i premiati - Carlo Zucchetti",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Carlo Zucchetti",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Za2RVZDBpNzUwM1JUVzA5OHhQOGFpRzVNYjdrZTZOU1NfSXB4U1JwNHJXWGF0OXBNVFVpMFhhOW94SjlKMU9EOGxhaGlFTVp5TWF3MWRfWlVEWjdTeVI5OEZSMTlHYkZ6TE5ybEFHVGJxNWk1?oc=5",
-      "pubblicato_iso": "2026-12-21T15:54:38+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Colline del Prosecco tra resort e antiche dimore trasformate in hotel: boom di turisti stranieri - Corriere del Veneto",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Corriere del Veneto",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUm9nVWl6RTZFVFktM3hUMkdiOVptUFczLTZVbFl0cHdMeGVzZWxJUVZmN1hMRWdCN0JEc0MtU1Q5YWkzZ05VdUxJelVvRE9zVHpjN1JBMzA4S3ZRM2VselBPcEtjaW5pMnR3cjdXYTliNmhUVzh4U1RscHVMN1Q2bjFmYTNkemlSdVI5dlRvdzRTZW42d1VpZXZYUUN3UFdtUXVrOGptZENrY0llbnB4anVRNmFVN3d6RUlzOVp4em1FazFzRGNDMDhsQnlVdXFGb1lpbjFEcDdhdTF3QmkyS0x4M0ZtdWhjQzR4TnBTX2dhdERtTmRPRWw2NUxCWmFZdms1bU00STlaQkpGblp3aUF0ZTB6VGdjSUdYZ2cwZVpKbHlITVNHUDlVTVlwVzI4SFZ0RkI2MzEyZHfSAcACQVVfeXFMTWRjcmtrU3FaQjJEQ3hZbVE1ZzY3cFdoY3UtcjMtZmExVTdfWjZMZ245SElUdFhGNkMwZjRORENZMkNjVkQ0d2ZWQTVrZ24zQWotSFZtTnRCU3VSd2RMYmdseXZaT0F4X1h5T1VnNnRBQXUtUU9nRFZLT3REaGdxTVFwLTgzV1lfSzU0d1B2YjRqYy1MOFJsRnBPNTU1OWZNeWRrVjQ0Tl83S0VHSnlHLUZ1WU03alFNeFJJWHBEZG5kbzlZOHRmZEwzcHRLMlptdzY2aTA3S3JJMHpQUTVxYVdDTkpickw3Mkh6NWtyYmR2YU5lM1pFZXJQS3Z3OTR1OVJkMWloSDNDaWR2T2xBeDgtUFN4SVZrc3NjQXFraDlBMjhpS2dhTEhpME50a1pyMWpKZ3ZmeXJjTHZZbWp6bVY?oc=5",
-      "pubblicato_iso": "2026-12-21T14:42:11+00:00"
     }
   ],
   "ai_ok": false,
   "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-25T10:44:13.291943+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-25T17:25:22.475508+00:00"
 }

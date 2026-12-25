@@ -1,34 +1,34 @@
 {
-  "aggiornato_alle": "2026-12-25T10:44:13.291943+00:00",
-  "aggiornato_roma": "25/12/2026 11:44",
+  "aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
+  "aggiornato_roma": "25/12/2026 18:25",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-25T10:44:13.291943+00:00",
-      "riferito_a": "2026-12-25T11:30:00+01:00",
+      "scaricato_alle": "2026-12-25T17:25:22.475508+00:00",
+      "riferito_a": "2026-12-25T18:15:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-25T10:44:13.291943+00:00",
+      "scaricato_alle": "2026-12-25T17:25:22.475508+00:00",
       "riferito_a": "2026-12-25T08:06:30+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-25T10:44:13.291943+00:00",
+      "scaricato_alle": "2026-12-25T17:25:22.475508+00:00",
       "riferito_a": "2026-12-24T19:15:59+00:00",
       "stato": "ok",
       "mercato_aperto": true
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-25T10:44:13.291943+00:00",
-      "riferito_a": "2026-12-25T10:42:39+00:00",
+      "scaricato_alle": "2026-12-25T17:25:22.475508+00:00",
+      "riferito_a": "2026-12-25T17:24:34+00:00",
       "stato": "ok"
     }
   },
-  "news_ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "news_ai_aggiornato_roma": "24/12/2026 23:21",
-  "news_ai_ultimo_tentativo_alle": "2026-12-25T10:44:13.291943+00:00",
-  "news_ai_ultimo_esito": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
-  "news_ai_modello": "gemini-3.8-flash",
+  "news_ai_aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
+  "news_ai_aggiornato_roma": "25/12/2026 18:25",
+  "news_ai_ultimo_tentativo_alle": "2026-12-25T17:25:22.475508+00:00",
+  "news_ai_ultimo_esito": "ok",
+  "news_ai_modello": "gemini-3.5-flash-lite",
   "giorno_settimana": "Venerdì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -38,47 +38,47 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-25T11:30:00+01:00",
+    "rilevato_alle": "2026-12-25T18:15:00+01:00",
     "attuale": {
-      "temperatura_c": 5.7,
-      "percepita_c": 3.7,
-      "umidita_pct": 84,
+      "temperatura_c": 6.7,
+      "percepita_c": 4.0,
+      "umidita_pct": 69,
       "pioggia_mm": 0.0,
-      "vento_kmh": 3.1,
-      "weather_code": 0
+      "vento_kmh": 5.6,
+      "weather_code": 1
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-25",
         "temp_min": 0.5,
-        "temp_max": 9.2,
+        "temp_max": 8.4,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-26",
-        "temp_min": 2.7,
-        "temp_max": 9.8,
+        "temp_min": 2.1,
+        "temp_max": 7.8,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-27",
-        "temp_min": 1.6,
-        "temp_max": 7.9,
-        "precipitazioni_mm": 8.7,
-        "prob_pioggia_pct": 77,
+        "temp_min": 0.6,
+        "temp_max": 7.0,
+        "precipitazioni_mm": 5.8,
+        "prob_pioggia_pct": 91,
         "weather_code": 61
       },
       {
         "data": "2026-12-28",
-        "temp_min": 1.4,
-        "temp_max": 7.9,
-        "precipitazioni_mm": 0.3,
-        "prob_pioggia_pct": 44,
-        "weather_code": 61
+        "temp_min": 0.6,
+        "temp_max": 8.0,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 51,
+        "weather_code": 45
       },
       {
         "data": "2026-12-29",
@@ -1339,7 +1339,7 @@
           "chiusura": 172.8
         }
       ],
-      "quotazione_alle": "2026-12-25T10:42:39+00:00",
+      "quotazione_alle": "2026-12-25T17:24:34+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1798,322 +1798,218 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "La vigilia natalizia vede un clima favorevole sui listini azionari globali, con Piazza Affari in spolvero guidata dal comparto bancario (FTSE MIB +1,10% a 51.193 punti, Intesa Sanpaolo +1,40%) e Wall Street in solido rialzo (S&P 500 a 7.430,93 punti). La propensione al rischio è confermata dalla netta flessione dell'indice di volatilità VIX (-5,48% a 14,82 punti), mentre i metalli preziosi aggiornano i massimi con l'oro a 3.646,7 dollari e l'argento in forte progressione (+3,12%)."
+        "testo": "Le borse internazionali hanno archiviato una seduta positiva guidata dalla tregua sui dazi, con il FTSE MIB a 51.193 punti (+1,1%) e l'S&P 500 a 7.430 punti (+0,71%). Il clima di distensione commerciale e i volumi tipici del periodo natalizio hanno favorito il buon andamento degli indici globali."
       },
       {
-        "ambito": "Macro & Rendimenti",
-        "testo": "I persistenti segnali di rigidità dell'inflazione statunitense, con il deflatore PCE core al 3,4% e l'inflazione headline al 3,8%, mantengono sotto pressione i rendimenti obbligazionari mondiali con il Treasury decennale oltre la soglia psicologica del 5,02%. In Europa lo spread BTP-Bund si attesta stabilmente a 107 punti base con il decennale italiano al 4,329%, mentre gli operatori ponderano la divergenza tra i tassi di deposito BCE al 2,75% e le rinnovate attese di strette monetarie della Federal Reserve (Fed Funds al 4,14%)."
+        "ambito": "Macro & Tassi",
+        "testo": "Sul fronte monetario persistono le tensioni legate all'inflazione statunitense, con il rendimento del Treasury a 10 anni fermo al 5,02% e il tasso Fed Funds al 4,14%. In Europa, il tasso depositi BCE si attesta al 2,75% e lo spread BTP-Bund rimane stabile a 126 punti base."
       },
       {
-        "ambito": "Focus Valute & Prospettive",
-        "testo": "Il cambio Euro/Dollaro staziona sui minimi annuali a 1,07, avviandosi a chiudere l'anno più debole dal 2015 a causa del differenziale di rendimento e dei costi energetici. Con la riapertura post-festiva, gli occhi del mercato resteranno puntati sull'evoluzione delle politiche tariffarie e sulle tensioni geopolitiche sulle rotte petrolifere (Brent verso i 94 dollari al barile)."
+        "ambito": "Focus Riapertura",
+        "testo": "Nelle prossime sedute l'attenzione degli operatori si concentrerà sulle mosse delle banche centrali per il 2027 e sull'evoluzione del cambio EUR/USD, sceso verso area 1,07 a causa del differenziale dei tassi. Sarà inoltre cruciale monitorare i dati macroeconomici in uscita e le indicazioni sul settore industriale europeo."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "id_fonte": 1,
+        "id_fonte": 3,
         "importante": false,
-        "titolo": "Azioni Buzzi: dal minimo di ottobre a 45 euro, conti, buyback, dividendo e target price - Rankia IT",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Rankia IT",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9hRkdzMWN0SU5WQUZLbXJWaWZCUFlNbU9wSzZlZDV1bkVBQzRLdjBrTXFaMmxjYktwQXRWUlkybWpKdXQ3Nmc?oc=5",
-        "pubblicato_iso": "2026-12-25T10:24:17+00:00"
-      },
-      {
-        "id_fonte": 2,
-        "importante": false,
-        "titolo": "Borse europee, la tregua sui dazi spinge i listini ai massimi - Italia Informa",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "titolo": "Borse europee in rialzo grazie alla tregua sui dazi",
+        "riassunto": "La distensione commerciale spinge i listini del Vecchio Continente verso i massimi, sostenendo la fiducia degli investitori.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
         "fonte": "Italia Informa",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pTTZ2clhZOUhhTXFCSFptNE1oZllSZDROR2ZZQlNmR2NkQkJnSlNoX01qUXBTZ0JNZTZ6QkE2NjFDRTNpTUFkbFIyS1dmTHV2OTBqYVo0Y3dvVVRhT3dHOUUzYlp2eG5lNkFTdEN4eGhaQmVieVpMQmN3MTJhQzA?oc=5",
         "pubblicato_iso": "2026-12-25T08:00:00+00:00"
       },
       {
-        "id_fonte": 3,
-        "importante": false,
-        "titolo": "L'euro rischia di subire il suo maggiore deprezzamento da oltre un decennio. - Vietnam.vn",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmU1ejloV3ZsRDQ1cmJwSTBLbi1OUVg5dkxmODhZU2xxMFlLamczZmdwVXlWSzRBSUhJVE92R21tQ21kU1ZJbGRNUmY5UDBOaHRzdGNKekxvb25lZzBCUWVQTEdNd2NLcUlpTGQzQ3FsRDVrNVNGTG9XQ05aWUJMMS15aTFaNTNK?oc=5",
-        "pubblicato_iso": "2026-12-25T02:28:25+00:00"
-      },
-      {
         "id_fonte": 4,
         "importante": false,
-        "titolo": "Prezzi mondiali dell'oro: il mercato rimane tranquillo durante il periodo natalizio, in attesa di segnali dalla Federal Reserve. - Vietnam.vn",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEZaVjAxUUpkN1FPREhGTDVpSC1LMlBYaUZtUy1nNGNzLV9QQUtjd3ZGT3U5RVR2aDlSa2hOV21TYnlIZkhJU19EWlp0SkRxNGlsWmI1eDZkdm43ZXpIVmdXYlN3RFNodkdDZ2VVZjBod3lrak9QR1NTbGkwN3RVamw3NXkzRnktZWFna2w3Tm10RjFCNGs0blJSTFhDcFE?oc=5",
-        "pubblicato_iso": "2026-12-25T01:33:33+00:00"
-      },
-      {
-        "id_fonte": 5,
-        "importante": false,
-        "titolo": "Euro-dollaro a 1,07: peggior anno dal 2015 tra tassi e gas - Sbircia la Notizia Magazine",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Sbircia la Notizia Magazine",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0V1MjZUcV9zNmhaa3V3MVZiN3JOTm9CQmRvZGFTRmtVaXY1UENqdExMclA3OU9lem9JVjJNc2hOUUZNVkRJaTBSSWtfb2tER3pKQVBYbjVWb3pUcFE4d0ctRkFVUnQtZ0hsVU9BTTgySUI1S3JRM1U3c1hWenFzREpkTzdERkJBUVp2ZXEtWERhSWp1cl9ubEx0dGkzLTNl?oc=5",
-        "pubblicato_iso": "2026-12-24T20:09:00+00:00"
-      },
-      {
-        "id_fonte": 6,
-        "importante": false,
-        "titolo": "Manovra 2027: Irpef, bollo auto, pensioni e figli - ScuolaLink",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "ScuolaLink",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTVlaWJ3SGpLRUdNV2N3ckkyU0xDd1k2bk1ncTYweFZ5eDRMUldaYlRodWFwMmFjaE1GMVZzTXJlTHRYR1EzVjg5TFVfT3U0LTdaQ2gwcFZKZzIzcGZ5Sm5oVThFeF9ONUNlUDJ0U0FBa2U4ek04UFNMeGc3cHJxWDhkSEJrWjZDWnc?oc=5",
-        "pubblicato_iso": "2026-12-24T20:00:00+00:00"
+        "titolo": "Wall Street: seduta natalizia in territorio positivo",
+        "riassunto": "I mercati azionari americani registrano un progresso del 0,71% beneficiando del clima favorevole e dell'assenza di scossoni macro.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Italia Informa",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWpFMDYxekRPa2NIYmpycVZ1VmNicWZaUTBwa05sWDFQTXBEejNEYXhnbThtblRJNHg2UURDTkFuekl4eXQ2d1diS3FrYzhmNkNKdFFDeF9tR1RtVFVxbXNZb3lQcTFEVDdJM0Y4TWJnLVpjdTJoc0NwMlg5Y0RVQzRyYlI?oc=5",
+        "pubblicato_iso": "2026-12-25T07:00:00+00:00"
       },
       {
         "id_fonte": 7,
-        "importante": false,
-        "titolo": "L’euro sale verso 1,0700 mentre si arresta il rialzo del dollaro USA - www.tmgm.com",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "www.tmgm.com",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenVtVkNYVlpvT1puQmowWFhzYVkySXUxcDB2YnRQMlBlUEt3Zll2YzdNVENjVGNzbGdYUndBM1BPR0pZNEJEZDJ4N0RudzJHcXphRzFFRS1LMUR5dDhhZkR4SXp6eGJtRkZnWDBrYzJsYWRRbHJlVFhtNlVfQWMyXy1ORlFPZS1NS3hkYko0VC15ZFdXV2JhQldrTy1OamJEQUVJRm5nSFRCcHJ3RlF4N3VKOFRwR28?oc=5",
-        "pubblicato_iso": "2026-12-24T14:41:56+00:00"
-      },
-      {
-        "id_fonte": 8,
-        "importante": false,
-        "titolo": "Diverse aziende spendono migliaia di miliardi di VND per pagare i dividendi durante il periodo natalizio. - Vietnam.vn",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "importante": true,
+        "titolo": "Ipotesi di pausa per la BCE nei rialzi dei tassi a febbraio 2027",
+        "riassunto": "Secondo i banchieri centrali, la Banca Centrale Europea potrebbe decidere di sospendere il ciclo di stretta monetaria all'inizio del prossimo anno.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
         "fonte": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUUxVkwxZjRZNk9mR1h4Z3Y1dmRFczFYYVNlVXkwNnhtVlh4Yk5IeGtNM0Z1Tk1YUVdBWVFOMTlncHRKYTJ0cWhweHNTeHZjUXZITU9WQS15R3R4U3NWYzQ5S3daN1FTbjI4Y2p3eWJfSEgxUHY3dGZFNFJ1eHJIcFJPTVcwUEF1ZlRTTzZtbmlTZ1FrczRN?oc=5",
-        "pubblicato_iso": "2026-12-24T12:38:30+00:00"
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDctRndIZjUyeC13ZUZEblNLaTlvY0JmT3NjeHFrclhvUWdKcXBkM0lMaDdxUEk4WnN1Uy1qdnFNTEVwSEdXOGltSHZqT0VhX1Y0a2FjNFNEVUZpQXdXMUd5U1IxME4yaTJCdWp5WHBGMlU3OWlhcGxuS3FlSVN4dnRWdDZzdGdnWEotWGd6cFREQVU?oc=5",
+        "pubblicato_iso": "2026-12-25T00:55:30+00:00"
       },
       {
-        "id_fonte": 9,
-        "importante": false,
-        "titolo": "La sorpresa dell'inflazione negli Stati Uniti che minaccia i piani della BCE nel 2027 - BusinessCommunity.it",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "id_fonte": 12,
+        "importante": true,
+        "titolo": "L'inflazione USA minaccia i piani di politica monetaria della BCE",
+        "riassunto": "Il persistere di pressioni sui prezzi negli Stati Uniti rischia di condizionare le mosse future delle banche centrali globali.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Negativo",
         "fonte": "BusinessCommunity.it",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkNEZ2N1WlF0MFdWNGdWM1hOSFJTa2lLNHFCZ0U5dVV1R2p0djEyRWJFQnF4UWYzcUhWZElZME1qTldBTDVaZ3gzbTM1UWtuaVRnZHJPTnhra2xRMHlIOGtfOW9TYmJSbUtZOTZNWll6Tl8wOGdSa2RZQWs4aUJCZkNMaWU1YUtXTEZTU01lcjNpRWotTW5FQUVDMmRCTDQ3MjJsVXQtZzVEY05yTFQ3UUR2RGdaVTFhckxHTmpfMzlJXzFZVHAwMlFJSWo4WmJKQUx2RHZjcDlIaEoy?oc=5",
         "pubblicato_iso": "2026-12-24T11:57:55+00:00"
       },
       {
-        "id_fonte": 10,
-        "importante": false,
-        "titolo": "Manovra 2027, cosa cambia per tasse e Fisco? Le misure in arrivo - Money.it",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Money.it",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUpnTnJtUTVtWWFIcWFDUFVvYVR2QklqV3N5bjZDQU8tQlZ2aDlUTU5WU0JhQno5Ym1VaUUwS2RCdGxLYm1ZbndDMHN4TmE5QlNhMDN6Q3B6czk5ZG5iVkRoRDYzWGQ2N2VVTWEtejdtQktzZVdWS1JTZEM2Uk9yRFhFdFNtUGF1azQw?oc=5",
-        "pubblicato_iso": "2026-12-24T11:55:47+00:00"
-      },
-      {
-        "id_fonte": 11,
-        "importante": false,
-        "titolo": "Fed, nuovo rialzo a gennaio? Gli effetti sull’Italia - Capitalist.it",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Capitalist.it",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QQTIzZ05IbUV6UFZ5eUdfNHBtNVJxYUEzcFR6WVhlbmpCTF91Q3FFWS1UZWdUV21OWDVfUWtCYktHV3pZOS1OdTUyX0l6X0g5WnRJbWtERk1sMWZoUlVQUWFhNnhQWjlQalpfbUd3?oc=5",
-        "pubblicato_iso": "2026-12-24T11:43:33+00:00"
-      },
-      {
-        "id_fonte": 12,
-        "importante": false,
-        "titolo": "Azioni Imperial Brands ai massimi da 9 anni: offerta da Altria e Japan Tobacco - Meteofinanza.com",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "id_fonte": 15,
+        "importante": true,
+        "titolo": "Imperial Brands nel mirino con offerte da Altria e Japan Tobacco",
+        "riassunto": "Il titolo raggiunge i massimi da nove anni spinto dalle manovre di consolidamento nel settore del tabacco.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
         "fonte": "Meteofinanza.com",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1YtT293RUhITGpPdndKLWNlODduMWIzdkdvTmE0Q0d1aDh5YXpXckxCMUY0U0JCeVY0TG8zbjZ5dFltTHhDR29weDI2TnFlRmtLZS15MFdERkZCOGhTbEdrTEFnMG1kTzJrUTJ4T2pvTFVSSHoySS1hM2ttQ0N0YWFwYXRCLVFGbUMxbUNyanhNNVdaTTVBZm1yMkFxYXEtODAzMFRhNHF3TDQ?oc=5",
         "pubblicato_iso": "2026-12-24T11:02:53+00:00"
       },
       {
-        "id_fonte": 13,
+        "id_fonte": 19,
         "importante": false,
-        "titolo": "Calendario dei mercati: le date decisive per gli investimenti tra Natale e gennaio 2027 - DoveInvestire.com",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "DoveInvestire.com",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHF1OFlieDh4S2NrcjZXWWFLZGxMVWozcWh4YVE4U1V4ZUR2Z2M3S0pRR1p3OTV6U0ZCeU51alB5alg4SjBXcmk2SGZ3Q0NyUUpyM3RobUNQVXR1R1pmajJoclBZeFJiVWxaeHRyUXQ2VEdnWUZXdkFyclI0Wk4zU0tRSnNtTmxkYXlqeHlUQi1aZGtZcTJ1aGYyZWg3OHI5WFI4UTVB?oc=5",
-        "pubblicato_iso": "2026-12-24T10:36:55+00:00"
-      },
-      {
-        "id_fonte": 14,
-        "importante": false,
-        "titolo": "Stournaras (BCE): la BCE probabilmente sospenderà i rialzi dei tassi alla prossima riunione - www.tmgm.com",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "www.tmgm.com",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd1RERUZ3T0JwRXg3dnpJSXlOWU91SktEQ3lTVk1senE3MlA0ZFdEVElENF8yM285RHB4XzM1NklDSjV6SUdjd2RpT2ZBdkNuY0ctcmNGVmpBZDc1cnBRUW01N0tVWGJJbERhUU9admU0TV80MTRXRlNMSTRwdkNsUnYwZS1iX1gxc05WaTZUQ3FZZDg1VzZHT01MbHlsTXQ2d2t5dmxCRVJJUTV1MEdyaFJPNXZNM2ZZTUhHc0NpckNLMGtBU00xMW0zcGo?oc=5",
-        "pubblicato_iso": "2026-12-24T10:14:53+00:00"
-      },
-      {
-        "id_fonte": 15,
-        "importante": false,
-        "titolo": "Migliori azioni europee per dividendo 2027: classifica netta - Finanza Italiacom",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
-        "fonte": "Finanza Italiacom",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oN3RPSmdlNzE2N3lKeTVWNl9Vd1dfY3huNzh6U2xjd2FxWElob3RUdVV0ek81c2kwWlR5ZjVUbGcxVlBMT1QtY0lEWllpa1FnQnhEZDg4cUFnQXZ6MDZaZWE0NHoxQzA5SzJFc2Y3b2pUZVdJaGZvWnlzVWRRT3M?oc=5",
-        "pubblicato_iso": "2026-12-24T10:14:39+00:00"
-      },
-      {
-        "id_fonte": 16,
-        "importante": false,
-        "titolo": "DAZN studia il futuro: IPO, cessione e partnership tra le ipotesi - Calcio e Finanza",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "titolo": "DAZN valuta opzioni strategiche tra IPO e cessione",
+        "riassunto": "La piattaforma di streaming sportivo studia il proprio futuro finanziario valutando l'ingresso in borsa o nuove partnership.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
         "fonte": "Calcio e Finanza",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1djbFVISC1JaFI5elRfbDU0QWNVN19Wb0ZRUGRQN3JobmlVd3RFRWp4RFV5YktKeHZsd0k5U25xdzhRQVVUbmFqTTRJaVg3c0xDT0NKNVZZODEtN1paLWM5V3RRRHMxXzV0YUpSeE1BaGJFTXoyTDJwMTZ6ZHJ4QzhEcFFHTW52OS1JZmR3WQ?oc=5",
         "pubblicato_iso": "2026-12-24T09:15:15+00:00"
       },
       {
-        "id_fonte": 17,
+        "id_fonte": 20,
         "importante": false,
-        "titolo": "Essilux in focus a Parigi con l'acquisizione di New Look Vision Group - Il Sole 24 ORE",
-        "riassunto": "",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "titolo": "Essilux rafforza la presenza a Parigi con New Look Vision",
+        "riassunto": "Il colosso dell'ottica prosegue la sua strategia di crescita attraverso nuove acquisizioni mirate sul mercato internazionale.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUZjNWF3amNpWmgxd2ViQm50NWxaNVNkQzN3Y1NOSFc3OG5xQ1llTkhuRHhXUmhhdWhpMXpkUVladXExWjNGUkhJX1oyMnVaakg0emdZX2liNm9FbW51LUN5RHN5dTBaOXNuZ3M2Mi1LY1ZZbS1ES1psd0Fjb0MzdDBKRU9uMy02UTRUVUFCSDVSUUl4NTMtQkVqbExFNTA?oc=5",
         "pubblicato_iso": "2026-12-24T09:07:50+00:00"
       },
       {
-        "id_fonte": 18,
+        "id_fonte": 21,
         "importante": false,
-        "titolo": "Batterie, per Erg, Edison e Sonnedix operazioni per più di 500 megawatt in un giorno",
-        "riassunto": "Erg costruirà due impianti, uno in Basilicata e uno in Sicilia, per un totale di 162 MW; Edison si è assicurata per 15 anni l’intera capacità di un impianto campano da 100 MW che costruirà la spagnola Zelestra; a Valmontone, in provincia di Roma, Sonnedix ha acquistato da Sphera Energy il progetto d",
-        "categoria": null,
-        "area": null,
-        "sentiment": null,
+        "titolo": "Maxi investimenti nel settore delle batterie per Erg, Edison e Sonnedix",
+        "riassunto": "Realizzati nuovi impianti per oltre 500 megawatt complessivi, confermando il dinamismo nella transizione energetica italiana.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
         "link": "https://www.ilsole24ore.com/art/batterie-erg-edison-e-sonnedix-operazioni-piu-500-megawatt-un-giorno-AJ2JctvC",
         "pubblicato_iso": "2026-12-24T09:02:00+00:00"
+      },
+      {
+        "id_fonte": 40,
+        "importante": true,
+        "titolo": "Cresce la preoccupazione per gli stabilimenti Stellantis in vista del tavolo auto",
+        "riassunto": "I rappresentanti locali e le associazioni di categoria premono sul governo per ottenere misure di sostegno al settore automotive.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Negativo",
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/cresce-l-allarme-fabbriche-stellantis-pressing-vista-tavolo-auto-gennaio-AJDJuGvC",
+        "pubblicato_iso": "2026-12-23T17:29:00+00:00"
+      },
+      {
+        "id_fonte": 43,
+        "importante": true,
+        "titolo": "OPS Intesa su MPS: adesioni al 21,67% a fine dicembre",
+        "riassunto": "Prosegue l'offerta pubblica di scambio promossa da Intesa Sanpaolo sul Monte dei Paschi di Siena con i dati aggiornati al 23 dicembre.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Neutro",
+        "fonte": "Rankia IT",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JNTBlRlpwczZFYnFWSjZJd01SeHd3S2VnZWctdnhwNHpYaUhZNEc4Rk5WYm0zWURmQ2ZhVU9GTllzU19KWWVCVG52S2R0TzFmcXJDSUVHanhEUWM?oc=5",
+        "pubblicato_iso": "2026-12-23T16:36:00+00:00"
       }
     ],
     "operazioni_evidenza": [
       {
-        "id_fonte": 6,
+        "id_fonte": 15,
         "societa": "Imperial Brands / Altria / Japan Tobacco",
         "tipo": "OPA / Offerta",
-        "titolo": "Offerta congiunta su Imperial Brands",
-        "dettagli": "Altria e Japan Tobacco hanno manifestato interesse formale per rilevare Imperial Brands, spingendo le quotazioni ai massimi da 9 anni; l'operazione ridefinirebbe l'assetto globale del settore del tabacco.",
+        "titolo": "Offerte e massimo azionario per Imperial Brands",
+        "dettagli": "Il titolo beneficia dell'interesse dei competitor internazionali, portando le valutazioni ai massimi da nove anni.",
         "impatto_atteso": "Positivo",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1YtT293RUhITGpPdndKLWNlODduMWIzdkdvTmE0Q0d1aDh5YXpXckxCMUY0U0JCeVY0TG8zbjZ5dFltTHhDR29weDI2TnFlRmtLZS15MFdERkZCOGhTbEdrTEFnMG1kTzJrUTJ4T2pvTFVSSHoySS1hM2ttQ0N0YWFwYXRCLVFGbUMxbUNyanhNNVdaTTVBZm1yMkFxYXEtODAzMFRhNHF3TDQ?oc=5",
         "pubblicato_iso": "2026-12-24T11:02:53+00:00"
       },
       {
-        "id_fonte": 10,
-        "societa": "EssilorLuxottica / New Look Vision Group",
+        "id_fonte": 19,
+        "societa": "DAZN",
+        "tipo": "Strategia / Governance",
+        "titolo": "Valutazione di IPO o partnership strategiche",
+        "dettagli": "La società valuta opzioni di finanza straordinaria per il futuro, tra cui la quotazione in borsa o accordi commerciali.",
+        "impatto_atteso": "Neutro",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1djbFVISC1JaFI5elRfbDU0QWNVN19Wb0ZRUGRQN3JobmlVd3RFRWp4RFV5YktKeHZsd0k5U25xdzhRQVVUbmFqTTRJaVg3c0xDT0NKNVZZODEtN1paLWM5V3RRRHMxXzV0YUpSeE1BaGJFTXoyTDJwMTZ6ZHJ4QzhEcFFHTW52OS1JZmR3WQ?oc=5",
+        "pubblicato_iso": "2026-12-24T09:15:15+00:00"
+      },
+      {
+        "id_fonte": 20,
+        "societa": "EssilorLuxottica",
         "tipo": "M&A / Fusione",
-        "titolo": "Essilux compra New Look Vision Group",
-        "dettagli": "Il gruppo italo-francese acquisisce la catena ottica nordamericana per consolidare la presenza distributiva retail, rafforzando la generazione di cassa nei mercati maturi.",
+        "titolo": "Acquisizione di New Look Vision Group",
+        "dettagli": "Il gruppo rafforza la propria presenza globale nel settore ottico attraverso una mirata operazione di espansione strategica.",
         "impatto_atteso": "Positivo",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUZjNWF3amNpWmgxd2ViQm50NWxaNVNkQzN3Y1NOSFc3OG5xQ1llTkhuRHhXUmhhdWhpMXpkUVladXExWjNGUkhJX1oyMnVaakg0emdZX2liNm9FbW51LUN5RHN5dTBaOXNuZ3M2Mi1LY1ZZbS1ES1psd0Fjb0MzdDBKRU9uMy02UTRUVUFCSDVSUUl4NTMtQkVqbExFNTA?oc=5",
         "pubblicato_iso": "2026-12-24T09:07:50+00:00"
       },
       {
-        "id_fonte": 27,
-        "societa": "The Italian Sea Group / Sri Global",
-        "tipo": "M&A / Fusione",
-        "titolo": "Cessione di The Italian Sea Group per 220 milioni",
-        "dettagli": "La holding Sri Global di Gallazzi e Vacchi ha rilevato gli asset e il personale del cantiere navale per 220 milioni di euro, fornendo nuova liquidità per la produzione di mega-yacht.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/ceduto-the-italian-sea-group-asset-e-personale-passano-sri-global-AJNKROvC",
-        "pubblicato_iso": "2026-12-23T14:44:29+00:00"
-      },
-      {
         "id_fonte": 43,
         "societa": "Intesa Sanpaolo / Banca Monte dei Paschi di Siena",
         "tipo": "OPA / Offerta",
-        "titolo": "OPAS Intesa su MPS: adesioni al 21,7%",
-        "dettagli": "Con l'apporto delle quote da parte della holding Delfin, l'offerta pubblica su MPS compie un balzo verso il controllo strategico del target bancario senese.",
-        "impatto_atteso": "Positivo",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjOEp5R2VLdWZlZHZGYUZvaEVfVzZEOVZiaDFhUENZREJZeC1SM1VnNXF1RzZZLVVydWJudEhPRUw4elNScXF1UXRR?oc=5",
-        "pubblicato_iso": "2026-12-23T08:00:00+00:00"
+        "titolo": "Aggiornamento adesioni OPS su MPS",
+        "dettagli": "Le adesioni all'offerta pubblica di scambio promossa da Intesa Sanpaolo raggiungono il 21,67% alla data del 23 dicembre.",
+        "impatto_atteso": "Neutro",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JNTBlRlpwczZFYnFWSjZJd01SeHd3S2VnZWctdnhwNHpYaUhZNEc4Rk5WYm0zWURmQ2ZhVU9GTllzU19KWWVCVG52S2R0TzFmcXJDSUVHanhEUWM?oc=5",
+        "pubblicato_iso": "2026-12-23T16:36:00+00:00"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Prossimi giorni",
-        "area": "USA",
-        "evento": "Pubblicazione dati macroeconomici di fine anno e stime inflazione",
-        "importanza": "Alta",
-        "perche_conta": "Confermerà se la risalita del PCE core e dell'inflazione headline giustifichi ulteriori strette sui Fed Funds a inizio anno."
-      },
-      {
-        "periodo": "Gennaio 2027",
-        "area": "USA",
-        "evento": "Prima riunione FOMC Federal Reserve del 2027",
-        "importanza": "Alta",
-        "perche_conta": "I mercati scontano la possibilità concreta di un nuovo ritocco al rialzo dei tassi guida USA con impatti su valute e Treasury."
-      },
-      {
         "periodo": "Gennaio 2027",
         "area": "Italia",
-        "evento": "Tavolo automotive governo-Stellantis su Mirafiori e Termoli",
-        "importanza": "Media",
-        "perche_conta": "Definirà incentivi e garanzie produttive per l'indotto industriale italiano escluso dalle misure primarie in Manovra."
+        "evento": "Tavolo auto ministeriale su Stellantis",
+        "importanza": "Alta",
+        "perche_conta": "Il confronto istituzionale definirà le eventuali misure di sostegno per la filiera dell'automotive e degli impianti produttivi italiani."
       },
       {
-        "periodo": "Gennaio 2027",
+        "periodo": "Febbraio 2027",
         "area": "Eurozona",
-        "evento": "Riunione di politica monetaria del Consiglio Direttivo BCE",
+        "evento": "Riunione di politica monetaria della BCE",
         "importanza": "Alta",
-        "perche_conta": "Francoforte dovrà chiarire se mantenere invariati i tassi al 2,75% o reagire all'indebolimento del cambio euro-dollaro."
+        "perche_conta": "I mercati attendono indicazioni ufficiali sull'eventuale sospensione del ciclo di rialzo dei tassi di interesse."
+      },
+      {
+        "periodo": "Prossime sedute",
+        "area": "USA",
+        "evento": "Aggiornamenti sulle decisioni della Federal Reserve",
+        "importanza": "Alta",
+        "perche_conta": "Le prospettive sui tassi USA influenzano direttamente i rendimenti obbligazionari e il valore del dollaro rispetto alle principali valute."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Il sentiment sull'azionario resta impostato al rialzo a breve termine, trainato dalla bassa volatilità e dal rally natalizio dei titoli tecnologici e finanziari. Tuttavia, il rischio di un prolungamento delle condizioni finanziarie restrittive negli USA e il costo del petrolio potrebbero innescare prese di beneficio alla riapertura piena di gennaio.",
-      "tassi_banche_centrali": "Gli operatori hanno ridimensionato le speranze di tagli coordinati e prezzano una divergenza transatlantica, con la Fed pronta persino a un rialzo precauzionale a gennaio per domare un'inflazione al 3,8%. La BCE manterrà presumibilmente una postura attendista con il tasso depositi fermo al 2,75%, vigilando sulle pressioni valutarie e sulle strozzature commerciali.",
-      "valute_materie_prime": "Il dollaro si conferma dominante schiacciando l'euro attorno a quota 1,07 e lo yen a 161,95, sostenuto dal premio di rendimento dei Treasury decennali sopra il 5%. Al contempo, il surriscaldamento geopolitico e le incertezze commerciali alimentano una forte domanda di beni rifugio, spingendo oro e argento a nuovi traguardi storici."
+      "indici_azioni": "Gli indici azionari beneficiano nel breve termine di una tregua sui dazi e della consueta tenuta di fine anno, sebbene permangano incognite legate alla tenuta industriale. Gli operatori mantengono un approccio selettivo in attesa dei riscontri macroeconomici di inizio 2027.",
+      "tassi_banche_centrali": "Le aspettative si orientano verso una possibile pausa nei rialzi da parte della BCE, mentre la Federal Reserve resta vincolata ai dati persistenti sull'inflazione. Il differenziale dei tassi continua a sostenere il dollaro a scapito dell'euro.",
+      "valute_materie_prime": "Il cambio EUR/USD si attesta in area 1,07 registrando un'annata difficile per la valuta europea, mentre le materie prime come l'oro mostrano stabilità in attesa di nuove indicazioni monetarie globali."
     },
     "concetto_del_giorno": {
-      "termine": "Divergenza di Politica Monetaria (Monetary Policy Divergence)",
-      "spiegazione": "Condizione in cui due o più banche centrali di aree economiche integrate adottano orientamenti opposti (o asincroni) sui tassi d'interesse a causa di differenti ritmi di crescita e dinamiche inflattive. Tale squilibrio modifica i differenziali nei tassi reali (carry trade), influenzando direttamente le quotazioni valutarie: la valuta della banca centrale più restrittiva tende ad apprezzarsi a discapito di quella più accomodante.",
-      "collegamento_oggi": "Spiega la caduta dell'euro verso 1,07 contro il biglietto verde, mentre la Federal Reserve valuta ulteriori rialzi a fronte del PCE core al 3,4% e la BCE mantiene i tassi sui depositi fermi al 2,75%."
+      "termine": "Differenziale dei tassi d'interesse (Interest Rate Differential)",
+      "spiegazione": "Il differenziale dei tassi d'interesse rappresenta la differenza tra i tassi nominali offerti da due diverse aree valutarie o economie. Un differenziale favorevole a una determinata valuta attrae flussi di capitale esteri alla ricerca di rendimenti più elevati, influenzando direttamente il tasso di cambio e la forza relativa delle monete sul mercato Forex.",
+      "collegamento_oggi": "La pressione ribassista sull'euro verso quota 1,07 riflette in gran parte il persistente differenziale di rendimento tra le politiche monetarie della Federal Reserve e della BCE."
     },
     "ai_ok": true,
     "stato_ai": "ok",
-    "modello_ai": "gemini-3.8-flash",
-    "notizie_aggiornate_alle": "2026-12-25T10:44:13.291943+00:00",
-    "solo_rss": true
+    "modello_ai": "gemini-3.5-flash-lite",
+    "notizie_aggiornate_alle": "2026-12-25T17:25:22.475508+00:00"
   }
 }
