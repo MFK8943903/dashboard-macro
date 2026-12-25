@@ -1,26 +1,56 @@
 {
-  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "aggiornato_roma": "24/12/2026 23:21",
+  "aggiornato_alle": "2026-12-25T10:44:13.291943+00:00",
+  "aggiornato_roma": "25/12/2026 11:44",
   "tema": "Intelligenza Artificiale",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Governance e sicurezza al centro: Sam Altman propone la creazione di un'agenzia federale dedicata all'AI negli Stati Uniti, l'India valuta controlli pre-rilascio e Anthropic impone nuove severe linee guida di contenimento della ricerca. 2. Espansione dei modelli e integrazioni applicative: Microsoft arricchisce Copilot e Foundry con i più recenti modelli GPT e Claude, mentre strumenti come Google Messaggi, la to-do app Things e l'agente Devin estendono le capacità di automazione su dispositivi mobile e desktop. 3. Dinamiche di mercato e cybersecurity: Mentre Kimi K3.2 Flash scatena una nuova guerra al ribasso sui prezzi delle API e Intel guadagna terreno su Nvidia in Cina, l'aumento vertiginoso degli attacchi cyber guidati da AI spinge acquisizioni strategiche come quella di Terra Security da parte di Palo Alto Networks.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "L'India valuta l'introduzione di test obbligatori prima del rilascio dei modelli AI",
-      "sintesi": "Il governo indiano sta consultando il settore per stabilire se i modelli di frontiera debbano superare verifiche di sicurezza preventive prima della distribuzione pubblica.",
-      "categoria": "AI Act & Business",
+      "titolo": "Gemini Live Duplex 1, perché parlare con un’IA mentre ti risponde è una novità - DiariodelWeb.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "DiariodelWeb.it",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblFJcjZCYXJrendUdk1oSFFMVXBCdHlyYnNnc20zVGVCVFk2YlgyOFB5TUZxR3FCTUxyMXlUTUFiMHVGczROY3NiS1NSelpkZDg1U0Itc3lmTWdxVUJUZFhyY2pTMDhhU2pGVFE2NlNqN2hlNmVMdGkzWDFYZVBMNnVJSk1UNmlZZTZsX09tWUdobUltOG9lSlg2VQ?oc=5",
+      "pubblicato_iso": "2026-12-25T10:22:35+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "sintesi": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "pubblicato_iso": "2026-12-24T22:32:42+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "India Asks If AI Models Need Pre-Release Tests - CASRAI",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "CASRAI",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
       "pubblicato_iso": "2026-12-24T16:31:28+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 4,
       "importante": false,
-      "titolo": "L'applicazione di produttività Things si integra con ChatGPT e Claude",
-      "sintesi": "La nota app di gestione attività Things introduce il supporto diretto agli assistenti di OpenAI e Anthropic per organizzare task e flussi di lavoro tramite linguaggio naturale.",
-      "categoria": "Strumenti & App",
+      "titolo": "Why tech made us feel insane this year",
+      "sintesi": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "pubblicato_iso": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Popular to-do app Things now works with ChatGPT and Claude",
+      "sintesi": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "categoria": null,
       "fonte": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "pubblicato_iso": "2026-12-24T15:00:00+00:00"
@@ -28,97 +58,77 @@
     {
       "id_fonte": 6,
       "importante": false,
-      "titolo": "Anthropic stabilisce restrizioni interne per la sicurezza nella ricerca AI",
-      "sintesi": "Anthropic introduce protocolli e limiti stringenti per i propri team di ricerca, volti a prevenire rischi esistenziali e la perdita di controllo sui sistemi avanzati.",
-      "categoria": "AI Act & Business",
+      "titolo": "Anthropic introdurrà restrizioni nella ricerca con l’intelligenza artificiale - lmservizi.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "lmservizi.it",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUtZX1lPOWgzeGpRYmxiZ1k0SVo1TjUzX0liaTF6dk5tTGRhZmVMLThlcnlqaFZxRVBGdjRlbGpvYllpVXh5LXdWQTJIMU1JZ2IxcWQxQTZQZ0Z6TS0zVU1sdmVfZ1AzcS1RNGtKRjh6dXl2MWdDRWo5cFczRTZtbnAwT1NPLVU0b1I1dnVQekp4RGRNOVNPX3hTb0xNNjhWdmRMVDJn?oc=5",
+      "pubblicato_iso": "2026-12-24T11:16:59+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "IL SOLE 24 ORE * TECNOLOGIA: «ANTHROPIC INTRODURRÀ RESTRIZIONI NELLA RICERCA CON L’INTELLIGENZA ARTIFICIALE - agenzia giornalistica opinione",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "agenzia giornalistica opinione",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOanR0c0lpOGdKTEtKOVNrUnlQS3hKOVpsMExZeVRlRm5DMXhDNTZfLVp1dEtMenA4UmxCNzRhdnpPbWxZUE00dkx2aEhUZVNmbzBvMHhjU241V3A3c2MzQnhKS01IRUZmRG1HUmhDeHdxMVBfR2gwdDVpZkJmSTBsZ3R3WmN5cGFZaXdrRXQzN01iMnpyWDU0NVhqTEt0NHIxZ1pId2ZTNkhsV1hEQlN5cXFPbXlQM0l1ZjU1Wms2ZjlESks0b0d1djF5c05HNTlsTnd0MTZKQ1RPUTM4YVZVMU41endCYnFlQlNHWlFMajJOTHNtcG03bXdqQk5rSzdxazYzQng2MA?oc=5",
+      "pubblicato_iso": "2026-12-24T11:01:11+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Google Home, arrivano risposte brevi di Gemini e automazioni in chat - Pasquale Pillitteri",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTVfUzRfamJwYmpmdEhpbkxWNkVSS1BJSGZ6XzBpbXlTN19jcWZvbkVvRTVvaE5ESzAtbUNqVGlPSzQwX09DTDJEbFpHUzRLTk1YVjdQVFdKMG9kSEVUN1lvLWVMeWc4ZllwUDRlSVpZNGxoT2o0aENWYXNiaGtkaGVlQmRsOFRKLWZSenJUd2Q2NjBqd0E?oc=5",
+      "pubblicato_iso": "2026-12-24T10:48:02+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale - ANSA",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "ANSA",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcnBPb2t3THgzY1dXblVaWEZfSlBRUVF2UzJBTXRtUGtQNExSZ1VULTA4bHg3bEozSzBIT0c5dDZvdHQ0QW12eDRFY0J4UWYtdmdWTzBob0lzXzNpcVhxQmM4d2g1aWhVNlRQTFdjQl9YSTF0ZDdVUWlqYU5oLU9DenBCSzQ4aXRicXZ0MFBCcFZFaHF4RWJzLVFwM241ZjE4STFEU0FlU09qZUhOTWRDUlowYmhHNzlOTk8xblNnVkVsRU9XWHdrR3ZIWnpWRU1idTV2SnNsb1Vqd3JGZHZLVkZwakowSWl2OTJzbGZDRmpUX0x2R1RZV2l3VmRKakVmQWtQcjN3SWtOWTdJS2JLV3lySDFVZ9IBmwJBVV95cUxOODhhdzl5QUNGSWpaTmtCdlVZM2NkT3RRLVJXYTd1MUJuYkRaZ0FWcEJ3MXVjN1k3Ym5teGhGbXRtcC1QVVRZb3hBZFJnb2RIUDlRMHBKbllJbGxOTU00ZkdDNlNhemVYV1dINlRHekF5bWM2NF9KSzJTTWNmVUltMnFSR2RhenJGblB5TjhUaFFybE11bXR2Szh6ZlVsM25aZVNiQ1EtbFVhUnpYczB6OFRfVUxJTzVQS0xXNVNkd0dWYzhaRjJBX3drcEZ5VG9zTFBFQ21lTnIxdk1jRmxiSGhJQ0hkVUdtQlp3NDZFMzZfUXpVR3dZQlRfd1pVbzk3emJ3VFZQMGNJLWJtSXg4TzVNQlNQNzJtVG5n?oc=5",
       "pubblicato_iso": "2026-12-24T10:13:00+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 10,
       "importante": false,
-      "titolo": "Microsoft integra GPT-Ada, GPT-6.3 Astra e Claude 5.6 su Copilot e Foundry",
-      "sintesi": "Ampliamento strategico dell'ecosistema Microsoft che rende disponibili i modelli di punta di OpenAI e Anthropic sia per gli utenti Copilot sia per gli sviluppatori enterprise.",
-      "categoria": "Modelli & Release",
+      "titolo": "Anthropic ha imposto sette regole alla sua intelligenza artificiale: una riguarda la sopravvivenza dell’umanità - Scienze Notizie",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Scienze Notizie",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0JldXpFMWZCTG5aM2t2NUdIa25rTm9xZDFJS2dnT1BaTFc0WWQ0NWZmUjVXLVBLMS15eTFNRkRNNmZPQ3V2S0k1NE9zWnF6emkyNjFubU1qNm5PQUhiTkRTeVYwN3ZEQW1ZTlZIM2dGc2NvRnV3dnM4R01mdmVQZzk4ZGlTSVJ2WDExajFmS2RxTHdNSkZwWVVHVmhjT3RKMENZS01OYzAxZElxVkg4cHNYRUYyOTBPcGt1N2VGSFI1WXZ1b1BERVdvTzFsTVUwRU5NVkxGUUhrOTQ4UTloRlNYaTBmUmlQcnk1am5xMTA?oc=5",
+      "pubblicato_iso": "2026-12-24T09:53:58+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Microsoft porta GPT-Ada, GPT-6.3 Astra e Claude 5.6 su Copilot e Foundry - HDblog.it",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "HDblog.it",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2taTWtnYTdCclJBWmtUT0tKRTZDczhlU2FYbWNZSXVlUWs4Wm9OUVFTaXhnLWh0WjI5c0RyWjczSE1jeWhkRFpjOUwtZ0xzc3dHRF9wcEk5VDQ0WGhIT3pMYkNIMm1oNkU1VjBBQ0x5MGZTTWVxbVZYMGZqR1ZsdlBVMHRPNW5lU3RtNmloVHU4NDl3VWlaSHhfdkh0QWFR?oc=5",
       "pubblicato_iso": "2026-12-24T06:45:00+00:00"
     },
     {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "Sam Altman propone una nuova agenzia federale USA per la sicurezza dell'AI",
-      "sintesi": "Il CEO di OpenAI richiede un intervento diretto di regolamentazione federale, sostenendo che la gestione dei rischi legati all'AI eccede le capacità di autoregolamentazione dei privati.",
-      "categoria": "AI Act & Business",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "pubblicato_iso": "2026-12-23T22:19:38+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Gemini si integra in modo più profondo nell'app Google Messaggi",
-      "sintesi": "Google avvia il rilascio di funzionalità avanzate di Gemini per assistere l'utente direttamente nelle conversazioni SMS/RCS, al momento limitate a un gruppo selezionato di utenti.",
-      "categoria": "Strumenti & App",
-      "fonte": "TuttoAndroid",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFpTSE80a3ZOVWxTRi1qRURFU29KVlNEbFp0ejdBSXBsenY4c0h3SkJCX2U0Q2JGUmpfaGs1OE83bHlvc0ViQzBzd0FubGNXNm9ST2hLOFJTQzgySzRMb1V6cDJ2LWp0OVRVQ1l3ZDBXZDYwU3hKWnByQzdEOXNhaGtDYy0xRk92dVdtWmlvVG01MWpjd3lIS0NnWVl2MFlRZHRlRTdMdlE?oc=5",
-      "pubblicato_iso": "2026-12-23T18:21:15+00:00"
-    },
-    {
       "id_fonte": 12,
       "importante": false,
-      "titolo": "Palo Alto Networks acquisisce Terra Security contro le minacce AI",
-      "sintesi": "Operazione volta a rafforzare la suite di cybersicurezza aziendale per contrastare attacchi automatizzati e vettori di minaccia potenziati dall'intelligenza artificiale.",
-      "categoria": "AI Act & Business",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubblicato_iso": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "id_fonte": 14,
-      "importante": false,
-      "titolo": "Kimi K3.2 Flash riaccende la guerra dei prezzi nel mercato dei modelli AI",
-      "sintesi": "Il rilascio del modello ad alta efficienza K3.2 Flash scatena una nuova e aggressiva competizione tariffaria tra i provider di LLM.",
-      "categoria": "Modelli & Release",
-      "fonte": "entARABI",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5",
-      "pubblicato_iso": "2026-12-23T17:31:29+00:00"
-    },
-    {
-      "id_fonte": 15,
-      "importante": false,
-      "titolo": "Cloudflare registra un incremento del 3.000% negli incidenti cyber legati all'AI",
-      "sintesi": "I dati di fine anno mostrano un'impennata nelle richieste di intervento d'emergenza causata dalla proliferazione di tecniche di hacking automatizzate via AI.",
-      "categoria": "AI Act & Business",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "pubblicato_iso": "2026-12-23T16:43:29+00:00"
-    },
-    {
-      "id_fonte": 20,
-      "importante": false,
-      "titolo": "Intel ottiene commesse chiave per chip AI in Cina approfittando del rallentamento di Nvidia",
-      "sintesi": "Intel sigla importanti accordi per la fornitura di acceleratori AI sul mercato cinese, colmando il vuoto lasciato dai vincoli commerciali imposti a Nvidia.",
-      "categoria": "Hardware & Chip",
-      "fonte": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "pubblicato_iso": "2026-12-23T04:34:53+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": false,
-      "titolo": "Cognition rilascia l'agente di sviluppo software Devin su iPhone e iPad",
-      "sintesi": "L'ambiente operativo per la programmazione autonoma Devin diventa accessibile in mobilità, consentendo la gestione e revisione del codice direttamente da dispositivi iOS.",
-      "categoria": "Strumenti & App",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "pubblicato_iso": "2026-12-22T16:41:50+00:00"
+      "titolo": "Google Delays Gemini 3.5 Pro Launch to July 17 for Full Architectural Rebuild - BigGo Finance",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaUcyVnN6WEphQ0ZrNXRhaUh1MUJVR200Rm1CcVdmYlZ0c0s2cmlQTFJPRlIxRHN0RkI2a0owV1VzMVRreXlTMHhZN0c4UllYeXI2ZW9hb1BVd0hlYUlxU3Z0WDNWMENkNTJaX0IwR0JTN1dVN0E?oc=5",
+      "pubblicato_iso": "2026-12-24T03:46:33+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.8-flash",
   "ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-25T10:44:13.291943+00:00"
 }

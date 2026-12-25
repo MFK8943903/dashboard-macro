@@ -1,74 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "aggiornato_roma": "24/12/2026 23:21",
+  "aggiornato_alle": "2026-12-25T10:44:13.291943+00:00",
+  "aggiornato_roma": "25/12/2026 11:44",
   "tema": "Agricoltura & Viticoltura",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. L'acquacoltura in Veneto affronta una forte crisi con la perdita del 30% delle imprese a causa di vongole azzerate e granchio blu. 2. Sul fronte della difesa fitosanitaria, si studiano nuove tecnologie come i raggi UV-C e si conferma l'obbligo di digitalizzazione con lo stop al Qdca generalizzato nel fascicolo aziendale. 3. Proseguono le ricerche e l'innovazione scientifica in agricoltura, tra cui lo studio sulla germinazione delle spore del tartufo nero dei Berici e lo sviluppo di pratiche di agricoltura rigenerativa.)",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Veneto: crisi dell'acquacoltura con il 30% delle imprese perse in un anno",
-      "sintesi": "Il settore dell'acquacoltura veneta registra un crollo drastico, azzerando le vongole e subendo pesanti perdite economiche a causa del granchio blu.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "OmniTrattore.it",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yZEJscFdfaUNEcldrcGZSUmNnQzRUN1BkMzBwa2RIMzZLVmlwZ2NwQ0wyNm41c3R2aHNUdmh6ampPOW44T0d5dndpbXJRQVM3SjhpQTV0XzNNV29zNTcybktNbEY5SEhPb3hQZWkxcmdCbUN3anhqQVEtT29tdw?oc=5",
-      "pubblicato_iso": "2026-12-24T11:38:07+00:00"
+      "titolo": "L’uomo di Neanderthal sui Berici. «Era presente 290 mila anni fa» - Il Giornale di Vicenza",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Giornale di Vicenza",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUWV5SW8tNlhQcG5WZm9URnlvaG1aYnlROFl6SVRFS0hYaGcyZDJONVZqVjY5aFhDeEJGbXM4eERiZHI5MS1UN1lXcWhJMENDR3ZKNmY0OS1aZWNlM0k2emlKU2Zsb1dSUEt4RkFCS1VvR1JMUHlXYmlmMWZhR3REWHBRbXBvQWdxbVY1RVB6TG85MTNpSmFMZlRiQWdYajJyU01JUnF6aW92UTdyQ0h0NUxrQVd5Uy1yeGtZVl9QNl90Q2xILW5lbGlpQTJpN1BRTjV5aU95V0k3cW53dGJpTlRoSXdFRGZ4NnfSAe8BQVVfeXFMUFdQcl9rTW9icEhXWDNTQ1VRWllmTHlUUlpja0VmRkNEa3RBOUxYSjhPazV6bW0tLVhFZmk4RFRDbzg1S1RtZEVsRlN0WHcxaFV1YXpaQUxtU1ZlTTluZkdfczd3S3RNSzJ0SU1lb0Y5RzhPTUFTTFpNSnRfVHc1NkRIRjM1WFA0ZEJNQ2pLSVJwREJhc1I4eFM5WDFEbVlNMS1OMnRXX3hNWF9qZ0NUWGVmWkRzcFM3RlFJWWw1MXpYOHk3R3NVQ0tWVk5xWm04RF9VM3JSa1QxWnJzWlN5V1hxQlh1SUgwWTFCa0dCY2M?oc=5",
+      "pubblicato_iso": "2026-12-25T04:03:31+00:00"
     },
     {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "Scuole e ricerca al lavoro sul tartufo nero dei Berici",
-      "sintesi": "A Vicenza gli studenti studiano i meccanismi di germinazione delle spore del tartufo nero locale per approfondirne la coltivazione.",
-      "categoria": "Viticoltura & Vino",
+      "titolo": "Tartufo nero dei Berici: a Vicenza la scuola studia come germinano le spore - Vicenzareport",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Vicenzareport",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3dPZUNHeEtkSHpOdFMwS25sUFFTbVdWMlBySWE4M2VkVkVIM3ltUnZKaFgxUExrY3pIYW1JVml0VVltZGYtMjlRb3RDNGlKeUFkRHBxbXpvTC1wY0VfbmpjdHNXdlZlUkF6T201ZHF6Vm4zY29feXFpMWtCbnFadkgtXzFiZGd0dzdPX3M4T0p5NTQ?oc=5",
       "pubblicato_iso": "2026-12-24T06:54:42+00:00"
     },
     {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "La rivoluzione dei biomateriali e dell’agricoltura rigenerativa nell’attualità del 2026 - Padova24Ore",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Padova24Ore",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fYzBxdm92NXpsaHVUZXJpeTZWUVF0OEd5X1hOdXQ5X2RraTEtVThfVlF2Rkg1NHpXRWxVaVVERi1kbFY3Q2g2U1BQV1ZBaUFKRWRkdmdhSDlwUWJtMmJEWXNpRkEyX0NUTkdMVUFsdGY0emc?oc=5",
+      "pubblicato_iso": "2026-12-23T21:24:15+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Tartufo nero dei Colli Berici, due classi del Boscardin studiano come cresce - ViPiù",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ViPiù",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBub1JPZmJWckRDaF9WenVQQTByUVB3OG14c09BeWItOFYtdmVJUktZWXA1OWFldzVTSEQ3T2lwdFU0ZWJpZ2RnejY5TTdGQlBpYmI2RGNCV1R4Q2RSX1FITWxHNzQ4SlBSbzFkbHpYZ2luVm84TGl2YjBvVQ?oc=5",
+      "pubblicato_iso": "2026-12-23T20:32:12+00:00"
+    },
+    {
       "id_fonte": 5,
       "importante": false,
-      "titolo": "Difesa fitosanitaria del frutteto: dai raggi UV-C agli impianti fissi",
-      "sintesi": "Nuove prospettive tecnologiche per la protezione delle colture arboree, puntando su soluzioni innovative e sostenibili.",
-      "categoria": "Fitofarmaci & Difesa",
+      "titolo": "Acqua a Nogara, Valdegamberi chiede al Veneto di rivedere il canone della concessione Coca-Cola - ViPiù",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ViPiù",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTF9FWjVyR3lWZ3d6Y3Vlek9Nam5BVGUtLW1MVHg3SGpad2pPbm43ZktDbTVJeDRXN3o3eV8tNGRqckVOc1VYdVZZb2pVN3RKWXUzYk9pVmlfZGVyNzdFbTYxTklPNl82cWlOLVVTTlM4enN6MThnZVh1TEFKYVAwNURpR2xsMXBybFE?oc=5",
+      "pubblicato_iso": "2026-12-23T17:35:04+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Dai raggi UV-C agli impianti fissi: la difesa del futuro in frutteto - AgroNotizie",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "AgroNotizie",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWldnVFY3a09yR3VVbjFzamh0TlpkdloyY1FjWUxQVUNUWFEzbHJycU1NbXJFdldrMEYtM1REdG9fT3l4bEVHc0IydnZlb3pfQWRWd0JiX3NrdFFNT0Q1eWhpWlI4T2dVb0V5UmlTeEV1dlNFNUhLTl93VU14QjJDV2lhdWh4MDZvdDdGbmlUZHRqUHNINGZvVDliN0VlYTVWM1VZa0lYeGpvZ0pNTjV1UXFkYXQxWkVFVDNhcUt1VEEyMkhKRVprTWJYV3RDaVNoQ3lUdGJZQU5Jdw?oc=5",
       "pubblicato_iso": "2026-12-23T17:14:02+00:00"
     },
     {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Ippoterapia nei LEA, il Consiglio veneto chiede un confronto con il ministero - ViPiù",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ViPiù",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWQ5Qlp0UlkyWGNZbF80cTVwRlMxaVlDNlB4aFlvcEpSbC1FSUFCS3JDNlRVeFhELWdNQ1BPWGM5VzNvVHh6NDFXRXVNc20xQjJGU3EyVWJFTUwxTnZjV3hNZlh4d3BWM1IzbWxlb0xOU2puODNTcnRRZDQzSk5nTi1qLXY?oc=5",
+      "pubblicato_iso": "2026-12-23T15:02:08+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Lavori pubblici in Veneto, gare per 388 milioni e aggiudicazioni in calo - ViPiù",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ViPiù",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1k4dDFodk9hMHZ2NWc1SmxFcm1lWHdvNWViWVg1TlNHajY2UWRnbmlYazA1QV8xQTJUdjROWFZtd1NzTlgtWHpqdjBJWURNejlKS3U0UFNtSVl3c1lVZzV1bUhjZzdSNEgxMU55dFlLQzRtem1kZkwxay1pOEVqQnk4SU1qdmRN?oc=5",
+      "pubblicato_iso": "2026-12-23T11:00:42+00:00"
+    },
+    {
       "id_fonte": 9,
       "importante": false,
-      "titolo": "Colli Berici: la pergola in collina come difesa dallo shock termico",
-      "sintesi": "Analisi delle tecniche di coltivazione collinare per contrastare le ondate di calore e proteggere i vigneti.",
-      "categoria": "Viticoltura & Vino",
+      "titolo": "Natale e Santo Stefano in Veneto: mercatini, presepi, feste ed eventi del 24, 25 e 26 dicembre 2026 - TViWeb",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "TViWeb",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43TTM5dkxNX0ZNS3B5UkVjcktNeXNGRkFQSjlRYjVyaGo2b1JvQXItTk5reDFjTHFrNXlJRzBHcmJEVFRFN3JoWTlsYmRmT1VuUDc2NFp6R2hCdE1wMUs0ZkQtRDZpMFRtbEdKM2NyMWJ0b2NocE5zNXJkcw?oc=5",
+      "pubblicato_iso": "2026-12-22T09:15:00+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Shock caldo 2026 nei Colli Berici: perché la pergola in collina può cambiare le regole del gioco - OmniTrattore.it",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "OmniTrattore.it",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcndwWWdxeWRxV056am5sWWFBRk1FUHBoRFFucy1uUUVoUEV0SlhRb3V1ZXpjT0dZckdTOWF3LW5GTGVtODk2azRBZnJRYVkxeUdOaTh1cWQ0OG53cVZaSTlSLU1LSnkwTTZCd3JQNFRpY0VpRHRrU3I1MGxITEdmSDl2ek9CaUlKOVdj?oc=5",
       "pubblicato_iso": "2026-12-22T08:09:28+00:00"
     },
     {
-      "id_fonte": 12,
-      "importante": true,
-      "titolo": "Trattamenti fitosanitari: confermato l'obbligo di digitalizzazione del Qdca",
-      "sintesi": "Diventa ufficiale l'obbligo di digitalizzazione per i trattamenti fitosanitari, con lo stop al conferimento generalizzato del Quaderno di Campagna nel fascicolo aziendale.",
-      "categoria": "Fitofarmaci & Difesa",
-      "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
-      "pubblicato_iso": "2026-12-21T13:00:03+00:00"
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "I Vini di Veronelli 2027: i premiati - Carlo Zucchetti",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Carlo Zucchetti",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Za2RVZDBpNzUwM1JUVzA5OHhQOGFpRzVNYjdrZTZOU1NfSXB4U1JwNHJXWGF0OXBNVFVpMFhhOW94SjlKMU9EOGxhaGlFTVp5TWF3MWRfWlVEWjdTeVI5OEZSMTlHYkZ6TE5ybEFHVGJxNWk1?oc=5",
+      "pubblicato_iso": "2026-12-21T15:54:38+00:00"
     },
     {
-      "id_fonte": 15,
-      "importante": true,
-      "titolo": "ANBI: inaugurato il nuovo Hub dell'Innovazione di Acqua Campus",
-      "sintesi": "Al via il nuovo centro dedicato all'innovazione nella gestione delle risorse idriche e irrigue in agricoltura.",
-      "categoria": "Agritech",
-      "fonte": "Affaritaliani",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeVgwd3p5SzdDSnB6S01ubzl6SnpSb1psQkhMZXhTY2NlNE0zbUphWUZ3Ylo1RjNieWxHdEFYTnBtLTlydkc4ZDlIbnVDUnk5NHIwd3ZIb0djbGVQZE5VRU1sTll3Z3lkTUJfb1Zyam0zbzhMa1lDM2JRTkVIVXpXMkwyTzcySVRHdTdWYjNsNE50QVE4OWtncjhtTFU?oc=5",
-      "pubblicato_iso": "2026-12-21T10:00:30+00:00"
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Colline del Prosecco tra resort e antiche dimore trasformate in hotel: boom di turisti stranieri - Corriere del Veneto",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Corriere del Veneto",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUm9nVWl6RTZFVFktM3hUMkdiOVptUFczLTZVbFl0cHdMeGVzZWxJUVZmN1hMRWdCN0JEc0MtU1Q5YWkzZ05VdUxJelVvRE9zVHpjN1JBMzA4S3ZRM2VselBPcEtjaW5pMnR3cjdXYTliNmhUVzh4U1RscHVMN1Q2bjFmYTNkemlSdVI5dlRvdzRTZW42d1VpZXZYUUN3UFdtUXVrOGptZENrY0llbnB4anVRNmFVN3d6RUlzOVp4em1FazFzRGNDMDhsQnlVdXFGb1lpbjFEcDdhdTF3QmkyS0x4M0ZtdWhjQzR4TnBTX2dhdERtTmRPRWw2NUxCWmFZdms1bU00STlaQkpGblp3aUF0ZTB6VGdjSUdYZ2cwZVpKbHlITVNHUDlVTVlwVzI4SFZ0RkI2MzEyZHfSAcACQVVfeXFMTWRjcmtrU3FaQjJEQ3hZbVE1ZzY3cFdoY3UtcjMtZmExVTdfWjZMZ245SElUdFhGNkMwZjRORENZMkNjVkQ0d2ZWQTVrZ24zQWotSFZtTnRCU3VSd2RMYmdseXZaT0F4X1h5T1VnNnRBQXUtUU9nRFZLT3REaGdxTVFwLTgzV1lfSzU0d1B2YjRqYy1MOFJsRnBPNTU1OWZNeWRrVjQ0Tl83S0VHSnlHLUZ1WU03alFNeFJJWHBEZG5kbzlZOHRmZEwzcHRLMlptdzY2aTA3S3JJMHpQUTVxYVdDTkpickw3Mkh6NWtyYmR2YU5lM1pFZXJQS3Z3OTR1OVJkMWloSDNDaWR2T2xBeDgtUFN4SVZrc3NjQXFraDlBMjhpS2dhTEhpME50a1pyMWpKZ3ZmeXJjTHZZbWp6bVY?oc=5",
+      "pubblicato_iso": "2026-12-21T14:42:11+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2026-12-24T22:21:07.568536+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-24T22:21:07.568536+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-25T10:44:13.291943+00:00"
 }

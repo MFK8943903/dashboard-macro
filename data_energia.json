@@ -1,94 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-25T02:48:11.842341+00:00",
-  "aggiornato_roma": "25/12/2026 03:48",
+  "aggiornato_alle": "2026-12-25T10:44:13.291943+00:00",
+  "aggiornato_roma": "25/12/2026 11:44",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Approvato il Decreto Bollette (e Decreto Bollette bis), che introduce un tetto sul prezzo del gas per l'energia elettrica a partire dal 1° gennaio. 2. Pubblicate le nuove circolari e chiarimenti del MIMIT sul Piano Transizione 5.0, con forte attivazione di investimenti regionali e focus su fotovoltaico, accumuli e intelligenza artificiale. 3. Proseguono le autorizzazioni per il fotovoltaico e i sistemi di accumulo su scala nazionale, mentre si discute l'impatto dei prezzi del gas sulle bollette industriali e domestiche.",
   "notizie": [
     {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "PSV gas del giovedì 24/12/2026: 0,68251 €/Smc (-4,0%) |... - ComparaSemplice",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ComparaSemplice",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXRzN3dnLXBfU3FxQ3ZwZkJvNkpNM0FoeXhJZWJEV0hZTE0wM293R0JxUElWUjdxSTFJcFZlczJJd21OTktpRFduanZNV3ZzTlJ3bk43azZTdV9YZGRLTnUweEZZLWE1MHFfWEpQemY4U3JOU2E3WS16U1cxd3ZNeTR4d1VXLVpoMFZkVC1MVTZSWi1tYUFlVU5uWQ?oc=5",
+      "pubblicato_iso": "2026-12-25T09:46:38+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Come cambia la bolletta della luce da gennaio 2027 con il tetto al gas per chi ha un prezzo fisso o variabile - AlphabetCity",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "AlphabetCity",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jMTlpekwtSl9TVVNGM2d6TG9yMzFpQktWLUlwN2NOSV9yUUVKOTFzUjVoa2hqekVHQVJHSWpnSGZNREVYQy1aNEU1eV9YaUp3QzY2dVZtM1dIS0pNRFdJOWdLX3M1M05acnFtOE9OTWJMWlZoVFZsVXVUVkY?oc=5",
+      "pubblicato_iso": "2026-12-25T09:36:22+00:00"
+    },
+    {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Decreto Bollette: via libera definitivo al tetto sul gas dal 1° gennaio",
-      "sintesi": "Approvato in via definitiva il decreto che introduce un tetto sul prezzo del gas per calmierare le tariffe elettriche a partire dall'inizio del nuovo anno.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Italia, decreto bollette è legge: dal 1° gennaio luce meno cara solo con il prezzo variabile - Retenews24.net",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Retenews24.net",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVVxUm5oWkN0WlNBQkJ0cFdCbFdONHpkbS1uZlRrRlowYUtrNEJ2TUwwUnEwdjEwandmc1JUMzFIMm1HSzF1SnU0WUVtNk5sdTVTcU92ak5oLXBweTVfTE01VFZTUjlfSDc0eFlJUy0zck9xRDZDNzZhWmFXeWhxWlZrM2l5QndWd3JSM1hSOUFJcHBEbWVveWdpaDNpeWt1TTRTZUFCWkt2blJNbmdGTi1Rdw?oc=5",
+      "pubblicato_iso": "2026-12-25T09:18:00+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Bollette della luce, dal 1° gennaio scatta il tetto al gas: chi ha la tariffa fissa non risparmierà nulla - Businessonline.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Businessonline.it",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQVZiN0llSEVDdW1WSGNmUVA5UkpucW1lNHRlZWZndUlVaURSTnlhTHE0V3UwX2pVYTUzM2VhalAwZ0hpQ1dsLTdmMkpNM3BTaHNnaE11WU5Nd2c2cnQtVFRJVjdvUENCTTZueTQtWWVLdFRkZE1nXzFRM3R6ZFFJbVB0WFJiQkZ4NjAwMVNzTTltTERselFxNG5FVWduYXpnbE43UUM0RG1uQmY4RjZya2RWQ1E5c1BMTjBjVl8ySmZwWjMzUmg0dzJlalNfclhzTV9nUUdwVTNGWER2Y3IwWDdZLVZtME1NUDhn?oc=5",
+      "pubblicato_iso": "2026-12-25T07:31:00+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Bollette, cosa cambia da gennaio 2027 con price cap a prezzo del gas? - Sky TG24",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Sky TG24",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlBhLU1LaThQUmtRSUxLb1UxanVSTWNIS2dUSFpYakR6SVpTRXNOaC1XTXhJaFd0VGtnZm1iZ1dMTGVyYmduQTJrbWxqOWJUTFdOUzVOXy05SHg1WWk2NmZHSmpwc3d5Wi0ycnNvdkI3SVE2d1h4TXZlRVZDcUFYZXBxaw?oc=5",
+      "pubblicato_iso": "2026-12-25T05:26:47+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "PUN e PSV 25 dicembre: la luce ai minimi degli ultimi 30 giorni - selectra.net",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "selectra.net",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HZmc2MHZTd2lzV2dYVFhDUW9OWEdjTVVmbXI5ZkdpUWsydHUxY3VxNUVqNlhIT25EVmEyRjI5clV3WFM5LUJGYVZwX0JzX21GeVdVNzNzWFFDTEtlOHFpbU5KeG9zdEFqeWJGeU1mVG1paUlOd1Fkdk51MA?oc=5",
+      "pubblicato_iso": "2026-12-25T03:00:00+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Gnl americano, 45 miliardi per l’Europa: cosa cambia per la bolletta - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCTnBrWVdhSWZwZGI5Z0FqSjA4VWJUdlFaRFJERENuR0k2Y2I2S0hTZWlmcGJpSmh4ZzBqZjFVaGtvODUtN09VUm5aSVZYdkc5VHNZWXdfVW82aEFwYUlDU0pRZGo4U0RSZXNIckozSS1iaDdfc0hqQThmWQ?oc=5",
+      "pubblicato_iso": "2026-12-24T13:15:00+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Decreto Bollette, via libera definitivo al tetto sul prezzo del gas. In vigore dal 1° gennaio - Associated Medias",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Associated Medias",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFUwUUE4Ync1d0Vldkd3dEZNcVlFQjlESWZkRjhpSXZvNy1PbkgyMm9HY1YxNll6Q3ROSHdrUW5keGFydTFSb0FWVUVLckc5QnNhZDRfYWhHMVVzTlpDbnJJWV84ejhjRThSVDJWWjZKU1RxRmZZaWlnUmxoNUZRY29KeGhSNlZDem05N1RoLTZpRmZQaXBjeDVxQnNnamxHSEs3UU1nMGRRakhOTzRwZDdNbUdUbTEyOHRlMDRwLXU?oc=5",
       "pubblicato_iso": "2026-12-24T12:05:06+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 9,
       "importante": false,
-      "titolo": "Fotovoltaico e accumuli: autorizzati nuovi impianti per oltre 600 MW",
-      "sintesi": "Via libera a 361 MW di impianti fotovoltaici e a 257 MW di sistemi di accumulo, spingendo la capacità rinnovabile nazionale.",
-      "categoria": "Fotovoltaico",
-      "fonte": "Staffetta Quotidiana",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01a2RSQ3VqU2RVYTBTRXdldW5JblVpbzhtYzUwMzBuVElQM0p4a081ZEo5SXI4bzdWb2FQaGtaM1hqNmdjR25LTWdwYnJmd1Y2VXF3TWJoMHotZExBUUMxT0FENGJ2amF5MTZ2WXMxTkYzeEFKNVFMM0d4TQ?oc=5",
-      "pubblicato_iso": "2026-12-24T09:58:54+00:00"
+      "titolo": "Decreto Bollette bis è legge: luce più leggera solo con contratto variabile - Capitalist.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Capitalist.it",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xb0xaOUNZbG90RG5GNTA3d0NvaDVBdEtzYzVBdW5KN2ZqZFBWd3ZXd1FJZVJZTE5HdTF5STFhR1NzcHpHc1laUUNIb1hacjhOS1BYY1RETnZYckRRckFvdm9FWV9iWTFORW9rODM2RUM3dw?oc=5",
+      "pubblicato_iso": "2026-12-24T11:53:36+00:00"
     },
     {
       "id_fonte": 10,
       "importante": false,
-      "titolo": "Gas PSV: aggiornamento delle quotazioni al 23 dicembre 2026",
-      "sintesi": "Il prezzo del gas al PSV si attesta a 0,71106 €/Smc, registrando una flessione del 5,1% rispetto alle sedute precedenti.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ComparaSemplice",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmtyQXc1SWFWUDFSZ0F6OVJQdlNDbnpLaW0xeU5iYkl3ZjlIb1o0aHFNNmh2SEVFUUg5cHoyZkRVdkR0WFczRGc3Uzk4YzJ5MGo0RDgtMXVjcUZNbWJxMURZVkFsYUxaSTVwUkVvUTlHOHNreWVFMlVSM0dPNjd2bE1JLUVBZDJLRkpfRzJzenlBY2RROGMxalhrb3dHQQ?oc=5",
-      "pubblicato_iso": "2026-12-24T08:30:36+00:00"
+      "titolo": "Gas, scorte Ue sotto il 55%: cosa cambia per la bolletta nel 2027 - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RHMzc3dSN2o4NnFaRFZ6dlRfLXlmSXVaRjVSM1MzOW9NdWVmaTEwSFhQaWNaMHlVYl8yWEJUcFdGZS1GQy1tYVh3eDZwNkVWNjA1NDYtemdEelppV0FkOF9nR3VEaXFh?oc=5",
+      "pubblicato_iso": "2026-12-24T11:45:00+00:00"
     },
     {
-      "id_fonte": 16,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "Transizione 5.0: pubblicata la circolare MIMIT con i chiarimenti tecnici",
-      "sintesi": "Il Ministero delle Imprese e del Made in Italy ha diffuso i dettagli procedurali e i chiarimenti sugli investimenti agevolabili, inclusi fotovoltaico e intelligenza artificiale.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Il Giornale d'Italia",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeTF1U3JkZDZTeTBwX2liTTlHeU04RlBLQ09KeVRic2hRdEJBcGNVYi1IRUg3YnlXSFYxQXJaaFJFS090RnQ5SmJrTERXVU5LdDZXcGdKeWVXT1VaUFZuN0w3VEtFRHhoTURtaU5XVVpDRk5FeVZ3MVpvUDFaSUJPQVczUlExNTAwQ0VFNV9nNDJBSFNIVmVuUWVsM3ctQkRwSVpHazVCU1ZiSk13dlpJdW9QaGpoQVJpZnpNbWlORjhMYWtISUVidEFfQ0p2ekxxZmtFTVNhVWdJUmpua3RRdHMwZV9CR1AyTHFFMjU0OUpXZHZQdlZNeFM1OXIzMm13RTlkeWtLRQ?oc=5",
-      "pubblicato_iso": "2026-12-23T17:11:26+00:00"
+      "titolo": "Il decreto bollette bis è legge, tetto al gas per l’elettricità da gennaio - ADI - Agenzia delle Infrastrutture -",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ADI - Agenzia delle Infrastrutture -",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVE2LWF4MFdyRE53cDNlVXcxeDRYSFAtdUN4MnVYeV8ydXFrbHZWUzMwMnU4c0x0RXYtdU53azlDNDRYY1R4a2oyVWQydW1aUEZjcGJQQkdZRTdSSXlac0wwWXFSOFZRUU5tdDZUcXBWRnE3aHJwdGtYYTBVSHMxNUZSNWNSdXJodURaOHA0QVZYMmc0bXZLN2xmanhRa0doUWQxdDRHVnRwXzc5UlNQTEZR?oc=5",
+      "pubblicato_iso": "2026-12-24T11:00:00+00:00"
     },
     {
-      "id_fonte": 17,
+      "id_fonte": 12,
       "importante": false,
-      "titolo": "Iperammortamento e Transizione 5.0: nuova circolare per fotovoltaico ed Esco",
-      "sintesi": "Nuovi chiarimenti operativi per l'applicazione dell'iperammortamento agli impianti fotovoltaici, sistemi di accumulo e interventi gestiti dalle Esco.",
-      "categoria": "Incentivi & CER",
-      "fonte": "QualEnergia.it",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZG83OWctQXlyaEo5WnlOT1BoNzRxc2Q5ZW43X3pVOGlsV0IxQ0hveUEzUDJGSXRDWWZ4Vko3aGtfdlJ4eFJtUEMxOGhfeWtVNWxFb3ZnbWJkRVgyUVYwSEVYdG9BbjdUcUVkNTRaTkdaUkdFVTdSRXcydDJDTkdWQk9jWGtPN0FGY25ObHF6bERoSHJ3MHdhVnhidlQyLXNKZjdiRjgyMA?oc=5",
-      "pubblicato_iso": "2026-12-23T13:39:20+00:00"
-    },
-    {
-      "id_fonte": 20,
-      "importante": false,
-      "titolo": "Transizione 5.0: oltre 600 milioni di investimenti prenotati in Trentino-Alto Adige",
-      "sintesi": "La regione si conferma tra le prime in Italia per volume di risorse prenotate dalle imprese nell'ambito del nuovo piano di transizione energetica e digitale.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Alto Adige",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOERGRl9EYWtVYko3NkEteEdCYXB2Vms5X2t5Ml9BSmxhZC1sLUFxdXFIcDNIUFMyZ1V1QkFJbFcyUkVMTFl4N2x6eTBlZkJBVVlUV2thel9vM1c0Ri1wdFhzbERiQnhqWUdyeW56dG51SEFQQnJ3TDBhOHZhenNBZVhxWmdfcE9DcmFYMFh1ZUI2b085TUhiZ3VWOC1WeXhkcEQ4NmxTcnB3WHl5VnpNS0lrUmd6UC1xdExLbGhXX1VQTnd2VC1qbXhPa2stdnVzZ0lybDU1amZfemQwVGNVQjVVV0ZqVVE?oc=5",
-      "pubblicato_iso": "2026-12-23T09:58:15+00:00"
-    },
-    {
-      "id_fonte": 25,
-      "importante": false,
-      "titolo": "Infrastrutture energetiche: il cavo sottomarino Annaba-La Spezia per l'energia algerina",
-      "sintesi": "Il progetto del nuovo collegamento elettrico tra Algeria e Italia mira a ridisegnare gli approvvigionamenti e calmierare i prezzi per l'industria.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Il Giornale d'Italia",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQzlxNm1rVWRveWZtUmZjeFdHTUhCeEtucHhnVDYxSHVRdGxyTkZXLXA1RC1yWS13NTdTdG1kZTFYOGh0M3lmVkJDd0J1TGNheEUwalViRTVwa2ZybDRvTXpqcUZQOWFrVy1VV3NyOFRNQlNMX3pmWmdlZTNmem5CVTJRQVBSNTRoOWVxaDdBMkRYMHdlUktRekFEclJ3dnBaVFk5YzdBMmFlcHdrNV9IUFB0OGlwa0Y4eGVhNEJnVHZfd1JUbFE5VXZsV0JoME1FVmNsYmpIcTNZd051ZTFaaFg3T0lkd0hVMGR2MXU4UllrQ0RodGFoTkdQQk1UbmpyVnJzTG5BRldsQVU?oc=5",
-      "pubblicato_iso": "2026-12-23T07:05:48+00:00"
-    },
-    {
-      "id_fonte": 27,
-      "importante": true,
-      "titolo": "Caro energia in Italia: l'impatto del gas naturale sui costi dell'elettricità",
-      "sintesi": "Un'analisi approfondita evidenzia come la dipendenza dal gas mantenga i prezzi elettrici italiani significativamente più alti rispetto alla media europea.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Geopop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnJpam5RR2hUODMzSmhkVDRTNHlFdjZYZGlxTG9PT0JuZ0pVODV3VHlrMElSZDIyLU51WnJIcTV6ZHB1alhZaURwVFpaanV4R3J1WkdoRm5RT3drbF82b0F4S2xfdUg3di14cnF1ZHZ5Z2s5ZEJIV2lOV2RoSkxsN1lJXzhwcVlQdFkxR3VoRURrRnJvRThjdzZXVkhlVWh2eXZicE83QWNjWUZSXzhr?oc=5",
-      "pubblicato_iso": "2026-12-22T13:30:42+00:00"
+      "titolo": "Energia, l’Italia diversifica ma il nodo rimane il prezzo: approvvigionamenti e nuove fonti al centro del dibattito - Zeroventiquattro.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Zeroventiquattro.it",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ0djYlRDTk5JRVFwWS1ral9JbmJ4OXNUVUhnb1NJYUlKU1B0S2hvaUU0X2hPdlU2NzBpQncyVmxuQmZHcVF2YjUycXpzSjJGeTBWcjJ3TzdwLXFYSVQ4SWNEMkd0TFlTNGZVMnZRN0NmSXVDSWpUbFI4NGZZYzZtNXRibzhFUWF1MV9GYXNocTRudWhfMzVILVdYR2VvbWducHQ1eEJRRXIwcUJURDBOWDNRTXBDa3ZIVXYwV1FRcFdMc0R4RWpWa1JrZS1XeHNtX0JEZEtXVHFKWjVmY2hQdmJ5enZEd0NvQmV2blJzZDJvOXMxTWFhMA?oc=5",
+      "pubblicato_iso": "2026-12-24T10:36:31+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2026-12-25T02:48:11.842341+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-25T02:48:11.842341+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-25T10:44:13.291943+00:00"
 }
