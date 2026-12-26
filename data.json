@@ -1,26 +1,26 @@
 {
-  "aggiornato_alle": "2026-12-25T22:13:34.085931+00:00",
-  "aggiornato_roma": "25/12/2026 23:13",
+  "aggiornato_alle": "2026-12-26T02:25:22.553522+00:00",
+  "aggiornato_roma": "26/12/2026 03:25",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-25T22:13:34.085931+00:00",
-      "riferito_a": "2026-12-25T23:00:00+01:00",
+      "scaricato_alle": "2026-12-26T02:25:22.553522+00:00",
+      "riferito_a": "2026-12-26T03:15:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-25T22:13:34.085931+00:00",
+      "scaricato_alle": "2026-12-26T02:25:22.553522+00:00",
       "riferito_a": "2026-12-25T08:06:30+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-25T22:13:34.085931+00:00",
+      "scaricato_alle": "2026-12-26T02:25:22.553522+00:00",
       "riferito_a": "2026-12-24T19:15:59+00:00",
       "stato": "ok",
       "mercato_aperto": false
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-25T22:13:34.085931+00:00",
-      "riferito_a": "2026-12-25T22:13:10+00:00",
+      "scaricato_alle": "2026-12-26T02:25:22.553522+00:00",
+      "riferito_a": "2026-12-25T22:29:10+00:00",
       "stato": "ok"
     }
   },
@@ -29,8 +29,8 @@
   "news_ai_ultimo_tentativo_alle": "2026-12-25T17:25:22.475508+00:00",
   "news_ai_ultimo_esito": "ok",
   "news_ai_modello": "gemini-3.5-flash-lite",
-  "giorno_settimana": "Venerdì",
-  "is_weekend": false,
+  "giorno_settimana": "Sabato",
+  "is_weekend": true,
   "soglia_alert_pct": 2.0,
   "meteo": {
     "localita": "Alonte (VI)",
@@ -38,37 +38,29 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-25T23:00:00+01:00",
+    "rilevato_alle": "2026-12-26T03:15:00+01:00",
     "attuale": {
-      "temperatura_c": 5.3,
-      "percepita_c": 2.9,
-      "umidita_pct": 82,
+      "temperatura_c": 6.2,
+      "percepita_c": 3.7,
+      "umidita_pct": 67,
       "pioggia_mm": 0.0,
-      "vento_kmh": 5.0,
-      "weather_code": 2
+      "vento_kmh": 3.1,
+      "weather_code": 1
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-25",
-        "temp_min": 0.5,
-        "temp_max": 8.4,
-        "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 0,
-        "weather_code": 45
-      },
-      {
         "data": "2026-12-26",
-        "temp_min": 2.3,
-        "temp_max": 6.3,
+        "temp_min": 1.9,
+        "temp_max": 6.5,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-27",
-        "temp_min": 0.6,
-        "temp_max": 7.1,
-        "precipitazioni_mm": 2.73,
+        "temp_min": 0.7,
+        "temp_max": 7.7,
+        "precipitazioni_mm": 4.88,
         "prob_pioggia_pct": 92,
         "weather_code": 61
       },
@@ -76,9 +68,9 @@
         "data": "2026-12-28",
         "temp_min": 0.6,
         "temp_max": 8.8,
-        "precipitazioni_mm": 0.0,
+        "precipitazioni_mm": 0.15,
         "prob_pioggia_pct": 43,
-        "weather_code": 45
+        "weather_code": 61
       },
       {
         "data": "2026-12-29",
@@ -87,6 +79,14 @@
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
+      },
+      {
+        "data": "2026-12-30",
+        "temp_min": 0.7,
+        "temp_max": 4.7,
+        "precipitazioni_mm": 3.75,
+        "prob_pioggia_pct": 71,
+        "weather_code": 61
       }
     ]
   },
@@ -1047,27 +1047,31 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0704,
-      "variazione_pct": 0.28,
-      "variazione_assoluta": 0.003,
+      "prezzo": 1.0675,
+      "variazione_pct": -0.26,
+      "variazione_assoluta": -0.0028,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
       "min_52w": 1.0672,
       "max_52w": 1.2018,
-      "apertura": 1.0708,
-      "min_giorno": 1.0697,
-      "max_giorno": 1.0716,
-      "chiusura_prec": 1.0675,
+      "apertura": 1.0673,
+      "min_giorno": 1.0673,
+      "max_giorno": 1.0719,
+      "chiusura_prec": 1.0703,
       "volume_medio_30g": null,
-      "var_1m_pct": -2.42,
-      "var_ytd_pct": -8.88,
-      "var_1y_pct": -9.17,
+      "var_1m_pct": -2.62,
+      "var_ytd_pct": -9.13,
+      "var_1y_pct": -9.42,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
+        {
+          "data": "2026-11-13",
+          "chiusura": 1.105
+        },
         {
           "data": "2026-11-16",
           "chiusura": 1.1025
@@ -1183,41 +1187,41 @@
         {
           "data": "2026-12-24",
           "chiusura": 1.0675
-        },
-        {
-          "data": "2026-12-25",
-          "chiusura": 1.0704
         }
       ],
-      "quotazione_alle": "2026-12-25T22:13:10+00:00",
-      "mercato_aperto": true,
+      "quotazione_alle": "2026-12-25T22:29:10+00:00",
+      "mercato_aperto": false,
       "errore": null
     },
     {
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 172.8,
-      "variazione_pct": 0.07,
-      "variazione_assoluta": 0.115,
+      "prezzo": 172.685,
+      "variazione_pct": -0.15,
+      "variazione_assoluta": -0.255,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
       "min_52w": 172.685,
       "max_52w": 187.558,
-      "apertura": 173.036,
-      "min_giorno": 172.738,
-      "max_giorno": 173.45,
-      "chiusura_prec": 172.685,
+      "apertura": 172.69,
+      "min_giorno": 172.613,
+      "max_giorno": 173.483,
+      "chiusura_prec": 172.94,
       "volume_medio_30g": null,
-      "var_1m_pct": -1.06,
-      "var_ytd_pct": -5.94,
-      "var_1y_pct": -6.05,
+      "var_1m_pct": -1.08,
+      "var_ytd_pct": -6.01,
+      "var_1y_pct": -6.11,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
+        {
+          "data": "2026-11-13",
+          "chiusura": 176.659
+        },
         {
           "data": "2026-11-16",
           "chiusura": 176.158
@@ -1333,41 +1337,41 @@
         {
           "data": "2026-12-24",
           "chiusura": 172.685
-        },
-        {
-          "data": "2026-12-25",
-          "chiusura": 172.8
         }
       ],
       "quotazione_alle": "2026-12-25T21:55:03+00:00",
-      "mercato_aperto": true,
+      "mercato_aperto": false,
       "errore": null
     },
     {
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 161.8,
-      "variazione_pct": -0.01,
-      "variazione_assoluta": -0.009,
+      "prezzo": 161.809,
+      "variazione_pct": 0.12,
+      "variazione_assoluta": 0.2,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
       "min_52w": 152.453,
       "max_52w": 163.864,
-      "apertura": 161.934,
-      "min_giorno": 161.717,
-      "max_giorno": 161.985,
-      "chiusura_prec": 161.809,
+      "apertura": 161.819,
+      "min_giorno": 161.706,
+      "max_giorno": 162.024,
+      "chiusura_prec": 161.609,
       "volume_medio_30g": null,
-      "var_1m_pct": 1.62,
-      "var_ytd_pct": 3.44,
+      "var_1m_pct": 1.6,
+      "var_ytd_pct": 3.45,
       "var_1y_pct": 3.66,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
+        {
+          "data": "2026-11-13",
+          "chiusura": 159.875
+        },
         {
           "data": "2026-11-16",
           "chiusura": 159.78
@@ -1483,14 +1487,10 @@
         {
           "data": "2026-12-24",
           "chiusura": 161.809
-        },
-        {
-          "data": "2026-12-25",
-          "chiusura": 161.8
         }
       ],
       "quotazione_alle": "2026-12-25T08:19:42+00:00",
-      "mercato_aperto": true,
+      "mercato_aperto": false,
       "errore": null
     },
     {
