@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
-  "aggiornato_roma": "25/12/2026 18:25",
+  "aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
+  "aggiornato_roma": "26/12/2026 10:08",
   "tema": "Intelligenza Artificiale",
   "solo_rss": false,
-  "quadro_giornata": "1. Google estende la presenza dell'IA nei propri servizi lanciando il modello flagship Gemini 4 e nuove integrazioni per Android Auto e Gemini Live. 2. La regolamentazione e la sicurezza dell'IA restano al centro del dibattito globale, con Sam Altman che propone un'agenzia federale negli USA e l'India che valuta test obbligatori pre-rilascio. 3. Nel panorama business e hardware, Intel stringe importanti accordi sui chip IA in Cina, mentre Palo Alto Networks rafforza la sicurezza acquisendo Terra Security.",
+  "quadro_giornata": "1. Google e Microsoft accelerano sui modelli di nuova generazione con l'annuncio di Gemini 4, Gemini Helium e l'integrazione di GPT-6.3 e Claude 5.6 nell'ecosistema Copilot. 2. L'intelligenza artificiale agentica e autonoma compie passi avanti con l'integrazione di Gemini su Android Auto e Google Messaggi per la gestione proattiva delle attività. 3. Cresce la priorità sulla sicurezza e sulla regolamentazione dell'AI, con Sam Altman che propone un'agenzia federale USA e Anthropic che introduce nuove regole etiche a fronte dell'incremento di attacchi informatici potenziati da AI.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Gemini si integra in Android Auto per la navigazione e i messaggi",
-      "sintesi": "Google porta l'intelligenza artificiale di Gemini su Android Auto per migliorare l'assistenza durante la guida e ottimizzare la gestione dei messaggi.",
+      "titolo": "Gemini si trasforma in un agente AI proattivo per l'assistenza autonoma",
+      "sintesi": "Google spinge sulla transizione da assistente reattivo ad agente autonomo in grado di eseguire compiti per conto dell'utente.",
+      "categoria": "Modelli & Release",
+      "fonte": "CorriereNerd.it",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmQ2aWJHRzU4T19mNTNWSkxwNTJCTkVoNm14cXhEYXQ2aC00b296VjJLeHkyRC1DUDZsMDNoYi1Wc0xETW5WajgtZE92WGtpT2VTNjR0dHQ3cXRmR1htSWdfOUVndUdhZFAwenZMTEpUN1ZLQWlnNTZNMjVOQWZBd2tVUThPdUpDYnFMbkQtUS13aXFqNXJkMVMxeE9yMjVpTDBLVmF2TXd3N3oxaUxBQkdpTGJLX2tvaC1QTy1FVQ?oc=5",
+      "pubblicato_iso": "2026-12-26T06:57:51+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Google presenta Gemini Helium: ragionamento avanzato a bassi consumi",
+      "sintesi": "Il nuovo modello Gemini Helium punta a migliorare le capacità di ragionamento dell'AI riducendo significativamente l'impatto energetico.",
+      "categoria": "Modelli & Release",
+      "fonte": "CorriereNerd.it",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUVxeXExU2Q1TDJUeHhIajYzd2dxbDFTX3JyV3EtUXJTVk16YS0tMmxvTmFIekpiNjYyTWVpQkFLX0dfcl9LUXVGR3Rua0h2WUpHYUtqMG5CUTR6ZUVxR3VBTjNyU3FWbURjZjdPcmN3Z3dFREpKdEdjZEk1ajhzNTMyQmJLeU5SYU00bTc2ajNkZ0JHV2FlNWF4aHdLVHkwQ3VGd3BaOU5oeXM0QmpMZ2l1elZMU0xGemc?oc=5",
+      "pubblicato_iso": "2026-12-26T06:49:45+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Google Messaggi integra Gemini Agent per il riassunto intelligente delle chat",
+      "sintesi": "La nuova funzione permette all'agente AI di connettersi alle conversazioni per offrire sintesi automatiche delle discussioni.",
+      "categoria": "Strumenti & App",
+      "fonte": "MisterGadget.Tech",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjhCUThhcHZaQzRmM1U3NDNDSGw1SmM2Nzl2REJpc0J1RXlhUzdKQlhjczZMNkU2cE9idFRHWXNYRmR0YWJxM1VmVzRjZVpxdVNWVThxX3Bpdm50TVc2VVpzQmE4LVVfOTQzUnkwVHZMZjUxZ21HcnhRQTUzb1FhTGc4N1M1cnFRNDdyYzNn?oc=5",
+      "pubblicato_iso": "2026-12-26T00:21:50+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Gemini sbarca su Android Auto per assistere navigazione e messaggistica",
+      "sintesi": "Google integra l'intelligenza artificiale nei sistemi di bordo per semplificare l'interazione vocale e la lettura dei messaggi durante la guida.",
       "categoria": "Strumenti & App",
       "fonte": "Techpost",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1hmMjdybkxQN2VXdC1YWVhSbWxhbERQcllmeVBlQ1hNRWJ6QXZQRWhjLU5RZUNaV0g5NTdfZW8tZEtDTUFNTWZBUUEyZjMzQTZBeEoxbnFlY0piN3FXZ1RpbW5SbldCTzV6ZUpZeXM2QzBabDgwRDQ5ckI3V0NyNlU3cjlvVWFBcU5XTE5GSVpxRFRxVk1zaTdwTnpzTWI1WTEzNDEtVjlGLXlQcmRFVkR6ZWxtdVkyZVVkejhXdFc3XzlmRU12RC1DRnhVRGZQZDlEM2N3?oc=5",
       "pubblicato_iso": "2026-12-25T17:19:00+00:00"
     },
     {
-      "id_fonte": 3,
-      "importante": false,
-      "titolo": "Debutta Gemini Live Duplex 1 per conversazioni vocali in tempo reale",
-      "sintesi": "La nuova funzione Gemini Live Duplex 1 consente di interagire in modo vocale e fluido con l'IA, garantendo risposte repentine e naturali durante il dialogo.",
-      "categoria": "Modelli & Release",
-      "fonte": "DiariodelWeb.it",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblFJcjZCYXJrendUdk1oSFFMVXBCdHlyYnNnc20zVGVCVFk2YlgyOFB5TUZxR3FCTUxyMXlUTUFiMHVGczROY3NiS1NSelpkZDg1U0Itc3lmTWdxVUJUZFhyY2pTMDhhU2pGVFE2NlNqN2hlNmVMdGkzWDFYZVBMNnVJSk1UNmlZZTZsX09tWUdobUltOG9lSlg2VQ?oc=5",
-      "pubblicato_iso": "2026-12-25T11:21:11+00:00"
-    },
-    {
-      "id_fonte": 5,
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Google annuncia ufficialmente il nuovo modello flagship Gemini 4",
-      "sintesi": "Dopo diversi mesi di attesa, Google ha ufficializzato il rilascio di Gemini 4, il suo nuovo modello di intelligenza artificiale di punta ideato per prestazioni avanzate.",
+      "sintesi": "Google ha presentato ufficialmente Gemini 4, il suo nuovo modello di intelligenza artificiale di punta sviluppato dopo mesi di ottimizzazioni.",
       "categoria": "Modelli & Release",
       "fonte": "DD News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-      "pubblicato_iso": "2026-12-25T04:48:03+00:00"
+      "pubblicato_iso": "2026-12-25T05:20:03+00:00"
     },
     {
-      "id_fonte": 7,
+      "id_fonte": 15,
       "importante": false,
-      "titolo": "L'India valuta test di sicurezza obbligatori prima del rilascio dei modelli AI",
-      "sintesi": "Le autorità indiane stanno prendendo in considerazione nuove norme per richiedere valutazioni di sicurezza preventive prima della pubblicazione di nuovi modelli di intelligenza artificiale.",
-      "categoria": "AI Act & Business",
-      "fonte": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
-      "pubblicato_iso": "2026-12-24T16:31:28+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "L'applicazione Things si integra con ChatGPT e Claude",
-      "sintesi": "La nota applicazione di gestione delle attività Things offre ora l'integrazione diretta con ChatGPT e Claude per automatizzare l'organizzazione quotidiana.",
+      "titolo": "L'app di produttività Things si integra con ChatGPT e Claude",
+      "sintesi": "La nota applicazione To-Do introduce il supporto nativo ai principali modelli AI per automatizzare l'organizzazione dei compiti.",
       "categoria": "Strumenti & App",
       "fonte": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "pubblicato_iso": "2026-12-24T15:00:00+00:00"
     },
     {
-      "id_fonte": 10,
+      "id_fonte": 16,
       "importante": false,
-      "titolo": "Modelli AI di livello frontier saranno eseguibili su laptop da 48GB entro il 2027",
-      "sintesi": "Secondo le stime correnti, la miniaturizzazione e l'ottimizzazione permetteranno ai computer portatili con 48GB di RAM di eseguire localmente modelli avanzati entro la metà del 2027.",
+      "titolo": "I laptop con 48GB di RAM eseguiranno modelli AI frontier in locale entro il 2027",
+      "sintesi": "L'aumento dell'efficienza dei modelli consentirà ai personal computer di fascia alta di eseguire in locale AI con capacità paragonabili ai sistemi cloud avanzati.",
       "categoria": "Hardware & Chip",
       "fonte": "Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZWtwenZQSjFaejlkd2MyRWdWVWpSWTN4ajZ0TGE3OXBSdHEtc19pbEhoMmpJNTNzWXlZVFVJbW8tZDVqVTVUQUlxeV81dDdibVdiLUJTSG5JVURZa0JKVTIyOUNXTldhbzJlRDRPRUh5X3BVUlhLSV9KSGkzVi1vZVJ1UF9Qa2E2cHM0eDhMWnVfNzZJX0RQVVV1eUJjZ2ZGay11TFVTWTctVHNYeWhDSzlkMjd1dXY3eDNPMXo2YTFVaEE3dl81cEZrNTJWZGYwT29zVWNWa19YZFNPSjVQaU5weFNGOWJ6ZXd0bDVpbkpNS1JVS3VHeEhYV0JKaFpYa0pUcjhxMzVORmZRLWRkWkZvN3ktNkJMd01ISXFMNHpwUEhEYnhYUm5zRm9lWVMtWGJSOC03M2pKaGNYb0l2aVZIRjk4c3BYYlVSek5nbWFhUmt3TXZDamlnR1ZNS0ZWY2FxY2hJdw?oc=5",
       "pubblicato_iso": "2026-12-24T13:00:00+00:00"
     },
     {
-      "id_fonte": 14,
+      "id_fonte": 19,
       "importante": false,
-      "titolo": "Il misterioso modello AI scambiato per DeepSeek V4 è di Xiaomi",
-      "sintesi": "Nuove indiscrezioni chiariscono l'origine del modello anonimo di avanzata IA diffuso online, rivelando che il progetto appartiene a Xiaomi.",
+      "titolo": "Xiaomi è l'autore del misterioso modello AI scambiato per DeepSeek V4",
+      "sintesi": "Svelata l'identità del nuovo modello apparso nei benchmark anonimi, sviluppato da Xiaomi per competere nella fascia alta delle prestazioni.",
       "categoria": "Modelli & Release",
       "fonte": "DD News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5",
       "pubblicato_iso": "2026-12-24T10:33:20+00:00"
     },
     {
-      "id_fonte": 17,
+      "id_fonte": 21,
+      "importante": false,
+      "titolo": "Anthropic impone sette regole etiche vincolanti per la sicurezza della sua AI",
+      "sintesi": "La società ha definito un quadro di sicurezza con regole severe incentrate sulla salvaguardia umana e sull'allineamento dei modelli avanzati.",
+      "categoria": "AI Act & Business",
+      "fonte": "Scienze Notizie",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0JldXpFMWZCTG5aM2t2NUdIa25rTm9xZDFJS2dnT1BaTFc0WWQ0NWZmUjVXLVBLMS15eTFNRkRNNmZPQ3V2S0k1NE9zWnF6emkyNjFubU1qNm5PQUhiTkRTeVYwN3ZEQW1ZTlZIM2dGc2NvRnV3dnM4R01mdmVQZzk4ZGlTSVJ2WDExajFmS2RxTHdNSkZwWVVHVmhjT3RKMENZS01OYzAxZElxVkg4cHNYRUYyOTBPcGt1N2VGSFI1WXZ1b1BERVdvTzFsTVUwRU5NVkxGUUhrOTQ4UTloRlNYaTBmUmlQcnk1am5xMTA?oc=5",
+      "pubblicato_iso": "2026-12-24T09:53:58+00:00"
+    },
+    {
+      "id_fonte": 22,
       "importante": false,
       "titolo": "Microsoft integra GPT-6.3 Astra e Claude 5.6 su Copilot e Foundry",
-      "sintesi": "Microsoft ha aggiornato i propri servizi introducendo il supporto ai modelli GPT-6.3 Astra e Claude 5.6 all'interno delle piattaforme Copilot e Foundry.",
+      "sintesi": "Microsoft aggiorna le sue piattaforme enterprise integrando l'accesso ai modelli di ultima generazione di OpenAI e Anthropic.",
       "categoria": "Modelli & Release",
       "fonte": "HDblog.it",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2taTWtnYTdCclJBWmtUT0tKRTZDczhlU2FYbWNZSXVlUWs4Wm9OUVFTaXhnLWh0WjI5c0RyWjczSE1jeWhkRFpjOUwtZ0xzc3dHRF9wcEk5VDQ0WGhIT3pMYkNIMm1oNkU1VjBBQ0x5MGZTTWVxbVZYMGZqR1ZsdlBVMHRPNW5lU3RtNmloVHU4NDl3VWlaSHhfdkh0QWFR?oc=5",
       "pubblicato_iso": "2026-12-24T06:45:00+00:00"
     },
     {
-      "id_fonte": 19,
+      "id_fonte": 25,
       "importante": false,
-      "titolo": "Sam Altman propone la creazione di un'agenzia federale USA per l'IA",
-      "sintesi": "Il CEO di OpenAI sostiene che la sicurezza e la supervisione dei sistemi IA avanzati richiedano l'intervento diretto del governo statunitense tramite un nuovo ente dedicato.",
+      "titolo": "Sam Altman propone una nuova agenzia federale USA dedicata alla sicurezza dell'AI",
+      "sintesi": "Il CEO di OpenAI ritiene che la sicurezza dei sistemi di intelligenza artificiale richieda una supervisione governativa diretta tramite un nuovo ente federale.",
       "categoria": "AI Act & Business",
       "fonte": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "pubblicato_iso": "2026-12-23T22:19:38+00:00"
     },
     {
-      "id_fonte": 23,
-      "importante": false,
-      "titolo": "Palo Alto Networks acquisisce Terra Security per difendere l'IA",
-      "sintesi": "Palo Alto Networks ha annunciato l'acquisizione di Terra Security con l'obiettivo di sviluppare soluzioni mirate contro i cyber-attacchi basati sull'IA.",
-      "categoria": "AI Act & Business",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubblicato_iso": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "id_fonte": 25,
-      "importante": false,
-      "titolo": "Kimi K3.2 Flash innesca la competizione sui prezzi dei modelli AI",
-      "sintesi": "L'introduzione del modello ad alta efficienza Kimi K3.2 Flash ha aperto una nuova fase di tagli tariffari nel settore dei servizi di intelligenza artificiale.",
-      "categoria": "Modelli & Release",
-      "fonte": "entARABI",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5",
-      "pubblicato_iso": "2026-12-23T17:31:29+00:00"
-    },
-    {
       "id_fonte": 32,
       "importante": false,
-      "titolo": "Intel sigla importanti accordi per i chip AI nel mercato cinese",
-      "sintesi": "Intel conquista rilevanti impegni commerciali in Cina per la fornitura di semiconduttori IA, sfruttando le difficoltà e i rallentamenti incontrati da Nvidia nella regione.",
-      "categoria": "Hardware & Chip",
-      "fonte": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "pubblicato_iso": "2026-12-23T04:34:53+00:00"
+      "titolo": "Cloudflare segnala un aumento del 3000% degli attacchi informatici legati all'AI",
+      "sintesi": "A dicembre si registra un'impennata di minacce informatiche automatizzate che sfruttano modelli di intelligenza artificiale per condurre attacchi cibernetici.",
+      "categoria": "AI Act & Business",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubblicato_iso": "2026-12-23T16:43:29+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
   "modello_ai": "gemini-3.5-flash",
-  "ai_aggiornato_alle": "2026-12-25T17:25:22.475508+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-25T17:25:22.475508+00:00"
+  "ai_aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-26T09:08:38.316608+00:00"
 }
