@@ -1,25 +1,25 @@
 {
-  "aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
-  "aggiornato_roma": "26/12/2026 10:08",
+  "aggiornato_alle": "2026-12-26T15:45:19.540867+00:00",
+  "aggiornato_roma": "26/12/2026 16:45",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-26T09:08:38.316608+00:00",
-      "riferito_a": "2026-12-26T10:00:00+01:00",
+      "scaricato_alle": "2026-12-26T15:45:19.540867+00:00",
+      "riferito_a": "2026-12-26T16:45:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-26T09:08:38.316608+00:00",
+      "scaricato_alle": "2026-12-26T15:45:19.540867+00:00",
       "riferito_a": "2026-12-25T08:06:30+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-26T09:08:38.316608+00:00",
+      "scaricato_alle": "2026-12-26T15:45:19.540867+00:00",
       "riferito_a": "2026-12-24T19:15:59+00:00",
       "stato": "ok",
       "mercato_aperto": false
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-26T09:08:38.316608+00:00",
+      "scaricato_alle": "2026-12-26T15:45:19.540867+00:00",
       "riferito_a": "2026-12-25T22:29:10+00:00",
       "stato": "ok"
     }
@@ -38,19 +38,19 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-26T10:00:00+01:00",
+    "rilevato_alle": "2026-12-26T16:45:00+01:00",
     "attuale": {
-      "temperatura_c": 3.7,
-      "percepita_c": 1.0,
-      "umidita_pct": 93,
+      "temperatura_c": 2.3,
+      "percepita_c": -0.6,
+      "umidita_pct": 100,
       "pioggia_mm": 0.0,
-      "vento_kmh": 7.0,
-      "weather_code": 2
+      "vento_kmh": 8.0,
+      "weather_code": 45
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-26",
-        "temp_min": 1.4,
+        "temp_min": 0.8,
         "temp_max": 6.6,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
@@ -58,34 +58,34 @@
       },
       {
         "data": "2026-12-27",
-        "temp_min": 0.9,
-        "temp_max": 8.6,
-        "precipitazioni_mm": 1.2,
-        "prob_pioggia_pct": 83,
+        "temp_min": 0.3,
+        "temp_max": 7.6,
+        "precipitazioni_mm": 1.4,
+        "prob_pioggia_pct": 80,
         "weather_code": 61
       },
       {
         "data": "2026-12-28",
-        "temp_min": 0.9,
+        "temp_min": 2.1,
         "temp_max": 7.6,
-        "precipitazioni_mm": 0.2,
-        "prob_pioggia_pct": 38,
+        "precipitazioni_mm": 0.5,
+        "prob_pioggia_pct": 60,
         "weather_code": 61
       },
       {
         "data": "2026-12-29",
-        "temp_min": 0.5,
-        "temp_max": 7.4,
+        "temp_min": 2.3,
+        "temp_max": 7.3,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-30",
-        "temp_min": 2.2,
-        "temp_max": 5.6,
-        "precipitazioni_mm": 0.8,
-        "prob_pioggia_pct": 56,
+        "temp_min": 4.0,
+        "temp_max": 5.8,
+        "precipitazioni_mm": 0.5,
+        "prob_pioggia_pct": 45,
         "weather_code": 61
       }
     ]
