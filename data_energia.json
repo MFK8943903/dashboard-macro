@@ -1,94 +1,94 @@
 {
-  "aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
-  "aggiornato_roma": "26/12/2026 10:08",
+  "aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
+  "aggiornato_roma": "27/12/2026 10:30",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "solo_rss": false,
-  "quadro_giornata": "1. Il Decreto Bollette che introduce il tetto al prezzo del gas è ufficialmente legge, con impatti diretti sulle tariffe elettriche a partire da gennaio 2027. 2. Il beneficio del price cap si applicherà unicamente ai contratti a prezzo variabile, lasciando invariate le tariffe fisse. 3. Proseguono gli approfondimenti normativi e tecnici legati al Piano Transizione 5.0 e all'iperammortamento per fotovoltaico e sistemi di accumulo.",
+  "quadro_giornata": "1. Il Decreto Bollette che introduce il tetto al prezzo del gas per l'energia elettrica è ufficialmente legge, con impatti diretti dal 1° gennaio e vantaggi concentrati principalmente sui contratti a prezzo variabile. 2. Il mercato energetico registra una discesa dei prezzi del gas PSV e minimi recenti per l'indice PUN della luce. 3. Il MIMIT ha pubblicato la nuova circolare tecnica e procedurale legata al Piano Transizione 5.0, che disciplina gli investimenti agevolabili per fotovoltaico e accumuli.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Decreto Bollette è legge: tetto al gas per l'elettricità",
-      "sintesi": "Il provvedimento sul tetto al prezzo del gas per la generazione elettrica è stato convertito in legge.",
+      "titolo": "Andamento PSV gas: calo del 6,7% a fine dicembre",
+      "sintesi": "Il prezzo del gas PSV si attesta a 0,68283 €/Smc nella seduta del 25 dicembre 2026, segnando una flessione del 6,7%.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "ComparaSemplice",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFNkekEtUDlPaFo3Mm5LSTdydHlYTjA1d09aakw3ZlhiZTh0VnhGemVlNE9IdkFyRERFZUhnYUVKWHptcTcxQUtleE9panlaaVpVZDdoZnFJbmljMndOTHo5am1SQUJfRVFYaWdQTjNPLXAyMmEwM1Fha3lrMkJSenRQU1pRTEQxTDg5OHJRWGJEQ2FrVDVmM2hLZw?oc=5",
+      "pubblicato_iso": "2026-12-26T21:40:51+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Decreto Bollette è legge: introdotto il tetto al gas per la generazione elettrica",
+      "sintesi": "Il provvedimento normativo è ufficialmente legge e introduce un price cap sul gas utilizzato per produrre elettricità.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "QdS",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HREU4UlBubE1wcmlteEZTV3JIVDBKaEZpd2U0b01yOE9QWVdTTFVCTktZZ2I4OG1CSzVfZVJDV0xvenRXU0VYNFV2eVhqVnpacTRqWVBUSTFrbXB0SjFEa01Gd2VCdy1IcE1WMVFVRnFsUmJRbExRRTFXbFk?oc=5",
       "pubblicato_iso": "2026-12-25T16:33:43+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 5,
       "importante": false,
-      "titolo": "Tetto al gas sulle bollette della luce è legge: scatta sopra 58,9 euro",
-      "sintesi": "Il price cap entra in vigore per mitigare il costo dell'energia elettrica collegato al gas sopra la soglia stabilita.",
+      "titolo": "Decreto Bollette bis: come funziona il tetto al gas in vigore da gennaio",
+      "sintesi": "L'analisi delle modalità applicative del price cap sul gas, pensato per calmierare le bollette della luce a partire dall'anno nuovo.",
       "categoria": "Prezzi PUN/PSV",
-      "fonte": "Il Politico Web",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxaFJRU1ZsU296LTIta0dfeWQ2OFp6TkgtdkIzMk9naHBuZmpud2Ryak13b3hqUjJidkhTVzFuNUNqZ2NOMHliVlVCZ0M5dzlqamRGdHBsWXFYblhKRFJKdU9CRHJKZHI5cUxfNVpnamgxY1FmNHc4aQ?oc=5",
-      "pubblicato_iso": "2026-12-25T11:54:00+00:00"
+      "fonte": "Fanpage",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzBxLXpvUEIweUJ5NUNuclVSZk5QUmVTYWdZa0VNeXVMZE01d3Z0aU9wMUlFQXI3YUN4YlVWbHZpZzUxUkYtejIyX1BDN0s1X0hzak5aWjRfQkZzZXFmcG5obXltc0pqNXpwek9aR0JMbjZjYlNBNUpCU3p1WlU4YzN3cS1pb2JHenFvZ0dJOE84eGh6Z1A4Y0JVZGRsNmR4cERLUFl5VUlFcW5HS1FOVHdOWU56emZUVWZDdFY5aVEySEllc3lRYkJtcHdFaDM5aVE?oc=5",
+      "pubblicato_iso": "2026-12-25T11:48:00+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 8,
       "importante": false,
-      "titolo": "PSV gas: quotazioni in calo a fine dicembre 2026",
-      "sintesi": "Il PSV del gas registra una flessione del 4%, attestandosi a 0,68251 €/Smc.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ComparaSemplice",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXRzN3dnLXBfU3FxQ3ZwZkJvNkpNM0FoeXhJZWJEV0hZTE0wM293R0JxUElWUjdxSTFJcFZlczJJd21OTktpRFduanZNV3ZzTlJ3bk43azZTdV9YZGRLTnUweEZZLWE1MHFfWEpQemY4U3JOU2E3WS16U1cxd3ZNeTR4d1VXLVpoMFZkVC1MVTZSWi1tYUFlVU5uWQ?oc=5",
-      "pubblicato_iso": "2026-12-25T10:12:45+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Decreto bollette: luce meno cara da gennaio 2027 solo con prezzo variabile",
-      "sintesi": "I consumatori con contratti a prezzo fisso non beneficeranno del ribasso legato al tetto del gas, effettivo da inizio anno.",
+      "titolo": "Bollette elettriche: risparmi visibili da gennaio solo con i contratti a prezzo variabile",
+      "sintesi": "Il nuovo tetto al gas avvantaggerà direttamente i consumatori con tariffe luce variabili, lasciando invariate quelle fisse.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "Retenews24.net",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVVxUm5oWkN0WlNBQkJ0cFdCbFdONHpkbS1uZlRrRlowYUtrNEJ2TUwwUnEwdjEwandmc1JUMzFIMm1HSzF1SnU0WUVtNk5sdTVTcU92ak5oLXBweTVfTE01VFZTUjlfSDc0eFlJUy0zck9xRDZDNzZhWmFXeWhxWlZrM2l5QndWd3JSM1hSOUFJcHBEbWVveWdpaDNpeWt1TTRTZUFCWkt2blJNbmdGTi1Rdw?oc=5",
       "pubblicato_iso": "2026-12-25T09:18:00+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "PUN e PSV: prezzi della luce ai minimi degli ultimi 30 giorni",
-      "sintesi": "Nel giorno di Natale si registrano valori minimi per l'energia elettrica all'ingrosso.",
+      "titolo": "PUN e PSV a Natale: la luce tocca i minimi degli ultimi 30 giorni",
+      "sintesi": "Nel giorno di Natale i prezzi all'ingrosso dell'energia elettrica hanno toccato i livelli minimi dell'ultimo mese.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "Selectra",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HZmc2MHZTd2lzV2dYVFhDUW9OWEdjTVVmbXI5ZkdpUWsydHUxY3VxNUVqNlhIT25EVmEyRjI5clV3WFM5LUJGYVZwX0JzX21GeVdVNzNzWFFDTEtlOHFpbU5KeG9zdEFqeWJGeU1mVG1paUlOd1Fkdk51MA?oc=5",
       "pubblicato_iso": "2026-12-25T03:00:00+00:00"
     },
     {
-      "id_fonte": 19,
-      "importante": true,
-      "titolo": "Transizione 5.0: arrivano i chiarimenti ufficiali del Mimit",
-      "sintesi": "Il Ministero delle Imprese e del Made in Italy ha pubblicato nuove indicazioni tecniche e procedurali per gli investimenti agevolabili.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Eventi e News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxa053ZHBLcDllQ1U0eXVkcERLNmltQVJJdDZ4RThKYWJYem9LVHl4cGZuNXZlcmpoVV92aFNiYTZTUUhjNmdOZzhlNDNkYWYwVU9ESUNTNkY5M1NucnFHdlFrc1k0UE1KSEloQ2NCQQ?oc=5",
-      "pubblicato_iso": "2026-12-24T08:30:00+00:00"
+      "id_fonte": 18,
+      "importante": false,
+      "titolo": "Fotovoltaico e accumuli: autorizzati 361 MW di solare e 257 MW di storage",
+      "sintesi": "Nuova spinta alle rinnovabili con l'approvazione di importanti contingenti di potenza per impianti fotovoltaici e sistemi di accumulo.",
+      "categoria": "Fotovoltaico",
+      "fonte": "Staffetta Quotidiana",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01a2RSQ3VqU2RVYTBTRXdldW5JblVpbzhtYzUwMzBuVElQM0p4a081ZEo5SXI4bzdWb2FQaGtaM1hqNmdjR25LTWdwYnJmd1Y2VXF3TWJoMHotZExBUUMxT0FENGJ2amF5MTZ2WXMxTkYzeEFKNVFMM0d4TQ?oc=5",
+      "pubblicato_iso": "2026-12-24T09:58:54+00:00"
     },
     {
-      "id_fonte": 24,
+      "id_fonte": 26,
       "importante": true,
-      "titolo": "Iperammortamento: nuova circolare su fotovoltaico, accumuli ed Esco",
-      "sintesi": "Pubblicata la nuova circolare operativa che disciplina l'applicazione dell'iperammortamento per impianti fotovoltaici e sistemi di accumulo.",
-      "categoria": "Fotovoltaico",
+      "titolo": "Piano Transizione 5.0: pubblicati i chiarimenti tecnici del MIMIT sugli investimenti",
+      "sintesi": "Il Ministero ha rilasciato la circolare ufficiale con indicazioni tecniche e procedurali per l'accesso alle agevolazioni 5.0.",
+      "categoria": "Incentivi & CER",
+      "fonte": "Il Giornale d'Italia",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeTF1U3JkZDZTeTBwX2liTTlHeU04RlBLQ09KeVRic2hRdEJBcGNVYi1IRUg3YnlXSFYxQXJaaFJFS090RnQ5SmJrTERXVU5LdDZXcGdKeWVXT1VaUFZuN0w3VEtFRHhoTURtaU5XVVpDRk5FeVZ3MVpvUDFaSUJPQVczUlExNTAwQ0VFNV9nNDJBSFNIVmVuUWVsM3ctQkRwSVpHazVCU1ZiSk13dlpJdW9QaGpoQVJpZnpNbWlORjhMYWtISUVidEFfQ0p2ekxxZmtFTVNhVWdJUmpua3RRdHMwZV9CR1AyTHFFMjU0OUpXZHZQdlZNeFM1OXIzMm13RTlkeWtLRQ?oc=5",
+      "pubblicato_iso": "2026-12-23T17:11:26+00:00"
+    },
+    {
+      "id_fonte": 27,
+      "importante": true,
+      "titolo": "Iperammortamento e fotovoltaico: nuova circolare tecnica per Esco e accumuli",
+      "sintesi": "Aggiornate le linee guida per l'applicazione dell'iperammortamento su impianti fotovoltaici, sistemi di accumulo e interventi gestiti da Esco.",
+      "categoria": "Incentivi & CER",
       "fonte": "QualEnergia.it",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZG83OWctQXlyaEo5WnlOT1BoNzRxc2Q5ZW43X3pVOGlsV0IxQ0hveUEzUDJGSXRDWWZ4Vko3aGtfdlJ4eFJtUEMxOGhfeWtVNWxFb3ZnbWJkRVgyUVYwSEVYdG9BbjdUcUVkNTRaTkdaUkdFVTdSRXcydDJDTkdWQk9jWGtPN0FGY25ObHF6bERoSHJ3MHdhVnhidlQyLXNKZjdiRjgyMA?oc=5",
       "pubblicato_iso": "2026-12-23T13:39:20+00:00"
-    },
-    {
-      "id_fonte": 31,
-      "importante": true,
-      "titolo": "Iperammortamento: la procedura GSE e le 5 comunicazioni obbligatorie",
-      "sintesi": "Dettagli operativi sulla procedura da seguire tramite il portale GSE per accedere ai benefici dell'iperammortamento.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05SGlaM0dQOXdUZjlIWW10bzI1RWY5Vk5RNi1iakNGRURtZlB5Nk5neEVzQzg1ekJyblM1UTdlNHZwM2RRbG5rWFpsNTd4WTlVV0hPU1JmcG4zNEVNRi13LS1YeklRRTlyWUtJSG5pOA?oc=5",
-      "pubblicato_iso": "2026-12-23T08:00:00+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
   "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-26T09:08:38.316608+00:00"
+  "ai_aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-27T09:30:35.790173+00:00"
 }

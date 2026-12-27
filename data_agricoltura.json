@@ -1,55 +1,35 @@
 {
-  "aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
-  "aggiornato_roma": "26/12/2026 10:08",
+  "aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
+  "aggiornato_roma": "27/12/2026 10:30",
   "tema": "Agricoltura & Viticoltura",
   "solo_rss": false,
-  "quadro_giornata": "1. Condizioni meteo avverse nel Veneto con rischi di nebbie e gelate notturne per le coltivazioni. 2. Attenzione scientifica focalizzata sulla biologia del tartufo nero dei Berici e sulle tecniche di difesa innovative in frutteto. 3. Consolidamento delle pratiche di agricoltura rigenerativa e gestione dei biomateriali nel settore.",
+  "quadro_giornata": "1. Cresce l'interesse e il mercato per le soluzioni agritech e l'innovazione digitale applicata all'agricoltura, come evidenziato dalle prospettive per Fieragricola Tech. 2. Si registrano le prime allerte meteo invernali con rischio di nebbie e gelate notturne in Veneto. 3. Prosegue il dibattito sulle normative fitosanitarie e la gestione digitale dei trattamenti agricoli.",
   "notizie": [
     {
-      "id_fonte": 1,
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Fieragricola Tech, cresce il mercato delle soluzioni innovative",
+      "sintesi": "Il mercato richiede soluzioni tecnologiche sempre più puntuali per incrementare la qualità e l'efficienza in agricoltura.",
+      "categoria": "Agritech",
+      "fonte": "TgVerona",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVBeWlTc05BMXRkek02aVc5S2VKdUtiaHluemFEYzNFTGhycHlhQlJZdFdzMzlNYUhvbTQ5UDQ3TWxwRXpLS3Q4UldHcEFtbjNSanRXRHhmMXNBWFJBY2t5aExobnYwQVBpUTNFVGwzLTI1TTRiZVV0dnItOWt6RDNTZ2huNk10RXZ0VWw0RVREWXpmLUJZVjVqMnUzWVkwSXVsQ254QWNpYnlkRE1LZ21tWndZS3NNMHBnbVo2V2ZCVkRHWV9ZSUVucWhiTTh6WElOZ3RDNU81UQ?oc=5",
+      "pubblicato_iso": "2026-12-26T05:30:00+00:00"
+    },
+    {
+      "id_fonte": 4,
       "importante": false,
       "titolo": "Rischio nebbie e gelate notturne in Veneto",
-      "sintesi": "Segnalato pericolo di gelate e nebbie intense durante la notte in Veneto, con possibili ripercussioni sulle colture locali.",
+      "sintesi": "Le previsioni meteo segnalano il pericolo di nebbie intense e gelate durante le ore notturne sul territorio veneto.",
       "categoria": "Fitofarmaci & Difesa",
       "fonte": "Giornale Nord Est",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWxaU0tUeHBDemZJSkxVOTAya2VORzdUakdhNWtmRWhsbU9jT042aVlSRExDejRvM3o5MUJFdWxKVGtwYXlwbUxJckRId1RRNTdMSnltYlFTck9WWWZ5ZHJlM0ZUMUhOa2ozNWdOWlZFcjRDeWdFaUI0SEhTRm05RENEczBjcVp6WFlR?oc=5",
       "pubblicato_iso": "2026-12-25T13:52:16+00:00"
     },
     {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "Studio sulla germinazione delle spore del tartufo nero dei Berici",
-      "sintesi": "A Vicenza avviate ricerche specifiche per analizzare i processi di germinazione delle spore del tartufo nero dei Colli Berici.",
-      "categoria": "Agritech",
-      "fonte": "Vicenzareport",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3dPZUNHeEtkSHpOdFMwS25sUFFTbVdWMlBySWE4M2VkVkVIM3ltUnZKaFgxUExrY3pIYW1JVml0VVltZGYtMjlRb3RDNGlKeUFkRHBxbXpvTC1wY0VfbmpjdHNXdlZlUkF6T201ZHF6Vm4zY29feXFpMWtCbnFadkgtXzFiZGd0dzdPX3M4T0p5NTQ?oc=5",
-      "pubblicato_iso": "2026-12-24T06:54:42+00:00"
-    },
-    {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Biomateriali e agricoltura rigenerativa al centro dell'attualità",
-      "sintesi": "Approfondimento sulle nuove frontiere dell'agricoltura rigenerativa e sull'impiego dei biomateriali per una produzione sostenibile.",
-      "categoria": "Agritech",
-      "fonte": "Padova24Ore",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fYzBxdm92NXpsaHVUZXJpeTZWUVF0OEd5X1hOdXQ5X2RraTEtVThfVlF2Rkg1NHpXRWxVaVVERi1kbFY3Q2g2U1BQV1ZBaUFKRWRkdmdhSDlwUWJtMmJEWXNpRkEyX0NUTkdMVUFsdGY0emc?oc=5",
-      "pubblicato_iso": "2026-12-23T21:24:15+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Difesa avanzata in frutteto: dai raggi UV-C agli impianti fissi",
-      "sintesi": "Analisi delle tecnologie innovative per la protezione del frutteto, puntando su soluzioni fisiche come i raggi UV-C.",
-      "categoria": "Fitofarmaci & Difesa",
-      "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWldnVFY3a09yR3VVbjFzamh0TlpkdloyY1FjWUxQVUNUWFEzbHJycU1NbXJFdldrMEYtM1REdG9fT3l4bEVHc0IydnZlb3pfQWRWd0JiX3NrdFFNT0Q1eWhpWlI4T2dVb0V5UmlTeEV1dlNFNUhLTl93VU14QjJDV2lhdWh4MDZvdDdGbmlUZHRqUHNINGZvVDliN0VlYTVWM1VZa0lYeGpvZ0pNTjV1UXFkYXQxWkVFVDNhcUt1VEEyMkhKRVprTWJYV3RDaVNoQ3lUdGJZQU5Jdw?oc=5",
-      "pubblicato_iso": "2026-12-23T17:14:02+00:00"
-    },
-    {
-      "id_fonte": 14,
+      "id_fonte": 17,
       "importante": true,
-      "titolo": "Confermato l'obbligo di digitalizzazione dei trattamenti fitosanitari",
-      "sintesi": "Stop al conferimento generalizzato del Quaderno di campagna nel fascicolo aziendale, confermando le nuove regole digitali.",
+      "titolo": "Confermato l'obbligo di digitalizzazione per i trattamenti fitosanitari",
+      "sintesi": "Arriva la conferma sull'obbligo di digitalizzazione e lo stop al conferimento generalizzato del Qdca nel fascicolo aziendale.",
       "categoria": "Fitofarmaci & Difesa",
       "fonte": "AgroNotizie",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
@@ -59,6 +39,6 @@
   "ai_ok": true,
   "stato_ai": "ok",
   "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-26T09:08:38.316608+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-26T09:08:38.316608+00:00"
+  "ai_aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-27T09:30:35.790173+00:00"
 }
