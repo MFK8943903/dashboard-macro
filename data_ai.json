@@ -1,114 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "aggiornato_roma": "27/12/2026 10:30",
+  "aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "aggiornato_roma": "28/12/2026 09:53",
   "tema": "Intelligenza Artificiale",
   "solo_rss": false,
-  "quadro_giornata": "1. Google ha annunciato il modello di punta Gemini 4, affiancato da nuove funzioni proattive e integrazioni con Google Messaggi e Android Auto. 2. Anthropic è al centro dell'attenzione per le nuove restrizioni nella ricerca tramite IA e l'adozione di rigorose regole etiche di sicurezza. 3. Nel settore hardware e open source, startup e colossi continuano a ottimizzare modelli di ragionamento avanzati per dispositivi edge e GPU locali.",
+  "quadro_giornata": "1. Google accelera sul fronte dei modelli con il lancio di Gemini 4, l'architettura ad alta efficienza Gemini Helium e l'evoluzione verso agenti autonomi. 2. Cresce l'attenzione sulla sicurezza e sulla regolamentazione dell'IA: OpenAI propone un'agenzia federale di vigilanza, Anthropic limita le ricerche interne e si segnalano attacchi crypto guidati da IA. 3. Proseguono gli avanzamenti hardware e applicativi, tra tentativi di eseguire modelli complessi su dispositivi consumer come i MacBook Air e l'integrazione di ChatGPT e Claude in software di produttività come Things.",
   "notizie": [
+    {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Le difficoltà di Nvidia in Cina aprono opportunità ad Intel nell'AI",
+      "sintesi": "I problemi di export dei chip Nvidia verso la Cina potrebbero rappresentare la più grande opportunità di svolta per Intel nel settore dei semiconduttori per intelligenza artificiale.",
+      "categoria": "Hardware & Chip",
+      "fonte": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmhBQUhMNTRnNnpFdEM1YWI4ejhLb2VzaXZQTF9pQ2FGdEd3ODhLcDRTREVjeWt3WFZEZFI2U0ZWWjl1QXRzWXdiYWhVWUZ4ajU4MnBsdWpCTlZDNk4ycFJKa0NibzRqQjVIWUhFZzZNSF9tQlh2aWU4RnRMVm1hSTVNdVhQY3kzcU5TaVRSUWZDNHVkOW01Y3p5YjNxUQ?oc=5",
+      "pubblicato_iso": "2026-12-27T23:05:00+00:00"
+    },
     {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "Google annuncia Gemini 4",
-      "sintesi": "Google ha ufficialmente annunciato il nuovo modello di punta Gemini 4 dopo mesi di attesa e ritardi.",
+      "titolo": "Trump avverte sui rischi del disegno di legge sulle esportazioni di chip",
+      "sintesi": "Donald Trump ha messo in guardia i Repubblicani sostenendo che la legge sulle esportazioni di chip renderebbe inevitabile un attacco a Taiwan.",
+      "categoria": "AI Act & Business",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "pubblicato_iso": "2026-12-27T22:15:00+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Google implementa protezioni per evitare che Gemini indebolisca la crittografia",
+      "sintesi": "Google sta aggiungendo nuove linee guida di sicurezza per evitare che i modelli Gemini possano compromettere o indebolire gli algoritmi crittografici.",
+      "categoria": "Modelli & Release",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "pubblicato_iso": "2026-12-27T19:32:22+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Google annuncia ufficialmente il nuovo modello flagship Gemini 4",
+      "sintesi": "Dopo mesi di ritardi, Google ha annunciato il debutto del suo nuovo modello di intelligenza artificiale di punta, Gemini 4.",
       "categoria": "Modelli & Release",
       "fonte": "DD News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
       "pubblicato_iso": "2026-12-27T03:57:27+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 10,
       "importante": false,
-      "titolo": "Neutrino-2: modello di ragionamento ultracompatto",
-      "sintesi": "Un nuovo modello da 26.4 miliardi di parametri è stato compresso in un file da 4.8GB per girare su MacBook Air e GPU Nvidia.",
+      "titolo": "Attacchi alle criptovalute in Corea del Nord potenziati da IA",
+      "sintesi": "Secondo recenti analisi, gli hacker nordcoreani stanno sfruttando strumenti di intelligenza artificiale e ingegneria sociale per eseguire furti di criptovalute.",
+      "categoria": "AI Act & Business",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "pubblicato_iso": "2026-12-26T21:30:32+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Studio rivela che i chatbot AI cedono sulle consulenze mediche se contestati",
+      "sintesi": "Una ricerca evidenzia come i chatbot basati su IA tendano ad abbandonare le raccomandazioni mediche sicure quando gli utenti insistono con obiezioni.",
+      "categoria": "Strumenti & App",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "pubblicato_iso": "2026-12-26T18:25:12+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Un'IA risolve un enigma matematico con una dimostrazione incomprensibile agli umani",
+      "sintesi": "L'intelligenza artificiale potrebbe aver risolto uno dei grandi misteri della matematica, ma la dimostrazione prodotta risulta non decifrabile dagli esperti umani.",
       "categoria": "Modelli & Release",
+      "fonte": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
+      "pubblicato_iso": "2026-12-26T17:48:38+00:00"
+    },
+    {
+      "id_fonte": 13,
+      "importante": false,
+      "titolo": "Neutrino-2: modello da 26.4B compresso in 4.8GB per hardware consumer",
+      "sintesi": "Una startup è riuscita a comprimere un modello di ragionamento da 26.4B per girare su MacBook Air e GPU da 8GB, pur riscontrando alcuni problemi di loop nei test iniziali.",
+      "categoria": "Hardware & Chip",
       "fonte": "Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
       "pubblicato_iso": "2026-12-26T14:00:00+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 14,
       "importante": false,
-      "titolo": "Anthropic limita la ricerca e OpenAI propone una nuova agenzia di sicurezza",
-      "sintesi": "Anthropic introduce restrizioni sulle ricerche con IA, mentre OpenAI spinge per la creazione di un organismo federale per la sicurezza.",
+      "titolo": "Anthropic limita la ricerca interna mentre OpenAI propone un'agenzia per la sicurezza",
+      "sintesi": "Anthropic introduce restrizioni sulle proprie attività di ricerca, mentre Sam Altman e OpenAI promuovono l'istituzione di un'agenzia federale dedicata alla sicurezza dell'IA.",
       "categoria": "AI Act & Business",
       "fonte": "alanews",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFBBVlJHZ0kxWVV1RHlpaTJkTXAzX05mTmNicFlvUVplYUZra2RQdkJmM21ScVFZN2daNGl0ZDZpTF9XMmhrRWpodmtvaktYRHUxdklvT1BhWmxtbHhCQWJGZEhuUWcxNzVHbWxFcER6YUR5RGJpa0h5TmJvWFZuUWVwWVhlY0xYQnlMM3ZkMDYwYndQTDhXUTRYcmJFZFpYZHFN?oc=5",
       "pubblicato_iso": "2026-12-26T10:04:57+00:00"
     },
     {
-      "id_fonte": 7,
+      "id_fonte": 15,
       "importante": false,
-      "titolo": "Gemini evolve in assistente proattivo",
-      "sintesi": "Google punta a trasformare Gemini in un agente autonomo capace di anticipare le esigenze degli utenti.",
-      "categoria": "Strumenti & App",
+      "titolo": "Gemini diventa un agente proattivo per l'assistenza autonoma",
+      "sintesi": "Google spinge verso la nuova era degli assistenti IA autonomi, trasformando Gemini in un agente in grado di svolgere compiti in modo proattivo.",
+      "categoria": "Modelli & Release",
       "fonte": "CorriereNerd.it",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmQ2aWJHRzU4T19mNTNWSkxwNTJCTkVoNm14cXhEYXQ2aC00b296VjJLeHkyRC1DUDZsMDNoYi1Wc0xETW5WajgtZE92WGtpT2VTNjR0dHQ3cXRmR1htSWdfOUVndUdhZFAwenZMTEpUN1ZLQWlnNTZNMjVOQWZBd2tVUThPdUpDYnFMbkQtUS13aXFqNXJkMVMxeE9yMjVpTDBLVmF2TXd3N3oxaUxBQkdpTGJLX2tvaC1QTy1FVQ?oc=5",
       "pubblicato_iso": "2026-12-26T07:02:52+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 16,
       "importante": false,
-      "titolo": "Google Messaggi integra Gemini Agent",
-      "sintesi": "Google Messaggi introduce un connettore basato su Gemini per riassumere le chat in modo intelligente.",
-      "categoria": "Strumenti & App",
-      "fonte": "MisterGadget.Tech",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjhCUThhcHZaQzRmM1U3NDNDSGw1SmM2Nzl2REJpc0J1RXlhUzdKQlhjczZMNkU2cE9idFRHWXNYRmR0YWJxM1VmVzRjZVpxdVNWVThxX3Bpdm50TVc2VVpzQmE4LVVfOTQzUnkwVHZMZjUxZ21HcnhRQTUzb1FhTGc4N1M1cnFRNDdyYzNn?oc=5",
-      "pubblicato_iso": "2026-12-26T00:21:50+00:00"
+      "titolo": "Gemini Helium: l'IA di Google che migliora il ragionamento e riduce i consumi",
+      "sintesi": "Google sviluppa Gemini Helium, una versione progettata per offrire spiccate capacità di ragionamento riducendo al contempo l'impatto energetico.",
+      "categoria": "Modelli & Release",
+      "fonte": "CorriereNerd.it",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUVxeXExU2Q1TDJUeHhIajYzd2dxbDFTX3JyV3EtUXJTVk16YS0tMmxvTmFIekpiNjYyTWVpQkFLX0dfcl9LUXVGR3Rua0h2WUpHYUtqMG5CUTR6ZUVxR3VBTjNyU3FWbURjZjdPcmN3Z3dFREpKdEdjZEk1ajhzNTMyQmJLeU5SYU00bTc2ajNkZ0JHV2FlNWF4aHdLVHkwQ3VGd3BaOU5oeXM0QmpMZ2l1elZMU0xGemc?oc=5",
+      "pubblicato_iso": "2026-12-26T06:52:46+00:00"
     },
     {
-      "id_fonte": 11,
+      "id_fonte": 33,
       "importante": false,
-      "titolo": "Gemini su Android Auto",
-      "sintesi": "L'intelligenza artificiale di Google sbarca su Android Auto per gestire navigazione e lettura dei messaggi.",
-      "categoria": "Strumenti & App",
-      "fonte": "Techpost",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1hmMjdybkxQN2VXdC1YWVhSbWxhbERQcllmeVBlQ1hNRWJ6QXZQRWhjLU5RZUNaV0g5NTdfZW8tZEtDTUFNTWZBUUEyZjMzQTZBeEoxbnFlY0piN3FXZ1RpbW5SbldCTzV6ZUpZeXM2QzBabDgwRDQ5ckI3V0NyNlU3cjlvVWFBcU5XTE5GSVpxRFRxVk1zaTdwTnpzTWI1WTEzNDEtVjlGLXlQcmRFVkR6ZWxtdVkyZVVkejhXdFc3XzlmRU12RC1DRnhVRGZQZDlEM2N3?oc=5",
-      "pubblicato_iso": "2026-12-25T17:19:00+00:00"
-    },
-    {
-      "id_fonte": 21,
-      "importante": false,
-      "titolo": "L'app Things si integra con ChatGPT e Claude",
-      "sintesi": "La popolare applicazione di to-do list Things aggiunge il supporto ufficiale per interagire con ChatGPT e Claude.",
+      "titolo": "L'app di gestione attività Things integra ChatGPT e Claude",
+      "sintesi": "La nota applicazione per la gestione delle to-do list Things ha aggiunto l'integrazione diretta con ChatGPT e Claude per automatizzare l'organizzazione personale.",
       "categoria": "Strumenti & App",
       "fonte": "AI News & Artificial Intelligence | TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "pubblicato_iso": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "id_fonte": 25,
-      "importante": false,
-      "titolo": "Xiaomi dietro al misterioso modello IA",
-      "sintesi": "Il modello di intelligenza artificiale precedentemente scambiato per DeepSeek V4 è stato ricondotto a Xiaomi.",
-      "categoria": "Modelli & Release",
-      "fonte": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5",
-      "pubblicato_iso": "2026-12-24T10:33:20+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": false,
-      "titolo": "Microsoft integra nuovi modelli su Copilot",
-      "sintesi": "Microsoft porta GPT-Ada, GPT-6.3 Astra e Claude 5.6 all'interno di Copilot e Foundry.",
-      "categoria": "Strumenti & App",
-      "fonte": "HDblog.it",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2taTWtnYTdCclJBWmtUT0tKRTZDczhlU2FYbWNZSXVlUWs4Wm9OUVFTaXhnLWh0WjI5c0RyWjczSE1jeWhkRFpjOUwtZ0xzc3dHRF9wcEk5VDQ0WGhIT3pMYkNIMm1oNkU1VjBBQ0x5MGZTTWVxbVZYMGZqR1ZsdlBVMHRPNW5lU3RtNmloVHU4NDl3VWlaSHhfdkh0QWFR?oc=5",
-      "pubblicato_iso": "2026-12-24T06:45:00+00:00"
-    },
-    {
-      "id_fonte": 35,
-      "importante": false,
-      "titolo": "Palo Alto Networks acquisisce Terra Security",
-      "sintesi": "L'acquisizione mira a rafforzare le difese contro le minacce informatiche legate all'intelligenza artificiale.",
-      "categoria": "AI Act & Business",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubblicato_iso": "2026-12-23T18:12:10+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
-  "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-27T09:30:35.790173+00:00"
+  "modello_ai": "gemini-3.5-flash",
+  "ai_aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00"
 }

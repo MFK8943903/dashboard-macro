@@ -1,44 +1,84 @@
 {
-  "aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "aggiornato_roma": "27/12/2026 10:30",
+  "aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "aggiornato_roma": "28/12/2026 09:53",
   "tema": "Agricoltura & Viticoltura",
   "solo_rss": false,
-  "quadro_giornata": "1. Cresce l'interesse e il mercato per le soluzioni agritech e l'innovazione digitale applicata all'agricoltura, come evidenziato dalle prospettive per Fieragricola Tech. 2. Si registrano le prime allerte meteo invernali con rischio di nebbie e gelate notturne in Veneto. 3. Prosegue il dibattito sulle normative fitosanitarie e la gestione digitale dei trattamenti agricoli.",
+  "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. L'attualità agricola odierna vede focus crescenti sulle innovazioni tecnologiche e agritech, con mercati in fermento per soluzioni mirate alla qualità e alla sostenibilità. 2. Nel settore vitivinicolo spiccano iniziative di valorizzazione come le degustazioni di vini Piwi e l'attenzione ai territori di pregio. 3. Le previsioni meteorologiche avvisano di possibili nebbie e gelate notturne nel Veneto, richiedendo attenzione per le colture locali.)",
   "notizie": [
     {
-      "id_fonte": 3,
+      "id_fonte": 1,
       "importante": false,
-      "titolo": "Fieragricola Tech, cresce il mercato delle soluzioni innovative",
-      "sintesi": "Il mercato richiede soluzioni tecnologiche sempre più puntuali per incrementare la qualità e l'efficienza in agricoltura.",
+      "titolo": "Proteste contro il Prosecco a causa di un borgo isolato da una frana",
+      "sintesi": "Scritte di protesta contro il Prosecco in un borgo isolato, sollevando polemiche sull'uso delle risorse idriche per le viti.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "Tribuna di Treviso",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTVyQTdab1g2RE9kWTF3SXB1azE4aFVuM1RnVzlaVENYd2p4dlpQUEE4YzA3eVMyc1k1REN2WUpCU1hmaWJoLXhBN2NkaFlUTk5Bb0prZ2lCbW81ZXdTNVJjOW15a3VtRWtieVJqVGN5ZXVTczFDTXNWUTlCczg3MDFfbFVUSUZsVjRLdDNHcFZqUDNKd3lYTENycFhabktKUG5zQTNPYXRnWVFvUWZqQmdpOA?oc=5",
+      "pubblicato_iso": "2026-12-28T06:26:51+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Degustazioni di vini Piwi in cantina a Le Carline",
+      "sintesi": "Un'esperienza fuori dagli schemi per conoscere i vini Piwi direttamente in cantina presso l'azienda Le Carline.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "Gambero Rosso",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUlPZXlwVC1BOC1aaGExNzdHVERnbEpBR2ZLV0wzUG02aUxVQzV5d2RPTXQzOE9lUWNNcFFVbU1OME1WNFZtUFh0WWFPMno1ODRfcERGV1FRcGNNM2FxQXBHaS1uZDRqQmlfWVFTOFo2a0hYMnFyci04cm1JMmh6T2hLbjNXMFlPNEhVVkNPTkp6Zw?oc=5",
+      "pubblicato_iso": "2026-12-27T13:01:51+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Fieragricola Tech: mercato in crescita per le soluzioni di qualità",
+      "sintesi": "Il mercato di Fieragricola Tech registra una crescita con soluzioni sempre più puntuali per incrementare la qualità.",
       "categoria": "Agritech",
       "fonte": "TgVerona",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVBeWlTc05BMXRkek02aVc5S2VKdUtiaHluemFEYzNFTGhycHlhQlJZdFdzMzlNYUhvbTQ5UDQ3TWxwRXpLS3Q4UldHcEFtbjNSanRXRHhmMXNBWFJBY2t5aExobnYwQVBpUTNFVGwzLTI1TTRiZVV0dnItOWt6RDNTZ2huNk10RXZ0VWw0RVREWXpmLUJZVjVqMnUzWVkwSXVsQ254QWNpYnlkRE1LZ21tWndZS3NNMHBnbVo2V2ZCVkRHWV9ZSUVucWhiTTh6WElOZ3RDNU81UQ?oc=5",
       "pubblicato_iso": "2026-12-26T05:30:00+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 6,
       "importante": false,
-      "titolo": "Rischio nebbie e gelate notturne in Veneto",
-      "sintesi": "Le previsioni meteo segnalano il pericolo di nebbie intense e gelate durante le ore notturne sul territorio veneto.",
+      "titolo": "Rischio nebbie e gelate notturne sul Veneto",
+      "sintesi": "Allerta meteo sul Veneto per possibili nebbie e gelate nel corso della notte.",
       "categoria": "Fitofarmaci & Difesa",
       "fonte": "Giornale Nord Est",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWxaU0tUeHBDemZJSkxVOTAya2VORzdUakdhNWtmRWhsbU9jT042aVlSRExDejRvM3o5MUJFdWxKVGtwYXlwbUxJckRId1RRNTdMSnltYlFTck9WWWZ5ZHJlM0ZUMUhOa2ozNWdOWlZFcjRDeWdFaUI0SEhTRm05RENEczBjcVp6WFlR?oc=5",
       "pubblicato_iso": "2026-12-25T13:52:16+00:00"
     },
     {
-      "id_fonte": 17,
+      "id_fonte": 10,
       "importante": true,
-      "titolo": "Confermato l'obbligo di digitalizzazione per i trattamenti fitosanitari",
-      "sintesi": "Arriva la conferma sull'obbligo di digitalizzazione e lo stop al conferimento generalizzato del Qdca nel fascicolo aziendale.",
-      "categoria": "Fitofarmaci & Difesa",
+      "titolo": "Ricerca sulla germinazione delle spore del tartufo nero dei Berici",
+      "sintesi": "Studio approfondito a Vicenza per comprendere i meccanismi di germinazione delle spore del tartufo nero dei Berici.",
+      "categoria": "Mercati Agricoli",
+      "fonte": "Vicenzareport",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3dPZUNHeEtkSHpOdFMwS25sUFFTbVdWMlBySWE4M2VkVkVIM3ltUnZKaFgxUExrY3pIYW1JVml0VVltZGYtMjlRb3RDNGlKeUFkRHBxbXpvTC1wY0VfbmpjdHNXdlZlUkF6T201ZHF6Vm4zY29feXFpMWtCbnFadkgtXzFiZGd0dzdPX3M4T0p5NTQ?oc=5",
+      "pubblicato_iso": "2026-12-24T06:54:42+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": true,
+      "titolo": "Biomateriali e agricoltura rigenerativa nell'attualità",
+      "sintesi": "Analisi sull'importanza dei biomateriali e dell'agricoltura rigenerativa nel panorama agricolo attuale.",
+      "categoria": "Agritech",
+      "fonte": "Padova24Ore",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fYzBxdm92NXpsaHVUZXJpeTZWUVF0OEd5X1hOdXQ5X2RraTEtVThfVlF2Rkg1NHpXRWxVaVVERi1kbFY3Q2g2U1BQV1ZBaUFKRWRkdmdhSDlwUWJtMmJEWXNpRkEyX0NUTkdMVUFsdGY0emc?oc=5",
+      "pubblicato_iso": "2026-12-23T21:24:15+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": true,
+      "titolo": "Carbon farming in stalla: strategie e guadagni potenziali",
+      "sintesi": "Strategie applicative e analisi dei potenziali guadagni derivanti dall'implementazione del carbon farming negli allevamenti.",
+      "categoria": "Mercati Agricoli",
       "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
-      "pubblicato_iso": "2026-12-21T13:00:03+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDR4M2x3MDN2NnAwd0ZxcU9QNEx0eENWLWNndFJ0VzExZzhSMThyZk1KeGF6elZSdm8zUmJRSlhpd25JaEx3eG5yMmNPb2hYaTFxSjZ2RkFPclRVWTR4QWU4MnptZEstNDVBWklWUURsOERyZDY1OUo4c2ZCRnQ4RFlRa1J0YkxnQXlwSk1lREJVNWxTb1c5Ynp4eHpyWTlkSVBjMmxaZTA0SFVZcFR5VzM2X2VVTVZpcDVDeGRXZXU0aWZGUzNjdVp0M19ycFExUkdpOVd4V3dPUDVOeXp0T0JIZ1hvVGJmUjU0Mk5ST3NLMXhxa0xr?oc=5",
+      "pubblicato_iso": "2026-12-23T09:34:02+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
   "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-27T09:30:35.790173+00:00"
+  "ai_aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00"
 }

@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-27T16:40:37.943337+00:00",
-  "aggiornato_roma": "27/12/2026 17:40",
+  "aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "aggiornato_roma": "28/12/2026 09:53",
   "tema": "Scienza & Ricerca",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Le scienze spaziali registrano importanti sviluppi teorici e tecnologici, dalla partnership tra Nvidia e SpaceX per i supercomputer satellitari alle osservazioni del telescopio James Webb e alla ricerca di segnali radio esoplanetari. 2. Sul fronte medico e biotecnologico emergono nuovi strumenti diagnostici non invasivi per il tumore al colon, metodologie di visualizzazione embrionale in utero e scoperte sulle barriere di rigenerazione cardiaca. 3. Le scienze ambientali e la fisica applicata evidenziano la presenza di ecosistemi complessi sotto i ghiacci artici, materiali biomimetici innovativi e i moniti dell'UNESCO sul rischio geologico nel Mediterraneo.",
   "notizie": [
     {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Dal clima al cancro, dieci storie della ricerca scientifica italiana nel 2026 - Il Foglio",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Foglio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN05lN01aZ3VRU080MldVWGpwVlplS0dVRzMwbGhMZVRqZ3luandqYzRGZXBmS3RMTk91ajk4X1k4Z29RTHB3ck1RLWdzWGxRQXZnRF9EYVZGcW9zLUNKcjNZV0M1aGpQeGlIWV9wM3I4WmhCalY4M0lSYjA1ekpuX3RVSUNkYXBPXy1walpQQ1ZDM0tuMUIwdjZwY0pabFl1Tnlvc0Z1UW5JZmQtM2Z0ZjlnQW1pWTZnUC1JejRJbE1IRlh5a0lkMmpKazM?oc=5",
+      "pubblicato_iso": "2026-12-28T08:02:00+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Dai trasporti ai collegamenti, siglati nuovi contratti Nasa per la base lunare",
+      "sintesi": "Segue l’accordo con l'Agenzia Spaziale Italiana per il modulo degli astronauti",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/dai-trasporti-ai-collegamenti-siglati-nuovi-contratti-nasa-per-la-base-lunare_67adfac2-2bc2-45cd-b418-82148bfeb6ef.html",
+      "pubblicato_iso": "2026-12-28T07:48:24+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Brilla al buio il legno bioibrido ottenuto grazie a un fungo",
+      "sintesi": "Per gioielli luminescenti e sculture che fanno luce senza elettricità",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/28/brilla-al-buio-il-legno-bioibrido-ottenuto-grazie-a-un-fungo_ad255f99-5013-4626-932b-2ee32e756467.html",
+      "pubblicato_iso": "2026-12-28T07:43:23+00:00"
+    },
+    {
       "id_fonte": 4,
       "importante": false,
-      "titolo": "La Luna potrebbe conservare tracce di 100 milioni di anni di supernove",
-      "sintesi": "Un nuovo studio suggerisce che gli strati di suolo lunare abbiano registrato il materiale espulso da antiche esplosioni stellari avvenute nelle vicinanze.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-      "pubblicato_iso": "2026-12-27T15:12:28+00:00"
+      "titolo": "Bambini più curiosi degli adulti, scelgono l'ignoto anche se rischioso",
+      "sintesi": "L'esperimento di psicologi in Usa",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/28/bambini-piu-curiosi-degli-adulti-scelgono-lignoto-anche-se-rischioso_fa17afcd-6289-4ae2-87c5-9eeca3a8d720.html",
+      "pubblicato_iso": "2026-12-28T07:43:11+00:00"
     },
     {
       "id_fonte": 5,
       "importante": false,
-      "titolo": "Nuovo rivestimento ignifugo e idrofobo ispirato alla pelle umana",
-      "sintesi": "Ispirandosi alla struttura epidermica, è stato creato un materiale avanzato in grado di resistere al fuoco e contemporaneamente respingere l'acqua.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-      "pubblicato_iso": "2026-12-27T11:04:16+00:00"
+      "titolo": "Ricerca scientifica, il team UniSalento scopre un nuovo mollusco - pugliain.net",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "pugliain.net",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mRlZCaWxRbHJra3VvRXlHMF90QWZtUGFReEJMU3FoYlZZMUdjYjVEV2twLUxaOGpST3Y5eTcyVXNwMDl6UzBQZlRZdnNCMEVXZThZWjR1R2t6OXgtN3d4T2dXZmhKWWg5MjNwUmowMzhZT1AxSDBwM2ZXN1A?oc=5",
+      "pubblicato_iso": "2026-12-28T06:19:32+00:00"
     },
     {
       "id_fonte": 6,
       "importante": false,
-      "titolo": "Supercomputer Nvidia per la costellazione Starmind di SpaceX",
-      "sintesi": "Nvidia fornirà l'infrastruttura di calcolo per sostenere l'elaborazione dati e le operazioni della nuova costellazione satellitare Starmind.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/27/da-nvidia-il-supercomputer-per-la-costellazione-starmind-di-spacex_2e2fed84-960c-4c0e-a7cc-842567be8c92.html",
-      "pubblicato_iso": "2026-12-27T08:26:25+00:00"
+      "titolo": "Le 10 scoperte scientifiche più importanti del 2026 - Sky TG24",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Sky TG24",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnZObnUxUVcwUHgzbnFrRHJxRTlMS3BTREFkZzN5UWRDamVxNWdXV1VvQkJ0TDhZYTh2YjlJeFpFNnU2NEpaa3NRaWItXzZmYllnRzFQR0otUDdfcE03SmdSRm9mVXFxNzViUTNCeUh0eU0tZlVGSkM5ZEpOVGI4TjNaQWxRX3M?oc=5",
+      "pubblicato_iso": "2026-12-28T05:56:24+00:00"
     },
     {
       "id_fonte": 7,
       "importante": false,
-      "titolo": "Nuova tecnica d'imaging per la visualizzazione dell'utero materno",
-      "sintesi": "Un approccio ottico innovativo rende visibili con alta precisione le dinamiche interne alla cavità uterina durante lo sviluppo dell'embrione.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/27/lutero-materno-illuminato-come-una-notte-con-la-luna-_c7fef350-18bd-4b76-b307-40bd3de1b2a7.html",
-      "pubblicato_iso": "2026-12-27T08:24:20+00:00"
+      "titolo": "Abbattere i maestri. La scienza avanza quando non ha paura di cambiare idea - Quotidiano Nazionale",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Quotidiano Nazionale",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUxPTHVZMVFVS2laY3o3TmsxUnFuNWtENk9EOFA1Tm9SOG0zMmh5QW9Za19ybk1lMGpVeUcwV01rdjJXay0zbW5xQTZ6OEVvdDg5aVlRMUM5VXk4bzEwMDAxQWh4Qjk4c2wtaXlOZ2xCNWJ2SjJpVFozUmxLRURuT1FfZFcxQ00wLUpzeTFPWnpqUGQ1UkFVNHJn?oc=5",
+      "pubblicato_iso": "2026-12-28T02:00:00+00:00"
     },
     {
       "id_fonte": 8,
       "importante": false,
-      "titolo": "Cellule di pesce trasformate in sorgenti di luce laser",
-      "sintesi": "Ricercatori sono riusciti a modificare geneticamente cellule di pesce da acquario affinché emettano luce laser controllata per applicazioni biophotoniche.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/27/cellule-di-un-pesce-da-acquario-sono-state-trasformate-in-laser_7b42b901-80d4-4ffc-85cd-8219db8031a8.html",
-      "pubblicato_iso": "2026-12-27T08:10:57+00:00"
+      "titolo": "Ateneo-Accademia “patto” culturale nel solco di Nogaro - Il Mattino",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Mattino",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjJfaGhrdEJ3a3VRYlpKX3NBdUNPNXpFU19NVTZlUDU1SFh4RkRSbHFPNGxEUXo2cldZY3hVa0g5SDFUTllTVm5telVEVTJNVklDTDJUM0EwUDRLTGFXSVliWkZ3Q2pmREp6NkZQMlQ1V252X2VJUGJ5RzZraFR6NEktLTdQT2FURW43N1dCOUdOUHZJblptRXdR0gGfAUFVX3lxTFBHWG5IRVJsWk9OdXJoWGM5aWR4YjBFelliWFg1N085ZkttR3RhX3QwR2EzbVJSeVYyNlBybzJKRGFyS1ZwUGlCTVplZENsa0xMMVM2b0VJaVhjUl90SXNjSmRpZTkwWTJrNkxNWHhCcy1wZG92M0xybWdhMXg2aE1SUHk4OHl0Z1VOcVprU2VLSk90ZUdzU3cwVlgtbzlxNA?oc=5",
+      "pubblicato_iso": "2026-12-28T00:55:02+00:00"
     },
     {
       "id_fonte": 9,
       "importante": false,
-      "titolo": "Rilevato un anomalo segnale radio da una stella vicina",
-      "sintesi": "Gli astronomi hanno captato un segnale insolito proveniente da un sistema stellare limitrofo al nostro, ipotizzando la presenza di un exoplaneta non ancora identificato.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/27/strano-segnale-da-una-stella-vicina-potrebbe-essere-un-pianeta_293272a4-fe3d-4f94-8464-90b5d91781c3.html",
-      "pubblicato_iso": "2026-12-27T08:04:03+00:00"
+      "titolo": "Beyond EPICA vince l'Into Change Award 2026 del Ministero danese della Scienza - News Istruzione",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "News Istruzione",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE5jcnBfeUlVbldFdkdCNkZNY01obHl3R1JBWmNwak44VGdpQzNESDdiT3hFUjRTWVF5c1QtZkgwOWY3WWk2TWo4YkF0ZVNyZkFrSXRmRWZyNlhmQkdCMk0wdi14akpSSDdEMU4yS3ZCbVUyLVZOREFweHFqRUZ6S2Z30gGHAUFVX3lxTE9tMTdQQUlKbjRRN0JXV1RSeDNTM0dwU1I5c2Q0bUNCa0g1ZzZTU0hMOVIteUt6NmNNNDcwZGRiUEkweS1FWFJ5ajUyN0VGc3NhdTFDdDhYaWx6T3ZDNDY0MUt6dUJ5cFNkXzhQTVpCVHItM01wU3ZsVlNsWU9ST1lWZFFYeVpRUQ?oc=5",
+      "pubblicato_iso": "2026-12-27T19:35:00+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Settimana Mondiale dello Spazio, quando il cielo diventa una frontiera - L'Urlo | News e Lifestyle",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "L'Urlo | News e Lifestyle",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZExNZkJfQ2NKTkNwU0E5a2NzODhOd3l2LTdTNG1vbGN2VEFra0x3R0dQRHFQcF96YnN4aW4yblY0SUJ4VXdKRVczTEtHM1ZfLWZGSV9jd0FqQUk3Y2l4dXRhU1pvQk1aVG93cENIbGlWZw?oc=5",
+      "pubblicato_iso": "2026-12-27T17:17:02+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "sintesi": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "pubblicato_iso": "2026-12-27T16:03:59+00:00"
     },
     {
       "id_fonte": 12,
       "importante": false,
-      "titolo": "L'IA risolve un enigma matematico con una prova incomprensibile all'uomo",
-      "sintesi": "Un algoritmo di intelligenza artificiale ha generato una dimostrazione valida per un problema complesso, la cui logica risulta tuttavia troppo articolata per l'analisi umana diretta.",
-      "categoria": "Fisica & Tecnologie",
+      "titolo": "The mummy’s curse may be real, but it’s not supernatural",
+      "sintesi": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of ",
+      "categoria": null,
       "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "pubblicato_iso": "2026-12-26T17:47:54+00:00"
-    },
-    {
-      "id_fonte": 14,
-      "importante": false,
-      "titolo": "Nuovo test fecale rileva il 90% dei tumori al colon-retto",
-      "sintesi": "Un esame delle feci di nuova generazione dimostra elevata accuratezza nella diagnosi precoce, riducendo potenziale ricorso alle colonscopie invasive.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "pubblicato_iso": "2026-12-26T13:54:53+00:00"
-    },
-    {
-      "id_fonte": 15,
-      "importante": false,
-      "titolo": "Scoperto il motivo molecolare dell'incapacità del cuore di autorigenerarsi",
-      "sintesi": "Identificato il meccanismo biologico che impedisce ai cardiomiociti di replicarsi dopo un danno, aprendo la strada a nuove terapie rigenerative.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-      "pubblicato_iso": "2026-12-26T12:50:01+00:00"
-    },
-    {
-      "id_fonte": 17,
-      "importante": false,
-      "titolo": "Il James Webb scopre un buco nero massiccio risalente all'alba dei tempi",
-      "sintesi": "Il telescopio spaziale ha individuato un buco nero di dimensioni eccezionali nelle prime fasi dell'universo, sfidando le teorie attuali sul loro ritmo di crescita.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "pubblicato_iso": "2026-12-26T10:08:27+00:00"
-    },
-    {
-      "id_fonte": 19,
-      "importante": false,
-      "titolo": "Sorprendente concentrazione di vita individuata sotto i ghiacci artici",
-      "sintesi": "Campionamenti sotto la banchisa polare mostrano una presenza biologica molto più ricca e attiva di quanto ipotizzato dai modelli ecologici attuali.",
-      "categoria": "Energia & Clima",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-      "pubblicato_iso": "2026-12-26T06:29:17+00:00"
-    },
-    {
-      "id_fonte": 33,
-      "importante": false,
-      "titolo": "UNESCO: il rischio di tsunami nel Mediterraneo è quasi certo a lungo termine",
-      "sintesi": "Un rapporto dell'UNESCO sollecita una maggiore preparazione dei paesi costieri a causa dell'elevata probabilità geologica di eventi di tsunami nel bacino mediterraneo.",
-      "categoria": "Energia & Clima",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "pubblicato_iso": "2026-12-24T17:40:53+00:00"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+      "pubblicato_iso": "2026-12-27T15:58:36+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: nessuna risposta in 75s; gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-27T16:40:37.943337+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-27T16:40:37.943337+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00"
 }

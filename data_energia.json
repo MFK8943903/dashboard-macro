@@ -1,94 +1,114 @@
 {
-  "aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "aggiornato_roma": "27/12/2026 10:30",
+  "aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "aggiornato_roma": "28/12/2026 09:53",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "solo_rss": false,
-  "quadro_giornata": "1. Il Decreto Bollette che introduce il tetto al prezzo del gas per l'energia elettrica è ufficialmente legge, con impatti diretti dal 1° gennaio e vantaggi concentrati principalmente sui contratti a prezzo variabile. 2. Il mercato energetico registra una discesa dei prezzi del gas PSV e minimi recenti per l'indice PUN della luce. 3. Il MIMIT ha pubblicato la nuova circolare tecnica e procedurale legata al Piano Transizione 5.0, che disciplina gli investimenti agevolabili per fotovoltaico e accumuli.",
+  "quadro_giornata": "1. Il Decreto Bollette che introduce il price cap sul gas a 58,9 €/MWh è ufficialmente legge, con impatti diretti sulle tariffe variabili dal 1° gennaio 2027. 2. Il Mimit spinge sulla Transizione 5.0 pubblicando nuove circolari e chiarimenti tecnici per gli investimenti in tecnologie avanzate, dove la Lombardia guida la classifica dei progetti. 3. Prosegue l'impegno industriale sulle rinnovabili e la filiera fotovoltaica nazionale con nuovi investimenti e prenotazioni di moduli europei NZIA.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Andamento PSV gas: calo del 6,7% a fine dicembre",
-      "sintesi": "Il prezzo del gas PSV si attesta a 0,68283 €/Smc nella seduta del 25 dicembre 2026, segnando una flessione del 6,7%.",
+      "titolo": "Transizione 5.0: il Mimit pubblica la circolare sull’Iperammortamento",
+      "sintesi": "Il Ministero delle Imprese e del Made in Italy ha rilasciato la nuova circolare esplicativa dedicata all'Iperammortamento nell'ambito del piano Transizione 5.0.",
+      "categoria": "Incentivi & CER",
+      "fonte": "pv magazine Italia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllRVU5hRlBzTzloTldYN0JmRFJ0WmR2ei1SaVMxTVdzcDBLUkdPZ0ZuSHNyUk9ka1hGaWtmakpqa2FPVGNmT0VvRktTYmUtTUs2WFpEWWcyYXhTWlBuVTJkZ2s1bHJwQ29jLTN2NE9HLTZWSE9GQjZuX21ZX3NnQlQ2LUZPbDJJMzJkd21OeHpoZFpyQlVuTnBka1pxZGV2eVE?oc=5",
+      "pubblicato_iso": "2026-12-28T07:37:00+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Transizione 5.0, la Lombardia è prima in Italia con il 27% dei progetti",
+      "sintesi": "La regione Lombardia si conferma leader nazionale nella concentrazione di progetti legati al piano Transizione 5.0, assorbendo oltre un quarto delle iniziative totali.",
+      "categoria": "Incentivi & CER",
+      "fonte": "QuiBrescia",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjNKRUF4VkpjMXlxNnFLWkE1eU1ENmlxUGlvdlRRaVpnME1aQmhLZmpVVm5fTTFuRHktakl0SHZqTWJHRjBXa2V2Zi1Uek5SUURQaTZtVHN4eHJ6UmhwOWVnVWxubW1vb0xvOVFZMjQ2NXkycDRscXh1c3pUbDliN3kwXzBrZEZCWmpNaDFnNjN2TjFYUUN4Tk0yV0RGVGEtZVdSNmhvZVRWd1ZpUVQ3S0xJaXR4bkhXOHJkdDBBTzIyY0k?oc=5",
+      "pubblicato_iso": "2026-12-28T06:31:30+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "FuturaSun: oltre 20 MW di moduli fotovoltaici NZIA già prenotati in Italia",
+      "sintesi": "L'azienda affianca gli operatori nei progetti conformi al Net-Zero Industry Act (NZIA), registrando ordini significativi per moduli fotovoltaici in Italia.",
+      "categoria": "Fotovoltaico",
+      "fonte": "Infobuildenergia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVHk3QnZzWktYY2pkWV9qTG9YcWE4Wkg5TG00b0Qyak9fYWNNd0MtRVBwQjdjY3VUczVTeWppNlJnQ3hneTFNbHRXeXFmdUt2TWhETFZGRFhFUWVjWjE3OE1wY3NwOVZZdkpvMVgtUEdWeGl1UEtfandOYXJSc1ZPSXdZbWU0Y3BBVlIwNU9NSl9fa0JtZVFFYnlSY2QwTWxiZkVkSXBpOGd4d1U5YmRfYjdBNlhvMk9lQjA1V0tTdk1QaU8yaVB0WER3?oc=5",
+      "pubblicato_iso": "2026-12-28T01:38:48+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Decreto Bollette: dal 1° gennaio 2027 scatta il price cap sul gas a 58,9 €/MWh",
+      "sintesi": "Fissato il tetto al prezzo del gas utilizzato per la produzione elettrica, una misura chiave per contenere i costi energetici futuri.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "SHIFTS! Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzJKcUNscFdHQnNoejlvbVdRQ0RlbnlkUjQ0dEtvcHRqMTRMcGV6M2hndDYtT25GS0dzM2RfSFZwYjlUTTZOcjFISW9KeVBUaXZmdUhoeWlMdk5vYU55YVl0ZXAxbW1WWDF4dDU0aXhLQkZsbXRnWWpmSW1fRGtheDFkXy1LS1k5bG9NelFpTWtRcGFFd1dZ?oc=5",
+      "pubblicato_iso": "2026-12-27T17:13:53+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Conserve Italia investe 87 milioni in energia e hi-tech: 45% da rinnovabili",
+      "sintesi": "Nuovo importante piano di investimenti per l'azienda agroalimentare, focalizzato sull'incremento della quota di energia rinnovabile e innovazione tecnologica.",
+      "categoria": "Fotovoltaico",
+      "fonte": "OmniTrattore.it",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkJ0S0ZtVzNwMWJLamdRTFN3S2xTWml1NUhwWmFxM2tOaEJSWVAwQTJzWlZLN0syMFpOYUhqRUNNaW5lclUzcjhlNGNVeGVZU2ZNU3Z4d1M3MUU1Y2V0b1EtRVFhcVBuam9WaWN2WU5qMWZReEtSaUJnQ0E3SGdGMGlzUEJXb2duMTFPb291eWVuZw?oc=5",
+      "pubblicato_iso": "2026-12-27T14:54:00+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Caro energia: prezzi alla produzione di luce e gas su di oltre il 50% nel 2026",
+      "sintesi": "Un bilancio d'anno difficile per le bollette energetiche italiane, segnato da forti rincari nei costi di produzione all'ingrosso.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "greenMe",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTcxTXVKcmxDNERxdWxzOUNjMTFOVjk4LVQ5VXNxb1ZGNUhQOXFnenEzNXpJMUE0OHlLbUJRX3VuMEUwa29pbzhQd0ZRaEF3WXhFZERYTUltcG5PbDREdkhkWjE0a1dsdkpSVGFlUFZOeU1odjBhXzFFWFhUM2hVYkYxYWdvQU5BUmhhNlVjMjBnLUpCSkE3TmlMcFNlVjFXd0l3bkhMMklzUmQwNkFnMExNdmNaZGNjb2p0V3NsajRmVUlLR0E3NHpJZG05YWFqWUpybVptTDd2V1hRZmJnSzZfaXJPWllyeEZVZGhVcVdWNW5vVFRXczVR?oc=5",
+      "pubblicato_iso": "2026-12-27T12:39:23+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Mercato Gas: PSV in calo a 0,68283 €/Smc (-6,7%)",
+      "sintesi": "Nuova seduta di ribasso per l'indice di riferimento del gas naturale italiano, offrendo una temporanea tregua sui mercati spot.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "ComparaSemplice",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFNkekEtUDlPaFo3Mm5LSTdydHlYTjA1d09aakw3ZlhiZTh0VnhGemVlNE9IdkFyRERFZUhnYUVKWHptcTcxQUtleE9panlaaVpVZDdoZnFJbmljMndOTHo5am1SQUJfRVFYaWdQTjNPLXAyMmEwM1Fha3lrMkJSenRQU1pRTEQxTDg5OHJRWGJEQ2FrVDVmM2hLZw?oc=5",
       "pubblicato_iso": "2026-12-26T21:40:51+00:00"
     },
     {
-      "id_fonte": 3,
-      "importante": false,
-      "titolo": "Decreto Bollette è legge: introdotto il tetto al gas per la generazione elettrica",
-      "sintesi": "Il provvedimento normativo è ufficialmente legge e introduce un price cap sul gas utilizzato per produrre elettricità.",
+      "id_fonte": 11,
+      "importante": true,
+      "titolo": "Il Decreto Bollette è legge: introdotto il tetto al gas per l'elettricità",
+      "sintesi": "Il provvedimento legislativo è ufficialmente approvato, introducendo il price cap sul gas per calmierare il prezzo della generazione elettrica.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "QdS",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HREU4UlBubE1wcmlteEZTV3JIVDBKaEZpd2U0b01yOE9QWVdTTFVCTktZZ2I4OG1CSzVfZVJDV0xvenRXU0VYNFV2eVhqVnpacTRqWVBUSTFrbXB0SjFEa01Gd2VCdy1IcE1WMVFVRnFsUmJRbExRRTFXbFk?oc=5",
       "pubblicato_iso": "2026-12-25T16:33:43+00:00"
     },
     {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Decreto Bollette bis: come funziona il tetto al gas in vigore da gennaio",
-      "sintesi": "L'analisi delle modalità applicative del price cap sul gas, pensato per calmierare le bollette della luce a partire dall'anno nuovo.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Fanpage",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUzBxLXpvUEIweUJ5NUNuclVSZk5QUmVTYWdZa0VNeXVMZE01d3Z0aU9wMUlFQXI3YUN4YlVWbHZpZzUxUkYtejIyX1BDN0s1X0hzak5aWjRfQkZzZXFmcG5obXltc0pqNXpwek9aR0JMbjZjYlNBNUpCU3p1WlU4YzN3cS1pb2JHenFvZ0dJOE84eGh6Z1A4Y0JVZGRsNmR4cERLUFl5VUlFcW5HS1FOVHdOWU56emZUVWZDdFY5aVEySEllc3lRYkJtcHdFaDM5aVE?oc=5",
-      "pubblicato_iso": "2026-12-25T11:48:00+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "Bollette elettriche: risparmi visibili da gennaio solo con i contratti a prezzo variabile",
-      "sintesi": "Il nuovo tetto al gas avvantaggerà direttamente i consumatori con tariffe luce variabili, lasciando invariate quelle fisse.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Retenews24.net",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVVxUm5oWkN0WlNBQkJ0cFdCbFdONHpkbS1uZlRrRlowYUtrNEJ2TUwwUnEwdjEwandmc1JUMzFIMm1HSzF1SnU0WUVtNk5sdTVTcU92ak5oLXBweTVfTE01VFZTUjlfSDc0eFlJUy0zck9xRDZDNzZhWmFXeWhxWlZrM2l5QndWd3JSM1hSOUFJcHBEbWVveWdpaDNpeWt1TTRTZUFCWkt2blJNbmdGTi1Rdw?oc=5",
-      "pubblicato_iso": "2026-12-25T09:18:00+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "PUN e PSV a Natale: la luce tocca i minimi degli ultimi 30 giorni",
-      "sintesi": "Nel giorno di Natale i prezzi all'ingrosso dell'energia elettrica hanno toccato i livelli minimi dell'ultimo mese.",
+      "id_fonte": 20,
+      "importante": true,
+      "titolo": "PUN e PSV ai minimi degli ultimi 30 giorni durante le festività natalizie",
+      "sintesi": "I prezzi dell'energia elettrica e del gas hanno registrato flessioni significative, toccando i valori minimi mensili a ridosso di Natale.",
       "categoria": "Prezzi PUN/PSV",
       "fonte": "Selectra",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HZmc2MHZTd2lzV2dYVFhDUW9OWEdjTVVmbXI5ZkdpUWsydHUxY3VxNUVqNlhIT25EVmEyRjI5clV3WFM5LUJGYVZwX0JzX21GeVdVNzNzWFFDTEtlOHFpbU5KeG9zdEFqeWJGeU1mVG1paUlOd1Fkdk51MA?oc=5",
       "pubblicato_iso": "2026-12-25T03:00:00+00:00"
     },
     {
-      "id_fonte": 18,
-      "importante": false,
-      "titolo": "Fotovoltaico e accumuli: autorizzati 361 MW di solare e 257 MW di storage",
-      "sintesi": "Nuova spinta alle rinnovabili con l'approvazione di importanti contingenti di potenza per impianti fotovoltaici e sistemi di accumulo.",
-      "categoria": "Fotovoltaico",
-      "fonte": "Staffetta Quotidiana",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01a2RSQ3VqU2RVYTBTRXdldW5JblVpbzhtYzUwMzBuVElQM0p4a081ZEo5SXI4bzdWb2FQaGtaM1hqNmdjR25LTWdwYnJmd1Y2VXF3TWJoMHotZExBUUMxT0FENGJ2amF5MTZ2WXMxTkYzeEFKNVFMM0d4TQ?oc=5",
-      "pubblicato_iso": "2026-12-24T09:58:54+00:00"
-    },
-    {
-      "id_fonte": 26,
+      "id_fonte": 31,
       "importante": true,
-      "titolo": "Piano Transizione 5.0: pubblicati i chiarimenti tecnici del MIMIT sugli investimenti",
-      "sintesi": "Il Ministero ha rilasciato la circolare ufficiale con indicazioni tecniche e procedurali per l'accesso alle agevolazioni 5.0.",
+      "titolo": "Transizione 5.0: focus sulle tecnologie agevolate tra data center, robot e IA",
+      "sintesi": "Il quadro degli incentivi chiarisce l'inclusione di tecnologie avanzate, intelligenza artificiale e robotica tra gli investimenti produttivi ammissibili.",
       "categoria": "Incentivi & CER",
-      "fonte": "Il Giornale d'Italia",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeTF1U3JkZDZTeTBwX2liTTlHeU04RlBLQ09KeVRic2hRdEJBcGNVYi1IRUg3YnlXSFYxQXJaaFJFS090RnQ5SmJrTERXVU5LdDZXcGdKeWVXT1VaUFZuN0w3VEtFRHhoTURtaU5XVVpDRk5FeVZ3MVpvUDFaSUJPQVczUlExNTAwQ0VFNV9nNDJBSFNIVmVuUWVsM3ctQkRwSVpHazVCU1ZiSk13dlpJdW9QaGpoQVJpZnpNbWlORjhMYWtISUVidEFfQ0p2ekxxZmtFTVNhVWdJUmpua3RRdHMwZV9CR1AyTHFFMjU0OUpXZHZQdlZNeFM1OXIzMm13RTlkeWtLRQ?oc=5",
-      "pubblicato_iso": "2026-12-23T17:11:26+00:00"
-    },
-    {
-      "id_fonte": 27,
-      "importante": true,
-      "titolo": "Iperammortamento e fotovoltaico: nuova circolare tecnica per Esco e accumuli",
-      "sintesi": "Aggiornate le linee guida per l'applicazione dell'iperammortamento su impianti fotovoltaici, sistemi di accumulo e interventi gestiti da Esco.",
-      "categoria": "Incentivi & CER",
-      "fonte": "QualEnergia.it",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZG83OWctQXlyaEo5WnlOT1BoNzRxc2Q5ZW43X3pVOGlsV0IxQ0hveUEzUDJGSXRDWWZ4Vko3aGtfdlJ4eFJtUEMxOGhfeWtVNWxFb3ZnbWJkRVgyUVYwSEVYdG9BbjdUcUVkNTRaTkdaUkdFVTdSRXcydDJDTkdWQk9jWGtPN0FGY25ObHF6bERoSHJ3MHdhVnhidlQyLXNKZjdiRjgyMA?oc=5",
-      "pubblicato_iso": "2026-12-23T13:39:20+00:00"
+      "fonte": "NEWS110",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWdCM0Z2eFBqQnZtTlZ5WGt1bFRYbDdVRmhtZVUtYmpGeklFVngwM2I5Q2NIRXYtcWxReVVqdTkxeEU5V0hOMDVRUmk5aWRSV1F6ZnVxZ3R1OWR1X2RlNUVXWDJWX0dQSmZYQ1VvZlRZeEZocEVYeGZJQTlmdC1Jd1hfTFd6cWVDSGZwam9JMDhGQ3U2?oc=5",
+      "pubblicato_iso": "2026-12-23T22:48:54+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
   "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-27T09:30:35.790173+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-27T09:30:35.790173+00:00"
+  "ai_aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00"
 }
