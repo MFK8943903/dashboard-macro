@@ -1,12 +1,112 @@
 {
-  "aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
-  "aggiornato_roma": "28/12/2026 09:53",
+  "aggiornato_alle": "2026-12-28T20:08:14.840063+00:00",
+  "aggiornato_roma": "28/12/2026 21:08",
   "tema": "Scienza & Ricerca",
   "solo_rss": true,
   "quadro_giornata": "1. Le scienze spaziali registrano importanti sviluppi teorici e tecnologici, dalla partnership tra Nvidia e SpaceX per i supercomputer satellitari alle osservazioni del telescopio James Webb e alla ricerca di segnali radio esoplanetari. 2. Sul fronte medico e biotecnologico emergono nuovi strumenti diagnostici non invasivi per il tumore al colon, metodologie di visualizzazione embrionale in utero e scoperte sulle barriere di rigenerazione cardiaca. 3. Le scienze ambientali e la fisica applicata evidenziano la presenza di ecosistemi complessi sotto i ghiacci artici, materiali biomimetici innovativi e i moniti dell'UNESCO sul rischio geologico nel Mediterraneo.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Strange distortions in cosmic light could unmask dark matter",
+      "sintesi": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "pubblicato_iso": "2026-12-28T16:53:48+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Influenza in fase iniziale, Covid più diffuso ma non più grave",
+      "sintesi": "Esperto: 'il picco influenzale atteso con la riapertura delle scuole'",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/28/influenza-in-fase-iniziale-covid-piu-diffuso-ma-non-piu-grave_aa23174a-a591-4410-aa07-f293ca62c2b3.html",
+      "pubblicato_iso": "2026-12-28T15:46:12+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Visto un misterioso anello cosmico nascosto dietro la Via Lattea",
+      "sintesi": "Scoperti solo negli ultimi anni, l'origine di questi strani oggetti è ancora ignota",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/visto-un-misterioso-anello-cosmico-nascosto-dietro-la-via-lattea-_3278f61d-f62b-4ebc-9c16-9ae5d704e008.html",
+      "pubblicato_iso": "2026-12-28T15:19:35+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Lanciati altri sei satelliti della costellazione italiana Iride",
+      "sintesi": "Dal centro spaziale europeo di Kourou, con un razzo Vega C",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/lanciati-altri-sei-satelliti-della-costellazione-italiana-iride_cc2582c2-4add-4e95-9700-ff756386cd34.html",
+      "pubblicato_iso": "2026-12-28T15:10:32+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Caduto un meteorite nel Vercellese, è caccia ai frammenti",
+      "sintesi": "La rete di sorveglianza dell'Inaf: 'importanti per studiare l'origine del Sistema Solare'",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/caduto-un-meteorite-nel-vercellese-e-caccia-ai-frammenti_8d31b1f9-149d-465d-b663-7ebb1ff91794.html",
+      "pubblicato_iso": "2026-12-28T12:41:58+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "L'osservatorio Virgo autoproduce col solare il 20% del fabbisogno energetico",
+      "sintesi": "Il direttore di Ego: 'non possiamo compromettere la nostra straordinaria impresa scientifica'",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/osservatorio-virgo-autoproduce-col-solare-il-20-del-fabbisogno-energetico_d799bf54-4527-47c2-b0e5-4a0480420ee7.html",
+      "pubblicato_iso": "2026-12-28T11:45:33+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Luna, il razzo di Artemis III si prepara per un test ai serbatoi",
+      "sintesi": "Al Kennedy Space Center, spostato dall'edificio di assemblaggio alla piattaforma di lancio",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/luna-il-razzo-di-artemis-iii-si-prepara-per-un-test-ai-serbatoi_9be0cf8e-9489-48d7-bb91-5890baf3aef3.html",
+      "pubblicato_iso": "2026-12-28T11:43:14+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "A common eye health supplement could supercharge cancer treatments",
+      "sintesi": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "pubblicato_iso": "2026-12-28T10:42:26+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "sintesi": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "pubblicato_iso": "2026-12-28T09:53:23+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Prelievo CNR sui fondi di ricerca: perché è una scelta sbagliata - Scienza in rete",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Scienza in rete",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrRWk2YWlCaFAySjNEZ29TMGptY2hQNUZveEVGbG53WnNrN2F0ZjVUZHg4TlRSNG5qVC1hU1YyNE9Wdk1oM1dsTVpaMjVvcnpsYVVpSkhmdERDejY1RTdWOHNmQ2NwUTFYbVp2QjVnSUNWQkE?oc=5",
+      "pubblicato_iso": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Dal clima al cancro, dieci storie della ricerca scientifica italiana nel 2026 - Il Foglio",
       "sintesi": "",
@@ -16,7 +116,7 @@
       "pubblicato_iso": "2026-12-28T08:02:00+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "Dai trasporti ai collegamenti, siglati nuovi contratti Nasa per la base lunare",
       "sintesi": "Segue l’accordo con l'Agenzia Spaziale Italiana per il modulo degli astronauti",
@@ -24,111 +124,11 @@
       "fonte": "RSS di Scienza  - ANSA.it",
       "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/dai-trasporti-ai-collegamenti-siglati-nuovi-contratti-nasa-per-la-base-lunare_67adfac2-2bc2-45cd-b418-82148bfeb6ef.html",
       "pubblicato_iso": "2026-12-28T07:48:24+00:00"
-    },
-    {
-      "id_fonte": 3,
-      "importante": false,
-      "titolo": "Brilla al buio il legno bioibrido ottenuto grazie a un fungo",
-      "sintesi": "Per gioielli luminescenti e sculture che fanno luce senza elettricità",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/28/brilla-al-buio-il-legno-bioibrido-ottenuto-grazie-a-un-fungo_ad255f99-5013-4626-932b-2ee32e756467.html",
-      "pubblicato_iso": "2026-12-28T07:43:23+00:00"
-    },
-    {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "Bambini più curiosi degli adulti, scelgono l'ignoto anche se rischioso",
-      "sintesi": "L'esperimento di psicologi in Usa",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/28/bambini-piu-curiosi-degli-adulti-scelgono-lignoto-anche-se-rischioso_fa17afcd-6289-4ae2-87c5-9eeca3a8d720.html",
-      "pubblicato_iso": "2026-12-28T07:43:11+00:00"
-    },
-    {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Ricerca scientifica, il team UniSalento scopre un nuovo mollusco - pugliain.net",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "pugliain.net",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mRlZCaWxRbHJra3VvRXlHMF90QWZtUGFReEJMU3FoYlZZMUdjYjVEV2twLUxaOGpST3Y5eTcyVXNwMDl6UzBQZlRZdnNCMEVXZThZWjR1R2t6OXgtN3d4T2dXZmhKWWg5MjNwUmowMzhZT1AxSDBwM2ZXN1A?oc=5",
-      "pubblicato_iso": "2026-12-28T06:19:32+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Le 10 scoperte scientifiche più importanti del 2026 - Sky TG24",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Sky TG24",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnZObnUxUVcwUHgzbnFrRHJxRTlMS3BTREFkZzN5UWRDamVxNWdXV1VvQkJ0TDhZYTh2YjlJeFpFNnU2NEpaa3NRaWItXzZmYllnRzFQR0otUDdfcE03SmdSRm9mVXFxNzViUTNCeUh0eU0tZlVGSkM5ZEpOVGI4TjNaQWxRX3M?oc=5",
-      "pubblicato_iso": "2026-12-28T05:56:24+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Abbattere i maestri. La scienza avanza quando non ha paura di cambiare idea - Quotidiano Nazionale",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Quotidiano Nazionale",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUxPTHVZMVFVS2laY3o3TmsxUnFuNWtENk9EOFA1Tm9SOG0zMmh5QW9Za19ybk1lMGpVeUcwV01rdjJXay0zbW5xQTZ6OEVvdDg5aVlRMUM5VXk4bzEwMDAxQWh4Qjk4c2wtaXlOZ2xCNWJ2SjJpVFozUmxLRURuT1FfZFcxQ00wLUpzeTFPWnpqUGQ1UkFVNHJn?oc=5",
-      "pubblicato_iso": "2026-12-28T02:00:00+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "Ateneo-Accademia “patto” culturale nel solco di Nogaro - Il Mattino",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Il Mattino",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjJfaGhrdEJ3a3VRYlpKX3NBdUNPNXpFU19NVTZlUDU1SFh4RkRSbHFPNGxEUXo2cldZY3hVa0g5SDFUTllTVm5telVEVTJNVklDTDJUM0EwUDRLTGFXSVliWkZ3Q2pmREp6NkZQMlQ1V252X2VJUGJ5RzZraFR6NEktLTdQT2FURW43N1dCOUdOUHZJblptRXdR0gGfAUFVX3lxTFBHWG5IRVJsWk9OdXJoWGM5aWR4YjBFelliWFg1N085ZkttR3RhX3QwR2EzbVJSeVYyNlBybzJKRGFyS1ZwUGlCTVplZENsa0xMMVM2b0VJaVhjUl90SXNjSmRpZTkwWTJrNkxNWHhCcy1wZG92M0xybWdhMXg2aE1SUHk4OHl0Z1VOcVprU2VLSk90ZUdzU3cwVlgtbzlxNA?oc=5",
-      "pubblicato_iso": "2026-12-28T00:55:02+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "Beyond EPICA vince l'Into Change Award 2026 del Ministero danese della Scienza - News Istruzione",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "News Istruzione",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE5jcnBfeUlVbldFdkdCNkZNY01obHl3R1JBWmNwak44VGdpQzNESDdiT3hFUjRTWVF5c1QtZkgwOWY3WWk2TWo4YkF0ZVNyZkFrSXRmRWZyNlhmQkdCMk0wdi14akpSSDdEMU4yS3ZCbVUyLVZOREFweHFqRUZ6S2Z30gGHAUFVX3lxTE9tMTdQQUlKbjRRN0JXV1RSeDNTM0dwU1I5c2Q0bUNCa0g1ZzZTU0hMOVIteUt6NmNNNDcwZGRiUEkweS1FWFJ5ajUyN0VGc3NhdTFDdDhYaWx6T3ZDNDY0MUt6dUJ5cFNkXzhQTVpCVHItM01wU3ZsVlNsWU9ST1lWZFFYeVpRUQ?oc=5",
-      "pubblicato_iso": "2026-12-27T19:35:00+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Settimana Mondiale dello Spazio, quando il cielo diventa una frontiera - L'Urlo | News e Lifestyle",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "L'Urlo | News e Lifestyle",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZExNZkJfQ2NKTkNwU0E5a2NzODhOd3l2LTdTNG1vbGN2VEFra0x3R0dQRHFQcF96YnN4aW4yblY0SUJ4VXdKRVczTEtHM1ZfLWZGSV9jd0FqQUk3Y2l4dXRhU1pvQk1aVG93cENIbGlWZw?oc=5",
-      "pubblicato_iso": "2026-12-27T17:17:02+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "sintesi": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "pubblicato_iso": "2026-12-27T16:03:59+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "The mummy’s curse may be real, but it’s not supernatural",
-      "sintesi": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of ",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-      "pubblicato_iso": "2026-12-27T15:58:36+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: nessuna risposta in 75s; gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-27T16:40:37.943337+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-28T20:08:14.840063+00:00"
 }
