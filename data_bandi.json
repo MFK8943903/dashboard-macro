@@ -1,6 +1,6 @@
 {
-  "aggiornato_alle": "2026-12-28T20:08:14.840063+00:00",
-  "aggiornato_roma": "28/12/2026 21:08",
+  "aggiornato_alle": "2026-12-29T03:02:30.591547+00:00",
+  "aggiornato_roma": "29/12/2026 04:02",
   "tema": "Bandi & Incentivi Veneto",
   "quadro_giornata": "1. Pubblicata sul BUR Veneto la DGR 990 con l'attivazione del Pacchetto Giovani per sostenere il primo insediamento e la competitività delle nuove imprese agricole regionali. 2. La Regione Veneto incrementa le risorse finanziarie per far fronte al boom di richieste pervenute sui bandi del CSR, garantendo copertura a tutti i progetti idonei. 3. In rampa di lancio e attivi nuovi interventi regionali mirati alla diversificazione delle attività agricole (fino al 50% a fondo perduto), all'agroindustria e alla sostenibilità ambientale.",
   "notizie": [
@@ -37,17 +37,27 @@
     {
       "id_fonte": 4,
       "importante": false,
-      "titolo": "Agricoltura, presentati i nuovi bandi CSR Marche 2023-2027 - Fanoinforma",
+      "titolo": "Agricoltura, presentati i nuovi bandi CSR Marche 2023-2027. Investimenti, giovani, filiere, sostenibilità e accesso al credito. Risorse per 210 milioni di euro - Regione Marche",
       "sintesi": "",
       "categoria": null,
-      "fonte": "Fanoinforma",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVZJMGFLaWt3YUkwY1Rfd2luMXdkLWwyM0NwSGJVZk1JSmtwc2RJaTZXWm1Xd0VqRWdQeEdhTDRuNXF2X3Z0Qm5TMTc3WURBRERaWGU4aUg4QldoQWdHdVBUeHdlRDVORW5ydzVFRnBhS1lPZk82MkVxcmtzRDRFa1oxY2N2dFZuMGdfTkZ3?oc=5",
-      "pubblicato_iso": "2026-12-24T09:30:09+00:00"
+      "fonte": "Regione Marche",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPMS02ZnFMUmd4UTBrRDBfbmR4dUdHRjZKWlRxeTltU0xzWndBRjg3UjdqS0pYQklvZ1RZWnFMR2RlMXNnWE9uMWx3MGpqTWNVbmZmT1NmdlBUTmdGUW5tZ3IwZlMybllRWWtrdXAzM0N3cVdTYm1ocm1GNmphVEJTU2tmNHJtQkVXc09ySUl1SW5tMjZ1TUllV1g0U2tBdnBHS0VYS1ZOQXFiVHJhRmVJMXphcldZUWFFbUotSFdOZTJTRWdQam5aMlhrODVtU3dmeDlDaXhoWk5ZMElNM1NoOVV5QmFIcjdXZGxqLWNPTEhtaXdrZnBxcWV0MThHZl9OQ3I3RWk5VmN4TnJYdGhuNnJodVI0a1RCd09PRE9NVDJQUWdFNXdlUkoxVWNQMzBSVGdHY1JhVWh6NXI3QlhWMTcxWjhGeE9uQS1WOEgzRlc5QTV2cVRR?oc=5",
+      "pubblicato_iso": "2026-12-23T02:22:00+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Comunicati stampa - Sviluppo Rurale, la Sardegna accelera sull’attuazione del programma. L’assessore Agus: “Ora le risorse devono tradursi in investimenti per le imprese” - Regione Autonoma della Sardegna",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Regione Autonoma della Sardegna",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFVuUWlSdF9IS3lxRjFuMGtjRV9zYlVRZDhIRXhRMjZGamhFSWo1bFh1RWVCT3BQTFNsZXJZUkNMSExoSU5fVEVPQXRqS0JYNE5QaGQ4enVPTldmUVZHY2g3MUpMNmUwVUZLN0ZQODhQeFpHakN0TGVxaDlsSWVXZV9oeUNfRVJHd0FMZ2ItV0FHbHIxTjFuSmZSRnJxM0RIRVVUSi1lejRLN3haczlidWxVRFI?oc=5",
+      "pubblicato_iso": "2026-12-09T08:00:00+00:00"
     }
   ],
   "ai_ok": false,
   "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "ai_aggiornato_alle": "2026-12-21T16:30:43.595033+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-28T20:08:14.840063+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-29T03:02:30.591547+00:00",
   "solo_rss": true
 }

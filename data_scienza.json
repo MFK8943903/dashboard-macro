@@ -1,12 +1,22 @@
 {
-  "aggiornato_alle": "2026-12-28T20:08:14.840063+00:00",
-  "aggiornato_roma": "28/12/2026 21:08",
+  "aggiornato_alle": "2026-12-29T03:02:30.591547+00:00",
+  "aggiornato_roma": "29/12/2026 04:02",
   "tema": "Scienza & Ricerca",
   "solo_rss": true,
   "quadro_giornata": "1. Le scienze spaziali registrano importanti sviluppi teorici e tecnologici, dalla partnership tra Nvidia e SpaceX per i supercomputer satellitari alle osservazioni del telescopio James Webb e alla ricerca di segnali radio esoplanetari. 2. Sul fronte medico e biotecnologico emergono nuovi strumenti diagnostici non invasivi per il tumore al colon, metodologie di visualizzazione embrionale in utero e scoperte sulle barriere di rigenerazione cardiaca. 3. Le scienze ambientali e la fisica applicata evidenziano la presenza di ecosistemi complessi sotto i ghiacci artici, materiali biomimetici innovativi e i moniti dell'UNESCO sul rischio geologico nel Mediterraneo.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Cannabis, la scienza accelera ancora: mai così tanti studi pubblicati come nel 2026 - BeLeaf Magazine",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "BeLeaf Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVnBYaEV3bHh2a3RkWm9KTjg3ek5GWFVTVjY4clJZSTVLSEN5VmdfTHI4Z1NWQ25hTjIwR1IwR3YwaWhEMzVNdVQzLTViMDB1NTlNLUU0MVpJb1p4NGlWNjdQMW9UOFEyWEl0NTRTZWxQVVlvdDVLWjRrQUp1YXFsM0N0N1NqcEVoRkNVQw?oc=5",
+      "pubblicato_iso": "2026-12-28T22:22:51+00:00"
+    },
+    {
+      "id_fonte": 2,
       "importante": false,
       "titolo": "Strange distortions in cosmic light could unmask dark matter",
       "sintesi": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
@@ -16,7 +26,7 @@
       "pubblicato_iso": "2026-12-28T16:53:48+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 3,
       "importante": false,
       "titolo": "Influenza in fase iniziale, Covid più diffuso ma non più grave",
       "sintesi": "Esperto: 'il picco influenzale atteso con la riapertura delle scuole'",
@@ -26,7 +36,7 @@
       "pubblicato_iso": "2026-12-28T15:46:12+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 4,
       "importante": false,
       "titolo": "Visto un misterioso anello cosmico nascosto dietro la Via Lattea",
       "sintesi": "Scoperti solo negli ultimi anni, l'origine di questi strani oggetti è ancora ignota",
@@ -36,7 +46,7 @@
       "pubblicato_iso": "2026-12-28T15:19:35+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 5,
       "importante": false,
       "titolo": "Lanciati altri sei satelliti della costellazione italiana Iride",
       "sintesi": "Dal centro spaziale europeo di Kourou, con un razzo Vega C",
@@ -46,7 +56,7 @@
       "pubblicato_iso": "2026-12-28T15:10:32+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 6,
       "importante": false,
       "titolo": "Caduto un meteorite nel Vercellese, è caccia ai frammenti",
       "sintesi": "La rete di sorveglianza dell'Inaf: 'importanti per studiare l'origine del Sistema Solare'",
@@ -56,7 +66,7 @@
       "pubblicato_iso": "2026-12-28T12:41:58+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 7,
       "importante": false,
       "titolo": "L'osservatorio Virgo autoproduce col solare il 20% del fabbisogno energetico",
       "sintesi": "Il direttore di Ego: 'non possiamo compromettere la nostra straordinaria impresa scientifica'",
@@ -66,7 +76,7 @@
       "pubblicato_iso": "2026-12-28T11:45:33+00:00"
     },
     {
-      "id_fonte": 7,
+      "id_fonte": 8,
       "importante": false,
       "titolo": "Luna, il razzo di Artemis III si prepara per un test ai serbatoi",
       "sintesi": "Al Kennedy Space Center, spostato dall'edificio di assemblaggio alla piattaforma di lancio",
@@ -76,7 +86,7 @@
       "pubblicato_iso": "2026-12-28T11:43:14+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 9,
       "importante": false,
       "titolo": "A common eye health supplement could supercharge cancer treatments",
       "sintesi": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
@@ -86,7 +96,7 @@
       "pubblicato_iso": "2026-12-28T10:42:26+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
       "sintesi": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
@@ -96,7 +106,7 @@
       "pubblicato_iso": "2026-12-28T09:53:23+00:00"
     },
     {
-      "id_fonte": 10,
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Prelievo CNR sui fondi di ricerca: perché è una scelta sbagliata - Scienza in rete",
       "sintesi": "",
@@ -106,7 +116,7 @@
       "pubblicato_iso": "2026-12-28T09:00:00+00:00"
     },
     {
-      "id_fonte": 11,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "Dal clima al cancro, dieci storie della ricerca scientifica italiana nel 2026 - Il Foglio",
       "sintesi": "",
@@ -114,21 +124,11 @@
       "fonte": "Il Foglio",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN05lN01aZ3VRU080MldVWGpwVlplS0dVRzMwbGhMZVRqZ3luandqYzRGZXBmS3RMTk91ajk4X1k4Z29RTHB3ck1RLWdzWGxRQXZnRF9EYVZGcW9zLUNKcjNZV0M1aGpQeGlIWV9wM3I4WmhCalY4M0lSYjA1ekpuX3RVSUNkYXBPXy1walpQQ1ZDM0tuMUIwdjZwY0pabFl1Tnlvc0Z1UW5JZmQtM2Z0ZjlnQW1pWTZnUC1JejRJbE1IRlh5a0lkMmpKazM?oc=5",
       "pubblicato_iso": "2026-12-28T08:02:00+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Dai trasporti ai collegamenti, siglati nuovi contratti Nasa per la base lunare",
-      "sintesi": "Segue l’accordo con l'Agenzia Spaziale Italiana per il modulo degli astronauti",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/dai-trasporti-ai-collegamenti-siglati-nuovi-contratti-nasa-per-la-base-lunare_67adfac2-2bc2-45cd-b418-82148bfeb6ef.html",
-      "pubblicato_iso": "2026-12-28T07:48:24+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-27T16:40:37.943337+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-28T20:08:14.840063+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-29T03:02:30.591547+00:00"
 }
