@@ -1,34 +1,34 @@
 {
-  "aggiornato_alle": "2026-12-29T03:02:30.591547+00:00",
-  "aggiornato_roma": "29/12/2026 04:02",
+  "aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
+  "aggiornato_roma": "29/12/2026 12:14",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-29T03:02:30.591547+00:00",
-      "riferito_a": "2026-12-29T04:00:00+01:00",
+      "scaricato_alle": "2026-12-29T11:14:39.599545+00:00",
+      "riferito_a": "2026-12-29T12:00:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-29T03:02:30.591547+00:00",
-      "riferito_a": "2026-12-28T22:00:02+01:00",
+      "scaricato_alle": "2026-12-29T11:14:39.599545+00:00",
+      "riferito_a": "2026-12-29T12:14:39+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-29T03:02:30.591547+00:00",
-      "riferito_a": "2026-12-28T22:15:59+00:00",
+      "scaricato_alle": "2026-12-29T11:14:39.599545+00:00",
+      "riferito_a": "2026-12-29T10:59:39+00:00",
       "stato": "ok",
-      "mercato_aperto": false
+      "mercato_aperto": true
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-29T03:02:30.591547+00:00",
-      "riferito_a": "2026-12-29T03:02:30+00:00",
+      "scaricato_alle": "2026-12-29T11:14:39.599545+00:00",
+      "riferito_a": "2026-12-29T11:14:38+00:00",
       "stato": "ok"
     }
   },
-  "news_ai_aggiornato_alle": "2026-12-28T08:53:14.305404+00:00",
-  "news_ai_aggiornato_roma": "28/12/2026 09:53",
-  "news_ai_ultimo_tentativo_alle": "2026-12-28T08:53:14.305404+00:00",
+  "news_ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
+  "news_ai_aggiornato_roma": "29/12/2026 12:14",
+  "news_ai_ultimo_tentativo_alle": "2026-12-29T11:14:39.599545+00:00",
   "news_ai_ultimo_esito": "ok",
-  "news_ai_modello": "gemini-3.5-flash-lite",
+  "news_ai_modello": "gemini-3.5-flash",
   "giorno_settimana": "Martedì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -38,55 +38,55 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-29T04:00:00+01:00",
+    "rilevato_alle": "2026-12-29T12:00:00+01:00",
     "attuale": {
-      "temperatura_c": 2.6,
-      "percepita_c": 0.1,
-      "umidita_pct": 90,
+      "temperatura_c": 6.5,
+      "percepita_c": 4.9,
+      "umidita_pct": 91,
       "pioggia_mm": 0.0,
-      "vento_kmh": 4.1,
-      "weather_code": 1
+      "vento_kmh": 2.4,
+      "weather_code": 3
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-29",
-        "temp_min": 2.6,
-        "temp_max": 8.3,
+        "temp_min": 1.3,
+        "temp_max": 7.6,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
       },
       {
         "data": "2026-12-30",
-        "temp_min": 2.2,
+        "temp_min": 3.4,
         "temp_max": 6.4,
-        "precipitazioni_mm": 0.39,
-        "prob_pioggia_pct": 8,
+        "precipitazioni_mm": 1.3,
+        "prob_pioggia_pct": 3,
         "weather_code": 61
       },
       {
         "data": "2026-12-31",
-        "temp_min": 3.7,
+        "temp_min": 3.6,
         "temp_max": 7.4,
-        "precipitazioni_mm": 10.0,
-        "prob_pioggia_pct": 99,
-        "weather_code": 61
+        "precipitazioni_mm": 14.75,
+        "prob_pioggia_pct": 100,
+        "weather_code": 80
       },
       {
         "data": "2027-01-01",
-        "temp_min": 2.8,
-        "temp_max": 7.6,
-        "precipitazioni_mm": 2.5,
-        "prob_pioggia_pct": 30,
-        "weather_code": 80
+        "temp_min": 2.4,
+        "temp_max": 7.0,
+        "precipitazioni_mm": 2.4,
+        "prob_pioggia_pct": 34,
+        "weather_code": 61
       },
       {
         "data": "2027-01-02",
-        "temp_min": 2.2,
-        "temp_max": 6.8,
-        "precipitazioni_mm": 8.0,
-        "prob_pioggia_pct": 45,
-        "weather_code": 80
+        "temp_min": 2.9,
+        "temp_max": 7.1,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 40,
+        "weather_code": 45
       }
     ]
   },
@@ -175,9 +175,9 @@
         "nota": "Titolo di Stato decennale italiano",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 4.318,
-        "variazione_pt": 0.003,
-        "data_rilevazione": "2026-12-28T18:00:04+01:00",
+        "valore_pct": 4.387,
+        "variazione_pt": 0.072,
+        "data_rilevazione": "2026-12-29T12:14:37+01:00",
         "storico_breve": [
           3.569,
           3.321,
@@ -213,9 +213,9 @@
         "nota": "Benchmark decennale area Euro",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 3.259,
-        "variazione_pt": 0.007,
-        "data_rilevazione": "2026-12-28T22:00:02+01:00",
+        "valore_pct": 3.316,
+        "variazione_pt": 0.063,
+        "data_rilevazione": "2026-12-29T12:14:39+01:00",
         "storico_breve": [
           2.179,
           2.484,
@@ -283,8 +283,8 @@
         "errore": null
       }
     ],
-    "spread_btp_bund_bps": 106,
-    "spread_data": "2026-12-28T22:00:02+01:00",
+    "spread_btp_bund_bps": 107,
+    "spread_data": "2026-12-29T12:14:39+01:00",
     "spread_frequenza": "giornaliera",
     "tassi_reali": [
       {
@@ -310,11 +310,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 51397.0,
-      "variazione_pct": 0.4,
+      "prezzo": 51443.29,
+      "variazione_pct": 0.09,
       "regime_vix": null,
       "storico_breve": [
-        49893.0,
         49763.0,
         49765.0,
         50453.0,
@@ -328,20 +327,20 @@
         50336.0,
         50635.0,
         51193.0,
-        51397.0
+        51397.0,
+        51443.29
       ],
-      "quotazione_alle": "2026-12-28T16:35:29+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-29T10:59:39+00:00",
+      "mercato_aperto": true
     },
     {
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6290.64,
-      "variazione_pct": 0.79,
+      "prezzo": 6295.96,
+      "variazione_pct": 0.08,
       "regime_vix": null,
       "storico_breve": [
-        6201.54,
         6188.39,
         6173.87,
         6210.3,
@@ -355,10 +354,11 @@
         6160.26,
         6173.03,
         6241.5,
-        6290.64
+        6290.64,
+        6295.96
       ],
-      "quotazione_alle": "2026-12-28T17:00:00+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-29T10:59:30+00:00",
+      "mercato_aperto": true
     },
     {
       "ticker": "^GSPC",
@@ -418,11 +418,10 @@
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 15.43,
-      "variazione_pct": 4.12,
+      "prezzo": 15.87,
+      "variazione_pct": 2.85,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        23.26,
         21.83,
         20.73,
         26.23,
@@ -436,10 +435,11 @@
         17.35,
         15.68,
         14.82,
-        15.43
+        15.43,
+        15.87
       ],
-      "quotazione_alle": "2026-12-28T21:15:01+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-29T10:59:31+00:00",
+      "mercato_aperto": true
     }
   ],
   "watchlist": [
@@ -897,35 +897,27 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.785,
-      "variazione_pct": 1.4,
-      "variazione_assoluta": 0.08,
+      "prezzo": 5.808,
+      "variazione_pct": 0.05,
+      "variazione_assoluta": 0.003,
       "valuta": "EUR",
-      "capitalizzazione": 100433279125.44,
-      "volume": 21553224,
+      "capitalizzazione": 100485184146.8345,
+      "volume": 7214913,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "apertura": 5.802,
-      "min_giorno": 5.779,
-      "max_giorno": 5.817,
-      "chiusura_prec": 5.705,
-      "volume_medio_30g": 48462724,
-      "var_1m_pct": 1.74,
-      "var_ytd_pct": 4.96,
-      "var_1y_pct": 6.46,
-      "pe_ttm": 10.18,
+      "apertura": 5.805,
+      "min_giorno": 5.799,
+      "max_giorno": 5.848,
+      "chiusura_prec": 5.805,
+      "volume_medio_30g": 47706413,
+      "var_1m_pct": 3.14,
+      "var_ytd_pct": 5.38,
+      "var_1y_pct": 6.88,
+      "pe_ttm": 10.19,
       "eps_ttm": 0.57,
       "eps_valuta": "EUR",
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-12",
-          "chiusura": 6.0131
-        },
-        {
-          "data": "2026-11-13",
-          "chiusura": 6.0295
-        },
         {
           "data": "2026-11-16",
           "chiusura": 6.0439
@@ -1037,32 +1029,40 @@
         {
           "data": "2026-12-23",
           "chiusura": 5.785
+        },
+        {
+          "data": "2026-12-28",
+          "chiusura": 5.805
+        },
+        {
+          "data": "2026-12-29",
+          "chiusura": 5.808
         }
       ],
-      "quotazione_alle": "2026-12-28T16:37:42+00:00",
-      "mercato_aperto": false,
+      "quotazione_alle": "2026-12-29T10:59:36+00:00",
+      "mercato_aperto": true,
       "errore": null
     },
     {
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0671,
-      "variazione_pct": -0.25,
-      "variazione_assoluta": -0.0027,
+      "prezzo": 1.0686,
+      "variazione_pct": -0.12,
+      "variazione_assoluta": -0.0012,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0671,
+      "min_52w": 1.0672,
       "max_52w": 1.2018,
       "apertura": 1.0675,
-      "min_giorno": 1.0669,
-      "max_giorno": 1.0681,
+      "min_giorno": 1.0664,
+      "max_giorno": 1.0687,
       "chiusura_prec": 1.0698,
       "volume_medio_30g": null,
-      "var_1m_pct": -2.74,
-      "var_ytd_pct": -9.16,
-      "var_1y_pct": -9.36,
+      "var_1m_pct": -2.61,
+      "var_ytd_pct": -9.03,
+      "var_1y_pct": -9.23,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1186,10 +1186,10 @@
         },
         {
           "data": "2026-12-29",
-          "chiusura": 1.0671
+          "chiusura": 1.0686
         }
       ],
-      "quotazione_alle": "2026-12-29T03:01:42+00:00",
+      "quotazione_alle": "2026-12-29T11:13:42+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1197,22 +1197,22 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 173.587,
-      "variazione_pct": 0.21,
-      "variazione_assoluta": 0.368,
+      "prezzo": 173.863,
+      "variazione_pct": 0.37,
+      "variazione_assoluta": 0.644,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
       "min_52w": 172.685,
       "max_52w": 187.558,
       "apertura": 173.62,
-      "min_giorno": 173.472,
-      "max_giorno": 173.731,
+      "min_giorno": 173.42,
+      "max_giorno": 173.876,
       "chiusura_prec": 173.219,
       "volume_medio_30g": null,
-      "var_1m_pct": -0.65,
-      "var_ytd_pct": -5.52,
-      "var_1y_pct": -5.78,
+      "var_1m_pct": -0.49,
+      "var_ytd_pct": -5.37,
+      "var_1y_pct": -5.63,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1336,10 +1336,10 @@
         },
         {
           "data": "2026-12-29",
-          "chiusura": 173.587
+          "chiusura": 173.863
         }
       ],
-      "quotazione_alle": "2026-12-29T03:02:30+00:00",
+      "quotazione_alle": "2026-12-29T11:14:38+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1347,9 +1347,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 162.69,
-      "variazione_pct": 0.48,
-      "variazione_assoluta": 0.783,
+      "prezzo": 162.713,
+      "variazione_pct": 0.5,
+      "variazione_assoluta": 0.806,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1357,12 +1357,12 @@
       "max_52w": 163.864,
       "apertura": 162.657,
       "min_giorno": 162.545,
-      "max_giorno": 162.734,
+      "max_giorno": 162.857,
       "chiusura_prec": 161.907,
       "volume_medio_30g": null,
-      "var_1m_pct": 2.14,
-      "var_ytd_pct": 4.01,
-      "var_1y_pct": 3.98,
+      "var_1m_pct": 2.15,
+      "var_ytd_pct": 4.03,
+      "var_1y_pct": 3.99,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1486,10 +1486,10 @@
         },
         {
           "data": "2026-12-29",
-          "chiusura": 162.69
+          "chiusura": 162.713
         }
       ],
-      "quotazione_alle": "2026-12-29T03:02:30+00:00",
+      "quotazione_alle": "2026-12-29T11:14:38+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1497,31 +1497,27 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3622.3999,
-      "variazione_pct": -0.67,
-      "variazione_assoluta": -24.3,
+      "prezzo": 3608.7,
+      "variazione_pct": 0.16,
+      "variazione_assoluta": 5.5999,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 9883,
+      "volume": 39208,
       "min_52w": 3515.3999,
       "max_52w": 5318.3999,
       "apertura": 3609.2,
-      "min_giorno": 3605.5,
-      "max_giorno": 3628.0,
-      "chiusura_prec": 3646.7,
-      "volume_medio_30g": 152196,
-      "var_1m_pct": 2.45,
-      "var_ytd_pct": -16.56,
-      "var_1y_pct": -16.6,
+      "min_giorno": 3597.6001,
+      "max_giorno": 3637.7,
+      "chiusura_prec": 3603.1001,
+      "volume_medio_30g": 150147,
+      "var_1m_pct": -0.85,
+      "var_ytd_pct": -16.87,
+      "var_1y_pct": -16.92,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-13",
-          "chiusura": 3886.3
-        },
         {
           "data": "2026-11-16",
           "chiusura": 3853.0
@@ -1636,10 +1632,14 @@
         },
         {
           "data": "2026-12-28",
-          "chiusura": 3622.3999
+          "chiusura": 3603.1001
+        },
+        {
+          "data": "2026-12-29",
+          "chiusura": 3608.7
         }
       ],
-      "quotazione_alle": "2026-12-29T02:52:17+00:00",
+      "quotazione_alle": "2026-12-29T11:04:33+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1647,31 +1647,27 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 42.455,
-      "variazione_pct": 0.07,
-      "variazione_assoluta": 0.031,
+      "prezzo": 42.58,
+      "variazione_pct": 2.47,
+      "variazione_assoluta": 1.027,
       "valuta": "USD",
       "capitalizzazione": null,
-      "volume": 3943,
+      "volume": 11487,
       "min_52w": 40.052,
       "max_52w": 115.08,
       "apertura": 42.12,
       "min_giorno": 42.06,
-      "max_giorno": 42.7,
-      "chiusura_prec": 42.424,
-      "volume_medio_30g": 2267,
-      "var_1m_pct": 6.0,
-      "var_ytd_pct": -39.47,
-      "var_1y_pct": -39.22,
+      "max_giorno": 43.165,
+      "chiusura_prec": 41.553,
+      "volume_medio_30g": 2514,
+      "var_1m_pct": -1.36,
+      "var_ytd_pct": -39.29,
+      "var_1y_pct": -39.05,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-13",
-          "chiusura": 49.031
-        },
         {
           "data": "2026-11-16",
           "chiusura": 46.785
@@ -1786,10 +1782,14 @@
         },
         {
           "data": "2026-12-28",
-          "chiusura": 42.455
+          "chiusura": 41.553
+        },
+        {
+          "data": "2026-12-29",
+          "chiusura": 42.58
         }
       ],
-      "quotazione_alle": "2026-12-29T02:52:20+00:00",
+      "quotazione_alle": "2026-12-29T11:04:35+00:00",
       "mercato_aperto": true,
       "errore": null
     }
@@ -1798,143 +1798,249 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "I mercati azionari globali chiudono l'anno sotto pressione a causa della stretta sui chip e delle attese di un inasprimento monetario, con l'S&P 500 a 7.430,93 punti e il FTSE MIB a 5.1329,44. La volatilità misurata dal VIX sale a 17,11, riflettendo la cautela degli investitori in vista della fine dell'anno."
+        "testo": "Le borse europee registrano una seduta all'insegna della cautela con il FTSE MIB a 51.443,29 punti (+0,09%) e l'Euro Stoxx 50 a 6.295,96 punti (+0,08%), mentre i listini statunitensi mostrano un lieve ritracciamento con l'S&P 500 a -0,16% e il Nasdaq 100 a -0,28%. A Piazza Affari si mettono in evidenza Fincantieri e Leonardo spinte dal comparto della difesa e dalle notizie geopolitiche, a fronte di una moderata ripresa della volatilità (VIX a 15,87)."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "Il dollaro statunitense si avvia verso il maggiore rialzo annuale dal 2022, spinto dalle aspettative di un aumento dei tassi di interesse da parte della Federal Reserve con i Fed Funds al 4,14%. Sul fronte europeo, i rendimenti del BTP decennale si attestano al 4,321% con uno spread a 106 punti base, mentre la manovra economica approda in Senato."
+        "testo": "Nel comparto obbligazionario il rendimento del BTP decennale si attesta al 4,387% e quello del Bund al 3,316%, mantenendo lo spread stabile a 107 punti base, mentre il Treasury USA a 10 anni si conferma sopra la soglia del 5,04%. Sul fronte fiscale italiano l'attenzione resta concentrata sull'approvazione della Legge di Bilancio 2027 in Senato, in un contesto in cui la BCE mantiene il tasso di deposito al 2,75% e la Fed il tasso al 4,14%."
       },
       {
         "ambito": "Focus Riapertura",
-        "testo": "Nelle prossime sedute l'attenzione degli operatori sarà focalizzata sulla pubblicazione dei verbali della Fed e sui dati cruciali relativi al mercato del lavoro statunitense. La domanda di beni e le dinamiche dell'intelligenza artificiale continueranno a guidare le valutazioni nei settori tecnologici e industriali."
+        "testo": "Gli operatori monitorano la pubblicazione imminente dei verbali della Federal Reserve per cogliere indicazioni sulla traiettoria dei tassi d'interesse all'inizio del 2027. La ridotta liquidità di fine anno e l'entrata in vigore dal 1° gennaio delle restrizioni USA all'export di chip avanzati verso la Cina orienteranno i flussi sui mercati azionari nei prossimi giorni."
       }
     ],
     "riepilogo_settimana": null,
     "notizie": [
       {
-        "id_fonte": 6,
+        "id_fonte": 2,
         "importante": false,
-        "titolo": "Prysmian acquisisce il business della fibra ottica di Tkh Group",
-        "riassunto": "La multinazionale dei cavi Prysmian ha sottoscritto un accordo strategico per espandere le proprie attività nella fibra ottica, beneficiando di una domanda globale straordinaria.",
-        "categoria": "Operazioni Aziendali",
+        "titolo": "Attesa per i verbali della Fed mentre i mercati si avviano alla chiusura di Capodanno",
+        "riassunto": "Gli investitori attendono le minute dell'ultimo incontro della Federal Reserve per valutare i prossimi passi sulla politica monetaria. Le negoziazioni subiranno una pausa per le festività del 1° gennaio.",
+        "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Finanza",
-        "link": "https://www.ilsole24ore.com/art/prysmian-nuova-acquisizione-cavi-domanda-globale-straordinaria-AJhOxeyC",
-        "pubblicato_iso": "2026-12-28T07:53:00+00:00"
+        "sentiment": "Neutro",
+        "fonte": "QuotidianoPiù",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTR5N3RCaXpJQm0xZVIyU3E1TjdiRFQwY0xvYXVQRjZsX0hGNzJ3UWZMM1RqM1NGM015ZXVXNUZvVWNNcXFGdE1tRlhlRFpBVjQxZUZfVzNGOWM1bWJaWWJpMU05Z09Jd3o0TzlTMG45RE1qdDdzYVh6VDZjQm5GQmltWk4xeU5VeFRFS2I3eUJTWW1lQWRJbWFPSUVmWnVDOGdDckxITlZ2VEJk?oc=5",
+        "pubblicato_iso": "2026-12-29T10:14:05+00:00"
       },
       {
-        "id_fonte": 10,
+        "id_fonte": 4,
         "importante": false,
-        "titolo": "Manovra 2027: via libera e misure chiave per famiglie e imprese",
-        "riassunto": "La legge di bilancio da 26 miliardi di euro arriva in Senato dopo il passaggio alla Camera, confermando interventi su fisco, giovani, pensioni e sostegno alle famiglie.",
+        "titolo": "Exit Tax al 26% per il trasferimento della residenza in Paesi black list",
+        "riassunto": "La nuova norma fiscale prevede un'imposta del 26% sulle plusvalenze latenti per i contribuenti che decidono di trasferire la propria residenza in giurisdizioni a fiscalità privilegiata.",
         "categoria": "Politica Essenziale",
         "area": "Italia",
+        "sentiment": "Negativo",
+        "fonte": "QuiFinanza",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mR3dYblRlY2hZZWt6TUVQOWhqNEEwTW9KdmhwLWRqaFAwQ2syNWNXN3dFTTdLMlhpQll3enA3Z2NBYzJkeW1ZbnIzd09YeTFuYWFEZ2RxQndwMzB0OFZhdTRsa2UwZmVPYXNKbjYyWGpnZ09xVVFCVS1HTVBlQdIBgwFBVV95cUxPX0hVTldmWDgxcWpndEhuSHZNM2NuSklMdVpVanhvWVgyMlNtWVJJZVo4YmNwVy1yTEw4bnh5eDFUWWZwdU5acl9ETmdaVGt1ckgxMTJlVEJmeGhMdFRuOUxha3dDaTFkOXBaNjlWNnhfVTk2a2pfejdkZEJIYzM3STRmRQ?oc=5",
+        "pubblicato_iso": "2026-12-29T10:10:38+00:00"
+      },
+      {
+        "id_fonte": 5,
+        "importante": false,
+        "titolo": "La holding del principe Alwaleed cede azioni per 2 miliardi di dollari",
+        "riassunto": "Kingdom Holding ha smobilizzato partecipazioni in Citigroup, Meta, Uber e Alibaba nell'ambito di una strategia di riallocazione del capitale verso nuovi investimenti.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
         "sentiment": "Neutro",
-        "fonte": "la Repubblica",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVJ1YmZCU3FHRmREb1BUQlhVcHNOenlqXzN1VjRWeWxQV2hrSk5OajlkNWtJTU9iY3JpX2ZWTjU2d2tjWklmcFpFMzI0bnRTUlNqUWVEaVByTDNKQThGUTZfbEF4bXlIbG5oSkJ0ckwtaFB1LUgxWHF4YldOaGNKT0dNdnR4NEJBamdCVkVob3VXM1hiSGc?oc=5",
-        "pubblicato_iso": "2026-12-28T00:00:00+00:00"
+        "fonte": "Il Sole 24 ORE - Finanza",
+        "link": "https://www.ilsole24ore.com/art/la-holding-principe-saudita-alwaleed-vende-azioni-2-miliardi-dollari-AJWuvdzC",
+        "pubblicato_iso": "2026-12-29T09:25:00+00:00"
+      },
+      {
+        "id_fonte": 6,
+        "importante": false,
+        "titolo": "Natixis: Fed e BCE verso una pausa sui tassi nel corso del 2027",
+        "riassunto": "Secondo un report di Natixis, le principali banche centrali potrebbero interrompere il ciclo di allentamento monetario nel 2027 a causa delle pressioni inflazionistiche residue.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "Financialounge.com",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3BNR3owQkZ4NUU0U01CaE9LVENHajFaN0xycVNVVFBiMHN6eEo2MVVYaFJxQmhUNEFhRTNvTzdFSkItWVRkbjdwOHAxWUxCYVFJM1NJSHFXS3MzMVRseEhaRDkya3MxSnpuQlZ1amlaNjdyLU91c2lVWFpuRVZPLVVaQVhYVmxOamllTWhTdkpfQXhOTnVFaHB4R1M4OUgzNWpEOW9VN25GMzNmRFdiM01vX0kwU0U?oc=5",
+        "pubblicato_iso": "2026-12-29T08:55:00+00:00"
+      },
+      {
+        "id_fonte": 7,
+        "importante": false,
+        "titolo": "Leonardo e Fincantieri in rialzo a Milano spinti dalle tensioni internazionali",
+        "riassunto": "I due colossi industriali italiani beneficiano dell'incremento dell'attenzione sui titoli della difesa a seguito degli ultimi sviluppi geopolitici mondiali.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Finanza Report",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanpILWxfZ0U2ODFNZHpFUDd0eG1oQ1lkZG5PVnpuYldDMGVIdVQtQXRoeEhsaFAyX2t3eTJQekdrcmpfV2JkeV93dk95QVpzcXZwSnh4a3ZuaURsdzdEZ2hnVGhXMGRrZDczZWZGSE5tQWtONkl2U3FmdDhBb09EZkYwLVpWaDIzSlFMdHp0aG5oN0hnYVpuODRsdS10dU0?oc=5",
+        "pubblicato_iso": "2026-12-29T08:50:59+00:00"
       },
       {
         "id_fonte": 12,
         "importante": false,
-        "titolo": "Previsioni Yen e dollaro: i rialzi della Fed spingono la valuta",
-        "riassunto": "Le prospettive di tassi più elevati da parte della Federal Reserve continuano a sostenere il dollaro USA, con possibili impatti significativi sui tassi di cambio come l'USD/JPY.",
-        "categoria": "Tassi & Politica Monetaria",
+        "titolo": "Borse europee caute: si guardano restrizioni chip USA-Cina e geopolitica",
+        "riassunto": "I mercati azionari europei registrano modesti rialzi con riflettori puntati sull'entrata in vigore dal 1° gennaio dello stop export di chip americani verso Pechino. A Milano corsa dei titoli della difesa come Fincantieri.",
+        "categoria": "Economia",
         "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "FXEmpire",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUWtIb05hZHAtZDJPei1QRHBSd1o1bGlrRFZRdElqZG5WMkFORU1BLUY3NUpLVWRqT0taaXpWSE9TcFd2MjBpcTc0cHd1SkpGUV9IdEo0N0hFaW9GWjVDTExfUV9QN0lZWG9sUWV6VFVKZHFPMEwwdzVuNmVlRFg2SEpJcl9RQ0FldWhzeHBnX2lwdVJtdjhralMyWFdDV282RFAybDRQclJwaEcteDBGd0NyS3M2SW9ZNkRHeG4zT0F0ckptMTBFSUFYNlg?oc=5",
-        "pubblicato_iso": "2026-12-27T21:25:23+00:00"
+        "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Finanza",
+        "link": "https://www.ilsole24ore.com/art/positive-borse-asiatiche-legate-semiconduttori-seul-19percento-e-taiwan-24percento-AJqi6YzC",
+        "pubblicato_iso": "2026-12-29T06:37:00+00:00"
       },
       {
-        "id_fonte": 16,
+        "id_fonte": 14,
         "importante": false,
-        "titolo": "Attesa per i verbali della Fed e i dati sul lavoro USA",
-        "riassunto": "I mercati guardano ai prossimi market mover di fine anno, tra cui i verbali della Federal Reserve e le statistiche sull'occupazione che definiranno la politica monetaria imminente.",
-        "categoria": "Tassi & Politica Monetaria",
+        "titolo": "Allianz Trade: nel 2027 atteso un rallentamento della crescita economica globale",
+        "riassunto": "Il report evidenzia un aumento dei rischi operativi per le imprese mondiali, complici il costo del debito ancora sostenuto e la debolezza della domanda globale.",
+        "categoria": "Economia",
         "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Antigua News",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmVjZFBpdnM5dHRRZXZjajNQaGN6ck1sWThLSE1YeEx1SkZ0X3Jkb2pzUzlNaXlVWWVuWGhzckFkMFhvbXFMMHpzVzVFTWYwd2dleTRZWkFKM0YzNGxNaUdualVHZFVmVFl0RmlpV1dZdmpGbm5PbU4zajRmenliNjRKQ3BnWnJqbXlNdDNaQTBGUQ?oc=5",
-        "pubblicato_iso": "2026-12-27T12:36:57+00:00"
+        "sentiment": "Negativo",
+        "fonte": "Il Giornale delle PMI",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVVwdFFUQWhtZjhiYzJ6b0dxUlIwel93VU13Z21aTm9rd19XTEp6TGJMQng1XzZDLXV2Y3VxZVNJREJ1MWQtZG9fal95RUxtTUpnNDBhSWhMNk5FbVlLVVBLYnA2TWtBZVhLVkdpTlRoRW5Zb2poT01YT1UxTzBzRkRHVHdRVzFXTjludzRveVAtVi1JSGh2cS1zMzVsZVNuLVN5QUM4ejJYWndwQXhxcGNXSDlSVHFiYlRLaWtR?oc=5",
+        "pubblicato_iso": "2026-12-29T05:50:27+00:00"
       },
       {
-        "id_fonte": 19,
+        "id_fonte": 18,
         "importante": false,
-        "titolo": "Leonardo e la mossa strategica sul dossier Avio",
-        "riassunto": "L'attenzione del mercato italiano si concentra sulle mosse di difesa e aerospazio di Leonardo e sulle implicazioni finanziarie legate alla partecipata Avio.",
+        "titolo": "Officina Stellare rileva il 100% di CS Technologies e rafforza il business Difesa",
+        "riassunto": "La società vicentina attiva nella tecnologia aerospaziale ha completato l'acquisizione del capitale sociale di CS Technologies per crescere nella cybersecurity e nella difesa.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
-        "fonte": "Finanza Italiacom",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yLXluY0JVV0RFUWdrZnI0NXU3ZEtqSEtCNUR4MWNvbHhZV3FIS3duVWM5RWlrYUpXTHJkWlFqSWdxOTNMN1VTWDJRclFNbjhMaVRWZkNuNFpYYzJQTjY1azU2bG9TbWVPVllpVzBVMXd4aGRGMVNJ?oc=5",
-        "pubblicato_iso": "2026-12-27T10:13:31+00:00"
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/officina-stellare-acquisisce-cs-technologies-e-cresce-difesa-e-sicurezza-AJiRo4yC",
+        "pubblicato_iso": "2026-12-29T04:30:00+00:00"
       },
       {
-        "id_fonte": 21,
+        "id_fonte": 27,
         "importante": false,
-        "titolo": "Condono edilizio e novità fiscali nel testo approvato",
-        "riassunto": "Il testo della manovra trasmesso in Parlamento include disposizioni in materia di fisco, condono edilizio e ridefinizione delle detrazioni per i redditi elevati.",
+        "titolo": "Legge di Bilancio 2027 al rush finale per l'approvazione definitiva",
+        "riassunto": "La manovra economica approda alle battute conclusive del percorso parlamentare per entrare ufficialmente in vigore a partire dal 1° gennaio 2027.",
         "categoria": "Politica Essenziale",
         "area": "Italia",
         "sentiment": "Neutro",
-        "fonte": "Money.it",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa04tOWFaTHVPbmJYbFFVRkJkcXBvc1lHdzVVQ3Z0eUY0cVBLSlhBdnoyaEo4ZkU1RDhxbUx3b0ktaGFTUEdSNkdiNEtuSmp1MmlHZUprNDJkdDhsX0ZCZGdVZGprQ2IwQUNfWDRtem5wWTg0V2VWeDVvZUFmdXFYMlNGUEQwQnFrS2IzZE41VlJWWlduVXdYODNIMWZ6dmM?oc=5",
-        "pubblicato_iso": "2026-12-27T07:36:00+00:00"
+        "fonte": "RaiNews",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObUpOYjlFRjJjTklPbXdzd2JuY04yQ250d3F2bFdVYW1ieHpmNFowZUNkUk04UHk3VnZjRHBCUGF3Q1JPWGwycUhDSGJtLTF5SE5aa1EtV0NBSUQwRUN0Y3ZGbzRjUUY1Q0Vtb0hDNVBRWXJGdXJKb29kMndlOXdpdzlfZnl1eGt4R3hIMlNJTVhqUjF4TTF5bW1wdG1rZXVDMzB5bFlZNjZRVjIzakZjU3lYOUdmdHpmUmFEZFk2bE5mOXFnQ3p3YW9KMHFMb1QzSU5JbnV5M3LSAd4BQVVfeXFMTUh4ZGlFUTBBRnVGMUU1MWRncXlxLUdJdGY3c3Nuelpkc1F0eDd3T00temtRWGRoTWVJX2pvOTd5bFpfSHZ1MVVsZzEtT1k1N3JIQWxNdUhnemFjRk1fWUhXNkhTQ2N5N1FEZ29pMW9VSnpCOGF3VTVyZ0ZsRlc1bldVUTRvaWpnSWRHZTBsOVZvODhjdDhDZFF3UGhqMEJEaWlNRERYOWNqWTBXNVRydHMwV2wzQTFWTUZGSlgwYWppS0JZRG9CTzh2TmVlNGxmeEJBbUpmTHlWU2NwT3FB?oc=5",
+        "pubblicato_iso": "2026-12-29T00:20:00+00:00"
+      },
+      {
+        "id_fonte": 28,
+        "importante": false,
+        "titolo": "Manovra economica: il Ministero dell'Economia segnala i rischi legati all'inflazione",
+        "riassunto": "I tecnici del MEF richiamano l'attenzione sulla necessità di monitorare l'impatto delle misure pubbliche sui prezzi al consumo per evitare spinte inflazionistiche indesiderate.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Negativo",
+        "fonte": "la Repubblica",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0hrT2xKOG8tbkFxOVgwY2Eza29HMkw2QkRFN1RJVlBGd1BHc0hkVks3NW9mOXV1QW9tT2VtZllJMGwzdm5JcEt5OEE1d093TjRXQVJHelozRUttc2M4RFI3d1Y1eEZGODVJWEc1bUEyeTd5Qkp3SUtpc3d5QUNjdzNUWUF2R3lZOEYxXzVQQmRjY1pSckZjVXdSUDZVZjlvcnhBRXpWNnNBckhwRjQ0?oc=5",
+        "pubblicato_iso": "2026-12-29T00:00:00+00:00"
+      },
+      {
+        "id_fonte": 30,
+        "importante": false,
+        "titolo": "Euro sotto pressione a fine anno vicino ai minimi di periodo sul dollaro",
+        "riassunto": "La moneta unica stenta a recuperare terreno nei confronti del biglietto verde nei mercati valutari, rimanendo trattata sotto la soglia di 1,07.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Negativo",
+        "fonte": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGFlRGVmZ29xbng5MjBJZDlhbjJETHdVeVlQMnllQi10OEwzVGF5eVFTTFJFZlBfSVlGZDd1bjZPWkJpRVJSTGg3Nk9jY2VqaTVXcUp1TS14RUEtRm1jbWdXaGxGLXdfejl0SF9HeFRzWE16Rk1sN1p3TGNlT2RYWGRrOWpjVks1LVBHY29YRFdYeEtXU3RzTVhwY0VuNlVmRl9EVzVnZGRSaTJCaHNNdmRUU004WTJj?oc=5",
+        "pubblicato_iso": "2026-12-28T20:52:57+00:00"
+      },
+      {
+        "id_fonte": 45,
+        "importante": false,
+        "titolo": "Johnson & Johnson completa l'acquisizione della biotech Ollin Biosciences",
+        "riassunto": "Il colosso farmaceutico americano ha perfezionato l'operazione straordinaria rafforzando il proprio portafoglio di trattamenti in ambito sanitario.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Positivo",
+        "fonte": "Borsa Italiana",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEZyekZscFdRTzJvbVJMblVNUVoxS1l5U3F4Sk9kVTYtSG9YV041Y3FNUjJkME11Vm41b0ZwY3NuNnBLb0NsSEkzU3FhWThGM0x3NHBwaDdRa1RNcG9KNU40bVR2WGdPV0lzMWVQd21DZ3pEQ1A5MENrNTdYVlRPT3F0bWxlaEFSNFFaV0p4aklCZWJMaHlFdktGVzgzal82V2VnZ2s3eW1nNDRfYkt5T1dOekdCWVh3ZUFlYXpSWTNZU3ZURFgtMUFMcjZNQQ?oc=5",
+        "pubblicato_iso": "2026-12-28T13:27:00+00:00"
       }
     ],
     "operazioni_evidenza": [
       {
-        "id_fonte": 6,
-        "societa": "Prysmian / Tkh Group",
-        "tipo": "M&A / Fusione",
-        "titolo": "Prysmian acquisisce gli asset di fibra ottica",
-        "dettagli": "Prysmian ha annunciato un accordo per l'acquisizione del business della fibra ottica di Tkh Group, capitalizzando sulla forte domanda globale di infrastrutture di rete.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/prysmian-nuova-acquisizione-cavi-domanda-globale-straordinaria-AJhOxeyC",
-        "pubblicato_iso": "2026-12-28T07:53:00+00:00"
+        "id_fonte": 5,
+        "societa": "Kingdom Holding Company",
+        "tipo": "Strategia / Governance",
+        "titolo": "La holding saudita vende partecipazioni per 2 miliardi di dollari",
+        "dettagli": "Cessione di pacchetti azionari in colossi tech e finanziari come Citigroup, Meta e Alibaba volta a monetizzare gli investimenti per riallocare liquidità.",
+        "impatto_atteso": "Neutro",
+        "link": "https://www.ilsole24ore.com/art/la-holding-principe-saudita-alwaleed-vende-azioni-2-miliardi-dollari-AJWuvdzC",
+        "pubblicato_iso": "2026-12-29T09:25:00+00:00"
       },
       {
-        "id_fonte": 19,
-        "societa": "Leonardo / Avio",
+        "id_fonte": 18,
+        "societa": "Officina Stellare / CS Technologies",
+        "tipo": "M&A / Fusione",
+        "titolo": "Officina Stellare acquisisce il 100% di CS Technologies",
+        "dettagli": "L'azienda vicentina specializzata in tecnologia aerospaziale rileva la totalità delle quote di CS Technologies per accelerare la crescita nei segmenti Difesa e Cybersecurity.",
+        "impatto_atteso": "Positivo",
+        "link": "https://www.ilsole24ore.com/art/officina-stellare-acquisisce-cs-technologies-e-cresce-difesa-e-sicurezza-AJiRo4yC",
+        "pubblicato_iso": "2026-12-29T04:30:00+00:00"
+      },
+      {
+        "id_fonte": 34,
+        "societa": "Oak Hill Bio",
         "tipo": "Strategia / Governance",
-        "titolo": "Riflettori sulle mosse strategiche di Leonardo",
-        "dettagli": "Gli investitori valutano le implicazioni finanziarie delle strategie industriali di Leonardo in relazione alla partecipata Avio nel settore aerospaziale.",
-        "impatto_atteso": "Neutro",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yLXluY0JVV0RFUWdrZnI0NXU3ZEtqSEtCNUR4MWNvbHhZV3FIS3duVWM5RWlrYUpXTHJkWlFqSWdxOTNMN1VTWDJRclFNbjhMaVRWZkNuNFpYYzJQTjY1azU2bG9TbWVPVllpVzBVMXd4aGRGMVNJ?oc=5",
-        "pubblicato_iso": "2026-12-27T10:13:31+00:00"
+        "titolo": "Oak Hill Bio raccoglie 176 milioni al debutto sul Nasdaq",
+        "dettagli": "La biotech completa la quotazione a Wall Street raccogliendo risorse lorde rilevanti a supporto dei progetti clinici e industriali.",
+        "impatto_atteso": "Positivo",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDlzYmkyS1NnVGNHbmJDazJ2M2RQNGJkbC1nZlJhbUE1ZnNhNHdVTm5UaTFpcmV6bVU5andFQWxKemxUMDl5V1JzXzFvYmhyYTlKQ3YwOGVNTWFPRlM2UGk1ZklSTmRHaE52dlpZajM0V3hxeG1Dd2JWdVlDLTNySmNBUkxLUDltTEd6dXppazZHaFR0RWZkVUIxb3JlVVRZdFIwdnNWU2M?oc=5",
+        "pubblicato_iso": "2026-12-28T18:45:00+00:00"
+      },
+      {
+        "id_fonte": 45,
+        "societa": "Johnson & Johnson / Ollin Biosciences",
+        "tipo": "M&A / Fusione",
+        "titolo": "J&J perfeziona il rilevamento di Ollin Biosciences",
+        "dettagli": "Finalizzata l'acquisizione della società di ricerca biotecnologica per rafforzare la pipeline di sviluppo clinico del gruppo statunitense.",
+        "impatto_atteso": "Positivo",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEZyekZscFdRTzJvbVJMblVNUVoxS1l5U3F4Sk9kVTYtSG9YV041Y3FNUjJkME11Vm41b0ZwY3NuNnBLb0NsSEkzU3FhWThGM0x3NHBwaDdRa1RNcG9KNU40bVR2WGdPV0lzMWVQd21DZ3pEQ1A5MENrNTdYVlRPT3F0bWxlaEFSNFFaV0p4aklCZWJMaHlFdktGVzgzal82V2VnZ2s3eW1nNDRfYkt5T1dOekdCWVh3ZUFlYXpSWTNZU3ZURFgtMUFMcjZNQQ?oc=5",
+        "pubblicato_iso": "2026-12-28T13:27:00+00:00"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Questa settimana",
-        "area": "USA",
-        "evento": "Pubblicazione dei verbali della Federal Reserve",
-        "importanza": "Alta",
-        "perche_conta": "Fornirà indicazioni cruciali sulle future intenzioni della banca centrale riguardo ai tassi d'interesse."
-      },
-      {
         "periodo": "Prossimi giorni",
         "area": "USA",
-        "evento": "Dati sul mercato del lavoro statunitense",
+        "evento": "Pubblicazione verbali riunione Fed (FOMC Minutes)",
         "importanza": "Alta",
-        "perche_conta": "I dati occupazionali condizionano direttamente le attese di inflazione e le decisioni di politica monetaria della Fed."
+        "perche_conta": "I verbali dettagliati forniranno indicazioni sulle discussioni interne dei banchieri centrali statunitensi in merito ai futuri tagli dei tassi."
+      },
+      {
+        "periodo": "1° Gennaio 2027",
+        "area": "USA",
+        "evento": "Entrata in vigore del divieto USA export chip avanzati in Cina",
+        "importanza": "Alta",
+        "perche_conta": "La nuova norma stringente sulle esportazioni tecnologiche influenzerà le forniture globali di semiconduttori e i titoli tech."
+      },
+      {
+        "periodo": "Questa settimana",
+        "area": "Italia",
+        "evento": "Approvazione finale al Senato della Legge di Bilancio 2027",
+        "importanza": "Alta",
+        "perche_conta": "Definisce il quadro programmatico di finanza pubblica italiano e le nuove norme fiscali per famiglie e imprese."
+      },
+      {
+        "periodo": "1° Gennaio 2027",
+        "area": "Mondo",
+        "evento": "Chiusura dei principali mercati finanziari per Capodanno",
+        "importanza": "Media",
+        "perche_conta": "La festività determinerà la sospensione degli scambi e possibili volumi ridotti alla vigilia della riapertura."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Gli indici azionari affrontano la fine dell'anno frenati da prese di beneficio e da una maggiore selettività sul comparto tecnologico e dei semiconduttori. La volatilità resta contenuta ma gli operatori mantengono un approccio prudente in attesa dei nuovi driver macroeconomici del 2027.",
-      "tassi_banche_centrali": "Il consenso vede la Federal Reserve orientata a mantenere una linea restrittiva per contenere le pressanti spinte inflazionistiche, con i Fed Funds al 4,14%. In Europa, la BCE valuta con cautela le prossime mosse sui tassi di deposito, bilanciando il rallentamento economico con la stabilità dei prezzi.",
-      "valute_materie_prime": "Il dollaro USA consolida la sua forza registrando il miglior andamento annuale dal 2022, mentre il cambio EUR/USD si attesta intorno a 1,0677. L'oro flette leggermente a 3.614 dollari l'oncia pur rimanendo un bene rifugio chiave in un contesto di tassi elevati."
+      "indici_azioni": "Gli operatori stimano una chiusura d'anno improntata alla prudenza a causa delle limitate negoziazioni di fine anno e delle incertezze geopolitiche. Il comparto aerospazio e difesa appare sostenuto dai budget statali, mentre i titoli tecnologici affrontano la volatilità legata ai dazi e alle restrizioni sui semiconduttori.",
+      "tassi_banche_centrali": "Il consenso del mercato sconta una potenziale stabilizzazione del costo del denaro da parte di BCE e Fed nei primi mesi del 2027. La presenza di pressioni inflazionistiche residue induce le banche centrali a mantenere un approccio dipendente dai dati economici.",
+      "valute_materie_prime": "L'euro rimane debole rispetto al dollaro attorno a quota 1,068, influenzato dai differenti differenziali di crescita e di rendimento. Sul fronte delle commodity si conferma il trend favorevole dell'oro sopra i 3.600 dollari l'oncia e il forte spunto dell'argento in qualità di asset di protezione."
     },
     "concetto_del_giorno": {
-      "termine": "Politica Monetaria Restrittiva",
-      "spiegazione": "La politica monetaria restrittiva è uno strumento adottato dalle banche centrali, come la Federal Reserve o la BCE, volto a rallentare l'economia per frenare l'inflazione. Ciò si traduce tipicamente in un aumento dei tassi di interesse di riferimento, che rende il credito più costoso per famiglie e imprese, riducendo la spesa aggregata e gli investimenti a favore del risparmio.",
-      "collegamento_oggi": "L'attuale forza del dollaro e la pressione sui listini azionari sono guidate proprio dalle aspettative di tassi alti legate a una linea monetaria restrittiva della Fed."
+      "termine": "Exit Tax",
+      "spiegazione": "L'Exit Tax è una misura fiscale che colpisce le plusvalenze latenti maturate sulle attività finanziarie o d'impresa di un soggetto che trasferisce la propria residenza fiscale all'estero. Questo strumento impedisce la delocalizzazione opportunistica dei patrimoni verso giurisdizioni a fiscalità privilegiata assicurando al Paese d'origine il prelievo sulle ricchezze prodotte all'interno del proprio territorio prima del trasferimento.",
+      "collegamento_oggi": "Il concetto si collega direttamente alle recenti disposizioni della manovra economica italiana che introducono un'aliquota del 26% sulle plusvalenze per i soggetti che spostano la residenza nei Paesi inclusi nelle liste nere."
     },
     "ai_ok": true,
     "stato_ai": "ok",
-    "modello_ai": "gemini-3.5-flash-lite",
-    "notizie_aggiornate_alle": "2026-12-28T08:53:14.305404+00:00"
+    "modello_ai": "gemini-3.5-flash",
+    "notizie_aggiornate_alle": "2026-12-29T11:14:39.599545+00:00"
   }
 }
