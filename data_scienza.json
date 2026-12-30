@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "aggiornato_roma": "29/12/2026 12:14",
+  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
+  "aggiornato_roma": "30/12/2026 08:25",
   "tema": "Scienza & Ricerca",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. L'esplorazione spaziale evidenzia importanti progressi con la preparazione della missione Artemis III, il lancio di nuovi satelliti Iride e l'osservazione di particolari strutture cosmiche. 2. In ambito medico si analizzano l'impatto della privazione del sonno sull'apprendimento nei giovani, potenziali trattamenti oncologici e l'andamento dei virus stagionali. 3. Sul fronte tecnologico ed energetico emergono innovazioni come i materiali bioibridi bioluminescenti e l'impiego dell'energia solare per sostenere i grandi osservatori di ricerca.",
   "notizie": [
     {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Sla, fermato il circolo vizioso che danneggia i neuroni",
+      "sintesi": "Positivi i primi test preclinici",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/sla-fermato-il-circolo-vizioso-che-danneggia-i-neuroni-_5b6d5745-69ad-47c5-8c7f-21d9e7393054.html",
+      "pubblicato_iso": "2026-12-30T07:04:30+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Dall'Antartide all'Atlantico, l'acqua usa una scorciatoia segreta",
+      "sintesi": "Una frattura sul fondale le permette di sbucare nel mezzo dell'Oceano",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/terra_poli/2026/12/30/dallantartide-allatlantico-lacqua-usa-una-scorciatoia-segreta_edadcf46-5bf2-43fe-bcb5-c44974e69b00.html",
+      "pubblicato_iso": "2026-12-30T07:02:28+00:00"
+    },
+    {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "L'interno del pianeta nano Haumea ha una struttura simile a un uovo",
-      "sintesi": "Nuovi modelli astrofisici mostrano che la struttura interna del pianeta nano Haumea presenta una stratificazione insolita paragonabile a quella di un uovo.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/linterno-del-pianeta-haumea-simile-a-quello-di-un-uovo_45fbd319-91f6-4553-925a-36a02826a41b.html",
-      "pubblicato_iso": "2026-12-29T07:56:07+00:00"
+      "titolo": "Scienza, tecnologia e innovazione sono i motori principali del nuovo modello di crescita. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXJyVml4WTZaTFZyV0hCR2pRTmhyU200S1gwcnYyUVdCazhLdHFSajVXaXI5ZGpZUzJVTFpJQnJ6SGpROEFuVzFSZ082NjRMM2lLa09qUjdLUkxTbUJIR05maFhEeFhBZEhHOG82dGRXVWhXNHE4YXdLLWJKd2J1Snp4TExTWGZLajRBc21pUXZKQjFhTGRYR2dDLVVpdGVONHBDaWVSc3FWWnN0amJOaGFSRnI?oc=5",
+      "pubblicato_iso": "2026-12-30T06:41:02+00:00"
     },
     {
       "id_fonte": 4,
       "importante": false,
-      "titolo": "La privazione di sonno nei giovani altera le capacità di apprendimento",
-      "sintesi": "Uno studio evidenzia come la carenza di riposo notturno tra i giovani incida negativamente sulle funzioni cognitive e sui processi di apprendimento.",
-      "categoria": "Medicina & Biotech",
+      "titolo": "La privazione di sonno nei giovani altera l'apprendimento",
+      "sintesi": "Cruciale il ruolo del neurotrasmettitore serotonina",
+      "categoria": null,
       "fonte": "RSS di Scienza  - ANSA.it",
       "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/29/la-privazione-di-sonno-nei-giovani-altera-lapprendimento-_c0717eae-88ab-4986-8076-1729b6dcb909.html",
-      "pubblicato_iso": "2026-12-29T07:48:27+00:00"
+      "pubblicato_iso": "2026-12-30T06:35:49+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Così il tumore del seno silenzia il sistema immunitario",
+      "sintesi": "Con una molecola, che potrebbe diventare bersaglio per futureb terapie",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
+      "pubblicato_iso": "2026-12-30T06:35:38+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Il 2027 salutato dalle stelle cadenti, regala un'eclissi di Sole",
+      "sintesi": "Il 2 agosto, visibile dall'Italia come parziale. A febbraio Marte e Giove luminosissimi",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/il-2027-salutato-dalle-stelle-cadenti-regala-uneclissi-di-sole-_641302ae-352d-4f4d-a69b-d8ac0b27eb37.html",
+      "pubblicato_iso": "2026-12-30T06:30:36+00:00"
     },
     {
       "id_fonte": 7,
       "importante": false,
-      "titolo": "Ricerca scientifica sulla cannabis: record di pubblicazioni nel 2026",
-      "sintesi": "Il 2026 segna il picco storico per volume di articoli scientifici e studi clinici dedicati alla cannabis e ai suoi derivati.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "BeLeaf Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVnBYaEV3bHh2a3RkWm9KTjg3ek5GWFVTVjY4clJZSTVLSEN5VmdfTHI4Z1NWQ25hTjIwR1IwR3YwaWhEMzVNdVQzLTViMDB1NTlNLUU0MVpJb1p4NGlWNjdQMW9UOFEyWEl0NTRTZWxQVVlvdDVLWjRrQUp1YXFsM0N0N1NqcEVoRkNVQw?oc=5",
-      "pubblicato_iso": "2026-12-28T22:18:51+00:00"
+      "titolo": "Ricerca, libertà scientifica e responsabilità. Usi bellici e pacifici: distinguere si deve e si può - Il Foglio",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Foglio",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQjhFMkxybklac0Q1WWdzN0RMODJBQ0ROYWJibUtBZlppMEI2YjB6d0hvc1FTOUQ4RTVKaUxkQkY1UjhVQkZySGRuSlpocDRLX0d6UGhQZDJTanU3OThRTVJRa3lEQ3l0T3RKRDEwdEdpQkJUS01MOEhqUXZhR0dDWU44ZklhRkhSNEFIMDNOQ3NSaWdGTVVfLTZtY2ZXRkg4eGM1VHlmRlNLc1hvV01QVkJ0ZHowSF9Pa1plWUpLb1FJcE4zNkx2TlFxS3VCWFlDQVR6b0NZamtOMzBFV3VLdDJsWk9PODA?oc=5",
+      "pubblicato_iso": "2026-12-30T05:00:00+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "L'Istituto di Matematica si propone di sviluppare solidi gruppi di ricerca e promuovere la collaborazione interdisciplinare entro il 2027. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMDRicHBpdlU5bUJ5cjBVZlYyNlo2RFRpeFlmOWlQWVFPY1paYTh4REZTREtlUlJINDBaX3ZKUXVHUFhoLTlvUFByQy1BQktUQnRUR0NNRUpsZmt3dVU3Q3d1MkJzT2Y5N0RiQ1hzSGZCRHp6Q2Z3RzBIZm9nWTZ3STUxUlJsTm82MGc1U25pdm5DOElTSXBHMEFVR3RFMkY5VWVZa2dGd3hyanFtbVIyV19ybzdGblY1SUQxS1FB?oc=5",
+      "pubblicato_iso": "2026-12-30T01:52:59+00:00"
     },
     {
       "id_fonte": 9,
       "importante": false,
-      "titolo": "Distorsioni nella luce cosmica potrebbero rivelare la natura della materia oscura",
-      "sintesi": "L'analisi di impercettibili anomalie nella propagazione della luce nello spazio offre nuovi indizi fisici per comprendere la materia oscura.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "pubblicato_iso": "2026-12-28T16:53:48+00:00"
+      "titolo": "La ricerca scientifica, la proprietà intellettuale e la cooperazione internazionale hanno lasciato molte tracce significative. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVF9HZjdNTExvM0tUTE5zWThFbmhQRHRIYkdReE9BcTQwbG9yeEs2ZGtGbVRhWXZKUGRLZVZkQnUxcFY1RmVjQlZ0VXJ4V0s0NDQ5UTdNQ1dDT3NIcVhwcFVIY0prVkplVjQzWFc0T09zQ2RvbVgzSG5aS05NZFk4SEJkX2lSX1Z6RnlMMFByMHRwOU9mU3VYOEhucw?oc=5",
+      "pubblicato_iso": "2026-12-30T00:13:04+00:00"
     },
     {
       "id_fonte": 10,
       "importante": false,
-      "titolo": "Monitoraggio epidemie: influenza all'inizio e Covid diffuso senza forme gravi",
-      "sintesi": "I dati di sorveglianza indicano i primi casi della stagione influenzale e un aumento del Covid-19, che tuttavia non registra un incremento di gravità nei pazienti.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/28/influenza-in-fase-iniziale-covid-piu-diffuso-ma-non-piu-grave_aa23174a-a591-4410-aa07-f293ca62c2b3.html",
-      "pubblicato_iso": "2026-12-28T15:46:12+00:00"
+      "titolo": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "sintesi": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "pubblicato_iso": "2026-12-29T23:18:10+00:00"
     },
     {
       "id_fonte": 11,
       "importante": false,
-      "titolo": "Individuato un misterioso anello cosmico dietro la Via Lattea",
-      "sintesi": "Un'osservazione astronomica ha rivelato un singolare anello di materia nascosto alla vista diretta a causa dei densi strati della nostra galassia.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/visto-un-misterioso-anello-cosmico-nascosto-dietro-la-via-lattea-_3278f61d-f62b-4ebc-9c16-9ae5d704e008.html",
-      "pubblicato_iso": "2026-12-28T15:19:35+00:00"
+      "titolo": "L'Accademia di Scienze Politiche si impegna attivamente per migliorare la qualità dell'istruzione, della formazione e della ricerca scientifica. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzRJeHBCLXhNbGZ4V3RWOGI0VG5QUTlteU5LOVVXOTgybUFkdGdsVzRneFFETlNtM2g5T2ZKeTR4QVo5WmJFYUliWnd1N051X3ZWX0lXZlRwNDFzdGxhRVhUV0JfUGhGcy1VX0V2LUxaSngwYTJqM09jMEUyUnVwaTJLT01rWGVGY2dGeUk4ZjR1N2g2MWdsTmNnLV9QWGNsbVdfTW1PWGpHV2V5VjZr?oc=5",
+      "pubblicato_iso": "2026-12-29T18:52:13+00:00"
     },
     {
       "id_fonte": 12,
       "importante": false,
-      "titolo": "Lanciati altri sei satelliti per la costellazione italiana Iride",
-      "sintesi": "Prosegue l'espansione della costellazione satellitare italiana Iride dedicata all'osservazione della Terra con l'invio in orbita di sei nuovi moduli.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/lanciati-altri-sei-satelliti-della-costellazione-italiana-iride_cc2582c2-4add-4e95-9700-ff756386cd34.html",
-      "pubblicato_iso": "2026-12-28T15:10:32+00:00"
-    },
-    {
-      "id_fonte": 13,
-      "importante": false,
-      "titolo": "Caduta di un meteorite nel Vercellese: avviata la caccia ai frammenti",
-      "sintesi": "Ricercatori e appassionati si mobilitano nel Vercellese per individuare i resti al suolo di un meteorite precipitato di recente nella zona.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/caduto-un-meteorite-nel-vercellese-e-caccia-ai-frammenti_8d31b1f9-149d-465d-b663-7ebb1ff91794.html",
-      "pubblicato_iso": "2026-12-28T12:41:58+00:00"
-    },
-    {
-      "id_fonte": 14,
-      "importante": false,
-      "titolo": "L'osservatorio Virgo copre il 20% del suo fabbisogno con il solare",
-      "sintesi": "Grazie all'installazione di impianti fotovoltaici, l'infrastruttura di ricerca Virgo riduce la propria impronta ecologica autoproducendo un quinto dell'energia necessaria.",
-      "categoria": "Energia & Clima",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/osservatorio-virgo-autoproduce-col-solare-il-20-del-fabbisogno-energetico_d799bf54-4527-47c2-b0e5-4a0480420ee7.html",
-      "pubblicato_iso": "2026-12-28T11:45:33+00:00"
-    },
-    {
-      "id_fonte": 15,
-      "importante": false,
-      "titolo": "Missione Artemis III: test sui serbatoi del razzo lunare",
-      "sintesi": "I tecnici stanno completando le verifiche strutturali sui serbatoi del vettore che trasporterà l'equipaggio della missione Artemis III verso la Luna.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/luna-il-razzo-di-artemis-iii-si-prepara-per-un-test-ai-serbatoi_9be0cf8e-9489-48d7-bb91-5890baf3aef3.html",
-      "pubblicato_iso": "2026-12-28T11:43:14+00:00"
-    },
-    {
-      "id_fonte": 16,
-      "importante": false,
-      "titolo": "Un comune integratore oculare potrebbe potenziare i trattamenti contro il cancro",
-      "sintesi": "Una ricerca scientifica suggerisce che una sostanza comunemente usata per la vista potrebbe aumentare l'efficacia delle terapie oncologiche.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "pubblicato_iso": "2026-12-28T10:42:26+00:00"
-    },
-    {
-      "id_fonte": 22,
-      "importante": false,
-      "titolo": "Creato un legno bioibrido bioluminescente grazie all'azione di un fungo",
-      "sintesi": "Attraverso una sinergia biologica tra legno e micelio fungino, i ricercatori hanno sviluppato un materiale sostenibile capace di brillare al buio.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/28/brilla-al-buio-il-legno-bioibrido-ottenuto-grazie-a-un-fungo_ad255f99-5013-4626-932b-2ee32e756467.html",
-      "pubblicato_iso": "2026-12-28T07:43:23+00:00"
+      "titolo": "Vice primo ministro: Integrare la scienza nella produzione per aumentare il reddito degli agricoltori. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTU1aGZWT0FIUjhRZDFnbjVncjBiNGtJOGFDbVFoZzhaS3AxNWg1a3o4Z3dtRGdkWFJCNWxwZ0dlYWhOZksxVk1Rb01LR0RpWHNUWXJUZ25xbHBvYy1icWM5dG1sTDJmQXpKZkhlaUJ5N1QzdEFqRTk1T0hVUTcxcE55UndGRGlEbDlHQlo1WkdFVkd1ME9mbVB0VQ?oc=5",
+      "pubblicato_iso": "2026-12-29T18:50:38+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-29T11:14:39.599545+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
 }

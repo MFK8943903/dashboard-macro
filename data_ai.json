@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "aggiornato_roma": "29/12/2026 12:14",
+  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
+  "aggiornato_roma": "30/12/2026 08:25",
   "tema": "Intelligenza Artificiale",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Nuovi interventi regolatori e dibattiti sulla sicurezza dell'IA vedono la Cina presentare una bozza di legge sul tema e Geoffrey Hinton chiedere il divieto dei modelli open-weight. 2. Il mercato dei modelli si espande rapidamente con l'annuncio di Gemini 4, i dettagli sul futuro Nemotron da 2 trilioni di parametri di Nvidia e la decisione di Google DeepMind di limitare l'uso di Gemini per la violazione della crittografia. 3. Emergono soluzioni ad alta efficienza per l'esecuzione in locale come Neutrino-2, mentre cresce l'allerta di sicurezza per l'uso dell'IA generativa in attacchi cyber a tema criptovalute.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "La Cina presenta la bozza della nuova legge sull'Intelligenza Artificiale",
-      "sintesi": "Il governo cinese ha svelato una proposta normativa per regolamentare lo sviluppo e la governance delle tecnologie di intelligenza artificiale nel Paese.",
-      "categoria": "AI Act & Business",
-      "fonte": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzkybVgzN0h6YzhxZkpwRHczZjYxMEFaeWhkN1NOZC1ZT0t4RTdkTWlTMF9LbjlYNDBQTlFwMEpVaGxaTXNhdzBuTG53T3pnai1keTZQWUIwVjdjM251QTk0V0tydlJXd1hsSXYxZTZCM1hCOGVHbDNnOVpaTXdBTzlhWW4xaXh1WWc?oc=5",
-      "pubblicato_iso": "2026-12-29T09:43:23+00:00"
+      "titolo": "Google 2026, 60 annunci tra Gemini, Android, Ricerca e hardware - Lsdi - Libertà di Stampa",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Lsdi - Libertà di Stampa",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3NhekEzWGlGRFJ5azAzSWhGMlJYaFJST1ZlUjB5NFVKcUVlTnE3eFYtZWplblNxckZmUlFVdk9uNkVqLUdySHBZcjV5dmk0dGNiVUFKeFVGTGdMRW1zazQtcExnOUdqNFQ2WUJnaGs4UjBmN3ZLc2lSRjczaG03U1VqZUhYbnRnUmxNdWJJNA?oc=5",
+      "pubblicato_iso": "2026-12-30T04:07:26+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Google vittima di un attacco hacker: rubato il codice di due modelli di intelligenza artificiale Gemini - Online News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Online News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNkp2eWJxZ29iTWdLMXg4NWU4WmoxZDhxX2YyUlpsTGtPcjgxMjkxY2FndE9pcmEyQlh0OVN4eGVta2t4MGNIUTNOTUNCUEg3V0NZUTRnTE5pYkZGdlJDM3QzNFpnS3E0cU9NRk43SUxFQnJMUzVCUHp0WHVlWGtsUzhMNFBzNWlpRGZaSlN2RFJ4YzRja0swVFBqMVpqVXF1SzRYUEN1b2l4MTkzLVdFeUZjc1hOZ2lMTWUyNC1hcU02Z1J60gHKAUFVX3lxTE52RXp2NlM5ejNTSzNnbXdnY0trczM5T0tteWVaNWp0QXB5c3ZacXh1UWlhVEZ0SlBWSDV5NVNaX2R6YWt1Tm5hWnlERjd1NmgtVTlkNmN6a3BFUmczRTBzWmIxcHV1VURtcXZmSkEzMTRpTmZyTnFaVXdHVk1JMDZ5NTdqaDVIMXRibFdFQy13ZEZjcjJ0VVBnZVhIb3dFbHA3ZFZLTTlaLVU0Mkc0cEZuOFhnOHhqcV9qRXE0aEtiZzZNMy15dnBjNXc?oc=5",
+      "pubblicato_iso": "2026-12-30T00:06:46+00:00"
     },
     {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Nvidia sviluppa il modello AI Nemotron da 2 mila miliardi di parametri per il 2027",
-      "sintesi": "Nvidia è al lavoro su un imponente modello LLM denominato Nemotron, previsto per il 2027, studiato per spingere oltre le attuali capacità di ragionamento e scala.",
-      "categoria": "Modelli & Release",
-      "fonte": "UkrMedia News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGFhSU9GSkI3LW9tZFByTjJKUm9PYTMxbDQtYmRSb2dKejYtdkFGd0RkVGtWN1BFX29ubVdLc2xpbVNueEVFVkliM3Y3emtCcjdHcFA4UEJkcXZvY1FQTVRBTEduVnNuWDlDUWpqbjVoUHYtX3kySXltTnNqeWZrTjhHMnBEU0cwTFJRdk96Ync?oc=5",
-      "pubblicato_iso": "2026-12-29T06:57:45+00:00"
+      "titolo": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "sintesi": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "pubblicato_iso": "2026-12-30T00:02:26+00:00"
     },
     {
       "id_fonte": 4,
       "importante": false,
-      "titolo": "Google DeepMind applica restrizioni a Gemini contro i cyberattacchi alla crittografia",
-      "sintesi": "Google ha introdotto specifiche barriere di protezione per impedire che il modello Gemini possa essere impiegato per compromettere o violare i sistemi crittografici.",
-      "categoria": "Modelli & Release",
-      "fonte": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWm5FQW0xOF9BTnd0WVU4dzdiWDhjbkNNSmpvaEJJck5uNmlDZFo0SlVqZkEwa1JPQUtPbS05SF9BQ3dTOWpQVENKM29Ub1NQS2V4U1J2MVNoQ1RZUTZwYWtVdElfMjBlR3lyNXBqbUItZ2U3Q2R2OEh5NnJlMWxZSlotamJnLW5PNllqYUxWSHhuRGl5amlGSVBnN21IS3lxUmJhejZR?oc=5",
-      "pubblicato_iso": "2026-12-29T04:17:15+00:00"
+      "titolo": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "sintesi": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "pubblicato_iso": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Un hacker ruba il codice dell'intelligenza artificiale Gemini di Google - MarketScreener Italia",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "MarketScreener Italia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdlNJZmhxNXVKUGdNejZnaDJCOW9JNW5PMnRfYWVYNXFycm5DdVFyaV95Qnl4dzFkMGgxZjcyZHQzbEZDbUxVa09VQnBwcG5oSEVibmhiclZKS0hDeFNIZTQyS01lSm9nZ1JHWi1yWHItc0ZRaG1DNDlwUEI0NWltVHRyYWFRLUpNTzdRTXBQMi1XM04wTXkwb1VVc3JrSE5MdEdTemtJUnRhdlBnd2RTZ1Y1OTd4NTZvOWNfMC1BTnpOMDZi?oc=5",
+      "pubblicato_iso": "2026-12-29T21:48:12+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Gli hacker hanno rubato a Google il codice di due versioni di Gemini - Il Sole 24 ORE",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs?oc=5",
+      "pubblicato_iso": "2026-12-29T21:16:15+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "OpenAI, Anthropic and Google release over 70 AI models despite calls to slow down - Chosunbiz",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRWZsUDB2cXljaUttbTlyb0loaXcwRUllSHJNSnRmVVZ4U2RremVWc1g3TXZzU28tTXZjREVSbnpiZ3F5S1JMNTZlSy0zdkFQY21XbHVQLTlhNEhnSk4tU2pNZW5HUnlxOTZnMkEwQ3k0QVV4d3RlYW530gGOAUFVX3lxTFBpX3hONTUyM2FsaXZTT1dMZi01S2Vra3VmalZadlRhLURVUndIdDA0QjNGU2xGeEJtVEhVRVctWTV1S0d5TFh4ZmdxaHpCWmV1QkNBVkVURzFGRTJIRjZhcmR6NW5fV0d4b1VBbng3V05XeXE1T3loTEZZOUFiY1AxOXk2bThFTElMUFpNWmc?oc=5",
+      "pubblicato_iso": "2026-12-29T21:00:00+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "sintesi": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "pubblicato_iso": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Hacker ruba codici di intelligenza artificiale Gemini da Google, un evento storico - V-news.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "V-news.it",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONGJMUWRodm5NdjFOSEZadW9Ec1RGZF9fTnpLZENRTUYxSE9zVHJma0NqbGZ5YTdoV2FEUTc4TmJETXhtRDRNdHhlenRxeTZZYTU2UW10M3hfS0FCeGdZOU1tSGpTMzFiTTd0ckl5dlZBcHpFU18tSUR6clRRSm9mR0t6N1Zac1diM3A0d0lrXzJFOHNxdG9IenN5X2hDUEROQUdfMThwUQ?oc=5",
+      "pubblicato_iso": "2026-12-29T20:01:14+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Musk Expands Nvidia Partnership as SpaceX Boosts AI Spending - Demokratis.co.id",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMmE5X1JXN2w0eWRwNXZ6aGZpazZ5aGdaS3A0WTIxTm1INFVDYW4tX2FqNHhsYzNiekMwdC1yV0EzaDRrVkRBQkR4c0x0T0FyTnRqZS1PdU14NXVhZFBHQUtxMzE2RGpoeGRpUGdn?oc=5",
+      "pubblicato_iso": "2026-12-29T19:36:00+00:00"
     },
     {
       "id_fonte": 11,
       "importante": false,
-      "titolo": "Geoffrey Hinton propone di vietare i modelli AI open-weight",
-      "sintesi": "Il celebre scienziato dell'IA ha lanciato un appello per la proibizione dei modelli a pesi aperti, segnalando i rischi di sicurezza legati alla loro libera diffusione.",
-      "categoria": "AI Act & Business",
-      "fonte": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXBEcDhZUGcxTEdmZVJNb2RsMm1zQnNYMHdBU0Z1bElDVS11WFN2UmZweVN6clJldGhiYkcxMGlNNi1pOXZtZ2NsSUhQX3lleld0cTFtWldsb2FCb2RmZDFscnBSTnZ4OEdwRklBbzA5NHBScVZmVjg0aGU0cjNYeTNsXy1zb3F5V3JqS2ZUQkpTSUZMTE1jYmdjYXM2Q3luNXl6UkNVT3JTMC1vazBsbHRn?oc=5",
-      "pubblicato_iso": "2026-12-28T19:40:39+00:00"
+      "titolo": "Hacker attacca Google e ruba i codici dei modelli di intelligenza artificiale Gemini: è la prima volta per un gigante Ai - Adnkronos",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Adnkronos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTJQWjRRNzI3ZjRTUkpOQktURjFyV1hGbm9fY21wNzJrSXQwbi15dVhBQU1YenFSLXFzWlc4QjhFWE1LZWhNOFljbTdpVHhRYUxFekdMLXFjd29HR3o2X2pZLUtNUlYyLW1kTHZDRGdpZGllcWFrY05JaW1qMlBRUzRJZDM5UEZ4eW5PbFVIQmtJby03UWc?oc=5",
+      "pubblicato_iso": "2026-12-29T19:09:55+00:00"
     },
     {
-      "id_fonte": 13,
+      "id_fonte": 12,
       "importante": false,
-      "titolo": "Google punta su Gemini Helium: efficienza energetica e miglior ragionamento",
-      "sintesi": "La nuova variante Gemini Helium mira a ridurre i consumi energetici per le operazioni di calcolo offrendo al contempo capacità di ragionamento superiori.",
-      "categoria": "Modelli & Release",
-      "fonte": "CorriereNerd.it",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUVxeXExU2Q1TDJUeHhIajYzd2dxbDFTX3JyV3EtUXJTVk16YS0tMmxvTmFIekpiNjYyTWVpQkFLX0dfcl9LUXVGR3Rua0h2WUpHYUtqMG5CUTR6ZUVxR3VBTjNyU3FWbURjZjdPcmN3Z3dFREpKdEdjZEk1ajhzNTMyQmJLeU5SYU00bTc2ajNkZ0JHV2FlNWF4aHdLVHkwQ3VGd3BaOU5oeXM0QmpMZ2l1elZMU0xGemc?oc=5",
-      "pubblicato_iso": "2026-12-28T19:22:04+00:00"
-    },
-    {
-      "id_fonte": 16,
-      "importante": false,
-      "titolo": "Il misterioso modello scambiato per DeepSeek V4 è stato sviluppato da Xiaomi",
-      "sintesi": "Le indiscrezioni su un presunto nuovo modello di DeepSeek si sono rivelate errate: l'architettura AI emersa sul web appartiene in realtà ai laboratori di Xiaomi.",
-      "categoria": "Modelli & Release",
-      "fonte": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5",
-      "pubblicato_iso": "2026-12-28T13:44:28+00:00"
-    },
-    {
-      "id_fonte": 17,
-      "importante": false,
-      "titolo": "Atteso il rilascio di Grok 4.8 con architettura da 1,8 trilioni di parametri",
-      "sintesi": "Sviluppi imminenti indicano il lancio del nuovo modello Grok 4.8, accreditato di alte prestazioni nei benchmark grazie a un'architettura a loop avanzata.",
-      "categoria": "Modelli & Release",
-      "fonte": "Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
-      "pubblicato_iso": "2026-12-28T11:46:54+00:00"
-    },
-    {
-      "id_fonte": 19,
-      "importante": false,
-      "titolo": "Hacker nordcoreani utilizzano ChatGPT e Gemini in frodi di criptovalute",
-      "sintesi": "I cybercriminali sfruttano i principali modelli di IA generativa per ottimizzare le tecniche di ingegneria sociale e sottrarre asset digitali.",
-      "categoria": "AI Act & Business",
-      "fonte": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWFmUTlXQjRfdFQwT0xCVWl0d05HU3ZpYjZYS3N4dlFyYmZmVnlkVHNpbXliS1hlakxqd0x1SHcxeFVlR2YyQk1KNVdudlRCTm5LSVZteUFLbmhfaURiQ2lYMUJtc1NYSFozUHJROFdlQ2dEd3Zsd2VOem91LXpKNDhSbl9fbEpiNmx2ckwxU04?oc=5",
-      "pubblicato_iso": "2026-12-28T09:14:43+00:00"
-    },
-    {
-      "id_fonte": 22,
-      "importante": false,
-      "titolo": "Trump avverte sui rischi geopolitici del disegno di legge sulle esportazioni di chip",
-      "sintesi": "L'ex presidente statunitense segnala che le restrizioni all'export di semiconduttori verso l'Asia rischiano di intensificare le tensioni su Taiwan.",
-      "categoria": "Hardware & Chip",
-      "fonte": "AI News & Artificial Intelligence | TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "pubblicato_iso": "2026-12-27T22:15:00+00:00"
-    },
-    {
-      "id_fonte": 27,
-      "importante": false,
-      "titolo": "Claude unifica la gestione dei progetti per ottimizzare il flusso di lavoro",
-      "sintesi": "Anthropic aggiorna Claude per integrare la gestione dei progetti AI in un'unica interfaccia operativa, semplificando la collaborazione.",
-      "categoria": "Strumenti & App",
-      "fonte": "MisterGadget.Tech",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OWNILVdMSVBuZ3V6b1JCQUdKZ0x6YkxYU3N6SFhJQXdidGh5U3NyRkN4b1ZqVlM4bTNMaUJiN3JuYTNvb2t1dFZGc2dfZkdwMS03SXZaanRhd0Q2THljcHNLamZINGFtVW1rdW9NcTVpdVZ0bjJnTUlTSQ?oc=5",
-      "pubblicato_iso": "2026-12-27T06:00:23+00:00"
-    },
-    {
-      "id_fonte": 29,
-      "importante": false,
-      "titolo": "Google lancia ufficialmente il nuovo modello flagship Gemini 4",
-      "sintesi": "Dopo diversi mesi di attesa e rinvii, Google presenta il suo modello di punta Gemini 4 con capacità avanzate di elaborazione e ragionamento.",
-      "categoria": "Modelli & Release",
-      "fonte": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-      "pubblicato_iso": "2026-12-27T03:57:27+00:00"
-    },
-    {
-      "id_fonte": 35,
-      "importante": false,
-      "titolo": "Neutrino-2 racchiude un modello di ragionamento da 26,4B in soli 4,8GB",
-      "sintesi": "Una startup rilascia Neutrino-2, un modello in grado di girare in locale su hardware ridotto come i laptop Mac e le GPU da 8GB ad alta velocità.",
-      "categoria": "Modelli & Release",
-      "fonte": "Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
-      "pubblicato_iso": "2026-12-26T14:00:00+00:00"
+      "titolo": "Rubato il codice di due modelli di Gemini: è il primo caso noto per un gigante dell'intelligenza artificiale - Il Messaggero",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Messaggero",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOTRXN1RNWUxKQWFjOWQxaExXeGV1M0JFQVJSXzBkbjdPaWJFeXNacFFLamVfY25ReGJGbW9VR1M5YThSQjViVndkeWlTeUowZEc4S01wVkFyNmthU2JHNEs1UUtWTm9ydnhnM0tLaWNaV3R3ZmwxQS1FUlFXTHI2Zl9oYUxaWFpzTWR1S0YwX1Y4cDJOUU4tcjVmbks2Q3oxM3l0SDVrTzJHX1NxS1VwNXVZaEtXendUWG5qS0hZazJYSkli0gHDAUFVX3lxTE11SnJ6d3NfMDJvWnJCR1BPSGYweEx0bnpsbDAxdllMNVEtaVQyUDFSZTFPSlczSnBZZEs5NThHX1lBLTBUS0FRbzdrenBNS1dxTURuMGJFQXFCcHpuZ2tESmJiMEE4VHg5UFQ4S3RWZnRtZGNsWjlOei1iWEROY0Z5TlM3TGxFc3dJb3hiVlNfZUNyNjNuTUpyRTVqc0lLdmVQUXh3Z1dQbXFERkYzRTFwRHdXUE1ZcThlUi1lVnFPSkg1MA?oc=5",
+      "pubblicato_iso": "2026-12-29T18:51:22+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-29T11:14:39.599545+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
 }

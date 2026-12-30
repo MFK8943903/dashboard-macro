@@ -1,114 +1,34 @@
 {
-  "aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "aggiornato_roma": "29/12/2026 12:14",
+  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
+  "aggiornato_roma": "30/12/2026 08:25",
   "tema": "Agricoltura & Viticoltura",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Eventi ed espansione Agritech: Grande attenzione alla Fiera Agricola Internazionale e a Fieragricola Tech, che evidenziano la crescita del mercato delle tecnologie applicate alla qualità e sostenibilità agricola. 2. Dinamiche nel comparto Vitivinicolo: Focus sulla valorizzazione dei vitigni autoctoni nel Chianti Colli Fiorentini, sulla promozione dei vini PIWI sostenibili e sulle bollicine venete per le festività, a fronte di crescenti tensioni locali sulla gestione del territorio nelle zone del Prosecco. 3. Normative e sostegni alla produzione: Confermate le disposizioni sull'obbligo di digitalizzazione dei trattamenti fitosanitari e attivo il piano regionale del Veneto da 1,05 milioni di euro per il rilancio degli oliveti.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Spumanti per il Capodanno: panoramica sul settore delle bollicine italiane",
-      "sintesi": "Analisi delle produzioni spumantistiche nazionali per la tavola di fine anno, evidenziando le etichette con il miglior rapporto qualità-prezzo.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Gambero Rosso",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZkdGd1hWcWk5S1dEc1BqUmFNSjhvLS0tQzRfaDE0a3NUSVI5M1l1ZkswaFpQS0xVd1A3N3RZVjV1QmlsUVVwZnZ1SVE5d2x2SmFuYjMwaUx5SmphVlJzRXdzdllyZ0lBUkhVZ0tuZjZXTndxQ1Y5NGRhaUlrNm95RHZSWkRiZi1Pdnc?oc=5",
-      "pubblicato_iso": "2026-12-29T10:29:17+00:00"
+      "titolo": "Vigneti umbri più sostenibili: 500mila euro dalla Regione per tecnologia e risparmio idrico - PerugiaToday",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "PerugiaToday",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmJGbHlIS2dPU1ZjRFFpaHozRWJHNTEtQV9GeklocDlBaE5YMWRJcWZ3amRJVUhHSVBrXzRYb28tX0NXSDllUmJZeUkwWm1XR1RRN09tSkJvRlNQbkNBSTEydFhjSkNrWnpjR0x0WnRFX1BJY2NTUHZZX3NEMWY0S25QXzl4TXczYUhGN0hwUUw5QQ?oc=5",
+      "pubblicato_iso": "2026-12-29T12:25:44+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 2,
       "importante": false,
-      "titolo": "Fiera Agricola Internazionale: presentati 37 eventi sull'innovazione del settore",
-      "sintesi": "La Fiera Agricola Internazionale annuncia un programma ricco di 37 appuntamenti dedicati al comparto primario e alla transizione tecnologica.",
-      "categoria": "Agritech",
+      "titolo": "Fiera Agricola Internazionale: Tessa Gelisio madrina d’eccezione e 37 eventi in programma - Marcadoc",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Marcadoc",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTVVbnVLN1RGNzdDZWIwV280MW5PeDhOV2tDWm9OVXRjODFma0h2XzZqLUVBSjRsQUpBN0JKaUptWXFWREVQTFBLY251WndUS2FERTlEbFhhTnFfd1czY2o2Q29BY0VRcmdub1dqbjBybjBJYkVQMWFseVpBV3hNSUQtT3RYY3FvUS1rQ3drSHBuQWJuekNkUmYxWm10dHZOSHEyOHEyZk1PcHRUZUZkRmtlbk1EWkdxSWxOOFBB?oc=5",
       "pubblicato_iso": "2026-12-29T08:26:39+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Chianti Colli Fiorentini: rilancio del consorzio attraverso i vitigni autoctoni",
-      "sintesi": "Il Consorzio del Chianti Colli Fiorentini punta sul rafforzamento dell'identità territoriale attraverso la riscoperta e valorizzazione delle varietà autoctone.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUpIUWVJTG9aNjFsdjY1ZTNKXzZUTzRNWm4wWDRuWS1WSVV1VjRmZGVlTlNLdHZ3MS1LdlRSWl9kaFA2am5VaFBLS1ZQYmxVSEhPNWY5N0xrZXVuTUhKZW5Nemg3cXRBel9RUEp4RWZoYWVBRWVoaWpSRmRBbzZNaW50Z0RUTVhub0JPcTlxTGR4OTBjXzh5Wl9NdmhUNVdxeS1JUU82NlBBQjZpc3F4ZDMyQkhCWVNRT0YzRlpIRTBMZHZFQnFBVnBmb2FlaEhvNVliRlp1cFh6S0RwS0RlNjdldWhoNlhrY2FOT2NOVFZ5YzjSAfgBQVVfeXFMTlh0aDVpOUhqb3p6X2gtSGd5d0dnM2NsRlhiakFqamlfUVp4VmlFMG0teGQ5cldsSHRUR3lmWm9LU19lMnI2bEJzcDUwRFlVTVVDS2pzZkl5WEJtLXBqSkdxMWNVOS0zUjBadGp5Q2w4aVUyR1laVG5ZOVdMRmlEOFhrek9NNmIxWVNvX3JZaklwQzJoZGVlYXg1THQzVXBieTJwTm9wbUVtTF9UNVlPQjJtZU5vbC1ZbDhhNVNJNHY5d0JJOGRvM0JNb1BmRklZMWZuMm4wRzZweXJ0cllidnB0Si05UTR0UlBaNHZiQ2JUNWlJVXRVblY?oc=5",
-      "pubblicato_iso": "2026-12-28T15:39:00+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "Vini veneti d'eccellenza: i vertici della produzione per le festività",
-      "sintesi": "Selezione delle migliori etichette vinicole del Veneto per le festività, con particolare visibilità per i prodotti del territorio veronese.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "VeronaSera",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Z2FkVG5iX0d5Zkc3WnpYaWxNeG83NUp0YVpKdW5hVWNhQXlYZmxVaTEzX3ZiUGRqVnBxWWtfVkVBV1hJWnU5bnMyT2RTZmxKU0NKalBOR0JqZjBpYTU2UTZ5QzI1aGFvV3JSVkZmSWZXNlRMUHc?oc=5",
-      "pubblicato_iso": "2026-12-28T13:00:00+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "Frane e viticoltura: scoppiano polemiche sulla gestione idrica nei vigneti di Prosecco",
-      "sintesi": "L'isolamento di un borgo a causa di una frana ha riacceso le proteste locali relative alla gestione delle risorse idriche e al consumo di suolo dei vigneti.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Tribuna di Treviso",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTVyQTdab1g2RE9kWTF3SXB1azE4aFVuM1RnVzlaVENYd2p4dlpQUEE4YzA3eVMyc1k1REN2WUpCU1hmaWJoLXhBN2NkaFlUTk5Bb0prZ2lCbW81ZXdTNVJjOW15a3VtRWtieVJqVGN5ZXVTczFDTXNWUTlCczg3MDFfbFVUSUZsVjRLdDNHcFZqUDNKd3lYTENycFhabktKUG5zQTNPYXRnWVFvUWZqQmdpOA?oc=5",
-      "pubblicato_iso": "2026-12-28T06:26:51+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Degustazione in cantina per i vini resistenti PIWI a Le Carline",
-      "sintesi": "Iniziative di promozione dedicate alle varietà PIWI, vitigni resistenti ai funghi che riducono la necessità di trattamenti fitosanitari.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "Gambero Rosso",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUlPZXlwVC1BOC1aaGExNzdHVERnbEpBR2ZLV0wzUG02aUxVQzV5d2RPTXQzOE9lUWNNcFFVbU1OME1WNFZtUFh0WWFPMno1ODRfcERGV1FRcGNNM2FxQXBHaS1uZDRqQmlfWVFTOFo2a0hYMnFyci04cm1JMmh6T2hLbjNXMFlPNEhVVkNPTkp6Zw?oc=5",
-      "pubblicato_iso": "2026-12-27T13:01:51+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Fieragricola Tech: soluzioni ad alta tecnologia per resa e qualità in campo",
-      "sintesi": "Il mercato dell'agritech evidenzia una crescita costante, offrendo strumenti mirati per incrementare l'efficienza produttiva e la qualità delle colture.",
-      "categoria": "Agritech",
-      "fonte": "TgVerona",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVBeWlTc05BMXRkek02aVc5S2VKdUtiaHluemFEYzNFTGhycHlhQlJZdFdzMzlNYUhvbTQ5UDQ3TWxwRXpLS3Q4UldHcEFtbjNSanRXRHhmMXNBWFJBY2t5aExobnYwQVBpUTNFVGwzLTI1TTRiZVV0dnItOWt6RDNTZ2huNk10RXZ0VWw0RVREWXpmLUJZVjVqMnUzWVkwSXVsQ254QWNpYnlkRE1LZ21tWndZS3NNMHBnbVo2V2ZCVkRHWV9ZSUVucWhiTTh6WElOZ3RDNU81UQ?oc=5",
-      "pubblicato_iso": "2026-12-26T05:30:00+00:00"
-    },
-    {
-      "id_fonte": 13,
-      "importante": false,
-      "titolo": "Allerta meteo in Veneto: nebbia fitta e gelate notturne a rischio colture",
-      "sintesi": "Previsto un calo termico con formazioni di nebbie e gelate notturne sulla pianura veneta, con potenziali implicazioni per le produzioni agricole in campo.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "Giornale Nord Est",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWxaU0tUeHBDemZJSkxVOTAya2VORzdUakdhNWtmRWhsbU9jT042aVlSRExDejRvM3o5MUJFdWxKVGtwYXlwbUxJckRId1RRNTdMSnltYlFTck9WWWZ5ZHJlM0ZUMUhOa2ozNWdOWlZFcjRDeWdFaUI0SEhTRm05RENEczBjcVp6WFlR?oc=5",
-      "pubblicato_iso": "2026-12-25T13:52:16+00:00"
-    },
-    {
-      "id_fonte": 24,
-      "importante": true,
-      "titolo": "Trattamenti fitosanitari: confermato l'obbligo di digitalizzazione del Qdca",
-      "sintesi": "Confermata la normativa sulla digitalizzazione dei trattamenti fitosanitari e lo stop all'inserimento generalizzato del quaderno di campagna nel fascicolo aziendale.",
-      "categoria": "Fitofarmaci & Difesa",
-      "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
-      "pubblicato_iso": "2026-12-21T13:00:03+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": true,
-      "titolo": "Piano Olivicolo Veneto: dalla Regione 1,05 milioni di euro per la filiera",
-      "sintesi": "La Regione Veneto stanzia un finanziamento straordinario di 1,05 milioni di euro per la tutela, la messa in sicurezza e il rilancio produttivo degli oliveti.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "La Piazza Web",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaVJNT1hpY0VYVmozLU44T1Q5bEVET1dsb2FpclZYUllhSi1LbjZTVlpqVXhMME5UMjlIVmxPRlc3S0pvZkxtYzcxcGxtbzFfSVRLSEFZcGhSRmU3SXdVTnJKeUp4ODJDQkl0cjdoYjVhNEdRQkJMQklBeFFucmtTS0l5Z2I3bXR5SEY5OGlJWHNtQm44YURReG1VNHlNdG9YcUlXMVBFQjZzLVdwSUdtR1VsVVdJN3BqVVVGSkw3T2RmMHVTc3l4Sm1CTGh4QmNNa1d4ellEd0o3QXF6TWJtd3JRWFVacnpuV2hzQk1R?oc=5",
-      "pubblicato_iso": "2026-12-18T08:00:00+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-29T11:14:39.599545+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
 }

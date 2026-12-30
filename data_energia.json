@@ -1,46 +1,106 @@
 {
-  "aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "aggiornato_roma": "29/12/2026 12:14",
+  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
+  "aggiornato_roma": "30/12/2026 08:25",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Il mercato dell'energia registra un aumento del prezzo del gas sopra i 66 €/MWh e un lieve rialzo dei valori PUN e PSV, mentre famiglie e imprese guardano all'entrata in vigore del tetto al prezzo del gas da gennaio. 2. Sul fronte della sostenibilità industriale e incentivi, il MIMIT e il GSE definiscono le procedure operative per Transizione 5.0 e Iperammortamento 2026-2028, con la Lombardia a fare da traino nazionale. 3. Proseguono gli investimenti nelle energie rinnovabili aziendali e nella filiera solare, come evidenziato dai progetti NZIA di FuturaSun e dal piano di efficientamento di Conserve Italia.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Bollette 2026: l'analisi dell'anno e cosa cambia nel 2027",
-      "sintesi": "Il bilancio dei costi energetici sostenuti dalle famiglie nel 2026 evidenzia forti oscillazioni mensili, ponendo le basi per i cambi regolatori al via dal prossimo anno.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Chi aveva la bolletta indicizzata nel 2026 ha pagato fino a 780 euro in più: cosa scegliere ora che il gas scende - Businessonline.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Businessonline.it",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVW5oM2k2S192dC1NU3VyOGVNdHhSdlhJcjRhY2pnSE5uRGl6MGIxX3lyUDJ1bzZoUmltYWxRUndPRGxNb3A5OVRwUTBBYXQ3VnNoNGx2WXJRaVh2Q0VvTzlISXVUR2NybFFvY3FuUURGRG1EMm5QZk5ETkE0SmF5TDB2R0drOHFXME5pTXdaYnJvOV9jbVh1X1ZGazR5OHMyaGtZVjlvSG4yckZ4RUlXMFZnRXd2YVpZNXdMdGsyRF8weHlQWHpJdlBrQ1JleW10ZWVPTHhKV3pwYnZvWHRFYU81ZnlqWTBYUDFB?oc=5",
+      "pubblicato_iso": "2026-12-30T06:14:00+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Pnrr, incassati tutti i soldi: centrati 572 obiettivi - La Verità",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "La Verità",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BdWRGbDAzMzFwbHlueklGd0x3R3FPbEN5SDM5UWlsMkQ5M1VGYnpzU3QzeElTREQ2Qk01X1pGOE01ajQxc0dCU2JOVUNjNXc1Slc3SXdzamFSem5hb0VKS0xhQU5Sd1B6aVBKQg?oc=5",
+      "pubblicato_iso": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Bollette luce, da gennaio arriva il tetto al gas: chi risparmia davvero e di quanto - Potenza News ®",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Potenza News ®",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclQ0eUtHZl9GTmdjc214dVRtQTdORkNmQlpFQTRSSlZVSzc1ZDNGaU8yLVMtRzdxN1dQY2lSWFd5QnpDUXhIeW0za2hkNG0zeHJoY01aeXVSQ0dfYjRobFExNlUwQ0J1bzBRRmVUd2NFWjZRWmhyUENrY29GUm5Lc0s5NndVblVPV0lDbmRyZTRJbmw5enE0ZmYzTnMweEdmc0h4NnpQQ2swcEVHSGRj?oc=5",
+      "pubblicato_iso": "2026-12-29T18:28:02+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Prezzo gas oggi: TTF sotto 65 euro, stop al GNL russo - Rankia IT",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Rankia IT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvczg5enh2TWNXSlJNMmJWS2l0dE8wNlFtYnhKQ2xyVmozT1Y2SzI5QVRTZWxDQW05dktoZ3J3NmtOcVJha3NvWE9DZWpyZ040dVlkcA?oc=5",
+      "pubblicato_iso": "2026-12-29T17:33:56+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Arera pubblica regole operative del Tope \"italico\" - pv magazine Italia",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "pv magazine Italia",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUZvSXlucWdPRHNZZDVWTmMzcVZNQ3RMV2tKYU1UOUUzUVl2TS1xVTJUOXR4VE9VblAtTmRwNVQ3R3hXQ1JVd081Q0t6NmJXalNoTHdIVWVQN1kxQkRSeEowTGFGU3JTRzM2VGh6UjNLRzN6ZHpRMVZGMllOVW5MNWlIT0N4ZS00LTZEUHhsY1Q?oc=5",
+      "pubblicato_iso": "2026-12-29T12:27:00+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Bollette luce e gas, com'è andato il 2026 mese per mese: quanto ha pagato una famiglia e cosa cambia dal 2027 - Businessonline.it",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Businessonline.it",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbi1takZZY08xcUFocXM1SU1Oc1VOVmhvUGUtM3VuX2U1dEx4cDFKNFhBMHoxWmdabnExRlRScklFSDYzTEVxbmM3X2M3Rnozd1hCWlRDMzc1OUdGUmRYTHN1VUhPZEF4Q3F6X0VKa0Vtd3hGOVpsRk5tYUwyS1RKcmthanVPX2RvYnNaT3BBdXlMd0dMV21YVks5VkYyVnNkbTVwcFcweENKQVZKUF9rSGQ3UlBPSXcweXF4X1JlUnZoekVnY3ZTaXBJS05HRTR4S0VVaXZrZTd1RGhaYTlld3Bld1JPVktG?oc=5",
       "pubblicato_iso": "2026-12-29T09:02:00+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 7,
       "importante": false,
-      "titolo": "Bollette luce: da gennaio in arrivo il tetto al prezzo del gas",
-      "sintesi": "L'introduzione del price cap sul gas punta a limitare l'impatto dei rincari sulle bollette elettriche a partire dal nuovo anno. La misura impatterà principalmente sui contratti a tariffa variabile.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "QuiFinanza",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUVqdGt1NUotWU9vRGFISWRWNjhRczBxSmQ4NW5FM0JnS2hpT3IxLTItOHVaVFViOEdhbV9QcnFGYTctUWN2eVZWX2JBRG44Y0F6dWhwSlZOUG00X2FCMXhRTmQ5UFZOczI1bHJ1cjk0UW9qOEhtaDUzM2xhZFFBT0c5MGhkcW13R1oxLWxTRdIBlAFBVV95cUxOVXJCMWVYb1JDaWhxbnZKYmk1eTdRYUcwNkgzeVByalI1dTZTX3NGbGt3RFc2SzJUSVplNUV5LWJjUkNrQm1uekdFampiRDREclBtMDlBWjVVSGZHdmk4aXZ2LW1TcTJoMGI4UHhMWmlOb1dnUk4waDIydjJPS05SYTBMUS05OHpsTGZmclRYMF9nSHJa?oc=5",
-      "pubblicato_iso": "2026-12-29T06:58:21+00:00"
+      "titolo": "Bollette gas di gennaio, il prezzo fisso ti ripara solo fino a scadenza - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pY2JQVUVGMWxjRXR6bGM4STlyVWY4QldfcGNyY3p5TGxfelJrOFZXMkM2SGFYUEdsenc0VW53UWpDM3M4MktrUmJvQUMxc2M4QXdkVkd1Tm1tREdyOThUTy1jbDEwSWtMWnJndUtKcTdRRGZNRENhMDJ1RWxpZw?oc=5",
+      "pubblicato_iso": "2026-12-29T07:32:00+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 8,
       "importante": false,
-      "titolo": "Prezzo del gas in corsa sopra i 66 euro al megawattora",
-      "sintesi": "Prosegue il trend rialzista sul mercato TTF, dove le quotazioni del gas confermano il superamento della soglia dei 66 €/MWh a causa delle tensioni geopolitiche ed energetiche internazionali.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora - ANSA",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "ANSA",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWnFVY01MMWwwci02Q09ZOW1RLW9qX0t1TGJkOU5DS3dwa0VpQzJ5OEdzTHdURXFBdjNyZ0R2VnowQWJELW1XQ21rV0Q5c3FSNmhSNC11UWNXbUQ5WkRVa2d6UGxkZVdtNmhiNlJzbUpHTFBvZ096dUY5Y1VhYWFpSDNsUzBNRTU2ZE0zLW5sTmExZnlJMmd5Q3M3ZnltSEVaak1TN0ZkV3JyQlhOeXVPTWd4R1dsbGVDZlVuQURCYzdjN2xGTk1iVkRRUnY5bGF4WHNIQ000MW9qazJ1MDQ4MW1QMkpsZHVoTVp2QTdBc9IB9AFBVV95cUxPYTZKeEI1QVRQNGd6Mkh3NWt1WS1aTE9QaDVNb1Fqc3dpdlVNWTFKZlZyQmIya2NiX1czS2ZBVnZ6aGJPSF9DUEU1bGdqNzZxeUtUMTRSN0tvSWROaG9hVjIydWN2aHFIU2tPZkV1bnFXTWVUYS0xNkFqMWVaX0R4TXRwSE1wRTVRVkFWQVJlQTNmRzFIMFRUWDVxbnFGMW5nZEk4cG9IWU1XaHZYaW11WDdjMkw0Y2F4eEpvRFdYZnpZRWcyLXlsS0R1bnFKZEtQcXprZUp5RFJjbklhYkl1Umx4VlZwRnd6SmJCQW4tUFFxcFdB?oc=5",
       "pubblicato_iso": "2026-12-28T18:22:00+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 9,
       "importante": false,
-      "titolo": "Rincari energetici: in Veneto il 94% delle utenze preferisce il prezzo fisso",
-      "sintesi": "Di fronte alla volatilità dei mercati, la quasi totalità dei consumatori veneti sceglie contratti a tariffa bloccata per proteggersi da impennate delle bollette.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora - Alto Adige",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Alto Adige",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2d3N2hiZlV6X2cyZll4Q2lFZS1kNkVESW1wR25icE5xUmlHcWc0RVNqQkJQM0JJVWxvb3FQYk9oal9rbTNZRHEwOGNtX05EOWZYTnlmQXlUSTVJRWs3ZlljNk9sdENCVlN3UFJadmtIRFJQdDktRV9GLU12NzhmWklleWRPZ0g5aFNzZDRldW1HOWlVbDRfc0R3YnhvM204M0hBTXctR1RiZ2s5Nzdr?oc=5",
+      "pubblicato_iso": "2026-12-28T18:22:00+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Rincari energia, in Veneto il 94% sceglie il prezzo fisso - Verona Economia",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Verona Economia",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlBVZHg1ZTN2ZndsaFNVdTB6SmJvV0lCMEtSakZTU2FVN2ZocXowZnVNTk5QQWFxSUpTa3dyd3V3YTUyZlg2S001UEZkRUxWMmlJYXprTHpqUkh2alFndU9UY2hrdzRpSGExZzFHQ1NpNHpFRTdHbTBrOWI0QWhScEJNbEdicEVMek5rRXVMaE9nMFVmQkxLcUhILU9xeF9nUXE1SDVTYTd0WkExelpRNTIwcWFHeG0xdFJtZ1lEWmNCd3hPcTVRemdR?oc=5",
       "pubblicato_iso": "2026-12-28T18:02:38+00:00"
@@ -48,87 +108,27 @@
     {
       "id_fonte": 11,
       "importante": false,
-      "titolo": "PUN e PSV: lieve rialzo per luce e gas al 28 dicembre",
-      "sintesi": "I punti di inserimento dell'energia elettrica (PUN) e del gas (PSV) evidenziano leggeri incrementi nelle quotazioni giornaliere, riflettendo le pressioni di fine anno sui mercati all'ingrosso.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Abbassalebollette.it",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaV9OYXRKUzlKLTlzTDJ2NHRsLWRDdFkzdm14LVJRSFktWlFjU181UFdQb2R2dlhrWlB1a3c3ZERSYjA0RENKSW1IYmZtNUNKa1o0XzR4aHp1TlpBQ0NjYVZzb3NjVFVnUG1hYnNqMVVFQmFQU3N1S0xoWEtCNGhXVHNKTEY1MXltc0VXbVVJUmItTy13UzZKXzZQU0NIUWxqMW1SazlnTTdZQWtxZkdQYTNB?oc=5",
-      "pubblicato_iso": "2026-12-28T11:15:44+00:00"
+      "titolo": "Il prezzo del gas sale dopo l’attacco a Cuba, quanto ci costa in bolletta in Italia - QuiFinanza",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "QuiFinanza",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODVYeUlhN2NqR3IxbUVHNVNYYnpUUklGQnhfUTh0NTNIN0hRektpcDdRNnQ5dWlLalByLVdyMHJTbjlTUjlmN3hoMVpaaS04NnBjZlh1R3BDS1JZQ195ektPUkdvaEhZWnBUSV9GMm1pbU00U21UNDBheHEwZ0piWmNIX1BBZDQyckdfNmpuXy1TWHpsVV9ZdmtQTW9RdTDSAaQBQVVfeXFMTnY4VnY0OGNXV1c1TEI1Z3BveDRtejVPZkNyTDUzUExDZElaekNXY1NvTVZRc2xsd3NaWHBQT2hqZ2paOHFQelFRTDc2M2lxS3RmemJ0ZWFscXhpN25hWXFJZnJrd2tsQWJHcmdGa3NJNXZJUlJtZWw2VkFDdmZzUnVyRDgtUFV0ZkhDaEtsSUlua0NpRlVkc0tVLWNhNnI3NFQ5OWE?oc=5",
+      "pubblicato_iso": "2026-12-28T14:28:28+00:00"
     },
     {
-      "id_fonte": 13,
+      "id_fonte": 12,
       "importante": false,
-      "titolo": "Transizione 5.0: MIMIT pubblica la circolare sull'Iperammortamento",
-      "sintesi": "Il Ministero delle Imprese e del Made in Italy ha fornito i chiarimenti attuativi per la fruizione delle aliquote agevolate e dell'Iperammortamento legati agli investimenti in efficienza energetica.",
-      "categoria": "Incentivi & CER",
-      "fonte": "pv magazine Italia",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllRVU5hRlBzTzloTldYN0JmRFJ0WmR2ei1SaVMxTVdzcDBLUkdPZ0ZuSHNyUk9ka1hGaWtmakpqa2FPVGNmT0VvRktTYmUtTUs2WFpEWWcyYXhTWlBuVTJkZ2s1bHJwQ29jLTN2NE9HLTZWSE9GQjZuX21ZX3NnQlQ2LUZPbDJJMzJkd21OeHpoZFpyQlVuTnBka1pxZGV2eVE?oc=5",
-      "pubblicato_iso": "2026-12-28T07:37:00+00:00"
-    },
-    {
-      "id_fonte": 14,
-      "importante": false,
-      "titolo": "Transizione 5.0: la Lombardia guida l'Italia con il 27% delle domande",
-      "sintesi": "I primi dati territoriali sul Piano Transizione 5.0 vedono la Lombardia concentrare oltre un quarto dei progetti complessivi presentati dalle imprese per la decarbonizzazione dei processi.",
-      "categoria": "Incentivi & CER",
-      "fonte": "QuiBrescia",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjNKRUF4VkpjMXlxNnFLWkE1eU1ENmlxUGlvdlRRaVpnME1aQmhLZmpVVm5fTTFuRHktakl0SHZqTWJHRjBXa2V2Zi1Uek5SUURQaTZtVHN4eHJ6UmhwOWVnVWxubW1vb0xvOVFZMjQ2NXkycDRscXh1c3pUbDliN3kwXzBrZEZCWmpNaDFnNjN2TjFYUUN4Tk0yV0RGVGEtZVdSNmhvZVRWd1ZpUVQ3S0xJaXR4bkhXOHJkdDBBTzIyY0k?oc=5",
-      "pubblicato_iso": "2026-12-28T06:31:30+00:00"
-    },
-    {
-      "id_fonte": 15,
-      "importante": false,
-      "titolo": "FuturaSun e NZIA: prenotati oltre 20 MW di moduli solari in Italia",
-      "sintesi": "L'azienda affianca gli sviluppatori negli obblighi legati al Net Zero Industry Act, registrando già un volume superiore ai 20 MW per forniture fotovoltaiche certificate.",
-      "categoria": "Fotovoltaico",
-      "fonte": "Infobuildenergia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVHk3QnZzWktYY2pkWV9qTG9YcWE4Wkg5TG00b0Qyak9fYWNNd0MtRVBwQjdjY3VUczVTeWppNlJnQ3hneTFNbHRXeXFmdUt2TWhETFZGRFhFUWVjWjE3OE1wY3NwOVZZdkpvMVgtUEdWeGl1UEtfandOYXJSc1ZPSXdZbWU0Y3BBVlIwNU9NSl9fa0JtZVFFYnlSY2QwTWxiZkVkSXBpOGd4d1U5YmRfYjdBNlhvMk9lQjA1V0tTdk1QaU8yaVB0WER3?oc=5",
-      "pubblicato_iso": "2026-12-28T01:38:48+00:00"
-    },
-    {
-      "id_fonte": 16,
-      "importante": false,
-      "titolo": "Conserve Italia investe 87 milioni in sostenibilità e rinnovabili",
-      "sintesi": "Il gruppo agroalimentare destina quasi la metà delle risorse (45%) alla transizione energetica, integrando impianti fotovoltaici e soluzioni ad alta efficienza per i processi produttivi.",
-      "categoria": "Agrivoltaico",
-      "fonte": "OmniTrattore.it",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkJ0S0ZtVzNwMWJLamdRTFN3S2xTWml1NUhwWmFxM2tOaEJSWVAwQTJzWlZLN0syMFpOYUhqRUNNaW5lclUzcjhlNGNVeGVZU2ZNU3Z4d1M3MUU1Y2V0b1EtRVFhcVBuam9WaWN2WU5qMWZReEtSaUJnQ0E3SGdGMGlzUEJXb2duMTFPb291eWVuZw?oc=5",
-      "pubblicato_iso": "2026-12-27T14:54:00+00:00"
-    },
-    {
-      "id_fonte": 21,
-      "importante": false,
-      "titolo": "Iperammortamento 2026-2028: al via le 5 comunicazioni per le procedure GSE",
-      "sintesi": "Definito l'iter con il Gestore dei Servizi Energetici che richiede l'invio di 5 comunicazioni obbligatorie per accedere al beneficio dell'Iperammortamento sugli investimenti green.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05SGlaM0dQOXdUZjlIWW10bzI1RWY5Vk5RNi1iakNGRURtZlB5Nk5neEVzQzg1ekJyblM1UTdlNHZwM2RRbG5rWFpsNTd4WTlVV0hPU1JmcG4zNEVNRi13LS1YeklRRTlyWUtJSG5pOA?oc=5",
-      "pubblicato_iso": "2026-12-26T08:00:00+00:00"
-    },
-    {
-      "id_fonte": 22,
-      "importante": false,
-      "titolo": "Bandi Efficientamento Energetico Aziende 2027: regole di cumulabilità",
-      "sintesi": "Pubblicate le linee guida sulle sovrapposizioni agevolative per i progetti di efficientamento industriale in vista dei nuovi bandi in partenza dal 2027.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83S05MdmlpY0piN0tIdVFFdGN6Q18xRG5hU0VUZzZOM2hPOEVvWFpRdl9oUUNFN1hsc3hrWnp4UlB5TC1xaURabnNsRGdBYnZlQVdLQVRNdjFTMVRNVUs0UjV0cEJ5WmYwOWFib0JaSlF0ckZ3VWhoRExRUU8?oc=5",
-      "pubblicato_iso": "2026-12-26T08:00:00+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": true,
-      "titolo": "Decreto Bollette bis è legge: da gennaio scatta il tetto al gas per l'elettricità",
-      "sintesi": "Con la conversione in legge del provvedimento viene confermato il meccanismo di calmiere sul prezzo del gas destinato alla produzione elettrica, operativo a partire da gennaio.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ADI - Agenzia delle Infrastrutture -",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVE2LWF4MFdyRE53cDNlVXcxeDRYSFAtdUN4MnVYeV8ydXFrbHZWUzMwMnU4c0x0RXYtdU53azlDNDRYY1R4a2oyVWQydW1aUEZjcGJQQkdZRTdSSXlac0wwWXFSOFZRUU5tdDZUcXBWRnE3aHJwdGtYYTBVSHMxNUZSNWNSdXJodURaOHA0QVZYMmc0bXZLN2xmanhRa0doUWQxdDRHVnRwXzc5UlNQTEZR?oc=5",
-      "pubblicato_iso": "2026-12-24T11:00:00+00:00"
+      "titolo": "Luce e gas, per le bollette nel 2027 spenderemo circa 3.000 euro - Quotidiano Nazionale",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Quotidiano Nazionale",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW1lU2U0UUIxOUQzSXI4UC1ZSFVPOTVPNUFWT2xPZWJEUnRXMzN2RVRodWFvbXVpV2t3dzd3OS0wMGxyai0zaHhRZTVidGlLY0U1WVVmMTQtUTVoZmlIQ3JJSjZoYjAyanRlY1lCRnFab0ZDX1lmRlY2bWZuWFRSbTZicU40UFlLVDA4S3cwbTVLU2IzRzJyeFdXY0MyZUdoalpjYnNCZXRndmc?oc=5",
+      "pubblicato_iso": "2026-12-28T14:28:28+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-29T11:14:39.599545+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
 }
