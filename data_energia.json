@@ -1,12 +1,112 @@
 {
-  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
-  "aggiornato_roma": "30/12/2026 08:25",
+  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
+  "aggiornato_roma": "30/12/2026 16:36",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "solo_rss": true,
   "quadro_giornata": "1. Il mercato dell'energia registra un aumento del prezzo del gas sopra i 66 €/MWh e un lieve rialzo dei valori PUN e PSV, mentre famiglie e imprese guardano all'entrata in vigore del tetto al prezzo del gas da gennaio. 2. Sul fronte della sostenibilità industriale e incentivi, il MIMIT e il GSE definiscono le procedure operative per Transizione 5.0 e Iperammortamento 2026-2028, con la Lombardia a fare da traino nazionale. 3. Proseguono gli investimenti nelle energie rinnovabili aziendali e nella filiera solare, come evidenziato dai progetti NZIA di FuturaSun e dal piano di efficientamento di Conserve Italia.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Transizione 5.0, gli investimenti prenotati valgono quasi 12 miliardi - QualEnergia.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "QualEnergia.it",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzhHRENCUlBnRU5LNm93WVR2QTVLT00tWXV2bU1ibHNkV3lLVlVGUXk5WWl4ZTk1NFIta09IYzR0bUNEUnF0X0haNlZORS1mOXhuODhEWWNLdmF1UlQ2MGw4YXNVOHlBdVBjOVp1WnZFTGNFcUp0NmpEQU9Rd3JXNEFudEdQSUx4NG9oTlBDaFZJQVdSMXRXUjB2elBReUhMczZKenJIRzZUdVFIQmc?oc=5",
+      "pubblicato_iso": "2026-12-30T15:01:53+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "MINISTERO IMPRESE E MADE IN ITALY : «TRANSIZIONE 5.0: OLTRE 28MILA IMPRESE HANNO PRENOTATO INVESTIMENTI PER QUASI 12 MILIARDI - www.agenziagiornalisticaopinione.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "www.agenziagiornalisticaopinione.it",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPck9OMGtQUExJY2ZReDNDRXdtRmxSbm5DVXpGZG41c1luNmYweEhJRXdkSEcyRFhtblRfNmNmY3JQQUNNbVhEd1Q3QnVENGk2T01JOXJBcGhkUVNMODQ3MWZVbVVWUTBuTktPR2RSS3ZMa0dtSjQ4Q1c2NVlOLUFabHFWT2x0WGR3U3NfeXhjMVIyU1lWYXFVeWJmLXZXX3VjeC02YlNkY1RhN082NDc3MFJuQjNWclpjTDJHVEJUcjRGcXRLWGoxdlhxalo2c3FfSVktZG5WSXZtTDFPcDVuTmV3UjJSQ1NfWlJkUmVTdWREa19qRWlyaS13UGVrSmJkWnlXOEJtNzk?oc=5",
+      "pubblicato_iso": "2026-12-30T15:00:31+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Bollette, perché nel 2027 bloccare il prezzo non basterà - Startmag",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Startmag",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR0pmVzgyY0ZtVDNMQmdmTklwMTdGYUZFRC1NYnlEc3gzUzNONUxKSVQ3RWQ1UTJJM1BRTDhUanQ0QklEdFZfeElyVlg4UmxVVVBLTmZiZjQzRm5qdlpBYjJCSlBYMU9vZHlkaEt0aHZYdFZ3czJIQW9RTmZPZUNTZjFRZmVFMWZYenB2VzlDUkRoVFk?oc=5",
+      "pubblicato_iso": "2026-12-30T13:45:00+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "IL SOLE 24 ORE * ITALIA: «TRANSIZIONE 5.0, CORSA AGLI INVESTIMENTI: PRENOTATI QUASI 12 MILIARDI DA 28MILA IMPRESE - agenzia giornalistica opinione",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "agenzia giornalistica opinione",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS2Z1WVN3M0h6dXFGOEdiTW9nRmZqWXY5QjRtZEgzcDlFY1gyaHRkVnpiRWxyR0xwbmh0YzNvVExxRUE2cFVCVmxqSEVoQkEzZVd3cHg4NFJ3Z0JJeS0zRHlhbU9TeWVnSHhxMGZieFNiWG9DOXhjZEJZbXA3aUxiWTU1MmJWMjhyWVphQ1RpRGUzTjFlMUgwLS1fZUZuMzYtX2oxVVlOYmp6OVo3YmNpRmt6VlhHRVlhNjNjeURnUVV4aUlnSEtNZmFjTXk0d2REQlpzVWRHY2w3Z09td1k2MXBPUWpIZzJ4NmFaR3BabnlKaS05S1E?oc=5",
+      "pubblicato_iso": "2026-12-30T13:40:17+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Bollette 2027, per Facile.it tra fisso e variabile ballano 45 euro - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80R3NDSnBoQXp0VkdFbFVVeXduaWxZcXZlLUhaSmpGSkg3RmdFNnB4ZEFCa29YY2VNdEhFM1J1SUk1czZVenJWUmRHblRZTGl4ZU53Rk4xTXdibFFaTEMySnZSODZadkwxQ09DSHJlcUNOSGw1cW1B?oc=5",
+      "pubblicato_iso": "2026-12-30T13:15:00+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Misure per le imprese in Manovra 2027: ritenuta B2B e ZES - PMI.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "PMI.it",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSW1YMVVWSnprQ0QxamVXckx5QTdXR0JDTENuZm1lMWl0aVMxc3lQcEc4bkJZSk45aEtJZ0NmNVkwZnFIdVJsendrSlZvUkEwY1Z2T0dTTUpKVm44NFBTTUE3c1c3eE1scWhWZTBJNWhGejVJLTJsMzVJNWpQR1dkc2loX2s0Y0kw?oc=5",
+      "pubblicato_iso": "2026-12-30T12:52:27+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Transizione 5.0, Mimit: prenotati quasi 12 mld da oltre 28mila imprese - Eventi e News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Eventi e News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkJ5cHp4RVV5bmxwNkpLVU5wdnNaUHF1b21feUFBMkFMQ2VQLWtTQXBQRlUwSUt4QXJVczhRekxFSU1oemxGbnVmWVhFZmF1Mjd4V1VIWG1jX2hnOHdVeUd3RWwyWDZPYlQtbUtNd0xmMEpUQzVYV21MMmloTnl4ZnVuc1RwRGFsVWtuUW5TS1RXalJDWlE?oc=5",
+      "pubblicato_iso": "2026-12-30T11:50:00+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Transizione 5.0, Urso: un volano per l'innovazione. Prenotati quasi 12 miliardi di investimenti da oltre 28mila imprese - https://www.primanotizia24.it/",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "https://www.primanotizia24.it/",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRmc4VXRXSkJMRHRKX29QOXFRMFNXemozTFJ5RU1fXzJ6V0g4cmE3MFJDU2JKY2ZyMTJ2RW9mM0NQaGtVNWZDZ0ltVEowUFpwRkMtOHp3ZTlybzFneVByX3Y2Q1lJUTJGeGNkT1I2VWVpR3pPc1Z0dDd6UzUyRjhnU2lNMnc2VmNEWERjUlZteDA1blRfQktWUHJ3WjF3S0tPZUJfeU5BZ0JaQ0pxN1dWNEdPQ2dsQUtPMEpweGI1bERFZVVjRTZwOWw4d201eEZidktaVThoOFlLbjVmTlh6UFZXZ3JTOU5nRTlVYnJMR25KVnY4c0E?oc=5",
+      "pubblicato_iso": "2026-12-30T11:33:13+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Prezzi del gas in Italia, l’indice IGI risale a 63,76 euro/MWh: cosa segnala - SoldiOnline.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "SoldiOnline.it",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnlHZExqYU91S2g2di14bTJJcHBmVjZaLVZTOExVYVg5RWJJRFFHOWl6Y2htS05HcVlqc2NIT0VEdGRCUTVvV1VvRGVXMkwyeDdhXy13ZENRMjdtYVM2WThDeWZKTEpEQzdKdjVXNDNhZXpjRFZoYXQyOWQzbHpRUy1IZmg5VnJja2RKNk9FLW1UX3VqR2hGbl9UTXR4Njd1dTBnanUweWRBX3J5WDktc1hOUml2aDVOd0xsSmFjR1BrQQ?oc=5",
+      "pubblicato_iso": "2026-12-30T08:48:13+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Il prezzo del gas viaggia in calo a 63 euro al megawattora - Alto Adige",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Alto Adige",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3hsM2ROb3hEdEY1VEhtY2VCT3o0WkhfbFF4YWRZaEFmeFVLWGZHUnBVRV9ydkIxSHBmemJNajNreExHRWJkdmxnTUktZmpNVVpldzFURVEzM19DS1JzX01yZ3hGLVFFWEpMQWs2Q29zalpiVDVRRTlGZmkzLU40SGJCMEtyZV9kVWlEc2l5OE0yMFVCNWZqSkhWQTlHRzZwWl9JMEl6STQ?oc=5",
+      "pubblicato_iso": "2026-12-30T07:12:00+00:00"
+    },
+    {
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Chi aveva la bolletta indicizzata nel 2026 ha pagato fino a 780 euro in più: cosa scegliere ora che il gas scende - Businessonline.it",
       "sintesi": "",
@@ -16,119 +116,19 @@
       "pubblicato_iso": "2026-12-30T06:14:00+00:00"
     },
     {
-      "id_fonte": 2,
-      "importante": false,
-      "titolo": "Pnrr, incassati tutti i soldi: centrati 572 obiettivi - La Verità",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "La Verità",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BdWRGbDAzMzFwbHlueklGd0x3R3FPbEN5SDM5UWlsMkQ5M1VGYnpzU3QzeElTREQ2Qk01X1pGOE01ajQxc0dCU2JOVUNjNXc1Slc3SXdzamFSem5hb0VKS0xhQU5Sd1B6aVBKQg?oc=5",
-      "pubblicato_iso": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "id_fonte": 3,
-      "importante": false,
-      "titolo": "Bollette luce, da gennaio arriva il tetto al gas: chi risparmia davvero e di quanto - Potenza News ®",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Potenza News ®",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclQ0eUtHZl9GTmdjc214dVRtQTdORkNmQlpFQTRSSlZVSzc1ZDNGaU8yLVMtRzdxN1dQY2lSWFd5QnpDUXhIeW0za2hkNG0zeHJoY01aeXVSQ0dfYjRobFExNlUwQ0J1bzBRRmVUd2NFWjZRWmhyUENrY29GUm5Lc0s5NndVblVPV0lDbmRyZTRJbmw5enE0ZmYzTnMweEdmc0h4NnpQQ2swcEVHSGRj?oc=5",
-      "pubblicato_iso": "2026-12-29T18:28:02+00:00"
-    },
-    {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "Prezzo gas oggi: TTF sotto 65 euro, stop al GNL russo - Rankia IT",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Rankia IT",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvczg5enh2TWNXSlJNMmJWS2l0dE8wNlFtYnhKQ2xyVmozT1Y2SzI5QVRTZWxDQW05dktoZ3J3NmtOcVJha3NvWE9DZWpyZ040dVlkcA?oc=5",
-      "pubblicato_iso": "2026-12-29T17:33:56+00:00"
-    },
-    {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Arera pubblica regole operative del Tope \"italico\" - pv magazine Italia",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "pv magazine Italia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUZvSXlucWdPRHNZZDVWTmMzcVZNQ3RMV2tKYU1UOUUzUVl2TS1xVTJUOXR4VE9VblAtTmRwNVQ3R3hXQ1JVd081Q0t6NmJXalNoTHdIVWVQN1kxQkRSeEowTGFGU3JTRzM2VGh6UjNLRzN6ZHpRMVZGMllOVW5MNWlIT0N4ZS00LTZEUHhsY1Q?oc=5",
-      "pubblicato_iso": "2026-12-29T12:27:00+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Bollette luce e gas, com'è andato il 2026 mese per mese: quanto ha pagato una famiglia e cosa cambia dal 2027 - Businessonline.it",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Businessonline.it",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbi1takZZY08xcUFocXM1SU1Oc1VOVmhvUGUtM3VuX2U1dEx4cDFKNFhBMHoxWmdabnExRlRScklFSDYzTEVxbmM3X2M3Rnozd1hCWlRDMzc1OUdGUmRYTHN1VUhPZEF4Q3F6X0VKa0Vtd3hGOVpsRk5tYUwyS1RKcmthanVPX2RvYnNaT3BBdXlMd0dMV21YVks5VkYyVnNkbTVwcFcweENKQVZKUF9rSGQ3UlBPSXcweXF4X1JlUnZoekVnY3ZTaXBJS05HRTR4S0VVaXZrZTd1RGhaYTlld3Bld1JPVktG?oc=5",
-      "pubblicato_iso": "2026-12-29T09:02:00+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Bollette gas di gennaio, il prezzo fisso ti ripara solo fino a scadenza - Il Politico Web",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Il Politico Web",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pY2JQVUVGMWxjRXR6bGM4STlyVWY4QldfcGNyY3p5TGxfelJrOFZXMkM2SGFYUEdsenc0VW53UWpDM3M4MktrUmJvQUMxc2M4QXdkVkd1Tm1tREdyOThUTy1jbDEwSWtMWnJndUtKcTdRRGZNRENhMDJ1RWxpZw?oc=5",
-      "pubblicato_iso": "2026-12-29T07:32:00+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora - ANSA",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWnFVY01MMWwwci02Q09ZOW1RLW9qX0t1TGJkOU5DS3dwa0VpQzJ5OEdzTHdURXFBdjNyZ0R2VnowQWJELW1XQ21rV0Q5c3FSNmhSNC11UWNXbUQ5WkRVa2d6UGxkZVdtNmhiNlJzbUpHTFBvZ096dUY5Y1VhYWFpSDNsUzBNRTU2ZE0zLW5sTmExZnlJMmd5Q3M3ZnltSEVaak1TN0ZkV3JyQlhOeXVPTWd4R1dsbGVDZlVuQURCYzdjN2xGTk1iVkRRUnY5bGF4WHNIQ000MW9qazJ1MDQ4MW1QMkpsZHVoTVp2QTdBc9IB9AFBVV95cUxPYTZKeEI1QVRQNGd6Mkh3NWt1WS1aTE9QaDVNb1Fqc3dpdlVNWTFKZlZyQmIya2NiX1czS2ZBVnZ6aGJPSF9DUEU1bGdqNzZxeUtUMTRSN0tvSWROaG9hVjIydWN2aHFIU2tPZkV1bnFXTWVUYS0xNkFqMWVaX0R4TXRwSE1wRTVRVkFWQVJlQTNmRzFIMFRUWDVxbnFGMW5nZEk4cG9IWU1XaHZYaW11WDdjMkw0Y2F4eEpvRFdYZnpZRWcyLXlsS0R1bnFKZEtQcXprZUp5RFJjbklhYkl1Umx4VlZwRnd6SmJCQW4tUFFxcFdB?oc=5",
-      "pubblicato_iso": "2026-12-28T18:22:00+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "Il prezzo del gas conferma corsa sopra i 66 euro al megawattora - Alto Adige",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Alto Adige",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2d3N2hiZlV6X2cyZll4Q2lFZS1kNkVESW1wR25icE5xUmlHcWc0RVNqQkJQM0JJVWxvb3FQYk9oal9rbTNZRHEwOGNtX05EOWZYTnlmQXlUSTVJRWs3ZlljNk9sdENCVlN3UFJadmtIRFJQdDktRV9GLU12NzhmWklleWRPZ0g5aFNzZDRldW1HOWlVbDRfc0R3YnhvM204M0hBTXctR1RiZ2s5Nzdr?oc=5",
-      "pubblicato_iso": "2026-12-28T18:22:00+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Rincari energia, in Veneto il 94% sceglie il prezzo fisso - Verona Economia",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Verona Economia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlBVZHg1ZTN2ZndsaFNVdTB6SmJvV0lCMEtSakZTU2FVN2ZocXowZnVNTk5QQWFxSUpTa3dyd3V3YTUyZlg2S001UEZkRUxWMmlJYXprTHpqUkh2alFndU9UY2hrdzRpSGExZzFHQ1NpNHpFRTdHbTBrOWI0QWhScEJNbEdicEVMek5rRXVMaE9nMFVmQkxLcUhILU9xeF9nUXE1SDVTYTd0WkExelpRNTIwcWFHeG0xdFJtZ1lEWmNCd3hPcTVRemdR?oc=5",
-      "pubblicato_iso": "2026-12-28T18:02:38+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Il prezzo del gas sale dopo l’attacco a Cuba, quanto ci costa in bolletta in Italia - QuiFinanza",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "QuiFinanza",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODVYeUlhN2NqR3IxbUVHNVNYYnpUUklGQnhfUTh0NTNIN0hRektpcDdRNnQ5dWlLalByLVdyMHJTbjlTUjlmN3hoMVpaaS04NnBjZlh1R3BDS1JZQ195ektPUkdvaEhZWnBUSV9GMm1pbU00U21UNDBheHEwZ0piWmNIX1BBZDQyckdfNmpuXy1TWHpsVV9ZdmtQTW9RdTDSAaQBQVVfeXFMTnY4VnY0OGNXV1c1TEI1Z3BveDRtejVPZkNyTDUzUExDZElaekNXY1NvTVZRc2xsd3NaWHBQT2hqZ2paOHFQelFRTDc2M2lxS3RmemJ0ZWFscXhpN25hWXFJZnJrd2tsQWJHcmdGa3NJNXZJUlJtZWw2VkFDdmZzUnVyRDgtUFV0ZkhDaEtsSUlua0NpRlVkc0tVLWNhNnI3NFQ5OWE?oc=5",
-      "pubblicato_iso": "2026-12-28T14:28:28+00:00"
-    },
-    {
       "id_fonte": 12,
       "importante": false,
-      "titolo": "Luce e gas, per le bollette nel 2027 spenderemo circa 3.000 euro - Quotidiano Nazionale",
+      "titolo": "Comunità energetiche in provincia di Como: HServizi gestirà la CER EPC nel 2027 - NEWS110",
       "sintesi": "",
       "categoria": null,
-      "fonte": "Quotidiano Nazionale",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW1lU2U0UUIxOUQzSXI4UC1ZSFVPOTVPNUFWT2xPZWJEUnRXMzN2RVRodWFvbXVpV2t3dzd3OS0wMGxyai0zaHhRZTVidGlLY0U1WVVmMTQtUTVoZmlIQ3JJSjZoYjAyanRlY1lCRnFab0ZDX1lmRlY2bWZuWFRSbTZicU40UFlLVDA4S3cwbTVLU2IzRzJyeFdXY0MyZUdoalpjYnNCZXRndmc?oc=5",
-      "pubblicato_iso": "2026-12-28T14:28:28+00:00"
+      "fonte": "NEWS110",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkZsVTFwWG5BSU1hVkFvZjZXcUZUQjhocXVkSUhzamlfWXNyOWtoWTI3LWNMRy1LdEpFNXBDMk9hMGN6MkdPc3hZQTNrN0xtVDlBcU1rVWVHWW1xMjFLZ2FMTmZ3X19XbW1odFctd2huT0VsLVVYQkowNDhYeFNDQXJnVEtFeGRoRkJZQW12dzJ0RTg2VVd2UjRIOFcyX2oyXzh2Yw?oc=5",
+      "pubblicato_iso": "2026-12-29T21:44:05+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
 }

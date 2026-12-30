@@ -1,34 +1,74 @@
 {
-  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
-  "aggiornato_roma": "30/12/2026 08:25",
+  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
+  "aggiornato_roma": "30/12/2026 16:36",
   "tema": "Agricoltura & Viticoltura",
-  "solo_rss": true,
-  "quadro_giornata": "1. Eventi ed espansione Agritech: Grande attenzione alla Fiera Agricola Internazionale e a Fieragricola Tech, che evidenziano la crescita del mercato delle tecnologie applicate alla qualità e sostenibilità agricola. 2. Dinamiche nel comparto Vitivinicolo: Focus sulla valorizzazione dei vitigni autoctoni nel Chianti Colli Fiorentini, sulla promozione dei vini PIWI sostenibili e sulle bollicine venete per le festività, a fronte di crescenti tensioni locali sulla gestione del territorio nelle zone del Prosecco. 3. Normative e sostegni alla produzione: Confermate le disposizioni sull'obbligo di digitalizzazione dei trattamenti fitosanitari e attivo il piano regionale del Veneto da 1,05 milioni di euro per il rilancio degli oliveti.",
+  "solo_rss": false,
+  "quadro_giornata": "1. Il meteo in Veneto prevede l'arrivo di perturbazioni e neve a quote basse tra Capodanno e il 3 gennaio, con rischi di gelate notturne. 2. Sul fronte dei fondi e della sostenibilità, la Regione Umbria stanzia 500mila euro per l'innovazione e il risparmio idrico nei vigneti. 3. Si confermano importanti novità normative per la digitalizzazione dei trattamenti fitosanitari e del Qdca.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Vigneti umbri più sostenibili: 500mila euro dalla Regione per tecnologia e risparmio idrico - PerugiaToday",
-      "sintesi": "",
-      "categoria": null,
+      "titolo": "Meteo Veneto: in arrivo tre perturbazioni tra Capodanno e il 3 gennaio",
+      "sintesi": "Il servizio meteorologico segnala l'arrivo di instabilità diffusa con precipitazioni e neve a quote basse in vista dei primi giorni del nuovo anno.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "TrevisoToday",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdDN2a2pFU2o0UWc2MDBZQ2t2aDd5UTNrWlBBT29iSkJfV2RPY1ZOYlVpWGhZY2dwcHpfSWJMS0xTN1BmMDdkb1F4bDVKSHBXYzRfSmZUdW1MZXRZWUlvZmRzQ1BrTVVXU0lXYTZJOHk5aXhfYmE3RlpNa1gxZDVuV0U2aWM2NWdadi1jSGZn?oc=5",
+      "pubblicato_iso": "2026-12-30T12:23:27+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Proiezioni climatiche al 2050 per i vigneti del Prosecco",
+      "sintesi": "Uno studio analizza l'impatto dei cambiamenti climatici futuri sulla denominazione, evidenziando le sfide agronomiche e di adattamento per i prossimi decenni.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "Padova24Ore",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzZMSEZTOHk1ZG1hTEo3ZEZCcUg4aWczRjNBcHEzeEtvTUdxdnUyU3FDZGJrX3BjSDZKT3VyYlVJZ24zczBIUHVRSUZpRU8tdFVuT3c0azRKVURadlpHS3R3WGx1YVRZQ3BTZjBMWVE4LVZ2SzNQeUxRY0pRMjg4Rm5B?oc=5",
+      "pubblicato_iso": "2026-12-29T15:58:55+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Umbria: 500mila euro per la sostenibilità e il risparmio idrico nei vigneti",
+      "sintesi": "La Regione ha stanziato fondi dedicati all'adozione di nuove tecnologie per migliorare la gestione delle risorse idriche e la sostenibilità nella viticoltura locale.",
+      "categoria": "Viticoltura & Vino",
       "fonte": "PerugiaToday",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmJGbHlIS2dPU1ZjRFFpaHozRWJHNTEtQV9GeklocDlBaE5YMWRJcWZ3amRJVUhHSVBrXzRYb28tX0NXSDllUmJZeUkwWm1XR1RRN09tSkJvRlNQbkNBSTEydFhjSkNrWnpjR0x0WnRFX1BJY2NTUHZZX3NEMWY0S25QXzl4TXczYUhGN0hwUUw5QQ?oc=5",
       "pubblicato_iso": "2026-12-29T12:25:44+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 13,
       "importante": false,
-      "titolo": "Fiera Agricola Internazionale: Tessa Gelisio madrina d’eccezione e 37 eventi in programma - Marcadoc",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Marcadoc",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNTVVbnVLN1RGNzdDZWIwV280MW5PeDhOV2tDWm9OVXRjODFma0h2XzZqLUVBSjRsQUpBN0JKaUptWXFWREVQTFBLY251WndUS2FERTlEbFhhTnFfd1czY2o2Q29BY0VRcmdub1dqbjBybjBJYkVQMWFseVpBV3hNSUQtT3RYY3FvUS1rQ3drSHBuQWJuekNkUmYxWm10dHZOSHEyOHEyZk1PcHRUZUZkRmtlbk1EWkdxSWxOOFBB?oc=5",
-      "pubblicato_iso": "2026-12-29T08:26:39+00:00"
+      "titolo": "Chianti Colli Fiorentini punta sul rafforzamento dei vitigni autoctoni",
+      "sintesi": "I produttori del Chianti Colli Fiorentini avvertono la necessità di valorizzare e difendere le varietà locali per consolidare l'identità del territorio.",
+      "categoria": "Viticoltura & Vino",
+      "fonte": "ANSA",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUpIUWVJTG9aNjFsdjY1ZTNKXzZUTzRNWm4wWDRuWS1WSVV1VjRmZGVlTlNLdHZ3MS1LdlRSWl9kaFA2am5VaFBLS1ZQYmxVSEhPNWY5N0xrZXVuTUhKZW5Nemg3cXRBel9RUEp4RWZoYWVBRWVoaWpSRmRBbzZNaW50Z0RUTVhub0JPcTlxTGR4OTBjXzh5Wl9NdmhUNVdxeS1JUU82NlBBQjZpc3F4ZDMyQkhCWVNRT0YzRlpIRTBMZHZFQnFBVnBmb2FlaEhvNVliRlp1cFh6S0RwS0RlNjdldWhoNlhrY2FOT2NOVFZ5YzjSAfgBQVVfeXFMTlh0aDVpOUhqb3p6X2gtSGd5d0dnM2NsRlhiakFqamlfUVp4VmlFMG0teGQ5cldsSHRUR3lmWm9LU19lMnI2bEJzcDUwRFlVTVVDS2pzZkl5WEJtLXBqSkdxMWNVOS0zUjBadGp5Q2w4aVUyR1laVG5ZOVdMRmlEOFhrek9NNmIxWVNvX3JZaklwQzJoZGVlYXg1THQzVXBieTJwTm9wbUVtTF9UNVlPQjJtZU5vbC1ZbDhhNVNJNHY5d0JJOGRvM0JNb1BmRklZMWZuMm4wRzZweXJ0cllidnB0Si05UTR0UlBaNHZiQ2JUNWlJVXRVblY?oc=5",
+      "pubblicato_iso": "2026-12-28T15:39:00+00:00"
+    },
+    {
+      "id_fonte": 18,
+      "importante": true,
+      "titolo": "Fieragricola Tech: cresce la domanda di soluzioni agritech di precisione",
+      "sintesi": "Il mercato delle tecnologie applicate all'agricoltura mostra una forte crescita, guidato dalla necessità di ottimizzare le produzioni e innalzare gli standard qualitativi.",
+      "categoria": "Agritech",
+      "fonte": "TgVerona",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVBeWlTc05BMXRkek02aVc5S2VKdUtiaHluemFEYzNFTGhycHlhQlJZdFdzMzlNYUhvbTQ5UDQ3TWxwRXpLS3Q4UldHcEFtbjNSanRXRHhmMXNBWFJBY2t5aExobnYwQVBpUTNFVGwzLTI1TTRiZVV0dnItOWt6RDNTZ2huNk10RXZ0VWw0RVREWXpmLUJZVjVqMnUzWVkwSXVsQ254QWNpYnlkRE1LZ21tWndZS3NNMHBnbVo2V2ZCVkRHWV9ZSUVucWhiTTh6WElOZ3RDNU81UQ?oc=5",
+      "pubblicato_iso": "2026-12-26T05:30:00+00:00"
+    },
+    {
+      "id_fonte": 32,
+      "importante": true,
+      "titolo": "Trattamenti fitosanitari: confermato l'obbligo di digitalizzazione del Qdca",
+      "sintesi": "Diventa operativo l'obbligo di transizione digitale per la gestione dei trattamenti, introducendo lo stop al conferimento generalizzato nel fascicolo aziendale.",
+      "categoria": "Fitofarmaci & Difesa",
+      "fonte": "AgroNotizie",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSkMyU2lvaVAxMXZmWndPVXd0YjRyeXM4bkpsYWFZQjFsWDZaWGlQRXRIeUhSeXk3WG1zZDg5em5UOTJGOFhsLW1iZjFtZXVTMUYwb0xLNzgydno1NEF2MFJ3X2pqWkJGQW53YTFFczNONk5XcDlTNHAyQlhDT2phMXdDUzNhS1d1b1JPX2hxRFl4U0g1UVNBWlF3bFoydUIzY1VjM1Q1MnJlTzJxZUdtYU5RUV9pR3BRWDBSalNSZ2hqM0Y2SXVocGZHMFNhdDZLQ1pPSjlLMVlnNE9VRlN0aVM5Rmowb3ZpcUZUcmtPcnhOd2Q0WG5kbTV0Ym0zVWRjblVHVFA2ZFZvT0d4bFppeWNuVlo4STNYekZST0hHOTByQnc?oc=5",
+      "pubblicato_iso": "2026-12-21T08:00:00+00:00"
     }
   ],
-  "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
-  "modello_ai": "gemini-3.5-flash",
-  "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
+  "ai_ok": true,
+  "stato_ai": "ok",
+  "modello_ai": "gemini-3.5-flash-lite",
+  "ai_aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
 }

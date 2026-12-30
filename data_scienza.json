@@ -1,12 +1,102 @@
 {
-  "aggiornato_alle": "2026-12-30T07:25:37.165583+00:00",
-  "aggiornato_roma": "30/12/2026 08:25",
+  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
+  "aggiornato_roma": "30/12/2026 16:36",
   "tema": "Scienza & Ricerca",
   "solo_rss": true,
   "quadro_giornata": "1. L'esplorazione spaziale evidenzia importanti progressi con la preparazione della missione Artemis III, il lancio di nuovi satelliti Iride e l'osservazione di particolari strutture cosmiche. 2. In ambito medico si analizzano l'impatto della privazione del sonno sull'apprendimento nei giovani, potenziali trattamenti oncologici e l'andamento dei virus stagionali. 3. Sul fronte tecnologico ed energetico emergono innovazioni come i materiali bioibridi bioluminescenti e l'impiego dell'energia solare per sostenere i grandi osservatori di ricerca.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "L’intelligenza artificiale e il grande imbarazzo della scienza - LO_SPECIALE »",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "LO_SPECIALE »",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQmJnZmxPWS1MRnZ6TzBhdFBzREVQMXFwU240V3VIVWk3cC1lZ1E2NWNHWnR2Nzl6eklNRUVnaXVfakFVNWFuTGctX2xGM2pkTG5xdkdVN05TWW9NT05QNkxYNjRwaUw5YWlyRU9FdXEtT09YcGZ0ejlVOVBPS2dmTzdGU1lXSDBQSGhMY05qVQ?oc=5",
+      "pubblicato_iso": "2026-12-30T15:20:05+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Onde gravitazionali, Gemme è il nuovo direttore dell'osservatorio europeo",
+      "sintesi": "In carica dal primo gennaio 2027, succede a Carpinelli alla guida di Ego",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
+      "pubblicato_iso": "2026-12-30T14:59:31+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Cyber attacco al portale di Nature, siti offline dal 24 dicembre",
+      "sintesi": "Springer Nature: la pubblicazione di nuovi articoli prevista in settimana",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
+      "pubblicato_iso": "2026-12-30T14:05:28+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Cassino, il Liceo Varrone e Telethon per la ricerca scientifica - Leggo Cassino",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Leggo Cassino",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGhzT1BGazhMaTU1UVJjU01qZXRRb0ZCNkJucDFyTjVteTN3ODdGMVZya2ViS3VXTnRjYXlSNG1TNllldHk5Qk14M29DVi1QOVpUUmtvZUdDYV8zY0YyR2czd0xyUlpKSUg1aXo4SmYxbGNtSUlTM1BEQVlERlRqWGJFVVVwT2NGSkEtWG41d09VNWJu?oc=5",
+      "pubblicato_iso": "2026-12-30T13:44:00+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Nella notte artica le microalghe sopravvivono filtrando l’acqua",
+      "sintesi": "In assenza di luce solare sostituiscono il processo di fotosintesi",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
+      "pubblicato_iso": "2026-12-30T11:52:14+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "La scienza nel 2027: le scoperte da tenere d'occhio nel prossimo anno - Le Scienze",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Le Scienze",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSk40U3JtN1Znay1yUGEyblRPdjlQM3ZoTkNxbGxaWGEwWUVpWF9YQl9qeVRFTXZmWTNldGphbzBwcTJiVFRSckJuRWRDNkZ4TnZhZk9CeXQtVE1qWm5LaDVxUTRhR1RKb1ZwT2lpS09OZVhkamM2elItVGl1a3k3UHd4VkVPcHREOWRZR19jczdCdW1vUy01clFXd1hwbDVjTzA2SlN2S2I0X2puWm9PRGFpV2U3WkJwY3NuajlZb2lVNWctMWVEVXlxTW91cWtS?oc=5",
+      "pubblicato_iso": "2026-12-30T11:38:00+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Progetti di ricerca scientifica a beneficio della comunità rendono omaggio a insegnanti e studenti di Ho Chi Minh City. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXMwVDhRcHJhNEx3MDk4WUNCZFlCakJ0RU14UDZOVktyWVR0Qk5TZUt3ZkRFbU92OFVWMFNGangyTmRMOTdYR0ZYcGlpTGQxX0pUWEJ6SE54bks3WnZrWHFPZHgtMTR0bi12YjFLVHFjZF9JSTdvLXdRSTNXd1JMNEFoX0xPNzVVMXVsc0dvUWhLelRnODRTRnIxbzdfRGVwdlhFYXVIc2FaVmJkbkpRRXhoYnFVSTA?oc=5",
+      "pubblicato_iso": "2026-12-30T10:53:58+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Astrofilo scopre tre esopianeti in un mese",
+      "sintesi": "Dai dati del telescopio Tess della Nasa. Il più recente è distante 246 anni luce",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
+      "pubblicato_iso": "2026-12-30T10:37:45+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "L'Accademia vietnamita di scienze e tecnologia promuove la padronanza delle tecnologie strategiche. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmpCRU5NRWtlR2JLc0VrRXJsa015WFlCUWRoZUtTVFlHNVltNUFnQ29FNmpKcnkweGdvOW85QmpROWFnLXA1czFnX3dtLWhqblp0aXRuNmFjSzUtZlFwVWJKallNZl9mQ3hqOFBHN0QzUFdra3RSZXRjRTRSX3VlOEdEZHVicjBHOHJGMmpJWk1WRVdR?oc=5",
+      "pubblicato_iso": "2026-12-30T10:33:32+00:00"
+    },
+    {
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Sla, fermato il circolo vizioso che danneggia i neuroni",
       "sintesi": "Positivi i primi test preclinici",
@@ -16,7 +106,7 @@
       "pubblicato_iso": "2026-12-30T07:04:30+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 11,
       "importante": false,
       "titolo": "Dall'Antartide all'Atlantico, l'acqua usa una scorciatoia segreta",
       "sintesi": "Una frattura sul fondale le permette di sbucare nel mezzo dell'Oceano",
@@ -26,7 +116,7 @@
       "pubblicato_iso": "2026-12-30T07:02:28+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "Scienza, tecnologia e innovazione sono i motori principali del nuovo modello di crescita. - Vietnam.vn",
       "sintesi": "",
@@ -34,101 +124,11 @@
       "fonte": "Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXJyVml4WTZaTFZyV0hCR2pRTmhyU200S1gwcnYyUVdCazhLdHFSajVXaXI5ZGpZUzJVTFpJQnJ6SGpROEFuVzFSZ082NjRMM2lLa09qUjdLUkxTbUJIR05maFhEeFhBZEhHOG82dGRXVWhXNHE4YXdLLWJKd2J1Snp4TExTWGZLajRBc21pUXZKQjFhTGRYR2dDLVVpdGVONHBDaWVSc3FWWnN0amJOaGFSRnI?oc=5",
       "pubblicato_iso": "2026-12-30T06:41:02+00:00"
-    },
-    {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "La privazione di sonno nei giovani altera l'apprendimento",
-      "sintesi": "Cruciale il ruolo del neurotrasmettitore serotonina",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/29/la-privazione-di-sonno-nei-giovani-altera-lapprendimento-_c0717eae-88ab-4986-8076-1729b6dcb909.html",
-      "pubblicato_iso": "2026-12-30T06:35:49+00:00"
-    },
-    {
-      "id_fonte": 5,
-      "importante": false,
-      "titolo": "Così il tumore del seno silenzia il sistema immunitario",
-      "sintesi": "Con una molecola, che potrebbe diventare bersaglio per futureb terapie",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
-      "pubblicato_iso": "2026-12-30T06:35:38+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Il 2027 salutato dalle stelle cadenti, regala un'eclissi di Sole",
-      "sintesi": "Il 2 agosto, visibile dall'Italia come parziale. A febbraio Marte e Giove luminosissimi",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/il-2027-salutato-dalle-stelle-cadenti-regala-uneclissi-di-sole-_641302ae-352d-4f4d-a69b-d8ac0b27eb37.html",
-      "pubblicato_iso": "2026-12-30T06:30:36+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Ricerca, libertà scientifica e responsabilità. Usi bellici e pacifici: distinguere si deve e si può - Il Foglio",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Il Foglio",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQjhFMkxybklac0Q1WWdzN0RMODJBQ0ROYWJibUtBZlppMEI2YjB6d0hvc1FTOUQ4RTVKaUxkQkY1UjhVQkZySGRuSlpocDRLX0d6UGhQZDJTanU3OThRTVJRa3lEQ3l0T3RKRDEwdEdpQkJUS01MOEhqUXZhR0dDWU44ZklhRkhSNEFIMDNOQ3NSaWdGTVVfLTZtY2ZXRkg4eGM1VHlmRlNLc1hvV01QVkJ0ZHowSF9Pa1plWUpLb1FJcE4zNkx2TlFxS3VCWFlDQVR6b0NZamtOMzBFV3VLdDJsWk9PODA?oc=5",
-      "pubblicato_iso": "2026-12-30T05:00:00+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "L'Istituto di Matematica si propone di sviluppare solidi gruppi di ricerca e promuovere la collaborazione interdisciplinare entro il 2027. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMDRicHBpdlU5bUJ5cjBVZlYyNlo2RFRpeFlmOWlQWVFPY1paYTh4REZTREtlUlJINDBaX3ZKUXVHUFhoLTlvUFByQy1BQktUQnRUR0NNRUpsZmt3dVU3Q3d1MkJzT2Y5N0RiQ1hzSGZCRHp6Q2Z3RzBIZm9nWTZ3STUxUlJsTm82MGc1U25pdm5DOElTSXBHMEFVR3RFMkY5VWVZa2dGd3hyanFtbVIyV19ybzdGblY1SUQxS1FB?oc=5",
-      "pubblicato_iso": "2026-12-30T01:52:59+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "La ricerca scientifica, la proprietà intellettuale e la cooperazione internazionale hanno lasciato molte tracce significative. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVF9HZjdNTExvM0tUTE5zWThFbmhQRHRIYkdReE9BcTQwbG9yeEs2ZGtGbVRhWXZKUGRLZVZkQnUxcFY1RmVjQlZ0VXJ4V0s0NDQ5UTdNQ1dDT3NIcVhwcFVIY0prVkplVjQzWFc0T09zQ2RvbVgzSG5aS05NZFk4SEJkX2lSX1Z6RnlMMFByMHRwOU9mU3VYOEhucw?oc=5",
-      "pubblicato_iso": "2026-12-30T00:13:04+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-      "sintesi": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-      "pubblicato_iso": "2026-12-29T23:18:10+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "L'Accademia di Scienze Politiche si impegna attivamente per migliorare la qualità dell'istruzione, della formazione e della ricerca scientifica. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzRJeHBCLXhNbGZ4V3RWOGI0VG5QUTlteU5LOVVXOTgybUFkdGdsVzRneFFETlNtM2g5T2ZKeTR4QVo5WmJFYUliWnd1N051X3ZWX0lXZlRwNDFzdGxhRVhUV0JfUGhGcy1VX0V2LUxaSngwYTJqM09jMEUyUnVwaTJLT01rWGVGY2dGeUk4ZjR1N2g2MWdsTmNnLV9QWGNsbVdfTW1PWGpHV2V5VjZr?oc=5",
-      "pubblicato_iso": "2026-12-29T18:52:13+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Vice primo ministro: Integrare la scienza nella produzione per aumentare il reddito degli agricoltori. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTU1aGZWT0FIUjhRZDFnbjVncjBiNGtJOGFDbVFoZzhaS3AxNWg1a3o4Z3dtRGdkWFJCNWxwZ0dlYWhOZksxVk1Rb01LR0RpWHNUWXJUZ25xbHBvYy1icWM5dG1sTDJmQXpKZkhlaUJ5N1QzdEFqRTk1T0hVUTcxcE55UndGRGlEbDlHQlo1WkdFVkd1ME9mbVB0VQ?oc=5",
-      "pubblicato_iso": "2026-12-29T18:50:38+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T07:25:37.165583+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
 }
