@@ -1,12 +1,42 @@
 {
-  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
-  "aggiornato_roma": "30/12/2026 16:36",
+  "aggiornato_alle": "2026-12-30T21:41:32.462028+00:00",
+  "aggiornato_roma": "30/12/2026 22:41",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "solo_rss": true,
   "quadro_giornata": "1. Il mercato dell'energia registra un aumento del prezzo del gas sopra i 66 €/MWh e un lieve rialzo dei valori PUN e PSV, mentre famiglie e imprese guardano all'entrata in vigore del tetto al prezzo del gas da gennaio. 2. Sul fronte della sostenibilità industriale e incentivi, il MIMIT e il GSE definiscono le procedure operative per Transizione 5.0 e Iperammortamento 2026-2028, con la Lombardia a fare da traino nazionale. 3. Proseguono gli investimenti nelle energie rinnovabili aziendali e nella filiera solare, come evidenziato dai progetti NZIA di FuturaSun e dal piano di efficientamento di Conserve Italia.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Il prezzo del gas è in calo a 63,91 euro al megawattora - il Nord Est",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "il Nord Est",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk8xV3VmZEdVN2ZIVGRnTF80ay1oN3dZVkRkSUpJMk0zak45YUx5cGJaWV9mVWdyWkJBMWZ5czNhdjZDQWNBMDZHa3ppOFQ1bTlvYjZPd25TN2NDQjRNOGlhOGNBTV81OTI1bGN3YTRIbzhnVDBLdDFZZ2dZQmctbWFDczJ1aVJ1NlFEc0FYdHpuSHROOWJCRHNkOGdzeGZYR1g0OUpPb2w1dw?oc=5",
+      "pubblicato_iso": "2026-12-30T17:45:10+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Il prezzo del gas è in calo a 63,91 euro al megawattora - Alto Adige",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Alto Adige",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUhaRDB2YXpKZ1MzZGQ2bks2d0FQdlJwZTEzOXdZbElZbklnWUgxM1VPbEhoVFZXWkJnRHg3UzltbmREMjZmSjZsdEk1NWktbVZ4ZVNEV005YnNXY2ZqSGhpTGVHWUtzOU9xWDR3eUNyMTl6d0w4Rzc3dTBXZFI0dkZqMDBpNURrX21DWVg0czlqam1VM0Vjbk1xand0alhzeUxhQg?oc=5",
+      "pubblicato_iso": "2026-12-30T17:44:00+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Transizione 5.0: 11,95 miliardi prenotati, l’81% già confermato con acconto - Eventi e News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Eventi e News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDE5ZjN6OGtIZlhLOHBvY2gwRnhtNjJfYklZUV9xblhUT2QxeHF6UFhubXNDWEVNb3d0MUlTY1pjN0I0MkRjX1g2cnAweWVKbWxFM2IwYXpuWDZsdEJTOXFQdW8yNWZ5U1puaVlpWGhFdlRNUURmZnZJMGd3UHNCVEVPbVE1dWpYOGRKOGd6c3JycTh3R2htQw?oc=5",
+      "pubblicato_iso": "2026-12-30T17:30:00+00:00"
+    },
+    {
+      "id_fonte": 4,
       "importante": false,
       "titolo": "Transizione 5.0, gli investimenti prenotati valgono quasi 12 miliardi - QualEnergia.it",
       "sintesi": "",
@@ -16,17 +46,17 @@
       "pubblicato_iso": "2026-12-30T15:01:53+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 5,
       "importante": false,
-      "titolo": "MINISTERO IMPRESE E MADE IN ITALY : «TRANSIZIONE 5.0: OLTRE 28MILA IMPRESE HANNO PRENOTATO INVESTIMENTI PER QUASI 12 MILIARDI - www.agenziagiornalisticaopinione.it",
+      "titolo": "MINISTERO IMPRESE E MADE IN ITALY : «TRANSIZIONE 5.0: OLTRE 28MILA IMPRESE HANNO PRENOTATO INVESTIMENTI PER QUASI 12 MILIARDI - agenzia giornalistica opinione",
       "sintesi": "",
       "categoria": null,
-      "fonte": "www.agenziagiornalisticaopinione.it",
+      "fonte": "agenzia giornalistica opinione",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPck9OMGtQUExJY2ZReDNDRXdtRmxSbm5DVXpGZG41c1luNmYweEhJRXdkSEcyRFhtblRfNmNmY3JQQUNNbVhEd1Q3QnVENGk2T01JOXJBcGhkUVNMODQ3MWZVbVVWUTBuTktPR2RSS3ZMa0dtSjQ4Q1c2NVlOLUFabHFWT2x0WGR3U3NfeXhjMVIyU1lWYXFVeWJmLXZXX3VjeC02YlNkY1RhN082NDc3MFJuQjNWclpjTDJHVEJUcjRGcXRLWGoxdlhxalo2c3FfSVktZG5WSXZtTDFPcDVuTmV3UjJSQ1NfWlJkUmVTdWREa19qRWlyaS13UGVrSmJkWnlXOEJtNzk?oc=5",
       "pubblicato_iso": "2026-12-30T15:00:31+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 6,
       "importante": false,
       "titolo": "Bollette, perché nel 2027 bloccare il prezzo non basterà - Startmag",
       "sintesi": "",
@@ -36,7 +66,7 @@
       "pubblicato_iso": "2026-12-30T13:45:00+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 7,
       "importante": false,
       "titolo": "IL SOLE 24 ORE * ITALIA: «TRANSIZIONE 5.0, CORSA AGLI INVESTIMENTI: PRENOTATI QUASI 12 MILIARDI DA 28MILA IMPRESE - agenzia giornalistica opinione",
       "sintesi": "",
@@ -46,7 +76,7 @@
       "pubblicato_iso": "2026-12-30T13:40:17+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 8,
       "importante": false,
       "titolo": "Bollette 2027, per Facile.it tra fisso e variabile ballano 45 euro - Il Politico Web",
       "sintesi": "",
@@ -56,7 +86,7 @@
       "pubblicato_iso": "2026-12-30T13:15:00+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 9,
       "importante": false,
       "titolo": "Misure per le imprese in Manovra 2027: ritenuta B2B e ZES - PMI.it",
       "sintesi": "",
@@ -66,7 +96,7 @@
       "pubblicato_iso": "2026-12-30T12:52:27+00:00"
     },
     {
-      "id_fonte": 7,
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Transizione 5.0, Mimit: prenotati quasi 12 mld da oltre 28mila imprese - Eventi e News",
       "sintesi": "",
@@ -76,17 +106,17 @@
       "pubblicato_iso": "2026-12-30T11:50:00+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "Transizione 5.0, Urso: un volano per l'innovazione. Prenotati quasi 12 miliardi di investimenti da oltre 28mila imprese - https://www.primanotizia24.it/",
+      "titolo": "Vomero, difese la figlia e finì con la gamba sotto un camion dei rifiuti: quattro ragazzi del branco collocati in comunità - https://www.primanotizia24.it/",
       "sintesi": "",
       "categoria": null,
       "fonte": "https://www.primanotizia24.it/",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRmc4VXRXSkJMRHRKX29QOXFRMFNXemozTFJ5RU1fXzJ6V0g4cmE3MFJDU2JKY2ZyMTJ2RW9mM0NQaGtVNWZDZ0ltVEowUFpwRkMtOHp3ZTlybzFneVByX3Y2Q1lJUTJGeGNkT1I2VWVpR3pPc1Z0dDd6UzUyRjhnU2lNMnc2VmNEWERjUlZteDA1blRfQktWUHJ3WjF3S0tPZUJfeU5BZ0JaQ0pxN1dWNEdPQ2dsQUtPMEpweGI1bERFZVVjRTZwOWw4d201eEZidktaVThoOFlLbjVmTlh6UFZXZ3JTOU5nRTlVYnJMR25KVnY4c0E?oc=5",
-      "pubblicato_iso": "2026-12-30T11:33:13+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdEhpM0FUeHd3NHBCMnVEX3d4Y2trbzJVWjdaRGhOSTM5bUZOS2x0ZE83b08xNHZaQ0hSUXpPWk1Vb0hoZWdHSHBMRjZaSE84Yl9ONFFvODZ4V0NCTFBPaFZ6dVZPV01YNlBWaDZvMG1PSTB3NV90cjJBcVJ2YklPWE1zNVNlTGdqa0hQZURjTkVIMjJ5VmI0S0hOaHdWeHBxWV9VQlJxclQxYzZVRDMzVXh6TW03bkFvSzRMZWxyQVgzSVROR2xKRUxqbG8yRW9jVWxIWk1TamRHU0VQOWMwc2t4dW9UMm1zbE9FOUpFM3NUXzJ1eDRF?oc=5",
+      "pubblicato_iso": "2026-12-30T11:33:02+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "Prezzi del gas in Italia, l’indice IGI risale a 63,76 euro/MWh: cosa segnala - SoldiOnline.it",
       "sintesi": "",
@@ -94,41 +124,11 @@
       "fonte": "SoldiOnline.it",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnlHZExqYU91S2g2di14bTJJcHBmVjZaLVZTOExVYVg5RWJJRFFHOWl6Y2htS05HcVlqc2NIT0VEdGRCUTVvV1VvRGVXMkwyeDdhXy13ZENRMjdtYVM2WThDeWZKTEpEQzdKdjVXNDNhZXpjRFZoYXQyOWQzbHpRUy1IZmg5VnJja2RKNk9FLW1UX3VqR2hGbl9UTXR4Njd1dTBnanUweWRBX3J5WDktc1hOUml2aDVOd0xsSmFjR1BrQQ?oc=5",
       "pubblicato_iso": "2026-12-30T08:48:13+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Il prezzo del gas viaggia in calo a 63 euro al megawattora - Alto Adige",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Alto Adige",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3hsM2ROb3hEdEY1VEhtY2VCT3o0WkhfbFF4YWRZaEFmeFVLWGZHUnBVRV9ydkIxSHBmemJNajNreExHRWJkdmxnTUktZmpNVVpldzFURVEzM19DS1JzX01yZ3hGLVFFWEpMQWs2Q29zalpiVDVRRTlGZmkzLU40SGJCMEtyZV9kVWlEc2l5OE0yMFVCNWZqSkhWQTlHRzZwWl9JMEl6STQ?oc=5",
-      "pubblicato_iso": "2026-12-30T07:12:00+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Chi aveva la bolletta indicizzata nel 2026 ha pagato fino a 780 euro in più: cosa scegliere ora che il gas scende - Businessonline.it",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Businessonline.it",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVW5oM2k2S192dC1NU3VyOGVNdHhSdlhJcjRhY2pnSE5uRGl6MGIxX3lyUDJ1bzZoUmltYWxRUndPRGxNb3A5OVRwUTBBYXQ3VnNoNGx2WXJRaVh2Q0VvTzlISXVUR2NybFFvY3FuUURGRG1EMm5QZk5ETkE0SmF5TDB2R0drOHFXME5pTXdaYnJvOV9jbVh1X1ZGazR5OHMyaGtZVjlvSG4yckZ4RUlXMFZnRXd2YVpZNXdMdGsyRF8weHlQWHpJdlBrQ1JleW10ZWVPTHhKV3pwYnZvWHRFYU81ZnlqWTBYUDFB?oc=5",
-      "pubblicato_iso": "2026-12-30T06:14:00+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Comunità energetiche in provincia di Como: HServizi gestirà la CER EPC nel 2027 - NEWS110",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "NEWS110",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkZsVTFwWG5BSU1hVkFvZjZXcUZUQjhocXVkSUhzamlfWXNyOWtoWTI3LWNMRy1LdEpFNXBDMk9hMGN6MkdPc3hZQTNrN0xtVDlBcU1rVWVHWW1xMjFLZ2FMTmZ3X19XbW1odFctd2huT0VsLVVYQkowNDhYeFNDQXJnVEtFeGRoRkJZQW12dzJ0RTg2VVd2UjRIOFcyX2oyXzh2Yw?oc=5",
-      "pubblicato_iso": "2026-12-29T21:44:05+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T21:41:32.462028+00:00"
 }

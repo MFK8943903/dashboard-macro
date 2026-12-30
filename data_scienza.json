@@ -1,12 +1,72 @@
 {
-  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
-  "aggiornato_roma": "30/12/2026 16:36",
+  "aggiornato_alle": "2026-12-30T21:41:32.462028+00:00",
+  "aggiornato_roma": "30/12/2026 22:41",
   "tema": "Scienza & Ricerca",
   "solo_rss": true,
   "quadro_giornata": "1. L'esplorazione spaziale evidenzia importanti progressi con la preparazione della missione Artemis III, il lancio di nuovi satelliti Iride e l'osservazione di particolari strutture cosmiche. 2. In ambito medico si analizzano l'impatto della privazione del sonno sull'apprendimento nei giovani, potenziali trattamenti oncologici e l'andamento dei virus stagionali. 3. Sul fronte tecnologico ed energetico emergono innovazioni come i materiali bioibridi bioluminescenti e l'impiego dell'energia solare per sostenere i grandi osservatori di ricerca.",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "I pianeti più grandi crescono divorando quelli nascenti",
+      "sintesi": "Lo indicano i dati ottenuti dal telescopio Webb studiando i cosiddetti Giove caldi",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
+      "pubblicato_iso": "2026-12-30T16:33:57+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Una fontana di neuroni fa crescere il cervello di polpi e calamari",
+      "sintesi": "Nuova luce sull'evoluzione del sistema nervoso",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
+      "pubblicato_iso": "2026-12-30T16:28:42+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Onde gravitazionali, Gemme è il nuovo direttore dell'osservatorio europeo",
+      "sintesi": "In carica dal primo gennaio 2027, succede a Carpinelli alla guida di Ego",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
+      "pubblicato_iso": "2026-12-30T16:23:46+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Nella notte artica le microalghe sopravvivono filtrando l’acqua",
+      "sintesi": "In assenza di luce solare sostituiscono il processo di fotosintesi",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
+      "pubblicato_iso": "2026-12-30T16:09:14+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Marte, crateri in bianco e nero nelle ultime immagini di Mars Odyssey",
+      "sintesi": "La missione della Nasa si è conclusa dopo 25 anni di attività",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/marte-crateri-in-bianco-e-nero-nelle-ultime-immagini-di-mars-odyssey_0bdd1dda-8a82-43ed-9a38-b82bf0ff5931.html",
+      "pubblicato_iso": "2026-12-30T16:02:16+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Life on Mars could be hiding just millimeters beneath the surface",
+      "sintesi": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "pubblicato_iso": "2026-12-30T15:49:22+00:00"
+    },
+    {
+      "id_fonte": 7,
       "importante": false,
       "titolo": "L’intelligenza artificiale e il grande imbarazzo della scienza - LO_SPECIALE »",
       "sintesi": "",
@@ -16,17 +76,17 @@
       "pubblicato_iso": "2026-12-30T15:20:05+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 8,
       "importante": false,
-      "titolo": "Onde gravitazionali, Gemme è il nuovo direttore dell'osservatorio europeo",
-      "sintesi": "In carica dal primo gennaio 2027, succede a Carpinelli alla guida di Ego",
+      "titolo": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "sintesi": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be w",
       "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
-      "pubblicato_iso": "2026-12-30T14:59:31+00:00"
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "pubblicato_iso": "2026-12-30T14:13:57+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 9,
       "importante": false,
       "titolo": "Cyber attacco al portale di Nature, siti offline dal 24 dicembre",
       "sintesi": "Springer Nature: la pubblicazione di nuovi articoli prevista in settimana",
@@ -36,7 +96,7 @@
       "pubblicato_iso": "2026-12-30T14:05:28+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Cassino, il Liceo Varrone e Telethon per la ricerca scientifica - Leggo Cassino",
       "sintesi": "",
@@ -46,17 +106,17 @@
       "pubblicato_iso": "2026-12-30T13:44:00+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "Nella notte artica le microalghe sopravvivono filtrando l’acqua",
-      "sintesi": "In assenza di luce solare sostituiscono il processo di fotosintesi",
+      "titolo": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "sintesi": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
       "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
-      "pubblicato_iso": "2026-12-30T11:52:14+00:00"
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "pubblicato_iso": "2026-12-30T13:40:21+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "La scienza nel 2027: le scoperte da tenere d'occhio nel prossimo anno - Le Scienze",
       "sintesi": "",
@@ -64,71 +124,11 @@
       "fonte": "Le Scienze",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSk40U3JtN1Znay1yUGEyblRPdjlQM3ZoTkNxbGxaWGEwWUVpWF9YQl9qeVRFTXZmWTNldGphbzBwcTJiVFRSckJuRWRDNkZ4TnZhZk9CeXQtVE1qWm5LaDVxUTRhR1RKb1ZwT2lpS09OZVhkamM2elItVGl1a3k3UHd4VkVPcHREOWRZR19jczdCdW1vUy01clFXd1hwbDVjTzA2SlN2S2I0X2puWm9PRGFpV2U3WkJwY3NuajlZb2lVNWctMWVEVXlxTW91cWtS?oc=5",
       "pubblicato_iso": "2026-12-30T11:38:00+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Progetti di ricerca scientifica a beneficio della comunità rendono omaggio a insegnanti e studenti di Ho Chi Minh City. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXMwVDhRcHJhNEx3MDk4WUNCZFlCakJ0RU14UDZOVktyWVR0Qk5TZUt3ZkRFbU92OFVWMFNGangyTmRMOTdYR0ZYcGlpTGQxX0pUWEJ6SE54bks3WnZrWHFPZHgtMTR0bi12YjFLVHFjZF9JSTdvLXdRSTNXd1JMNEFoX0xPNzVVMXVsc0dvUWhLelRnODRTRnIxbzdfRGVwdlhFYXVIc2FaVmJkbkpRRXhoYnFVSTA?oc=5",
-      "pubblicato_iso": "2026-12-30T10:53:58+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "Astrofilo scopre tre esopianeti in un mese",
-      "sintesi": "Dai dati del telescopio Tess della Nasa. Il più recente è distante 246 anni luce",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
-      "pubblicato_iso": "2026-12-30T10:37:45+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "L'Accademia vietnamita di scienze e tecnologia promuove la padronanza delle tecnologie strategiche. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmpCRU5NRWtlR2JLc0VrRXJsa015WFlCUWRoZUtTVFlHNVltNUFnQ29FNmpKcnkweGdvOW85QmpROWFnLXA1czFnX3dtLWhqblp0aXRuNmFjSzUtZlFwVWJKallNZl9mQ3hqOFBHN0QzUFdra3RSZXRjRTRSX3VlOEdEZHVicjBHOHJGMmpJWk1WRVdR?oc=5",
-      "pubblicato_iso": "2026-12-30T10:33:32+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "Sla, fermato il circolo vizioso che danneggia i neuroni",
-      "sintesi": "Positivi i primi test preclinici",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/sla-fermato-il-circolo-vizioso-che-danneggia-i-neuroni-_5b6d5745-69ad-47c5-8c7f-21d9e7393054.html",
-      "pubblicato_iso": "2026-12-30T07:04:30+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Dall'Antartide all'Atlantico, l'acqua usa una scorciatoia segreta",
-      "sintesi": "Una frattura sul fondale le permette di sbucare nel mezzo dell'Oceano",
-      "categoria": null,
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/terra_poli/2026/12/30/dallantartide-allatlantico-lacqua-usa-una-scorciatoia-segreta_edadcf46-5bf2-43fe-bcb5-c44974e69b00.html",
-      "pubblicato_iso": "2026-12-30T07:02:28+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Scienza, tecnologia e innovazione sono i motori principali del nuovo modello di crescita. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXJyVml4WTZaTFZyV0hCR2pRTmhyU200S1gwcnYyUVdCazhLdHFSajVXaXI5ZGpZUzJVTFpJQnJ6SGpROEFuVzFSZ082NjRMM2lLa09qUjdLUkxTbUJIR05maFhEeFhBZEhHOG82dGRXVWhXNHE4YXdLLWJKd2J1Snp4TExTWGZLajRBc21pUXZKQjFhTGRYR2dDLVVpdGVONHBDaWVSc3FWWnN0amJOaGFSRnI?oc=5",
-      "pubblicato_iso": "2026-12-30T06:41:02+00:00"
     }
   ],
   "ai_ok": false,
-  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (504); gemini-3.5-flash-lite: sovraccarico (503))",
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash",
   "ai_aggiornato_alle": "2026-12-29T11:14:39.599545+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
+  "ai_ultimo_tentativo_alle": "2026-12-30T21:41:32.462028+00:00"
 }
