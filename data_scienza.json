@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-31T01:59:30.808334+00:00",
-  "aggiornato_roma": "31/12/2026 02:59",
+  "aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "aggiornato_roma": "31/12/2026 10:32",
   "tema": "Scienza & Ricerca",
   "solo_rss": false,
-  "quadro_giornata": "1. In ambito biomedico ed elio-biologico emergono importanti scoperte relative ai meccanismi neurodegenerativi della SLA, al silenziamento immunitario nei tumori mammari e alle potenzialità neuroprotettive di molecole naturali. 2. L'esplorazione spaziale registra il primato storico di longevità del rover Curiosity su Marte e nuovi studi sulla formazione dei pianeti giganti e la ricerca di biosegnali. 3. Nel campo delle tecnologie e delle scienze ambientali si evidenziano nuove dinamiche nelle correnti polari-atlantiche e l'impatto di un grave attacco informatico alle infrastrutture digitali della rivista Nature.",
+  "quadro_giornata": "1. Importanti progressi nella fisica quantistica con il trasporto del più grande oggetto mai portato a tali confini, e novità nel campo medico con la comprensione dei meccanismi di soppressione immunitaria del tumore al seno. 2. Nel settore spaziale spiccano i progetti di connettività internet lunare tramite satelliti Lunarlink e le nuove scoperte sugli esopianeti, inclusi i sistemi di Trappist-1. 3. Si registrano inoltre novità istituzionali e di sicurezza, tra cui la nomina di Gemme alla guida dell'osservatorio europeo per le onde gravitazionali e il recente cyberattacco al portale di Nature.",
   "notizie": [
-    {
-      "id_fonte": 1,
-      "importante": false,
-      "titolo": "I pianeti giganti crescono inglobando i corpi protoplanetari",
-      "sintesi": "Uno studio astronomico svela che i pianeti di maggiori dimensioni accrescono la propria massa 'divorando' quelli più piccoli in fase di formazione.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
-      "pubblicato_iso": "2026-12-30T16:33:57+00:00"
-    },
-    {
-      "id_fonte": 2,
-      "importante": false,
-      "titolo": "Scoperte le origini dello straordinario cervello dei cefalopodi",
-      "sintesi": "Un'intensa produzione neurogenetica spiegata dai ricercatori chiarisce lo sviluppo e la complessità cerebrale in polpi e calamari.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
-      "pubblicato_iso": "2026-12-30T16:28:42+00:00"
-    },
     {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Onde gravitazionali: Gianluca Gemme alla guida dell'EGO",
-      "sintesi": "Gianluca Gemme è stato nominato nuovo direttore dell'Osservatorio Gravitazionale Europeo, centro chiave per la ricerca sulle onde gravitazionali.",
+      "titolo": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
+      "sintesi": "Un nuovo esperimento ha spinto l'oggetto più grande mai trattato finora ai confini del regno quantistico.",
       "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
-      "pubblicato_iso": "2026-12-30T16:23:46+00:00"
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
+      "pubblicato_iso": "2026-12-31T07:10:17+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 5,
       "importante": false,
-      "titolo": "Come le microalghe sopravvivono durante la notte artica",
-      "sintesi": "Nella buia stagione polare le microalghe garantiscono la propria sopravvivenza adattando il proprio metabolismo e filtrando sostanze dall'acqua.",
-      "categoria": "Energia & Clima",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
-      "pubblicato_iso": "2026-12-30T16:09:14+00:00"
+      "titolo": "Come il tumore al seno silenzia il sistema immunitario",
+      "sintesi": "Nuove scoperte scientifiche svelano i meccanismi con cui le cellule tumorali del seno riescono a inibire le difese immunitarie.",
+      "categoria": "Medicina & Biotech",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
+      "pubblicato_iso": "2026-12-31T07:08:35+00:00"
     },
     {
       "id_fonte": 6,
       "importante": false,
-      "titolo": "Tracce di vita microscopica possibili sotto il suolo marziano",
-      "sintesi": "Una ricerca suggerisce che eventuali forme di vita su Marte potrebbero trovarsi a pochi millimetri di profondità, schermate dalle radiazioni nocive.",
+      "titolo": "Luna: in corso i lavori per le connessioni internet con 605 satelliti Lunarlink",
+      "sintesi": "Proseguono i piani per dotare la Luna di una rete internet dedicata attraverso una costellazione di 605 satelliti.",
       "categoria": "Spazio & Astronomia",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "pubblicato_iso": "2026-12-30T15:49:22+00:00"
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/luna-si-lavora-alle-connessioni-internet-con-605-satelliti-lunarlink-_cd9811c0-9a1e-469e-8053-318bcd9aeb83.html",
+      "pubblicato_iso": "2026-12-31T07:08:30+00:00"
     },
     {
-      "id_fonte": 9,
+      "id_fonte": 7,
       "importante": false,
-      "titolo": "Attacco informatico ai portali della rivista Nature",
-      "sintesi": "I siti web della celebre rivista scientifica Nature risultano offline dal 24 dicembre in seguito a un massiccio cyberattacco.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
-      "pubblicato_iso": "2026-12-30T14:05:28+00:00"
+      "titolo": "Il sistema di Trappist-1 considerato un fake cosmico",
+      "sintesi": "Analisi recenti suggeriscono che i pianeti del sistema Trappist-1 potrebbero offrire false indicazioni sulla presenza di vita.",
+      "categoria": "Spazio & Astronomia",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/il-sistema-di-trappist-1-un-fake-cosmico-dai-suoi-pianeti-false-spie-della_4ca61ce4-2f94-4142-a24b-2014571d1eae.html",
+      "pubblicato_iso": "2026-12-31T07:07:50+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "I pianeti più grandi crescono divorando quelli nascenti",
+      "sintesi": "Uno studio astronomico spiega come i giganti gassosi aumentino la propria massa assorbendo i pianeti in fase di formazione.",
+      "categoria": "Spazio & Astronomia",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
+      "pubblicato_iso": "2026-12-30T16:33:57+00:00"
     },
     {
       "id_fonte": 11,
       "importante": false,
-      "titolo": "Proprietà neuroprotettive estratte dalle foglie di fragola",
-      "sintesi": "Composti derivati dai residui di foglie di fragola mostrano potenzialità nella protezione delle cellule cerebrali contro il morbo di Parkinson.",
+      "titolo": "Scoperta una fontana di neuroni nel cervello di polpi e calamari",
+      "sintesi": "Identificato un meccanismo biologico unico che alimenta la continua crescita cerebrale nei cefalopodi.",
+      "categoria": "Medicina & Biotech",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
+      "pubblicato_iso": "2026-12-30T16:28:42+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Onde gravitazionali: Gemme è il nuovo direttore dell'osservatorio europeo",
+      "sintesi": "Nomina ufficiale per la direzione della struttura di ricerca europea dedicata all'osservazione delle onde gravitazionali.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
+      "pubblicato_iso": "2026-12-30T16:23:46+00:00"
+    },
+    {
+      "id_fonte": 18,
+      "importante": false,
+      "titolo": "Cyberattacco al portale di Nature, siti offline dal 24 dicembre",
+      "sintesi": "La nota rivista scientifica subisce un attacco informatico che ha reso inattivi i servizi online nel periodo natalizio.",
+      "categoria": "Fisica & Tecnologie",
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
+      "pubblicato_iso": "2026-12-30T14:05:28+00:00"
+    },
+    {
+      "id_fonte": 20,
+      "importante": false,
+      "titolo": "Le foglie di fragola scartate possono aiutare contro il Parkinson",
+      "sintesi": "Una ricerca suggerisce che i sottoprodotti agricoli delle fragole contengano composti utili nella lotta alla malattia di Parkinson.",
       "categoria": "Medicina & Biotech",
       "fonte": "All Top News -- ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
       "pubblicato_iso": "2026-12-30T13:40:21+00:00"
     },
     {
-      "id_fonte": 14,
+      "id_fonte": 23,
       "importante": false,
-      "titolo": "Astrofilo scopre tre esopianeti in un solo mese",
-      "sintesi": "Un appassionato di astronomia ha individuato tre nuovi pianeti extrasolari analizzando i dati resi pubblici dai telescopi.",
+      "titolo": "Astrofilo scopre tre esopianeti in un mese",
+      "sintesi": "Straordinario traguardo per un astronomo amatoriale che è riuscito a individuare tre nuovi pianeti extrasolari in trenta giorni.",
       "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza - ANSA.it",
+      "fonte": "RSS di Scienza  - ANSA.it",
       "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
       "pubblicato_iso": "2026-12-30T10:37:45+00:00"
     },
     {
-      "id_fonte": 17,
+      "id_fonte": 26,
       "importante": false,
-      "titolo": "SLA: individuato il meccanismo molecolare che danneggia i neuroni",
-      "sintesi": "Un team di ricerca ha bloccato il circolo vizioso molecolare responsabile della degenerazione neuronale nella SLA, aprendo la strada a nuove strategie terapeutiche.",
+      "titolo": "SLA: fermato il circolo vizioso che danneggia i neuroni",
+      "sintesi": "Un nuovo studio individua una strategia terapeutica capace di bloccare il deterioramento neuronale tipico della sclerosi laterale amiotrofica.",
       "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza - ANSA.it",
+      "fonte": "RSS di Scienza  - ANSA.it",
       "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/sla-fermato-il-circolo-vizioso-che-danneggia-i-neuroni-_5b6d5745-69ad-47c5-8c7f-21d9e7393054.html",
       "pubblicato_iso": "2026-12-30T07:04:30+00:00"
     },
     {
-      "id_fonte": 18,
+      "id_fonte": 29,
       "importante": false,
-      "titolo": "Identificata una rotta sottomarina dall'Antartide all'Atlantico",
-      "sintesi": "Scoperto un canale sottomarino segreto che facilita il passaggio rapido delle acque polari fredde verso l'Oceano Atlantico, incidendo sul clima globale.",
-      "categoria": "Energia & Clima",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/terra_poli/2026/12/30/dallantartide-allatlantico-lacqua-usa-una-scorciatoia-segreta_edadcf46-5bf2-43fe-bcb5-c44974e69b00.html",
-      "pubblicato_iso": "2026-12-30T07:02:28+00:00"
-    },
-    {
-      "id_fonte": 21,
-      "importante": false,
-      "titolo": "Svelato come il tumore al seno disattiva la risposta immunitaria",
-      "sintesi": "I ricercatori hanno scoperto il meccanismo con cui il carcinoma mammario riesce a silenziare il sistema immunitario, favorendo la propria proliferazione.",
+      "titolo": "La privazione del sonno nei giovani altera i processi di apprendimento",
+      "sintesi": "Una ricerca evidenzia gli effetti negativi della mancanza di riposo sulle capacità cognitive e di apprendimento nelle fasce d'età giovanili.",
       "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
-      "pubblicato_iso": "2026-12-30T06:35:38+00:00"
-    },
-    {
-      "id_fonte": 31,
-      "importante": false,
-      "titolo": "Curiosity segna il record di longevità operativa su Marte",
-      "sintesi": "Il rover Curiosity della NASA diventa la missione di superficie più duratura della storia sul pianeta rosso.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/nuovo-record-per-curiosity-e-la-missione-piu-longeva-sulla-superficie-di-marte_46fe5c5f-cbe0-4ddc-a754-9e78018ba210.html",
-      "pubblicato_iso": "2026-12-29T17:26:15+00:00"
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/29/la-privazione-di-sonno-nei-giovani-altera-lapprendimento-_c0717eae-88ab-4986-8076-1729b6dcb909.html",
+      "pubblicato_iso": "2026-12-30T06:35:49+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
-  "modello_ai": "gemini-3.5-flash",
-  "ai_aggiornato_alle": "2026-12-31T01:59:30.808334+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-31T01:59:30.808334+00:00"
+  "modello_ai": "gemini-3.5-flash-lite",
+  "ai_aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-31T09:32:50.040692+00:00"
 }

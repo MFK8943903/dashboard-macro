@@ -1,104 +1,134 @@
 {
-  "aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
-  "aggiornato_roma": "30/12/2026 16:36",
+  "aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "aggiornato_roma": "31/12/2026 10:32",
   "tema": "Intelligenza Artificiale",
   "solo_rss": false,
-  "quadro_giornata": "1. Grave attacco informatico ai danni di Google, con il furto del codice sorgente di due modelli di intelligenza artificiale Gemini che ha spinto l'FBI ad aprire un'indagine. 2. Innovazioni e nuove release nel settore, tra cui il modello Qwen di Alibaba capace di gestire correttamente il testo in hindi nelle immagini e le nuove soluzioni di Amazon e Sand AI. 3. Crescono le tensioni sulla sicurezza e sulla corsa ai modelli, con i vertici dei principali colossi dell'AI convocati in audizione al Congresso USA a febbraio.",
+  "quadro_giornata": "1. Si intensificano i timori sulla sicurezza dell'IA dopo il furto del codice sorgente di due modelli Gemini di Google, su cui l'FBI ha aperto un'indagine ufficiale. 2. Continua l'accelerazione nella corsa ai modelli e all'hardware con l'annuncio della beta di Grok 5 di Musk, i nuovi rilasci di Alibaba e Amazon e la competizione sui chip tra Google e Nvidia. 3. Cresce la pressione politica e applicativa sul settore, dalle prossime audizioni al Congresso USA per i vertici delle Big Tech fino all'espansione dei comandi vocali in tempo reale su dispositivi Android.",
   "notizie": [
     {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "Hacker ruba il codice di due modelli Gemini: indaga l'FBI",
-      "sintesi": "Un attacco informatico senza precedenti ha colpito Google, con il furto del codice sorgente di due modelli di intelligenza artificiale Gemini.",
-      "categoria": "AI Act & Business",
-      "fonte": "Geopop",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGJzQm8walRia0pIM1YyMGRzVzNlRkxkSjhqSWdBSjFLd0dzUHBMU1Vuc1ZKN1BQYmRnbUpKbnJKMlFsb01sdy1WcGJwTFh4ZlJDZy12cUhJcnBZYWQzSEw1OW9XRHNmckNKZ3Y4S3NkZzc0WHJrb09BRFQ1dWltTWdNdDY0MHpQN1pDUUc5WTl2d094UnBmTjJ0N0hZbmR5bGVnMHlrMjVJM2pNRGRWVm9wT2YzZTVDa1RJ?oc=5",
-      "pubblicato_iso": "2026-12-30T15:15:38+00:00"
+      "titolo": "Corsa ai chip per l'IA: prosegue il confronto tra Google e Nvidia",
+      "sintesi": "Si intensifica la competizione nello sviluppo di hardware specializzato per l'IA, con Google e Nvidia in diretta contrapposizione sui semiconduttori.",
+      "categoria": "Hardware & Chip",
+      "fonte": "jeevanutsahnews.in",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kN3Jpc09pOUE5QVFXcS1wUDY0YlhCUGZPb2ExWTc4aW5mQnNQQW8xZmpLSTNrVk04V3ZjTTNiQnd5dE85QVlOYnRVeHpxYzl6ZFp4cno3TE93akd1QnphWk5WNTNHbVN3S3M4bkZkcTdQdlM4NUE?oc=5",
+      "pubblicato_iso": "2026-12-31T05:07:50+00:00"
     },
     {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Alibaba lancia il nuovo modello Qwen con supporto per il testo in Hindi nelle immagini",
-      "sintesi": "Il nuovo modello di Alibaba introduce importanti miglioramenti nella generazione di immagini con testo in lingua hindi corretto.",
+      "titolo": "Elon Musk annuncia la beta di Grok 5 a utenti selezionati",
+      "sintesi": "xAI ha avviato i test sul nuovo modello di intelligenza artificiale Grok 5, aprendo l'accesso in versione beta a un gruppo ristretto di utenti.",
+      "categoria": "Modelli & Release",
+      "fonte": "TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wSVlLOGE1SE1QX1laek5iZnhDLXdQaG1SaEEzV1Vtb2xRdkMxUlpwOWNwUkh5WDFUdDFvdGZJWm01WjV1VUladVQ1SmNOb0Etd1czR0hvWlExLWc?oc=5",
+      "pubblicato_iso": "2026-12-31T03:05:00+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Come disattivare i suggerimenti automatici dell'IA in Google Docs",
+      "sintesi": "Guida alle impostazioni per eliminare i pop-up e le notifiche di assistenza dell'intelligenza artificiale all'interno dell'editor di documenti di Google.",
+      "categoria": "Strumenti & App",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "pubblicato_iso": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Alibaba presenta il nuovo modello Qwen ottimizzato per la lingua Hindi",
+      "sintesi": "La divisione IA di Alibaba ha lanciato un nuovo modello della serie Qwen in grado di generare ed elaborare accuratamente immagini e testi in Hindi.",
       "categoria": "Modelli & Release",
       "fonte": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
       "pubblicato_iso": "2026-12-30T13:56:57+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 9,
       "importante": false,
-      "titolo": "Gemini Live punta al controllo vocale in tempo reale delle app Android",
-      "sintesi": "Google sta sviluppando nuove funzionalità per Gemini Live per consentire agli utenti di controllare le app Android direttamente tramite la voce.",
+      "titolo": "Gemini Live integrerà il controllo vocale delle app Android in tempo reale",
+      "sintesi": "Google sviluppa nuove funzionalità per Gemini Live che permetteranno di gestire le applicazioni dello smartphone direttamente con comandi vocali.",
       "categoria": "Strumenti & App",
       "fonte": "TuttoAndroid",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEJ5VlNhVlB1UEMwNHpjb0JlSXpTdmN6LS12MmhBNWV4WmlXOW5mN2F3enMzMEp1YWVjT0ZqUzRhTjlleUkwaFJvaGR1LWx4akxaRlo1VUhEY1FRLVBwYlprdUtIYlp4SlFtTlV2LUpWbGdNVVdFdnh2RWZCczlOVXZ2VmZoU2ZqUGZwdTIweU1JeV90b2FfMFlZemtPZXQtTFg4SWl6RElla2hFTkpxVXJJVllKd28?oc=5",
       "pubblicato_iso": "2026-12-30T11:10:48+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 10,
       "importante": false,
-      "titolo": "Amazon presenta un nuovo modello AI per semplificare i compiti aziendali complessi",
-      "sintesi": "Amazon amplia la sua offerta con un modello di intelligenza artificiale ottimizzato per la gestione e la semplificazione dei flussi di lavoro aziendali.",
+      "titolo": "Attacco a Google: rubato il codice di due modelli Gemini, indaga l'FBI",
+      "sintesi": "Un attacco informatico ha compromesso il codice di due modelli dell'IA Gemini di Google. Le autorità statunitensi hanno avviato un'indagine ufficiale.",
+      "categoria": "AI Act & Business",
+      "fonte": "Corriere della Sera",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR2NXcHJhYzJ0MUhfWEVzOXBhMVNHalNQaWRjc1J0MTVVS2JLQXhNRzd6dUZ3aVhNVThvY0VyZXFvMm5mdlNFVFpWQmtwRF9HYlJJN1ZUWnRXak9feTRiczhwRWlEUU5XMEJUbzRUUG1sc0RCbmNoM3ltVXVlcXFWel9SUUwyU0p2eDNuTmxyT3p6YlVVSWJRTXMzQ3RuZl9ZdDZzX3JDMkpaR0I5MDEwV21CQlpaNENqWk15V19ISzdlYUVzN3lMLWVSaXJjTGZSN2JtaTU4Tlh2UlNSTXA5SjJJNHZ1WVctNWdVcVNYaUZWd3pWZC1kVXNGN2Nabl9LU1EyeTRSd1JKTGNMR2dESUxDUzNscGFMZmfSAZ8CQVVfeXFMTzFhMlJadTk4eEpqZUdVM3pwRjJkRkxESDNzX0RfY2VOVGN1MENwWWU0TWt0NVdmRnlqb1FSb0VSbkQ2Ym9WbkVrQVJKUlM0M0RlUFY1YWZrdVFYZGZXc0RmNk5lZDNQaWR2czA5Ym8zVF9La3l0c3ZkOFZBaFpLcWdfeGctWUdHOTlKUnIxOUI5Wk5KRXZUbG9mNEtNSFZuR19ST0N3dFFRd3NmX1I1RmZfWnFWeHZUTHdsODI5dzlmaExRZVBzdENfYlljTENlOC1xUldjZmFubTNDa3FoTHQ4V044R3JuWmhQVFNpaTNWSFRmekNiLVo0dkhtckhoalk0X2M1TXVDVy01S24xNGYxdmo3aTBNMzF0dlFFTE0?oc=5",
+      "pubblicato_iso": "2026-12-30T10:41:03+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Amazon lancia un nuovo modello IA per semplificare i compiti aziendali",
+      "sintesi": "Il nuovo modello IA di Amazon mira a migliorare la gestione di operazioni complesse e l'automazione dei flussi di lavoro in ambito enterprise.",
       "categoria": "Modelli & Release",
       "fonte": "Credit Union Daily",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdW13emhqeGZaTTRfVmxpQml3aWw3UlpseHliQWNac3YwLUU3NGpFTFVNNHMyTk92U2d6UTdoekVmeUxpbmlYMXIwa2pxVFVWclBQZGh2WXk5R29hY0RZWHc3dWlsSHRMVFpUQzBqRXVPWWhxSzBIUVI3RERYaWk1N2laemlyV3U0N1hRNFR4Q1lkcWJyRTF4Sktn?oc=5",
       "pubblicato_iso": "2026-12-30T10:26:32+00:00"
     },
     {
-      "id_fonte": 23,
+      "id_fonte": 16,
       "importante": false,
-      "titolo": "I vertici di OpenAI, Anthropic, Meta e Google in audizione al Congresso USA",
-      "sintesi": "I leader dei principali attori dell'intelligenza artificiale globale saranno ascoltati dal Congresso degli Stati Uniti nel mese di febbraio.",
-      "categoria": "AI Act & Business",
-      "fonte": "Agenzia Nova",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWlGOXZIcm02QkNabUxOczJnT3NJX3BzT2FvbThLYnpQc2tCQ3pMWjVlZGRYV0g3c1d1anlTeEZwcUdxa00xM29uU21mWHg3UEd0b2ZST3BWVC0wcU5GT0lzTS16TkVGYzh4VVJDTjYzNjdoWWdLT2hEeXl6aU9GaWdqcWFkRDNKdVlPdUsxelZKMHNnT2dhRTBFbUpZN3ZLQUxyUXl0a2J5b0hOZGdlYy1Cdm80UkxGVEZfX3NUQ0dWVUk?oc=5",
-      "pubblicato_iso": "2026-12-29T17:09:20+00:00"
-    },
-    {
-      "id_fonte": 29,
-      "importante": false,
-      "titolo": "Sand AI rilascia in open-source MAGI-2, un modello audio e video da 482B",
-      "sintesi": "Sand AI ha reso pubblico MAGI-2, un imponente modello multimodale capace di elaborare contenuti audio e video.",
-      "categoria": "Modelli & Release",
-      "fonte": "Emergent",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PMmNzN25SbDlia0xpbDZKNnpOeHF4R2Q1aGVTRmNJU0hRcGhUVVFoVDV1eTVadHlvT1kzTEJCcUo1TEZCamRvUEVWMjdGMjR2UE1KaldxWE9nc1V5aDY2RTRhUmJMdFFmdGtyd1BwMUlZQQ?oc=5",
-      "pubblicato_iso": "2026-12-29T14:37:23+00:00"
-    },
-    {
-      "id_fonte": 30,
-      "importante": false,
-      "titolo": "Nuova scoperta di Anthropic sfida il dominio dei chip NVIDIA",
-      "sintesi": "Anthropic ha annunciato un importante progresso tecnologico che potrebbe insidiare la leadership di NVIDIA e dell'architettura CUDA nel mercato dei chip per l'AI.",
+      "titolo": "La Cina spinge sui chip per l'IA ma resta dipendente dai modelli USA",
+      "sintesi": "Nonostante le iniziative per la produzione nazionale di semiconduttori, le aziende cinesi mantengono una forte dipendenza dalle architetture di intelligenza artificiale americane.",
       "categoria": "Hardware & Chip",
-      "fonte": "Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXNCUE5pU3h0eFhELXRNS0ZmR1ROV29FTEhwZ3lMWjFnYXlrdlh2UDQ3NXE1a091eGZMSjZudHE4bmpNcVczcXdVTlpIVTNQTWVWNV9MdG5QQm1wOEJWdlpLVXdvd2x4Y1JTeG83RGx2ZjFoVG0yQUVXOXNqUG16XzNNS2JFVFRhSU5MajA3X3Q0MUZCbVluYXNGSEZRb3ZGZmFrNWZTb3B6OWVNajlld2RmWTI5emNTOGY4NkNwS0NGQUYz?oc=5",
-      "pubblicato_iso": "2026-12-29T13:35:15+00:00"
+      "fonte": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllpRTFzWktFVVhJMm9hOE9admpHWGpkQTQ2Q29zYnZvTnJMSFNTcHFwdDE4R1B4T1FJTHVHQXVKYmZPLWMwYlp4eEdZUW1aLUkxSFBuZjdzM1F2THNITGNaY1F4YXhjNWxfZE96TkdhTTg5R3JYVFZtd2VreExocGxiMVkwX3hRYU4xTVVpUkNYeEFJb0o5emZZZTQ3LTZDWlRodGJjQnRQVUQ3dFZHTFNvLWJJa2JaLWRwc0xhUGfSAcABQVVfeXFMT1R2Q3BLdFZWSWRLeENpWmdDdmJIaGhOcnRCWHM2dm5salB5YmNJX1NxeWhyb1RkME16OWZxZ2Q2Y1lMN2V0MzZTMHIzcDFrSnQyZkFqZUxQNVdiNTA0Y3ZtVmQtSmxWaW1CanF4bVA1dWFCQ0gtRV96cF82MXVqR0trdnpRV3RxWm1SV2xDTjlvQ0Nmakt3YS00ekdsbF9jbFJDM2lLeS1KVjdZUXpRZV8xNEd2eEpyc2xxRWNFSlhm?oc=5",
+      "pubblicato_iso": "2026-12-30T09:00:09+00:00"
+    },
+    {
+      "id_fonte": 24,
+      "importante": false,
+      "titolo": "OpenAI, Anthropic e Google rilasciano oltre 70 modelli IA nonostante i moniti di sicurezza",
+      "sintesi": "I principali sviluppatori globali prosegui la rapida immissione sul mercato di decine di nuovi modelli di IA, ignorando gli appelli della comunità scientifica sui rischi di sicurezza.",
+      "categoria": "Modelli & Release",
+      "fonte": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MRWZsUDB2cXljaUttbTlyb0loaXcwRUllSHJNSnRmVVZ4U2RremVWc1g3TXZzU28tTXZjREVSbnpiZ3F5S1JMNTZlSy0zdkFQY21XbHVQLTlhNEhnSk4tU2pNZW5HUnlxOTZnMkEwQ3k0QVV4d3RlYW530gGOAUFVX3lxTFBpX3hONTUyM2FsaXZTT1dMZi01S2Vra3VmalZadlRhLURVUndIdDA0QjNGU2xGeEJtVEhVRVctWTV1S0d5TFh4ZmdxaHpCWmV1QkNBVkVURzFGRTJIRjZhcmR6NW5fV0d4b1VBbng3V05XeXE1T3loTEZZOUFiY1AxOXk2bThFTElMUFpNWmc?oc=5",
+      "pubblicato_iso": "2026-12-29T21:00:00+00:00"
+    },
+    {
+      "id_fonte": 26,
+      "importante": false,
+      "titolo": "XPeng scommette sui robot umanoidi per superare i profitti del settore auto",
+      "sintesi": "Il CEO della casa automobilistica XPeng ritiene che la robotica umanoide basata su IA possa diventare più redditizia della produzione di veicoli elettrici.",
+      "categoria": "Hardware & Chip",
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "pubblicato_iso": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "id_fonte": 28,
+      "importante": false,
+      "titolo": "Musk espande l'accordo con Nvidia per potenziare l'IA di SpaceX",
+      "sintesi": "SpaceX incrementa gli investimenti nella tecnologia IA rafforzando la collaborazione strategica con Nvidia per la fornitura di componenti hardware.",
+      "categoria": "Hardware & Chip",
+      "fonte": "Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMmE5X1JXN2w0eWRwNXZ6aGZpazZ5aGdaS3A0WTIxTm1INFVDYW4tX2FqNHhsYzNiekMwdC1yV0EzaDRrVkRBQkR4c0x0T0FyTnRqZS1PdU14NXVhZFBHQUtxMzE2RGpoeGRpUGdn?oc=5",
+      "pubblicato_iso": "2026-12-29T19:36:00+00:00"
     },
     {
       "id_fonte": 31,
       "importante": false,
-      "titolo": "Problema di privacy per Claude, Anthropic porge le scuse",
-      "sintesi": "Anthropic ha dovuto scusarsi dopo che alcuni problemi tecnici hanno coinvolto la gestione dei dati e dei dispositivi degli utenti da parte di Claude.",
-      "categoria": "Strumenti & App",
-      "fonte": "macitynet.it",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1OX1JzWTYxaU50SDdnbi1DclRXRDlDUmtPbHdULS1JR0pCLVJsUWx0cFFDZC1VX1ktRjZCMV9lUktwLUZuLVpqMmhrbTh1dUN5bkZlM2hDbGdnbXdLZTBkWXBnTlJ5VnpvN2cxNWF1YWRIaUZWOXlHT2s0Z3lpRGxJbUlwRTl5YVJzYU9vQ09yRzg?oc=5",
-      "pubblicato_iso": "2026-12-29T13:02:18+00:00"
-    },
-    {
-      "id_fonte": 35,
-      "importante": false,
-      "titolo": "Ex ricercatori denunciano OpenAI e Anthropic per rilasci di modelli troppo affrettati",
-      "sintesi": "Crescono le polemiche sulla sicurezza dell'intelligenza artificiale dopo le segnalazioni di ex ricercatori che accusano le aziende di accelerare eccessivamente i lanci.",
+      "titolo": "Vertici delle Big Tech in audizione al Congresso USA a febbraio",
+      "sintesi": "I dirigenti di OpenAI, Anthropic, Meta, SpaceX e Google testimonieranno di fronte al Congresso americano per discutere dello sviluppo e della sicurezza dell'IA.",
       "categoria": "AI Act & Business",
-      "fonte": "Convergence Now",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRW04YnFuSTNBZmtkbzBjU0VtbWNIRUJNeVdEenlad2Z1Q3pKQ1FHSHJIS3BYU3A4bEo2VEZWMjhsb2VVMVJiV0NDWjBQYUZVNjNpTlJhNUlIdWZzNmhwa1dVOTBPU29WVGFkbnlPZUZFSExWcjE0YTlfYVdoc19MWWp4Y3dJX2YxeXVCWGUzckRJOGZoX1R1Z3FOUjBYeVNoT2JBQUxQVnBZc3Vmc1c2Y3Y4X3RvUnVwYkl3a0ZPY1h6RlQwYXVtdlE2eG92ci12R1hVcURFMVd4QlBrTVhQcXMzUmFWSnZU?oc=5",
-      "pubblicato_iso": "2026-12-29T08:41:53+00:00"
+      "fonte": "Agenzia Nova",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWlGOXZIcm02QkNabUxOczJnT3NJX3BzT2FvbThLYnpQc2tCQ3pMWjVlZGRYV0g3c1d1anlTeEZwcUdxa00xM29uU21mWHg3UEd0b2ZST3BWVC0wcU5GT0lzTS16TkVGYzh4VVJDTjYzNjdoWWdLT2hEeXl6aU9GaWdqcWFkRDNKdVlPdUsxelZKMHNnT2dhRTBFbUpZN3ZLQUxyUXl0a2J5b0hOZGdlYy1Cdm80UkxGVEZfX3NUQ0dWVUk?oc=5",
+      "pubblicato_iso": "2026-12-29T17:09:20+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
-  "modello_ai": "gemini-3.5-flash-lite",
-  "ai_aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00"
+  "modello_ai": "gemini-3.5-flash",
+  "ai_aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "ai_ultimo_tentativo_alle": "2026-12-31T09:32:50.040692+00:00"
 }

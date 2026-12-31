@@ -1,34 +1,34 @@
 {
-  "aggiornato_alle": "2026-12-31T01:59:30.808334+00:00",
-  "aggiornato_roma": "31/12/2026 02:59",
+  "aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "aggiornato_roma": "31/12/2026 10:32",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-31T01:59:30.808334+00:00",
-      "riferito_a": "2026-12-31T02:45:00+01:00",
+      "scaricato_alle": "2026-12-31T09:32:50.040692+00:00",
+      "riferito_a": "2026-12-31T10:30:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-31T01:59:30.808334+00:00",
-      "riferito_a": "2026-12-30T22:00:00+01:00",
+      "scaricato_alle": "2026-12-31T09:32:50.040692+00:00",
+      "riferito_a": "2026-12-31T08:06:34+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-31T01:59:30.808334+00:00",
-      "riferito_a": "2026-12-30T22:15:59+00:00",
+      "scaricato_alle": "2026-12-31T09:32:50.040692+00:00",
+      "riferito_a": "2026-12-31T09:17:46+00:00",
       "stato": "ok",
-      "mercato_aperto": false
+      "mercato_aperto": true
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-31T01:59:30.808334+00:00",
-      "riferito_a": "2026-12-31T01:59:31+00:00",
+      "scaricato_alle": "2026-12-31T09:32:50.040692+00:00",
+      "riferito_a": "2026-12-31T09:32:49+00:00",
       "stato": "ok"
     }
   },
-  "news_ai_aggiornato_alle": "2026-12-30T15:36:12.896457+00:00",
-  "news_ai_aggiornato_roma": "30/12/2026 16:36",
-  "news_ai_ultimo_tentativo_alle": "2026-12-30T15:36:12.896457+00:00",
+  "news_ai_aggiornato_alle": "2026-12-31T09:32:50.040692+00:00",
+  "news_ai_aggiornato_roma": "31/12/2026 10:32",
+  "news_ai_ultimo_tentativo_alle": "2026-12-31T09:32:50.040692+00:00",
   "news_ai_ultimo_esito": "ok",
-  "news_ai_modello": "gemini-3.5-flash-lite",
+  "news_ai_modello": "gemini-3.5-flash",
   "giorno_settimana": "Giovedì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
@@ -38,55 +38,55 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-31T02:45:00+01:00",
+    "rilevato_alle": "2026-12-31T10:30:00+01:00",
     "attuale": {
-      "temperatura_c": 6.1,
-      "percepita_c": 3.8,
-      "umidita_pct": 97,
+      "temperatura_c": 7.3,
+      "percepita_c": 4.9,
+      "umidita_pct": 93,
       "pioggia_mm": 0.2,
-      "vento_kmh": 8.9,
+      "vento_kmh": 9.7,
       "weather_code": 61
     },
     "previsioni_5_giorni": [
       {
         "data": "2026-12-31",
-        "temp_min": 3.6,
-        "temp_max": 7.3,
-        "precipitazioni_mm": 15.8,
+        "temp_min": 3.4,
+        "temp_max": 7.4,
+        "precipitazioni_mm": 11.5,
         "prob_pioggia_pct": 100,
-        "weather_code": 80
+        "weather_code": 61
       },
       {
         "data": "2027-01-01",
-        "temp_min": 2.5,
-        "temp_max": 6.7,
-        "precipitazioni_mm": 2.34,
-        "prob_pioggia_pct": 55,
+        "temp_min": 2.3,
+        "temp_max": 7.0,
+        "precipitazioni_mm": 3.2,
+        "prob_pioggia_pct": 85,
         "weather_code": 80
       },
       {
         "data": "2027-01-02",
-        "temp_min": 2.7,
-        "temp_max": 6.2,
-        "precipitazioni_mm": 1.75,
-        "prob_pioggia_pct": 40,
-        "weather_code": 80
+        "temp_min": 3.5,
+        "temp_max": 6.1,
+        "precipitazioni_mm": 12.9,
+        "prob_pioggia_pct": 73,
+        "weather_code": 63
       },
       {
         "data": "2027-01-03",
         "temp_min": 0.8,
         "temp_max": 5.2,
-        "precipitazioni_mm": 5.0,
-        "prob_pioggia_pct": 49,
+        "precipitazioni_mm": 5.6,
+        "prob_pioggia_pct": 68,
         "weather_code": 80
       },
       {
         "data": "2027-01-04",
-        "temp_min": -2.2,
-        "temp_max": 9.1,
+        "temp_min": -2.5,
+        "temp_max": 9.7,
         "precipitazioni_mm": 0.0,
-        "prob_pioggia_pct": 11,
-        "weather_code": 3
+        "prob_pioggia_pct": 3,
+        "weather_code": 45
       }
     ]
   },
@@ -175,9 +175,9 @@
         "nota": "Titolo di Stato decennale italiano",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 4.367,
-        "variazione_pt": -0.012,
-        "data_rilevazione": "2026-12-30T17:59:32+01:00",
+        "valore_pct": 4.368,
+        "variazione_pt": 0.0,
+        "data_rilevazione": "2026-12-31T08:06:34+01:00",
         "storico_breve": [
           3.569,
           3.321,
@@ -213,9 +213,9 @@
         "nota": "Benchmark decennale area Euro",
         "frequenza": "giornaliera",
         "fonte": "CNBC",
-        "valore_pct": 3.296,
-        "variazione_pt": 0.002,
-        "data_rilevazione": "2026-12-30T22:00:00+01:00",
+        "valore_pct": 3.287,
+        "variazione_pt": -0.007,
+        "data_rilevazione": "2026-12-31T08:06:32+01:00",
         "storico_breve": [
           2.179,
           2.484,
@@ -283,8 +283,8 @@
         "errore": null
       }
     ],
-    "spread_btp_bund_bps": 107,
-    "spread_data": "2026-12-30T22:00:00+01:00",
+    "spread_btp_bund_bps": 108,
+    "spread_data": "2026-12-31T08:06:34+01:00",
     "spread_frequenza": "giornaliera",
     "tassi_reali": [
       {
@@ -310,11 +310,10 @@
       "ticker": "FTSEMIB.MI",
       "nome": "FTSE MIB",
       "area": "Italia",
-      "prezzo": 51583.0,
-      "variazione_pct": 0.36,
+      "prezzo": 51683.0,
+      "variazione_pct": 0.19,
       "regime_vix": null,
       "storico_breve": [
-        49763.0,
         49765.0,
         50453.0,
         49788.0,
@@ -328,7 +327,8 @@
         50635.0,
         51193.0,
         51397.0,
-        51583.0
+        51583.0,
+        51683.0
       ],
       "quotazione_alle": "2026-12-30T16:35:29+00:00",
       "mercato_aperto": false
@@ -337,12 +337,10 @@
       "ticker": "^STOXX50E",
       "nome": "Euro Stoxx 50",
       "area": "Eurozona",
-      "prezzo": 6296.88,
-      "variazione_pct": 0.1,
+      "prezzo": 6311.32,
+      "variazione_pct": 0.0,
       "regime_vix": null,
       "storico_breve": [
-        6188.39,
-        6173.87,
         6210.3,
         6120.96,
         6075.43,
@@ -355,9 +353,11 @@
         6173.03,
         6241.5,
         6290.64,
-        6296.88
+        6296.88,
+        6311.32,
+        6311.32
       ],
-      "quotazione_alle": "2026-12-30T17:00:00+00:00",
+      "quotazione_alle": "2026-12-31T09:17:45+00:00",
       "mercato_aperto": false
     },
     {
@@ -418,11 +418,10 @@
       "ticker": "^VIX",
       "nome": "Indice VIX (Volatilità)",
       "area": "USA",
-      "prezzo": 16.82,
-      "variazione_pct": 8.17,
+      "prezzo": 17.75,
+      "variazione_pct": 5.53,
       "regime_vix": "Volatilità normale",
       "storico_breve": [
-        20.73,
         26.23,
         23.25,
         24.61,
@@ -436,10 +435,11 @@
         14.82,
         15.43,
         15.55,
-        16.82
+        16.82,
+        17.75
       ],
-      "quotazione_alle": "2026-12-30T21:15:01+00:00",
-      "mercato_aperto": false
+      "quotazione_alle": "2026-12-31T09:17:46+00:00",
+      "mercato_aperto": true
     }
   ],
   "watchlist": [
@@ -447,31 +447,27 @@
       "ticker": "AAPL",
       "nome": "Apple",
       "categoria": "Azioni",
-      "prezzo": 343.4,
-      "variazione_pct": -0.1,
-      "variazione_assoluta": -0.36,
+      "prezzo": 339.98,
+      "variazione_pct": -1.0,
+      "variazione_assoluta": -3.42,
       "valuta": "USD",
-      "capitalizzazione": 4940651236360.0,
-      "volume": 27437720,
+      "capitalizzazione": 4940651396015.32,
+      "volume": 27764800,
       "min_52w": 245.8435,
       "max_52w": 358.54,
-      "apertura": 344.31,
-      "min_giorno": 341.63,
-      "max_giorno": 345.18,
-      "chiusura_prec": 343.76,
-      "volume_medio_30g": 42728450,
-      "var_1m_pct": -4.22,
-      "var_ytd_pct": 26.76,
-      "var_1y_pct": 26.76,
+      "apertura": 342.28,
+      "min_giorno": 338.12,
+      "max_giorno": 343.18,
+      "chiusura_prec": 343.4,
+      "volume_medio_30g": 42739353,
+      "var_1m_pct": -3.96,
+      "var_ytd_pct": 25.49,
+      "var_1y_pct": 25.49,
       "pe_ttm": 37.86,
       "eps_ttm": 8.98,
       "eps_valuta": "USD",
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-16",
-          "chiusura": 352.78
-        },
         {
           "data": "2026-11-17",
           "chiusura": 351.91
@@ -587,6 +583,10 @@
         {
           "data": "2026-12-29",
           "chiusura": 343.4
+        },
+        {
+          "data": "2026-12-30",
+          "chiusura": 339.98
         }
       ],
       "quotazione_alle": "2026-12-30T21:00:01+00:00",
@@ -597,31 +597,27 @@
       "ticker": "NVDA",
       "nome": "Nvidia",
       "categoria": "Azioni",
-      "prezzo": 140.11,
-      "variazione_pct": -1.23,
-      "variazione_assoluta": -1.74,
+      "prezzo": 136.67,
+      "variazione_pct": -2.46,
+      "variazione_assoluta": -3.44,
       "valuta": "USD",
-      "capitalizzazione": 3280079999999.9995,
-      "volume": 156153949,
+      "capitalizzazione": 3280079956054.6875,
+      "volume": 157056000,
       "min_52w": 119.22,
       "max_52w": 238.8582,
-      "apertura": 141.86,
-      "min_giorno": 139.33,
-      "max_giorno": 143.15,
-      "chiusura_prec": 141.85,
-      "volume_medio_30g": 298225394,
-      "var_1m_pct": -6.75,
-      "var_ytd_pct": -24.58,
-      "var_1y_pct": -24.58,
+      "apertura": 140.38,
+      "min_giorno": 135.24,
+      "max_giorno": 140.48,
+      "chiusura_prec": 140.11,
+      "volume_medio_30g": 298255463,
+      "var_1m_pct": -10.27,
+      "var_ytd_pct": -26.43,
+      "var_1y_pct": -26.43,
       "pe_ttm": 14.68,
       "eps_ttm": 9.31,
       "eps_valuta": "USD",
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-16",
-          "chiusura": 155.8908
-        },
         {
           "data": "2026-11-17",
           "chiusura": 155.2119
@@ -737,6 +733,10 @@
         {
           "data": "2026-12-29",
           "chiusura": 140.11
+        },
+        {
+          "data": "2026-12-30",
+          "chiusura": 136.67
         }
       ],
       "quotazione_alle": "2026-12-30T21:00:00+00:00",
@@ -747,31 +747,27 @@
       "ticker": "AMZN",
       "nome": "Amazon",
       "categoria": "Azioni",
-      "prezzo": 273.99,
-      "variazione_pct": -0.02,
-      "variazione_assoluta": -0.05,
+      "prezzo": 271.84,
+      "variazione_pct": -0.78,
+      "variazione_assoluta": -2.15,
       "valuta": "USD",
-      "capitalizzazione": 2939443517103.0396,
-      "volume": 24244334,
+      "capitalizzazione": 2939443477504.145,
+      "volume": 25236700,
       "min_52w": 198.79,
       "max_52w": 284.02,
-      "apertura": 273.29,
-      "min_giorno": 272.37,
-      "max_giorno": 274.63,
-      "chiusura_prec": 274.04,
-      "volume_medio_30g": 40798284,
-      "var_1m_pct": 7.82,
-      "var_ytd_pct": 18.7,
-      "var_1y_pct": 18.7,
-      "pe_ttm": 21.98,
-      "eps_ttm": 12.37,
+      "apertura": 274.48,
+      "min_giorno": 269.94,
+      "max_giorno": 275.43,
+      "chiusura_prec": 273.99,
+      "volume_medio_30g": 40831363,
+      "var_1m_pct": 5.06,
+      "var_ytd_pct": 17.77,
+      "var_1y_pct": 17.77,
+      "pe_ttm": 21.96,
+      "eps_ttm": 12.38,
       "eps_valuta": "USD",
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-16",
-          "chiusura": 257.75
-        },
         {
           "data": "2026-11-17",
           "chiusura": 257.89
@@ -887,6 +883,10 @@
         {
           "data": "2026-12-29",
           "chiusura": 273.99
+        },
+        {
+          "data": "2026-12-30",
+          "chiusura": 271.84
         }
       ],
       "quotazione_alle": "2026-12-30T21:00:01+00:00",
@@ -897,31 +897,27 @@
       "ticker": "ISP.MI",
       "nome": "Intesa Sanpaolo",
       "categoria": "Azioni",
-      "prezzo": 5.84,
-      "variazione_pct": 0.6,
-      "variazione_assoluta": 0.035,
+      "prezzo": 5.859,
+      "variazione_pct": 0.33,
+      "variazione_assoluta": 0.019,
       "valuta": "EUR",
-      "capitalizzazione": 101367542187.072,
+      "capitalizzazione": 101367545751.00275,
       "volume": 26078933,
       "min_52w": 4.6225,
       "max_52w": 6.6591,
-      "apertura": 5.805,
-      "min_giorno": 5.791,
-      "max_giorno": 5.848,
-      "chiusura_prec": 5.805,
+      "apertura": 5.85,
+      "min_giorno": 5.84,
+      "max_giorno": 5.876,
+      "chiusura_prec": 5.84,
       "volume_medio_30g": 48244474,
-      "var_1m_pct": 3.71,
-      "var_ytd_pct": 5.96,
-      "var_1y_pct": 5.96,
+      "var_1m_pct": 2.66,
+      "var_ytd_pct": 6.31,
+      "var_1y_pct": 6.31,
       "pe_ttm": 10.28,
       "eps_ttm": 0.57,
       "eps_valuta": "EUR",
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-16",
-          "chiusura": 6.0439
-        },
         {
           "data": "2026-11-17",
           "chiusura": 5.9592
@@ -1037,6 +1033,10 @@
         {
           "data": "2026-12-29",
           "chiusura": 5.84
+        },
+        {
+          "data": "2026-12-30",
+          "chiusura": 5.859
         }
       ],
       "quotazione_alle": "2026-12-30T16:38:42+00:00",
@@ -1047,22 +1047,22 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.0595,
-      "variazione_pct": -0.32,
-      "variazione_assoluta": -0.0034,
+      "prezzo": 1.06,
+      "variazione_pct": -0.28,
+      "variazione_assoluta": -0.0029,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.0595,
+      "min_52w": 1.06,
       "max_52w": 1.2018,
       "apertura": 1.0602,
-      "min_giorno": 1.0594,
+      "min_giorno": 1.0562,
       "max_giorno": 1.0604,
       "chiusura_prec": 1.0629,
       "volume_medio_30g": null,
-      "var_1m_pct": -2.64,
-      "var_ytd_pct": -9.81,
-      "var_1y_pct": -9.81,
+      "var_1m_pct": -2.6,
+      "var_ytd_pct": -9.77,
+      "var_1y_pct": -9.77,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1186,10 +1186,10 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 1.0595
+          "chiusura": 1.06
         }
       ],
-      "quotazione_alle": "2026-12-31T01:58:44+00:00",
+      "quotazione_alle": "2026-12-31T09:32:43+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1197,22 +1197,22 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 171.976,
-      "variazione_pct": -0.56,
-      "variazione_assoluta": -0.964,
+      "prezzo": 172.182,
+      "variazione_pct": -0.44,
+      "variazione_assoluta": -0.758,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 171.976,
+      "min_52w": 172.182,
       "max_52w": 187.558,
       "apertura": 172.086,
-      "min_giorno": 171.904,
-      "max_giorno": 172.146,
+      "min_giorno": 171.502,
+      "max_giorno": 172.256,
       "chiusura_prec": 172.94,
       "volume_medio_30g": null,
-      "var_1m_pct": -0.99,
-      "var_ytd_pct": -6.39,
-      "var_1y_pct": -6.39,
+      "var_1m_pct": -0.87,
+      "var_ytd_pct": -6.28,
+      "var_1y_pct": -6.28,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1336,10 +1336,10 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 171.976
+          "chiusura": 172.182
         }
       ],
-      "quotazione_alle": "2026-12-31T01:59:29+00:00",
+      "quotazione_alle": "2026-12-31T09:32:49+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1347,9 +1347,9 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 162.348,
-      "variazione_pct": -0.24,
-      "variazione_assoluta": -0.388,
+      "prezzo": 162.496,
+      "variazione_pct": -0.15,
+      "variazione_assoluta": -0.24,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
@@ -1357,12 +1357,12 @@
       "max_52w": 163.864,
       "apertura": 162.38,
       "min_giorno": 162.211,
-      "max_giorno": 162.454,
+      "max_giorno": 162.574,
       "chiusura_prec": 162.736,
       "volume_medio_30g": null,
-      "var_1m_pct": 1.71,
-      "var_ytd_pct": 3.79,
-      "var_1y_pct": 3.79,
+      "var_1m_pct": 1.81,
+      "var_ytd_pct": 3.89,
+      "var_1y_pct": 3.89,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
@@ -1486,10 +1486,10 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 162.348
+          "chiusura": 162.496
         }
       ],
-      "quotazione_alle": "2026-12-31T01:59:31+00:00",
+      "quotazione_alle": "2026-12-31T09:32:49+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1497,9 +1497,9 @@
       "ticker": "GC=F",
       "nome": "Oro (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 3521.6001,
-      "variazione_pct": -1.2,
-      "variazione_assoluta": -42.5999,
+      "prezzo": 3575.3,
+      "variazione_pct": 1.18,
+      "variazione_assoluta": 41.7,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1508,20 +1508,16 @@
       "apertura": null,
       "min_giorno": null,
       "max_giorno": null,
-      "chiusura_prec": 3564.2,
-      "volume_medio_30g": 152119,
-      "var_1m_pct": -3.93,
-      "var_ytd_pct": -18.88,
-      "var_1y_pct": -19.71,
+      "chiusura_prec": 3533.6001,
+      "volume_medio_30g": 150825,
+      "var_1m_pct": -1.44,
+      "var_ytd_pct": -17.64,
+      "var_1y_pct": -17.64,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-17",
-          "chiusura": 3864.2
-        },
         {
           "data": "2026-11-18",
           "chiusura": 3741.8999
@@ -1636,10 +1632,14 @@
         },
         {
           "data": "2026-12-30",
-          "chiusura": 3521.6001
+          "chiusura": 3533.6001
+        },
+        {
+          "data": "2026-12-31",
+          "chiusura": 3575.3
         }
       ],
-      "quotazione_alle": "2026-12-31T01:04:57+00:00",
+      "quotazione_alle": "2026-12-31T09:04:57+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1647,9 +1647,9 @@
       "ticker": "SI=F",
       "nome": "Argento (Futures)",
       "categoria": "Materie Prime",
-      "prezzo": 40.34,
-      "variazione_pct": -1.93,
-      "variazione_assoluta": -0.793,
+      "prezzo": 42.48,
+      "variazione_pct": 5.48,
+      "variazione_assoluta": 2.206,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
@@ -1658,20 +1658,16 @@
       "apertura": null,
       "min_giorno": null,
       "max_giorno": null,
-      "chiusura_prec": 41.133,
-      "volume_medio_30g": 2132,
-      "var_1m_pct": -6.01,
-      "var_ytd_pct": -42.48,
-      "var_1y_pct": -47.86,
+      "chiusura_prec": 40.274,
+      "volume_medio_30g": 2168,
+      "var_1m_pct": -0.74,
+      "var_ytd_pct": -39.43,
+      "var_1y_pct": -39.43,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
-      "alert_soglia": false,
+      "alert_soglia": true,
       "storico_30d": [
-        {
-          "data": "2026-11-17",
-          "chiusura": 47.288
-        },
         {
           "data": "2026-11-18",
           "chiusura": 44.999
@@ -1786,10 +1782,14 @@
         },
         {
           "data": "2026-12-30",
-          "chiusura": 40.34
+          "chiusura": 40.274
+        },
+        {
+          "data": "2026-12-31",
+          "chiusura": 42.48
         }
       ],
-      "quotazione_alle": "2026-12-31T01:04:58+00:00",
+      "quotazione_alle": "2026-12-31T09:04:53+00:00",
       "mercato_aperto": true,
       "errore": null
     }
@@ -1798,15 +1798,15 @@
     "quadro_punti": [
       {
         "ambito": "Mercati & Borse",
-        "testo": "Le borse europee registrano una seduta poco mossa, con il FTSE MIB che consolida sopra quota 51.700 punti (+0,24%) e l'Euro Stoxx 50 a 6.315 punti (+0,29%). A Wall Street prevale invece la cautela, evidenziata dai lievi ribassi dell'S&P 500 (-0,33%) e del Nasdaq 100 (-0,34%), in un clima di attesa per la pubblicazione dei verbali della Federal Reserve."
+        "testo": "L'ultima seduta del 2026 registra un andamento cauto sui mercati globali, con Piazza Affari che chiude a +0,19% (51.683 punti) e l'Euro Stoxx 50 invariato, mentre Wall Street arretra con l'S&P 500 a -0,84% e l'indice di volatilità VIX in salita del 5,53% a 17,75. Al contempo si evidenzia un netto rally dei metalli preziosi, con l'Oro in rialzo dell'1,18% a 3.575,3 dollari e l'Argento a +5,48% a 42,48 dollari."
       },
       {
         "ambito": "Macro & Tassi",
-        "testo": "Sul fronte macroeconomico e monetario si guarda alle prossime mosse delle banche centrali, con i tassi di deposito BCE fissati al 2,75% e i Fed Funds al 4,14%. I mercati prezzano una fase di prolungata pausa dei tassi per il 2027, mentre sul mercato obbligazionario il rendimento del BTP decennale si attesta al 4,382% con uno spread di 108 punti base rispetto al Bund tedesco."
+        "testo": "Il contesto dei tassi vede il tasso sui depositi BCE al 2,75% e i Fed Funds al 4,14%, con le minute della Federal Reserve che mantengono un'impostazione restrittiva a causa di preoccupazioni sull'inflazione. Sui mercati obbligazionari il rendimento del Treasury USA a 10 anni sale al 5,07%, mentre il BTP italiano si attesta al 4,368% mantenendo lo spread con il Bund a 108 punti base."
       },
       {
-        "ambito": "Focus Riapertura",
-        "testo": "Nelle prossime sedute l'attenzione degli operatori sarà focalizzata sui verbali del FOMC per cogliere eventuali segnali restrittivi sull'andamento dell'inflazione e della politica monetaria USA. Sottosservazione anche il cambio EUR/USD, sceso a quota 1,0619, e l'evoluzione delle materie prime con l'oro stabile sui futures a 3.560 dollari."
+        "ambito": "Driver & Prospettive",
+        "testo": "In vista dell'apertura del 2027 gli operatori monitoreranno la traiettoria della divergenza monetaria tra USA ed Europa e l'andamento del cambio Euro/Dollaro fermo attorno a 1,06. Tra i fattori chiave restano la risposta del settore manifatturiero italiano dopo i ricavi record del 2026 e la tenuta dell'export nei distretti industriali."
       }
     ],
     "riepilogo_settimana": null,
@@ -1814,171 +1814,226 @@
       {
         "id_fonte": 3,
         "importante": false,
-        "titolo": "Marelli: ok del Tribunale del Delaware al piano di riorganizzazione",
-        "riassunto": "Arriva l'approvazione del tribunale fallimentare statunitense per il piano di ristrutturazione di Marelli, focalizzato sulla riduzione del debito. L'operazione punta a garantire la stabilità finanziaria e il sostegno dei clienti.",
+        "titolo": "Spea chiude un anno da record e ordini al completo",
+        "riassunto": "L'azienda registra un fatturato in forte crescita e conferma coperture produttive già saturate per i prossimi sei mesi del 2027.",
         "categoria": "Operazioni Aziendali",
-        "area": "Europa / Mondo",
+        "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/marelli-ok-tribunale-delaware-piano-riorganizzazione-AJge8s0C",
-        "pubblicato_iso": "2026-12-30T15:02:05+00:00"
+        "link": "https://www.ilsole24ore.com/art/spea-ricavi-record-e-investimenti-boom-AJnEgZsC",
+        "pubblicato_iso": "2026-12-31T08:34:01+00:00"
       },
       {
-        "id_fonte": 5,
+        "id_fonte": 4,
         "importante": false,
-        "titolo": "Orlen acquista la totalità di Grupa Azoty Polyolefins",
-        "riassunto": "Il colosso energetico Orlen ha completato l'acquisizione delle azioni rimanenti, diventando l'unico proprietario di Grupa Azoty Polyolefins. L'operazione rafforza il posizionamento strategico del gruppo nel settore chimico.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Europa / Mondo",
+        "titolo": "Accelerazione dell'export per i distretti italiani",
+        "riassunto": "Il terzo trimestre 2026 si chiude con un incremento delle vendite estere superiore a mezzo miliardo di euro riportando in positivo il bilancio manifatturiero.",
+        "categoria": "Economia",
+        "area": "Italia",
         "sentiment": "Positivo",
-        "fonte": "MarketScreener Italia",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSFlmTWFPdW5aYVdzV3F3UEZGdVFpNl9xS3JYa0R3Y1JDYmJxUHBEOWR5SEl1REd2VHV6VlBCTC1Gb1NXcWZHMjZaa1AxZkx0SENWSWFVMnNGb1FiNHhCWTZVYUVUYWEyMUZVS3B1TjB2Q1NibmxNLXF2ZU05YmRQb0NBQnR6THlZVjhpU3NiTW5uVlpQTUxkYU1zdWVaeDdQdzgwVjl5bFRKSkJPX04xX2lvMlBsc3FJZjF2Y3F5VVI2RkZYU1hPMjBwdGhzazg0ajk1UUt5UElyVWlGUWZoZ1FqSVBxWUhWUE8w?oc=5",
-        "pubblicato_iso": "2026-12-30T14:55:05+00:00"
+        "fonte": "Il Sole 24 ORE - Economia",
+        "link": "https://www.ilsole24ore.com/art/risalita-oltreconfine-i-distretti-AJLYXAzC",
+        "pubblicato_iso": "2026-12-31T07:38:01+00:00"
+      },
+      {
+        "id_fonte": 11,
+        "importante": false,
+        "titolo": "Approvazione manovra finanziaria ed effetto mercati",
+        "riassunto": "La legge di bilancio definitiva punta a rassicurare i mercati obbligazionari sul percorso di consolidamento fiscale dell'Italia.",
+        "categoria": "Politica Essenziale",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "IlSussidiario.net",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWEltUDZaUm02bHMtWms3OTVLNlA1aGFQRjdib0RoeVVLS3RjaWx6aXVMc05pLVdvaHV2Umt6d190RG5kSVd5UzNJaUZ5UmdpaktNVVh0Rlg1VXc4UnROTFRmcmJVUUlESHozTVNiV0U0aWpGaDJFdm5CMy10RzR4b0NXc19Rd09fbGZ0RC1JUXp3cWJPRExJNDRLbXAxUUU5Q1ZNZEdEYmYyZF9Ccy1VZWoxWmZTV3FXNTlMNkVPY3hNa2xr0gHKAUFVX3lxTE0tMm4zT0p4MmQ2dGZURUJaMHBHZzJnQld5TW45cVFNUWFCOE10TG9BS3JMU0p6WncwbVN3WEQ5SXR0Q0FKbHlaSExZblFGUDN3MDItMUpkTnVkSFV1c1dxNFlMNXYzS2pnTVFQcXlodkdJbi1BaDlQZTZ3ZTI0c2pUZW9WaXExX19CYmw4VmxfSXN0amg4bnhoVWZ2TEtWZW92UmdPN2lLcVE5Y0hwT2ZLcmRjbTk2RUZJNEtlQTZCVWJrVW9tVUxVeGc?oc=5",
+        "pubblicato_iso": "2026-12-31T05:02:37+00:00"
+      },
+      {
+        "id_fonte": 14,
+        "importante": false,
+        "titolo": "Piazza Affari chiude il 2026 a +14,8%",
+        "riassunto": "Il listino milanese conclude un anno positivo con una capitalizzazione complessiva arrivata a superare la metà del PIL italiano.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "Il Messaggero",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUS1pX0lOUzc1WV80d3dtMnJxOHFKSTZTWkpfR1ZkM2FZR3kwcUEwRHE4eW0yV3pGRnViY3pIcjFXcmJjWjFhSW9BNWJabThGRTdRaXRSQzdFR3FCQUR5QjQtYlVhOWZkdno4YTI3dkgxR2FaMjdtdk1LWUlvRXpxVVpac1dXeXRZeGJwUmtNei0wOERFLVdRekQ2MDl0T3JuR3FYbGVn0gGkAUFVX3lxTE1tMUNnUEV4aGdVdEx2Vm1OdVZiV1hyTEJLTldqMFZFRG0wZTlma3VjWElSUVdJbW42YXRFY1E0OFlYczRQeXVXak1sejNnUUNQNGZqY095bk4wT1ZjZ05xTHNLQUF6Rl80SnNnUmw5eVVtUWdYT2hsemp5dDNISXM4djh5UGoyYmlVblNlbERaMVRsUUFBZ1dFZUNFNTlRU2xsLXJ2?oc=5",
+        "pubblicato_iso": "2026-12-31T02:35:02+00:00"
+      },
+      {
+        "id_fonte": 18,
+        "importante": false,
+        "titolo": "Euro stabile a 1,0600 sotto il peso delle minute Fed",
+        "riassunto": "La valuta unica europea rimane contratta nei confronti del dollaro a causa dell'approccio hawkish confermato dalla banca centrale statunitense.",
+        "categoria": "Tassi & Politica Monetaria",
+        "area": "Europa / Mondo",
+        "sentiment": "Neutro",
+        "fonte": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQVJZRHRLTk9Lci1DNVBLS0YzazNnTmdMdUNtWUNmaGtyUm1qZDlUcGE4QVd6c000Q0RSbjU4SmVfT3NTWGlrT2ZZM2RzMnVZTWQ2aWR1Umt6MXdaTVM3U1ZpSkdpckdmVzVkUzVGYVBoWDEyVVhMNmFHTTBvaUpiYkVrU3Y1Wk5qWEdwVlNESG1KaXAwYmNWTTQ4MVctZThYelVNbmlLcUVydnpjMkNYYXVQbW5CT1dTSlY5ZWRYZlFVQlh0OWhETjEtZ1IwaVU?oc=5",
+        "pubblicato_iso": "2026-12-31T00:54:54+00:00"
       },
       {
         "id_fonte": 22,
         "importante": false,
-        "titolo": "Al via il bando MIMIT da 20 milioni per i computer quantistici",
-        "riassunto": "Il Ministero delle Imprese e del Made in Italy ha pubblicato un nuovo incentivo da 20 milioni di euro dedicato all'adozione aziendale di tecnologie quantistiche. Le domande saranno aperte a partire dal 4 gennaio.",
+        "titolo": "ARERA cala le bollette elettriche del 7,6% a inizio 2027",
+        "riassunto": "Per i clienti in Maggior Tutela e vulnerabili si prevede una flessione delle tariffe della luce nel primo trimestre del nuovo anno.",
         "categoria": "Economia",
         "area": "Italia",
         "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/bando-quantum-20-milioni-imprese-domande-4-gennaio-AJHHUd0C",
-        "pubblicato_iso": "2026-12-30T08:11:25+00:00"
+        "link": "https://www.ilsole24ore.com/art/primo-trimestre-2027-bolletta-luce-76percento-AJEzyE1C",
+        "pubblicato_iso": "2026-12-30T19:54:00+00:00"
       },
       {
-        "id_fonte": 26,
+        "id_fonte": 24,
         "importante": false,
-        "titolo": "STMicroelectronics sigla un accordo con Chips-IT",
-        "riassunto": "StM ha sottoscritto un'intesa triennale con Chips-IT per accelerare il trasferimento tecnologico nella filiera dei semiconduttori. L'obiettivo è favorire il passaggio dalla ricerca alla produzione industriale di chip.",
-        "categoria": "Operazioni Aziendali",
-        "area": "Italia",
-        "sentiment": "Positivo",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/stm-accordo-chips-it-rafforzare-filiera-semiconduttori-AJnu2qzC",
-        "pubblicato_iso": "2026-12-30T07:30:00+00:00"
-      },
-      {
-        "id_fonte": 35,
-        "importante": true,
-        "titolo": "Attesa per la pubblicazione dei verbali della Federal Reserve",
-        "riassunto": "I mercati finanziari guardano con attenzione alla diffusione dei verbali dell'ultimo meeting della Federal Reserve. Il documento fornirà indicazioni sulle future decisioni di politica monetaria della banca centrale statunitense.",
+        "titolo": "Verbale Fed segnala orientamento verso tassi alti",
+        "riassunto": "I verbali dell'ultima riunione della Federal Reserve indicano forti preoccupazioni per la tenuta dell'inflazione e la necessità di ulteriori rialzi dei tassi.",
         "categoria": "Tassi & Politica Monetaria",
         "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "WEEX",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXpxUThVd2lUMjdqNXp1anVBUVVXaU9INEJWN3hXZ1NrY0FFSnFzMkFZTV8xdm1ncGVoU3dOT0RGMFdLVXJBd3FFNUN2WXFsbmxYcXAwTE5sXzJIM2V0NDd4bU1BZVpwSG41bzlxR2ZZZmJHZXBpZnlkWjBOdnFZV2w2N2tZbTRaRWVYTTJRT3NEMUZtRzdDYjFFa3RtWll0YzZuVkVKSnYxSWp6SEJlQzFXd085UW11?oc=5",
-        "pubblicato_iso": "2026-12-30T05:28:24+00:00"
+        "sentiment": "Negativo",
+        "fonte": "MarketScreener Italia",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY0tyY1VibUFLNF9id3pleDlGczRRU001Qm5kT0VrWDl1dGQzNnphdWVLSVpnSzVxZVgySW0wOG1MNDBTOXRwWGlXU20yNVNYaVBQSWRHa2pZc01vT0UyQ1FjTC1hbFEycXhnR3pOVERyZWxIZF9uNVpTZDhxaGZfT1FaNVZYLVFmbzNRNVVRaFJvVTRtbkVjYmxaQk12akQ0V0dkbGFhM3FUbjZ0bEYtTVZ2R19sTWVUU1JBVzZSUVVyckNyTkprakk0RzNVYjRPREVXZ2h0WlgySGFyUlpHS2RJVmRPcndQTGJJ?oc=5",
+        "pubblicato_iso": "2026-12-30T19:02:30+00:00"
+      },
+      {
+        "id_fonte": 25,
+        "importante": false,
+        "titolo": "Rischio stabilità finanziaria in Francia ed impatto Euro",
+        "riassunto": "Gli analisti mettono in guardia dalle possibili ripercussioni delle tensioni fiscali francesi sul cambio della valuta unica e sui titoli sovrani.",
+        "categoria": "Economia",
+        "area": "Europa / Mondo",
+        "sentiment": "Negativo",
+        "fonte": "Radio Radicale",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNnIyQVVLZF9BUDdrWHluYVZtY3ROVHVEWXBHYmJ4d3BJamJNdnBOZHdZazUtMXU2WFZNQ1hvcEVHUlAtbUNzNkJ1bm4xb3pzN1JtWFJ0UzdKdFJpZFJHdU02ZHpFd0pFOVdXdVl3NkpobVhib3RBMlFkSWlvdE1jYzQ0Z3hidWtrcUI0TEhYWUpyYmlyVzFGNUlYNkdCbG1xUHdXTHRwRUJuYnFxQlRweG1fcFpXb1NaM0tkYldPSklCcWRo?oc=5",
+        "pubblicato_iso": "2026-12-30T17:58:59+00:00"
       },
       {
         "id_fonte": 36,
-        "importante": true,
-        "titolo": "Entra in vigore il nuovo regolamento UE sulla deforestazione (Eudr)",
-        "riassunto": "Il nuovo regolamento europeo Eudr diventa operativo per le imprese medie e grandi, coinvolgendo decine di migliaia di aziende in Italia. La normativa impone rigidi standard di tracciabilità delle filiere produttive.",
-        "categoria": "Economia",
-        "area": "Europa / Mondo",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/deforestazione-imprese-prova-nuovo-regolamento-AJ3Ya5wC",
-        "pubblicato_iso": "2026-12-30T04:33:00+00:00"
-      },
-      {
-        "id_fonte": 39,
-        "importante": true,
-        "titolo": "Manovra 2027: via libera definitivo del Senato ed entrata in vigore",
-        "riassunto": "Il Senato ha approvato in via definitiva la legge di Bilancio da circa 26 miliardi di euro, introducendo novità su Irpef, pensioni e welfare aziendale. Il provvedimento ridisegna il quadro fiscale per il prossimo anno.",
-        "categoria": "Politica Essenziale",
-        "area": "Italia",
-        "sentiment": "Neutro",
-        "fonte": "Il Sole 24 ORE",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUlxbUFyZlF1a0ZFX2trUzgzTzJKLXFfWHd2Z01NOHpkeW40bUlKYTBWd0lSeV8zamlsZ0Z5Nk5jRFhHeDIxbEh2S0o5Wm5KZ3NBOUFPbkxUdXRQSTVyYmxZZEZ1NWQ5VVZ0MWRMaHhyb05uNkZiWTJWRk9yVVhBaFJBOA?oc=5",
-        "pubblicato_iso": "2026-12-29T21:24:32+00:00"
-      },
-      {
-        "id_fonte": 40,
         "importante": false,
-        "titolo": "Bluegem e Simest rilevano la maggioranza di Rispo Frozen Food",
-        "riassunto": "Il fondo paneuropeo Bluegem Capital Partners ha siglato un accordo per l'acquisizione di una quota di maggioranza in Rispo Frozen Food. L'operazione vede la partecipazione di Simest come co-investitore strategico.",
+        "titolo": "Mare Group: aumento di capitale per il piano 2027-28",
+        "riassunto": "Raccolti ulteriori sei milioni di euro in vista del passaggio al mercato regolamentato per supportare la crescita nel settore difesa.",
         "categoria": "Operazioni Aziendali",
         "area": "Italia",
         "sentiment": "Positivo",
+        "fonte": "Il Sole 24 ORE - Finanza",
+        "link": "https://www.ilsole24ore.com/art/mare-group-raccolti-altri-sei-milioni-aumento-capitale-il-piano-2027-28-AJDR2v0C",
+        "pubblicato_iso": "2026-12-30T15:55:12+00:00"
+      },
+      {
+        "id_fonte": 39,
+        "importante": false,
+        "titolo": "Turismo, l'Italia mantiene la leadership europea",
+        "riassunto": "Nel 2026 le strutture alberghiere italiane hanno consolidato il sorpasso sulla Spagna per numero complessivo di pernottamenti.",
+        "categoria": "Economia",
+        "area": "Italia",
+        "sentiment": "Positivo",
         "fonte": "Il Sole 24 ORE - Economia",
-        "link": "https://www.ilsole24ore.com/art/accordo-bluegem-simest-rilevare-quota-maggioranza-rispo-frozen-food-AJbrlK0C",
-        "pubblicato_iso": "2026-12-29T20:31:03+00:00"
+        "link": "https://www.ilsole24ore.com/art/pernottamenti-hotel-l-italia-consolida-sorpasso-spagna-AJwpwu0C",
+        "pubblicato_iso": "2026-12-30T15:20:06+00:00"
+      },
+      {
+        "id_fonte": 41,
+        "importante": false,
+        "titolo": "Tesla corre il rischio di chiudere il 2026 in calo",
+        "riassunto": "Per il produttore di veicoli elettrici l'apporto delle tecnologie IA non è bastato a compensare i dubbi sulle vendite operative.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Europa / Mondo",
+        "sentiment": "Negativo",
+        "fonte": "Milano Finanza",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVzhPdmlYMGlPWnU0cG80OUhHNmEzUm50R3ZGcGNTMzRzeHlTc1kxSzlXbjdxSUYtUm5PRGNIek9sa0hBNXZCSTVGM0ZHQ09neFFJckw5R09mazVKUlo0Q3JjTGN6Z3BOUENMM25NR2Y2bzE2eG1paXoxWHh3akVHVV8zbVBUbnk1WGh2VERZMG13aHJvTEJQZnlMb0RKbXE0RncxeWVteDRreEQ4U0lVd1QyUFlZWGJ6OHlTZzF3TzlYX2lWWWdLdkNEUVZyWUxPc3BYa29Wb2hkZk5SRVJONzVVdHAyemE0Z1E?oc=5",
+        "pubblicato_iso": "2026-12-30T15:00:00+00:00"
+      },
+      {
+        "id_fonte": 43,
+        "importante": false,
+        "titolo": "Leonardo sale al 35% del Polo Strategico Nazionale",
+        "riassunto": "Il gruppo aerospaziale rafforza la sua quota nell'infrastruttura cloud strategica italiana con possibili ritorni positivi sul titolo.",
+        "categoria": "Operazioni Aziendali",
+        "area": "Italia",
+        "sentiment": "Positivo",
+        "fonte": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzZ3FMLThSYjY2S3FNb2NtNF9ra0JWNG5yRWVyaFMtYldQcGRxbGdObmptZGljSm54c0pqNldmSzJvTmIwWGp3Y2Ezb3o3OUp6eExMYVd3ZWRLblhmNE1LR1R1Sk50SEZkV0hLVXNsNA?oc=5",
+        "pubblicato_iso": "2026-12-30T14:00:04+00:00"
       }
     ],
     "operazioni_evidenza": [
       {
-        "id_fonte": 3,
+        "id_fonte": 19,
+        "societa": "CCC Intelligent Solutions / GTCR ed Elliott",
+        "tipo": "OPA / Offerta",
+        "titolo": "Via libera all'acquisizione di CCC Intelligent Solutions",
+        "dettagli": "Gli azionisti approvano l'acquisizione della società da parte dei fondi GTCR ed Elliott con chiusura dell'operazione prevista nei primi giorni del 2027.",
+        "impatto_atteso": "Positivo",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeDF2cFhSaV9JOGV6RjFKc20yd0h5bjA2YTM3RERfeGhGN2xpOVMzNzZmRERveXlQUmt4Ri16SWp2bDJQSEQ4YlpFeHZadHphdjNndjRhVG9RcC1xNU5VZXA0MDdweDdvbGJtQVZyNkd2ZUJGTmFGMXFFc2ZZRTlfM3dLS2djaS1DS09qT2tFeGFER1RJbE9ESTZVSV95aFNlOUc1UU9RME1zM19zRE9DX2FRWlhZZmZQSGdlaU9yTEY2YTFISDJnUWJjQWoyTElxVXgyRHloVl9tQVhpSmp6X2Vnd19mcGlXaUlR?oc=5",
+        "pubblicato_iso": "2026-12-30T22:42:04+00:00"
+      },
+      {
+        "id_fonte": 32,
+        "societa": "Christian Dior / Agache",
+        "tipo": "M&A / Fusione",
+        "titolo": "Approvata la fusione Christian Dior - Agache",
+        "dettagli": "Gli azionisti hanno deliberato l'incorporazione societaria con la nomina di otto membri nel consiglio di sorveglianza per la governance futura.",
+        "impatto_atteso": "Positivo",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUmQxR3BoLXVGVWZWazVreEYybkxuOFRkeWZHZkRWdUZfcnpXNHBTcEVLcFJmTGFFYV9Qa293SkFrM1MyRF9vNXhTNHhRQXBWMV9SZjEzWkF4dGR2SU5kNHpkU2Y3ZjFJRFlDWHJ1R1BMbTF4WkppLTlPVG1nZkNwR1QtQ2w4Vk1Ebzh2VFlaWkJIVVIwNTM4V3p5WjE1WnFob2RPWW1jVWs0TG82QWFfZmE4dml2eDhwM3FDVlViY19sMXVIUzVVRWZsbjQ5MURxRWNSYTV3aEM2X1BjdWtUS1Z5dHhuQWJVSkE?oc=5",
+        "pubblicato_iso": "2026-12-30T16:38:03+00:00"
+      },
+      {
+        "id_fonte": 40,
         "societa": "Marelli",
         "tipo": "Strategia / Governance",
-        "titolo": "Approvazione del piano di ristrutturazione negli USA",
-        "dettagli": "Il Tribunale del Delaware ha dato il via libera al piano di riorganizzazione di Marelli, volto alla riduzione del debito e al rilancio operativo.",
+        "titolo": "Ok al piano di ristrutturazione Marelli negli USA",
+        "dettagli": "Il Tribunale del Delaware ha autorizzato il piano di riorganizzazione per l'abbattimento del debito e il cambio della compagine proprietaria.",
         "impatto_atteso": "Positivo",
         "link": "https://www.ilsole24ore.com/art/marelli-ok-tribunale-delaware-piano-riorganizzazione-AJge8s0C",
         "pubblicato_iso": "2026-12-30T15:02:05+00:00"
       },
       {
-        "id_fonte": 5,
+        "id_fonte": 42,
         "societa": "Orlen / Grupa Azoty Polyolefins",
         "tipo": "M&A / Fusione",
-        "titolo": "Orlen diventa unico proprietario di Grupa Azoty Polyolefins",
-        "dettagli": "Il gruppo energetico ha finalizzato l'acquisto di tutte le azioni residue, consolidando il controllo totale sulle attività della società chimica.",
+        "titolo": "Orlen rileva il 100% di Grupa Azoty Polyolefins",
+        "dettagli": "Completata l'acquisizione delle partecipazioni residue assumendo il pieno controllo azionario del polo chimico.",
         "impatto_atteso": "Positivo",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSFlmTWFPdW5aYVdzV3F3UEZGdVFpNl9xS3JYa0R3Y1JDYmJxUHBEOWR5SEl1REd2VHV6VlBCTC1Gb1NXcWZHMjZaa1AxZkx0SENWSWFVMnNGb1FiNHhCWTZVYUVUYWEyMUZVS3B1TjB2Q1NibmxNLXF2ZU05YmRQb0NBQnR6THlZVjhpU3NiTW5uVlpQTUxkYU1zdWVaeDdQdzgwVjl5bFRKSkJPX04xX2lvMlBsc3FJZjF2Y3F5VVI2RkZYU1hPMjBwdGhzazg0ajk1UUt5UElyVWlGUWZoZ1FqSVBxWUhWUE8w?oc=5",
         "pubblicato_iso": "2026-12-30T14:55:05+00:00"
-      },
-      {
-        "id_fonte": 26,
-        "societa": "STMicroelectronics & Chips-IT",
-        "tipo": "Strategia / Governance",
-        "titolo": "Accordo quadro per la filiera dei semiconduttori",
-        "dettagli": "STMicroelectronics sigla un'intesa strategica triennale per accelerare la transizione dalla ricerca allo sviluppo industriale dei chip in Italia.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/stm-accordo-chips-it-rafforzare-filiera-semiconduttori-AJnu2qzC",
-        "pubblicato_iso": "2026-12-30T07:30:00+00:00"
-      },
-      {
-        "id_fonte": 40,
-        "societa": "Bluegem Capital Partners & Simest / Rispo Frozen Food",
-        "tipo": "M&A / Fusione",
-        "titolo": "Acquisizione della maggioranza di Rispo Frozen Food",
-        "dettagli": "Il fondo Bluegem rileva la maggioranza della società alimentare con il supporto strategico di Simest come co-investitore, puntando a sostenere la crescita industriale.",
-        "impatto_atteso": "Positivo",
-        "link": "https://www.ilsole24ore.com/art/accordo-bluegem-simest-rilevare-quota-maggioranza-rispo-frozen-food-AJbrlK0C",
-        "pubblicato_iso": "2026-12-29T20:31:03+00:00"
       }
     ],
     "appuntamenti_macro": [
       {
-        "periodo": "Oggi",
+        "periodo": "Prossimi giorni",
         "area": "USA",
-        "evento": "Pubblicazione dei verbali del FOMC (Fed)",
+        "evento": "Dati sul mercato del lavoro (Non-Farm Payrolls)",
         "importanza": "Alta",
-        "perche_conta": "Fornisce indicazioni sulle future decisioni sui tassi di interesse e sul sentiment dei banchieri centrali."
+        "perche_conta": "Determineranno le aspettative del mercato sulle decisioni di tasso della Fed nei primi mesi del 2027."
       },
       {
-        "periodo": "4 gennaio",
+        "periodo": "Questa settimana",
+        "area": "Eurozona",
+        "evento": "Stime dell'inflazione CPI di dicembre",
+        "importanza": "Alta",
+        "perche_conta": "Forniranno indicazioni fondamentali per la traiettoria dei tagli dei tassi da parte della BCE."
+      },
+      {
+        "periodo": "Prossimi giorni",
         "area": "Italia",
-        "evento": "Apertura bando MIMIT per computer quantistici",
+        "evento": "Entrata in vigore delle misure fiscali della Manovra 2027",
         "importanza": "Media",
-        "perche_conta": "Offre incentivi finanziari rilevanti per gli investimenti tecnologici delle imprese italiane."
+        "perche_conta": "Avrà impatti diretti su pressione fiscale, lavoro e rendimenti dei titoli di Stato BTP."
       }
     ],
     "aspettative_mercato": {
-      "indici_azioni": "Gli operatori mantengono un orientamento prudente sugli indici azionari globali, bilanciando la tenuta positiva dei listini europei con la fase di consolidamento a Wall Street. I principali driver restano i dati macroeconomici prospettici e le indicazioni sulla liquidità.",
-      "tassi_banche_centrali": "Il consenso di mercato prevede che sia la BCE che la Federal Reserve mantengano un atteggiamento orientato alla pausa sui tassi nel corso del prossimo anno. L'attenzione è rivolta ai verbali delle banche centrali per confermare l'assenza di ulteriori strette restrittive.",
-      "valute_materie_prime": "Il cambio EUR/USD si muove in area 1,0619 risentendo della forza relativa del dollaro e dei potenziali segnali restrittivi della Fed. Nel comparto delle materie prime, l'oro si conferma su livelli elevati intorno ai 3.560 dollari l'oncia come bene rifugio."
+      "indici_azioni": "Gli operatori affrontano il passaggio al nuovo anno con un atteggiamento costruttivo ma cauto sugli indici azionari azionari. Le buone performance di chiusura del 2026 in Europa compensano l'incertezza sul comparto tech americano derivante dall'aumento dei rendimenti obbligazionari.",
+      "tassi_banche_centrali": "Il consenso indica una persistente divergenza tra la Federal Reserve, incline a mantenere tassi elevati per domare l'inflazione, e la BCE che proseguirà a ritmo moderato l'allentamento monetario. L'attenzione resta concentrata sul livello dei rendimenti governativi, con il decennale USA al 5,07%.",
+      "valute_materie_prime": "Il cambio Euro/Dollaro rimane compresso attorno alla soglia di 1,06 sotto il peso della forza del dollaro. Le materie prime preziose beneficiano dell'incertezza geopolitica e di tasso, spingendo Oro e Argento a toccare forti rialzi nell'ultima seduta dell'anno."
     },
     "concetto_del_giorno": {
-      "termine": "Riorganizzazione finanziaria e concordato preventivo",
-      "spiegazione": "La riorganizzazione finanziaria è il processo mediante il quale un'azienda in difficoltà economica ristruttura le proprie passività e il proprio capitale, spesso ricorrendo a procedure concorsuali regolate da tribunali specializzati (come il Chapter 11 negli Stati Uniti o procedure analoghe in Europa). L'obiettivo è ripristinare la sostenibilità del debito e preservare la continuità aziendale nell'interesse di creditori e azionisti.",
-      "collegamento_oggi": "Il concetto trova riscontro nell'approvazione da parte del Tribunale del Delaware del piano di riorganizzazione di Marelli finalizzato alla drastica riduzione del debito."
+      "termine": "Divergenza di Politica Monetaria",
+      "spiegazione": "La divergenza di politica monetaria si manifesta quando banche centrali di diverse regioni economiche intraprendono traiettorie opposte o sfasate sui tassi di interesse, in risposta a difformi dinamiche interne di inflazione e prodotto interno lordo. Tale sfasamento genera flussi di capitale verso i paesi con tassi più elevati, influenzando significativamente i tassi di cambio e la competitività dell'export. Per un economista, monitorare questo fenomeno è essenziale per prevedere i movimenti dei mercati valutari e del credito globale.",
+      "collegamento_oggi": "I verbali della Fed confermano un orientamento restrittivo mentre la BCE si attesta al 2,75%, creando una divergenza che mantiene l'Euro debole sotto quota 1,06."
     },
     "ai_ok": true,
     "stato_ai": "ok",
-    "modello_ai": "gemini-3.5-flash-lite",
-    "notizie_aggiornate_alle": "2026-12-30T15:36:12.896457+00:00"
+    "modello_ai": "gemini-3.5-flash",
+    "notizie_aggiornate_alle": "2026-12-31T09:32:50.040692+00:00"
   }
 }
