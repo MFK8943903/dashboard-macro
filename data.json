@@ -1,26 +1,26 @@
 {
-  "aggiornato_alle": "2026-12-31T22:52:16.166936+00:00",
-  "aggiornato_roma": "31/12/2026 23:52",
+  "aggiornato_alle": "2027-01-01T03:50:44.221124+00:00",
+  "aggiornato_roma": "01/01/2027 04:50",
   "aggiornamenti": {
     "meteo": {
-      "scaricato_alle": "2026-12-31T22:52:16.166936+00:00",
-      "riferito_a": "2026-12-31T23:45:00+01:00",
+      "scaricato_alle": "2027-01-01T03:50:44.221124+00:00",
+      "riferito_a": "2027-01-01T04:45:00+01:00",
       "stato": "ok"
     },
     "tassi": {
-      "scaricato_alle": "2026-12-31T22:52:16.166936+00:00",
+      "scaricato_alle": "2027-01-01T03:50:44.221124+00:00",
       "riferito_a": "2026-12-31T08:06:34+01:00",
       "stato": "ok"
     },
     "indici": {
-      "scaricato_alle": "2026-12-31T22:52:16.166936+00:00",
+      "scaricato_alle": "2027-01-01T03:50:44.221124+00:00",
       "riferito_a": "2026-12-31T22:15:59+00:00",
       "stato": "ok",
       "mercato_aperto": false
     },
     "watchlist": {
-      "scaricato_alle": "2026-12-31T22:52:16.166936+00:00",
-      "riferito_a": "2026-12-31T22:41:44+00:00",
+      "scaricato_alle": "2027-01-01T03:50:44.221124+00:00",
+      "riferito_a": "2027-01-01T03:49:44+00:00",
       "stato": "ok"
     }
   },
@@ -29,7 +29,7 @@
   "news_ai_ultimo_tentativo_alle": "2026-12-31T09:32:50.040692+00:00",
   "news_ai_ultimo_esito": "ok",
   "news_ai_modello": "gemini-3.5-flash",
-  "giorno_settimana": "Giovedì",
+  "giorno_settimana": "Venerdì",
   "is_weekend": false,
   "soglia_alert_pct": 2.0,
   "meteo": {
@@ -38,52 +38,52 @@
       "lat": 45.367,
       "lon": 11.454
     },
-    "rilevato_alle": "2026-12-31T23:45:00+01:00",
+    "rilevato_alle": "2027-01-01T04:45:00+01:00",
     "attuale": {
-      "temperatura_c": 4.4,
-      "percepita_c": 0.3,
+      "temperatura_c": 2.7,
+      "percepita_c": 0.6,
       "umidita_pct": 100,
       "pioggia_mm": 0.0,
-      "vento_kmh": 19.6,
-      "weather_code": 3
+      "vento_kmh": 3.6,
+      "weather_code": 45
     },
     "previsioni_5_giorni": [
       {
-        "data": "2026-12-31",
-        "temp_min": 4.3,
-        "temp_max": 7.4,
-        "precipitazioni_mm": 12.8,
+        "data": "2027-01-01",
+        "temp_min": 2.5,
+        "temp_max": 6.4,
+        "precipitazioni_mm": 3.4,
         "prob_pioggia_pct": 100,
         "weather_code": 61
       },
       {
-        "data": "2027-01-01",
-        "temp_min": 1.6,
-        "temp_max": 6.6,
-        "precipitazioni_mm": 2.2,
-        "prob_pioggia_pct": 95,
-        "weather_code": 61
-      },
-      {
         "data": "2027-01-02",
-        "temp_min": 1.8,
-        "temp_max": 6.3,
-        "precipitazioni_mm": 18.96,
-        "prob_pioggia_pct": 83,
-        "weather_code": 63
+        "temp_min": 2.1,
+        "temp_max": 6.1,
+        "precipitazioni_mm": 6.5,
+        "prob_pioggia_pct": 90,
+        "weather_code": 61
       },
       {
         "data": "2027-01-03",
         "temp_min": 0.6,
-        "temp_max": 4.5,
-        "precipitazioni_mm": 6.9,
-        "prob_pioggia_pct": 85,
-        "weather_code": 63
+        "temp_max": 4.6,
+        "precipitazioni_mm": 5.04,
+        "prob_pioggia_pct": 83,
+        "weather_code": 61
       },
       {
         "data": "2027-01-04",
         "temp_min": -1.2,
         "temp_max": 8.9,
+        "precipitazioni_mm": 0.0,
+        "prob_pioggia_pct": 1,
+        "weather_code": 45
+      },
+      {
+        "data": "2027-01-05",
+        "temp_min": -2.7,
+        "temp_max": 5.1,
         "precipitazioni_mm": 0.0,
         "prob_pioggia_pct": 0,
         "weather_code": 45
@@ -452,14 +452,14 @@
       "variazione_assoluta": -2.65,
       "valuta": "USD",
       "capitalizzazione": 4902140758925.721,
-      "volume": 26226685,
+      "volume": 26279100,
       "min_52w": 245.8435,
       "max_52w": 358.54,
       "apertura": 339.94,
       "min_giorno": 335.1,
-      "max_giorno": 340.2159,
+      "max_giorno": 340.23,
       "chiusura_prec": 339.98,
-      "volume_medio_30g": 42367156,
+      "volume_medio_30g": 42368903,
       "var_1m_pct": -3.95,
       "var_ytd_pct": null,
       "var_1y_pct": 24.91,
@@ -602,19 +602,19 @@
       "variazione_assoluta": -1.82,
       "valuta": "USD",
       "capitalizzazione": 3236400146484.375,
-      "volume": 139787428,
+      "volume": 140789800,
       "min_52w": 119.22,
       "max_52w": 238.8582,
-      "apertura": 135.455,
+      "apertura": 135.45,
       "min_giorno": 133.91,
       "max_giorno": 136.64,
       "chiusura_prec": 136.67,
-      "volume_medio_30g": 289380674,
+      "volume_medio_30g": 289414086,
       "var_1m_pct": -13.79,
       "var_ytd_pct": null,
       "var_1y_pct": -28.31,
-      "pe_ttm": 14.48,
-      "eps_ttm": 9.31,
+      "pe_ttm": 14.67,
+      "eps_ttm": 9.19,
       "eps_valuta": "USD",
       "alert_soglia": false,
       "storico_30d": [
@@ -752,19 +752,19 @@
       "variazione_assoluta": -1.82,
       "valuta": "USD",
       "capitalizzazione": 2919763486589.4346,
-      "volume": 24728419,
+      "volume": 24761700,
       "min_52w": 198.79,
       "max_52w": 284.02,
-      "apertura": 271.655,
-      "min_giorno": 267.48,
+      "apertura": 271.66,
+      "min_giorno": 267.47,
       "max_giorno": 271.97,
       "chiusura_prec": 271.84,
-      "volume_medio_30g": 40367550,
+      "volume_medio_30g": 40368660,
       "var_1m_pct": 2.87,
       "var_ytd_pct": null,
       "var_1y_pct": 19.21,
-      "pe_ttm": 21.81,
-      "eps_ttm": 12.38,
+      "pe_ttm": 21.83,
+      "eps_ttm": 12.37,
       "eps_valuta": "USD",
       "alert_soglia": false,
       "storico_30d": [
@@ -1047,31 +1047,27 @@
       "ticker": "EURUSD=X",
       "nome": "Euro / Dollaro USA",
       "categoria": "Valute",
-      "prezzo": 1.054,
-      "variazione_pct": -0.84,
-      "variazione_assoluta": -0.009,
+      "prezzo": 1.0552,
+      "variazione_pct": -0.43,
+      "variazione_assoluta": -0.0045,
       "valuta": "USD",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 1.054,
+      "min_52w": 1.0552,
       "max_52w": 1.2018,
-      "apertura": 1.0602,
-      "min_giorno": 1.0537,
-      "max_giorno": 1.0612,
-      "chiusura_prec": 1.0629,
+      "apertura": 1.0552,
+      "min_giorno": 1.0552,
+      "max_giorno": 1.0552,
+      "chiusura_prec": 1.0597,
       "volume_medio_30g": null,
-      "var_1m_pct": -3.15,
-      "var_ytd_pct": -10.28,
-      "var_1y_pct": -10.28,
+      "var_1m_pct": -2.82,
+      "var_ytd_pct": -0.43,
+      "var_1y_pct": -10.2,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-19",
-          "chiusura": 1.0972
-        },
         {
           "data": "2026-11-20",
           "chiusura": 1.097
@@ -1186,10 +1182,14 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 1.054
+          "chiusura": 1.0597
+        },
+        {
+          "data": "2027-01-01",
+          "chiusura": 1.0552
         }
       ],
-      "quotazione_alle": "2026-12-31T22:29:44+00:00",
+      "quotazione_alle": "2027-01-01T03:29:44+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1197,31 +1197,27 @@
       "ticker": "EURJPY=X",
       "nome": "Euro / Yen Giapponese",
       "categoria": "Valute",
-      "prezzo": 171.565,
-      "variazione_pct": -0.8,
-      "variazione_assoluta": -1.375,
+      "prezzo": 171.786,
+      "variazione_pct": -0.2,
+      "variazione_assoluta": -0.337,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
-      "min_52w": 171.565,
+      "min_52w": 171.786,
       "max_52w": 187.558,
-      "apertura": 172.086,
-      "min_giorno": 171.502,
-      "max_giorno": 172.419,
-      "chiusura_prec": 172.94,
+      "apertura": 171.545,
+      "min_giorno": 171.545,
+      "max_giorno": 171.786,
+      "chiusura_prec": 172.123,
       "volume_medio_30g": null,
-      "var_1m_pct": -1.23,
-      "var_ytd_pct": -6.62,
-      "var_1y_pct": -6.62,
+      "var_1m_pct": -1.55,
+      "var_ytd_pct": -0.2,
+      "var_1y_pct": -6.72,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-19",
-          "chiusura": 174.867
-        },
         {
           "data": "2026-11-20",
           "chiusura": 175.168
@@ -1336,10 +1332,14 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 171.565
+          "chiusura": 172.123
+        },
+        {
+          "data": "2027-01-01",
+          "chiusura": 171.786
         }
       ],
-      "quotazione_alle": "2026-12-31T22:41:44+00:00",
+      "quotazione_alle": "2027-01-01T03:49:44+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1347,31 +1347,27 @@
       "ticker": "USDJPY=X",
       "nome": "Dollaro USA / Yen",
       "categoria": "Valute",
-      "prezzo": 162.75,
-      "variazione_pct": 0.01,
-      "variazione_assoluta": 0.014,
+      "prezzo": 162.864,
+      "variazione_pct": 0.27,
+      "variazione_assoluta": 0.437,
       "valuta": "JPY",
       "capitalizzazione": null,
       "volume": null,
       "min_52w": 152.453,
       "max_52w": 163.864,
-      "apertura": 162.38,
-      "min_giorno": 162.211,
-      "max_giorno": 162.989,
-      "chiusura_prec": 162.736,
+      "apertura": 162.864,
+      "min_giorno": 162.864,
+      "max_giorno": 162.864,
+      "chiusura_prec": 162.427,
       "volume_medio_30g": null,
-      "var_1m_pct": 1.97,
-      "var_ytd_pct": 4.05,
-      "var_1y_pct": 4.05,
+      "var_1m_pct": 1.34,
+      "var_ytd_pct": 0.27,
+      "var_1y_pct": 3.91,
       "pe_ttm": null,
       "eps_ttm": null,
       "eps_valuta": null,
       "alert_soglia": false,
       "storico_30d": [
-        {
-          "data": "2026-11-19",
-          "chiusura": 159.381
-        },
         {
           "data": "2026-11-20",
           "chiusura": 159.707
@@ -1486,10 +1482,14 @@
         },
         {
           "data": "2026-12-31",
-          "chiusura": 162.75
+          "chiusura": 162.427
+        },
+        {
+          "data": "2027-01-01",
+          "chiusura": 162.864
         }
       ],
-      "quotazione_alle": "2026-12-31T22:02:11+00:00",
+      "quotazione_alle": "2027-01-01T03:45:23+00:00",
       "mercato_aperto": true,
       "errore": null
     },
@@ -1509,7 +1509,7 @@
       "min_giorno": null,
       "max_giorno": null,
       "chiusura_prec": 3533.6001,
-      "volume_medio_30g": 150825,
+      "volume_medio_30g": 150892,
       "var_1m_pct": -1.07,
       "var_ytd_pct": -17.33,
       "var_1y_pct": -17.33,
@@ -1659,7 +1659,7 @@
       "min_giorno": null,
       "max_giorno": null,
       "chiusura_prec": 40.274,
-      "volume_medio_30g": 2168,
+      "volume_medio_30g": 2162,
       "var_1m_pct": -0.6,
       "var_ytd_pct": -39.34,
       "var_1y_pct": -39.34,
