@@ -1,134 +1,64 @@
 {
-  "aggiornato_alle": "2026-12-31T17:33:09.368919+00:00",
-  "aggiornato_roma": "31/12/2026 18:33",
+  "aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
+  "aggiornato_roma": "01/01/2027 13:55",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
   "solo_rss": false,
-  "quadro_giornata": "1. Nuovo record per il solare europeo: nel 2026 installati 69,2 GW di fotovoltaico con un risparmio stimato di 50 miliardi di metri cubi di gas, mentre ARERA pubblica le regole operative del TOPE per gli impianti rinnovabili. 2. Pieno ritmo per gli investimenti produttivi: Transizione 5.0 raggiunge quasi 12 miliardi di euro di investimenti prenotati (81% già confermato con acconto), mentre si definiscono le misure della Manovra 2027 e le procedure GSE per l'iperammortamento 2026-2028. 3. Dinamiche prezzi ed energia: quotazioni del gas in consolidamento attorno ai 63-64 €/MWh e PSV a 0,684 €/Smc, con attese per l'impatto dei nuovi meccanismi di prezzo e dei tetti tariffari da gennaio 2027.",
+  "quadro_giornata": "1. Il 2027 si apre con l'avvio del Decreto Bollette bis e le nuove regole operative di ARERA per il contenimento dei prezzi energetici. 2. Sul fronte industriale, Transizione 5.0 registra quasi 12 miliardi di euro prenotati da oltre 28mila imprese, confermando una forte spinta agli investimenti efficienti. 3. Il mercato del gas mostra tensioni e fluttuazioni geopolitiche (con prezzi attorno ai 63-66 €/MWh), mentre il fotovoltaico europeo celebra il record di 69,2 GW installati nel 2026.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Manovra 2027: misure operative per le imprese tra ritenute B2B e ZES",
-      "sintesi": "La nuova Legge di Bilancio introduce novità fiscali sui contratti tra imprese e rafforza le agevolazioni per gli investimenti nelle Zone Economiche Speciali.",
+      "titolo": "Decreto Bollette bis e sconti su luce e gas per il 2027",
+      "sintesi": "Entrano in vigore le misure del Decreto Bollette bis, che prevede sconti stimati fino a 32 euro per le forniture di luce e gas nel corso del 2027.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Geopop",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzNMbkN2WG5CeXVCTFVVOHdDV3RmOWJGMkNkX1U4VFB1bkFxcFlPQkZaM3lWcUI3b0NuZmNneVFqMkpPbFdpSTJoeWNEVnk1WWNfOHJ4UU90UWR5NTA1c1hUcWkwMXd3MlpIRW56eTVYclFzTG5UMHVpdHNvZENtRTVpX3pCNk42T0VKSE9ZWU1UWXhpVVdocDRRM09DTVdsR2QxVFllbW1yZkRsaEY5R0F2NHlac3c?oc=5",
+      "pubblicato_iso": "2027-01-01T07:00:32+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Transizione 5.0, boom di prenotazioni a quasi 12 miliardi di euro",
+      "sintesi": "Raggiunti quasi 12 miliardi di euro di investimenti prenotati da oltre 28.000 imprese, con l'81% già confermato tramite acconto.",
       "categoria": "Incentivi & CER",
-      "fonte": "PMI.it",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSW1YMVVWSnprQ0QxamVXckx5QTdXR0JDTENuZm1lMWl0aVMxc3lQcEc4bkJZSk45aEtJZ0NmNVkwZnFIdVJsendrSlZvUkEwY1Z2T0dTTUpKVm44NFBTTUE3c1c3eE1scWhWZTBJNWhGejVJLTJsMzVJNWpQR1dkc2loX2s0Y0kw?oc=5",
-      "pubblicato_iso": "2026-12-31T11:29:12+00:00"
+      "fonte": "Eventi e News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yem5qdTRXZkJMcEdoS1lXaldNWUpGMUxOZzIxVkNEbGRhTHIxd0htNFFwS3RJcDE2QVpoYWxrMGc3U0JnWEVuUjV4MV80U0dna1IzV3I5RlBJa2RTQUF2ZDNoTEtEeFpMZG95UjhzZWpBbHA5YXJkRGsyaVBDNVE?oc=5",
+      "pubblicato_iso": "2026-12-31T19:40:00+00:00"
     },
     {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Fotovoltaico europeo da record nel 2026: 69,2 GW installati",
-      "sintesi": "L'Europa chiude il 2026 con una capacità fotovoltaica record di 69,2 GW di nuova potenza, consentendo di tagliare i consumi di gas naturale di circa 50 miliardi di metri cubi.",
+      "titolo": "Mercato energetico, gas oltre i 66 euro e Brent sopra gli 89 dollari",
+      "sintesi": "Le tensioni geopolitiche e logistiche, in particolare legate all'area di Hormuz, continuano a pesare sui prezzi internazionali di gas e petrolio.",
+      "categoria": "Prezzi PUN/PSV",
+      "fonte": "Il Politico Web",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUjczeVZhMW9iUjMweTUzTkV6ZVNpWkFsQi05eEg3T2MyY2l3djdad0FZYVZJNWM4UVU0VkNrbDdfQllGUjBjSm1pNDhlR2ozdmxNekVLYmtwYVk5d3p6am9Bb1dzMmQxTmZZVTl2czQ3TUp5bEpELVAwaTE?oc=5",
+      "pubblicato_iso": "2026-12-31T15:06:21+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Fotovoltaico in Europa: record di 69,2 GW installati nel 2026",
+      "sintesi": "Il solare europeo segna un nuovo primato con quasi 70 GW aggiunti nel corso del 2026, consentendo un risparmio stimato di 50 miliardi di metri cubi di gas.",
       "categoria": "Fotovoltaico",
       "fonte": "greenMe",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHN0a1RFSXJkMkdnM09LQ2FRYlY0aUkzTzFEb0NyVnNGOWpoaG44X1g1THV6akNfY2RrY3ZnNGdlQWdEQ3oyakdVa1N0RnY3MEIza2huMGtUT3oyMEY5cFdmcFI2bW1tRGpfZDFIYy1uYklreGdCNGl5ZVp2STZIc0FPdHE3VXZVOUFNZTdxWVNKOTJjRTAyNURwbGRUT25vdlZmc0NfeWVhc0QxZW9tMU1fSVlSQi16NXpONHlZX00ydVB0TnlMeDdUMHNNaURlNkFKSg?oc=5",
       "pubblicato_iso": "2026-12-31T07:59:27+00:00"
     },
     {
-      "id_fonte": 4,
-      "importante": false,
-      "titolo": "Prezzo del gas in discesa: quotazioni a 63,91 euro/MWh",
-      "sintesi": "Flessione sul mercato di riferimento con il gas naturale scambiato a circa 63,9 euro al megawattora, confermando una fase di moderato ribasso.",
+      "id_fonte": 29,
+      "importante": true,
+      "titolo": "Arera pubblica le regole operative del tetto al gas italico",
+      "sintesi": "L'Autorità di regolazione ha definito il quadro applicativo per il meccanismo di limitazione dei prezzi del gas in vista dell'avvio nel 2027.",
       "categoria": "Prezzi PUN/PSV",
-      "fonte": "il Nord Est",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk8xV3VmZEdVN2ZIVGRnTF80ay1oN3dZVkRkSUpJMk0zak45YUx5cGJaWV9mVWdyWkJBMWZ5czNhdjZDQWNBMDZHa3ppOFQ1bTlvYjZPd25TN2NDQjRNOGlhOGNBTV81OTI1bGN3YTRIbzhnVDBLdDFZZ2dZQmctbWFDczJ1aVJ1NlFEc0FYdHpuSHROOWJCRHNkOGdzeGZYR1g0OUpPb2w1dw?oc=5",
-      "pubblicato_iso": "2026-12-30T17:45:10+00:00"
-    },
-    {
-      "id_fonte": 6,
-      "importante": false,
-      "titolo": "Transizione 5.0: prenotati 11,95 miliardi, l'81% già confermato con acconto",
-      "sintesi": "La misura agevolativa per digitalizzazione ed efficientamento energetico segna un'adesione massiccia da parte di oltre 28mila imprese, con quasi 12 miliardi vincolati.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Eventi e News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDE5ZjN6OGtIZlhLOHBvY2gwRnhtNjJfYklZUV9xblhUT2QxeHF6UFhubXNDWEVNb3d0MUlTY1pjN0I0MkRjX1g2cnAweWVKbWxFM2IwYXpuWDZsdEJTOXFQdW8yNWZ5U1puaVlpWGhFdlRNUURmZnZJMGd3UHNCVEVPbVE1dWpYOGRKOGd6c3JycTh3R2htQw?oc=5",
-      "pubblicato_iso": "2026-12-30T17:30:00+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Conserve Italia: piano da 87 milioni con il 45% di energia da rinnovabili",
-      "sintesi": "Il gruppo cooperativo agroalimentare avvia investimenti massicci in efficientamento impiantistico e autoproduzione verde, portando le rinnovabili al 45% dei consumi.",
-      "categoria": "Agrivoltaico",
-      "fonte": "OmniTrattore.it",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkJ0S0ZtVzNwMWJLamdRTFN3S2xTWml1NUhwWmFxM2tOaEJSWVAwQTJzWlZLN0syMFpOYUhqRUNNaW5lclUzcjhlNGNVeGVZU2ZNU3Z4d1M3MUU1Y2V0b1EtRVFhcVBuam9WaWN2WU5qMWZReEtSaUJnQ0E3SGdGMGlzUEJXb2duMTFPb291eWVuZw?oc=5",
-      "pubblicato_iso": "2026-12-30T17:07:58+00:00"
-    },
-    {
-      "id_fonte": 13,
-      "importante": false,
-      "titolo": "PSV gas in arretramento: media a 0,684 €/Smc (-4,1%)",
-      "sintesi": "La rilevazione del punto di scambio virtuale italiano registra una flessione giornaliera del 4,1%, portandosi a 0,68433 euro per standard metro cubo.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "ComparaSemplice",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0dVTVRNbTNpZDBJT2lDSndYV2JIZDgweFpmTHV1YzJud180RDZudV9pcWZ2VHhUWFdBQzYxSnp0ZDg2aWJkWEZyem5WT2xwNU5XTUpfZ2VKLXJ4V2I0OGFMT0R0TjZqSDZnMTFiYkxsMkRFMHFkeTc3UGdncFVlaTcwOXVRNGgwRXJPRWtXT3FUM2FyYVI3ZnI2bw?oc=5",
-      "pubblicato_iso": "2026-12-30T08:51:15+00:00"
-    },
-    {
-      "id_fonte": 18,
-      "importante": false,
-      "titolo": "PNRR: centrati tutti i 572 obiettivi e incassate le rate complessive",
-      "sintesi": "L'Italia porta a termine gli impegni del Piano Nazionale di Ripresa e Resilienza, assicurandosi il saldo totale dei fondi destinati a riforme e progetti infrastrutturali ed energetici.",
-      "categoria": "Incentivi & CER",
-      "fonte": "La Verità",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BdWRGbDAzMzFwbHlueklGd0x3R3FPbEN5SDM5UWlsMkQ5M1VGYnpzU3QzeElTREQ2Qk01X1pGOE01ajQxc0dCU2JOVUNjNXc1Slc3SXdzamFSem5hb0VKS0xhQU5Sd1B6aVBKQg?oc=5",
-      "pubblicato_iso": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "id_fonte": 19,
-      "importante": false,
-      "titolo": "Tetto al gas da gennaio: impatto stimato sulle bollette elettriche",
-      "sintesi": "Analisi dell'effetto calmiere atteso per le forniture energetiche dal 2027 a seguito dell'introduzione del massimale sul costo del combustibile.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "Potenza News ®",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclQ0eUtHZl9GTmdjc214dVRtQTdORkNmQlpFQTRSSlZVSzc1ZDNGaU8yLVMtRzdxN1dQY2lSWFd5QnpDUXhIeW0za2hkNG0zeHJoY01aeXVSQ0dfYjRobFExNlUwQ0J1bzBRRmVUd2NFWjZRWmhyUENrY29GUm5Lc0s5NndVblVPV0lDbmRyZTRJbmw5enE0ZmYzTnMweEdmc0h4NnpQQ2swcEVHSGRj?oc=5",
-      "pubblicato_iso": "2026-12-29T18:28:02+00:00"
-    },
-    {
-      "id_fonte": 22,
-      "importante": false,
-      "titolo": "ARERA: pubblicate le regole operative del TOPE per le rinnovabili",
-      "sintesi": "L'Autorità per l'energia ha diffuso la disciplina operativa del Target Price (TOPE) applicabile agli impianti di generazione elettrica rinnovabile.",
-      "categoria": "Fotovoltaico",
       "fonte": "pv magazine Italia",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUZvSXlucWdPRHNZZDVWTmMzcVZNQ3RMV2tKYU1UOUUzUVl2TS1xVTJUOXR4VE9VblAtTmRwNVQ3R3hXQ1JVd081Q0t6NmJXalNoTHdIVWVQN1kxQkRSeEowTGFGU3JTRzM2VGh6UjNLRzN6ZHpRMVZGMllOVW5MNWlIT0N4ZS00LTZEUHhsY1Q?oc=5",
       "pubblicato_iso": "2026-12-29T12:27:00+00:00"
-    },
-    {
-      "id_fonte": 25,
-      "importante": false,
-      "titolo": "Incentivi fotovoltaico per PMI e imprese 2026-2027: il quadro",
-      "sintesi": "Riepilogo delle agevolazioni fiscali e dei contributi a disposizione del settore produttivo per l'installazione di impianti solari e sistemi di accumulo nel biennio 2026-2027.",
-      "categoria": "Fotovoltaico",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NQjdHdG9tQTZUNmoxd085alU4MF9ZSWprSWwwb2FzYTN2OTc4TkpuYk1LLWNNLTFFOC1uNmVYcE1Db05ST0FHSldyWGgwSXpYT2t0Q3UtV2FERjViMzl6NGJGYWo0MU1BeUE?oc=5",
-      "pubblicato_iso": "2026-12-29T08:00:00+00:00"
-    },
-    {
-      "id_fonte": 26,
-      "importante": false,
-      "titolo": "Iperammortamento 2026-2028: al via la procedura GSE con 5 comunicazioni",
-      "sintesi": "Definito l'iter procedurale per l'accesso ai benefici dell'iperammortamento energetico e tecnologico per il triennio 2026-2028 gestito dalla piattaforma GSE.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05SGlaM0dQOXdUZjlIWW10bzI1RWY5Vk5RNi1iakNGRURtZlB5Nk5neEVzQzg1ekJyblM1UTdlNHZwM2RRbG5rWFpsNTd4WTlVV0hPU1JmcG4zNEVNRi13LS1YeklRRTlyWUtJSG5pOA?oc=5",
-      "pubblicato_iso": "2026-12-29T08:00:00+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": false,
-      "titolo": "Approvata la Legge di Bilancio 2027: pacchetto incentivi alle imprese",
-      "sintesi": "Conclusa l'approvazione parlamentare della Manovra che delinea il quadro dei crediti d'imposta per la transizione verde e la competitività produttiva.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Incentivimpresa",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40ZElDQ3diMU90VXlPbi1mVkNKN1E0cW9pWklTOUlPRVRNbE5XSE4tQ0NaOV9oeWtLTnItWG5MX3FnY2RrOGJjNmxjMXVXU3RsWTRrMG1uZEFhRDJValdTTTNMeEUtWFk2TkpVWFR4UDBwZWFLaEdzcFFwWldydw?oc=5",
-      "pubblicato_iso": "2026-12-29T08:00:00+00:00"
     }
   ],
   "ai_ok": true,
   "stato_ai": "ok",
-  "modello_ai": "gemini-3.8-flash",
-  "ai_aggiornato_alle": "2026-12-31T17:33:09.368919+00:00",
-  "ai_ultimo_tentativo_alle": "2026-12-31T17:33:09.368919+00:00"
+  "modello_ai": "gemini-3.5-flash-lite",
+  "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
+  "ai_ultimo_tentativo_alle": "2027-01-01T12:55:08.717497+00:00"
 }
