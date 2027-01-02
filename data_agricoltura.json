@@ -1,16 +1,36 @@
 {
-  "aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "aggiornato_roma": "01/01/2027 13:55",
+  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
+  "aggiornato_roma": "02/01/2027 10:16",
   "tema": "Agricoltura & Viticoltura",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Confermato per il 2026 il regime che consente la tenuta del registro dei trattamenti fitosanitari in formato cartaceo, offrendo maggiore flessibilità agli agricoltori. 2. La Regione Umbria stanzia 500mila euro per sostenere la tecnologia e il risparmio idrico nei vigneti, puntando su una maggiore sostenibilità. 3. Le festività di fine anno registrano un forte protagonismo dei vini e delle etichette DOP e IGP italiane sulle tavole.",
   "notizie": [
     {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "Veneto Segreto: visite guidate tra città, ville e castelli dal 2 al 3 gennaio 2027 - PadovaOggi",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "PadovaOggi",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUZWZVFoX2o2NWlxSzlBTUViU1FPZVZhbXVDYnVyVS1vU0tVQTlkMkVJSmFydjdMT1RzbGRkWGNZN05tTXhBS1Fja2lpOVluUTVPWlNzVlJTcXVPWDJIdnVhSlBsMjRfQk5NRU5VVUhjdXVUNE9Jd0NFVy1xSGZYVGczVFBCTmZpV0ZV?oc=5",
+      "pubblicato_iso": "2027-01-02T09:14:07+00:00"
+    },
+    {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "Tabacco: quindici anni di accordo di filiera per reddito e sostenibilità",
-      "sintesi": "Traguardo importante per l'accordo di filiera del tabacco, focalizzato sulla stabilità del reddito per i produttori, sugli investimenti e su pratiche produttive sostenibili.",
-      "categoria": "Mercati Agricoli",
+      "titolo": "Prima Giornata Regionale per i Colli Veneti: il territorio fa rete - Marcadoc",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Marcadoc",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXFDcjZTQlZwZUhzTVJnM1I1Y1YxSlozUl9ocmFpNmlTUjNPcWtSWjhsa0w5TVFoeGlzTnh2UXVuQ2Y0dXJkRy03OHRpRU5QWkFnaHRVUElfUFJHV1ZkVldIX3gyZDV3MU1IZTZaR081ekdEMlBUQzlqR0lobVI5MGVtT1Z1djRaa2I0WUdrVVMxdDkxZ0lST21EOVByLWZW?oc=5",
+      "pubblicato_iso": "2027-01-01T23:51:58+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Tabacco, quindici anni di accordo di filiera: più reddito, investimenti e sostenibilità - Il punto Coldiretti",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Il punto Coldiretti",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ20yQ0RReUFrLXpaLTdicF8zbjN3TVItWUlDU3BYdm83SE03X0dOYTRDcUdFT0lRN0FGbUJ5ekVwVWVJY1kzX3JKNWNueFpfaVFUMGw3Ukd4bzRmdXR2eTJyZkhwdndhWjdneW9CRzdhd1Y3eGNiYnJxeU16OUtjbUdUbURqS1JHb1R1c0lzTk00dXlMdHVIeWR3TnpMSjUtanRYY2NCbFdNX3l5N2xGU2RDN1FvXy1RTGRiVzl4bDdnWW03REFTRmRCRC01VUE?oc=5",
       "pubblicato_iso": "2026-12-31T16:24:06+00:00"
@@ -18,9 +38,29 @@
     {
       "id_fonte": 4,
       "importante": false,
-      "titolo": "Viticoltura: grandi protagonisti i vini DOP e IGP durante le feste",
-      "sintesi": "Le denominazioni di origine protetta e geografica protetta confermano il loro ruolo centrale nei consumi e nei brindisi delle festività.",
-      "categoria": "Viticoltura & Vino",
+      "titolo": "VILLAGA,IL PRESEPE CHE RACCONTA LE FERITE DEL MONDO - Gruppotv7",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Gruppotv7",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnptOXlScWN4eFR5b0lFbnZCRnBQeS12Rl9idjMzYk0yMkwzY2draHNJMmw1Y1VsY3RwUzJMRE1XRDhqRGVodl81bFBBcW56T29HVEIwRGFWYWliSWRwek5lcWNvdU5QcWdkYkUzQVR4clc0VU42ZVFGdDBUd3B4RGRMai1VWXlBYWZ2LWppWllNbVloNEI0RDlRZjhyZ2dk?oc=5",
+      "pubblicato_iso": "2026-12-31T13:54:00+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "Trattamenti fitosanitari, il registro 2026 può restare su carta - AgroNotizie",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "AgroNotizie",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR1hITFhmT2NpaEwxZFo4WUotTFFkc25jMTBZTUFZZnZjNWh1dDN3M0RBSTJ1dExENmpOQnF6dGZuWHNBNnRYRGRRbnRJRTdSQ0F4T21RX2pBLThlQkNPMWRyM0NMMndZRmNRNmNnbi1zOGZaTGZWNFBsd0xUY2FIR2U3VVRFOFBYcmpheWU4SS0wR0NhYXBVcmdicmtFWTBVYTFtYkI3TlQ2NXRIOTVoTERoMFphd09MZ21ZUm52djNYcHNQVWlmSE9PMkQ5X2ZMeWM0UkJlcXdFdDdlbzV0V2xHV24?oc=5",
+      "pubblicato_iso": "2026-12-31T13:44:43+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Viticoltura: le etichette Dop e Igp protagoniste delle feste - In Terris",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "In Terris",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVpzRU5LS2IzWVRycWVZWnVmNEFPOG5EYlItUkVWd0lSZEdYZ2Z6a3BhZlBzMjl3WHBQTVNMZl9wV0NsbEVNcmJVMG9KdW1kcmViTnR1Z1RDZ2QyQzE1YVdVdEhsRnloeTIzdlBiaDhwVVhUWHAycG1aUkdxTjRJeWoxOTFjXzhiUkI3ZkRWUlVGQnhyTWw5MnRScw?oc=5",
       "pubblicato_iso": "2026-12-31T09:11:22+00:00"
@@ -28,77 +68,67 @@
     {
       "id_fonte": 7,
       "importante": false,
-      "titolo": "Vigneti sostenibili: finanziamenti regionali per le imprese innovative",
-      "sintesi": "Nuovi bandi e risorse regionali dedicati alle imprese vitivinicole che investono in innovazione e pratiche di coltivazione sostenibili.",
-      "categoria": "Viticoltura & Vino",
+      "titolo": "Capodanno, i migliori vini veneti per il brindisi - Polesine24",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Polesine24",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYm0wV3hKT1o5cEZxdTZ0UGxOMVNpNXpBZ2tXLTNUdzhYRldWZzVpcjJmeldZQ3dhcUFMQ1F3bUJoVzB3SUZJbU10dFY4QXVGVDB6YUh6WUZMdU8tTDdBQUQ0ZkZZVEkzTWJ6Q3pIUlJfTHl0QnZlbTdYTjNDSXE3cGtZSWczZDZaOVNYUGZFNDIzTk9SREt3VXBPLW1TZkN0OHNfZVNadFI?oc=5",
+      "pubblicato_iso": "2026-12-31T07:45:00+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Il brindisi più bello è made in Italy: vino da record e birra in crescita - Howl.Link",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPQkdPeDRVX2t6Q3FGejltbWRRV1lKWUNBTXBkcVFlS3Nsd3RaR0FYa2xsZ19EUldNdzYw?oc=5",
+      "pubblicato_iso": "2026-12-31T05:50:00+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Vigneti sostenibili, la Regione finanzia le imprese innovative - RaiNews",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "RaiNews",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNHZtMlEyeGRTN211YXQycVY5TlhIbi1QbGduT0JNMkdzMDc0VFBONDBoOWVqU3JXc2VSaFM3ZldXNGxWSUM2RWk0a3Flckt3VzN6MEp6ZV80bl93clE1ZzBCb2Q2d3VieFVKaWwyVFgtVmgxSEFaTHFhU0pNV3JIWXA5Q202TnVlVGZhZ0pkNXViaGhid0RUYU40cU5mbTRlYUgxMmt4alRXbnFPTGIwQXRaemk4emxLTWdESjBDejNjSGJBc0NtdUwtX01HalFEUm1LNGhCcHM0SGVyZFdYN2FrWXdlOHZI0gHuAUFVX3lxTFBOdHFoV256T1RObXdYZGJvZGgyb0RtaVhGb19Jc1Uzc1UxNDY5Q2ZYTU00cFc1dnpiaHgtaF9XczFMbkdfWGlKZDhLOFZmR1dldWY3bnoxNWVqbVplcHEyTXo4QnNFRDdzY0VuZ0psblJPSGJuVEd1ZEY3Z0FFN1F2cm9fQ1RLZTl5REkyX2NXb1FSeTMzX1VyaW1wcXk1NTVkeVp6NjZCZnBsMVByM1BDN2dCbEtCYllVOE9nc3R6SFNnU1VtOUdqZHdEYnBpSVllWUkwTlUxVHVNTzhXUUJOcEw0Slo0V29ZWmdUZVE?oc=5",
       "pubblicato_iso": "2026-12-30T21:32:00+00:00"
     },
     {
-      "id_fonte": 8,
+      "id_fonte": 10,
       "importante": false,
-      "titolo": "Nuovi vigneti, stop al 2027 rinviato per mancato accordo tra le Regioni",
-      "sintesi": "Le Regioni non raggiungono un'intesa definitiva: il blocco sulle autorizzazioni per i nuovi impianti viticoli previsto per il 2027 viene temporaneamente rimandato.",
-      "categoria": "Viticoltura & Vino",
+      "titolo": "Nuovi vigneti, le Regioni non trovano l’accordo: lo stop per il 2027 è rinviato - Beverfood.com",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Beverfood.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFUyZHlTNWRMRW1YN0twQ1MtejdWVUdoRktIS01IWEJVTG8ycnhaQmJ1dFJSRHB3TndQbVlCTVRuenlDUXZZaFRiZkMwMURrYWRCMW9ZSEVITmRDSjhLRklhbjc2RDE2QUYtVmM2NDM1NWRnX1B0RkM0Y1hKazh1YQ?oc=5",
       "pubblicato_iso": "2026-12-30T16:43:00+00:00"
     },
     {
-      "id_fonte": 14,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "Trattamenti fitosanitari: confermato il registro cartaceo per il 2026",
-      "sintesi": "Arriva la conferma che per tutto il 2026 il registro dei trattamenti fitosanitari potrà essere compilato e conservato su carta.",
-      "categoria": "Fitofarmaci & Difesa",
-      "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR1hITFhmT2NpaEwxZFo4WUotTFFkc25jMTBZTUFZZnZjNWh1dDN3M0RBSTJ1dExENmpOQnF6dGZuWHNBNnRYRGRRbnRJRTdSQ0F4T21RX2pBLThlQkNPMWRyM0NMMndZRmNRNmNnbi1zOGZaTGZWNFBsd0xUY2FIR2U3VVRFOFBYcmpheWU4SS0wR0NhYXBVcmdicmtFWTBVYTFtYkI3TlQ2NXRIOTVoTERoMFphd09MZ21ZUm52djNYcHNQVWlmSE9PMkQ5X2ZMeWM0UkJlcXdFdDdlbzV0V2xHV24?oc=5",
-      "pubblicato_iso": "2026-12-30T08:00:00+00:00"
+      "titolo": "Capodanno in Veneto: 116 appuntamenti tra feste, mercatini, presepi, concerti e spettacoli il 31 dicembre, 1° e 2 gennaio - TViWeb",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "TViWeb",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43TTM5dkxNX0ZNS3B5UkVjcktNeXNGRkFQSjlRYjVyaGo2b1JvQXItTk5reDFjTHFrNXlJRzBHcmJEVFRFN3JoWTlsYmRmT1VuUDc2NFp6R2hCdE1wMUs0ZkQtRDZpMFRtbEdKM2NyMWJ0b2NocE5zNXJkcw?oc=5",
+      "pubblicato_iso": "2026-12-30T14:58:00+00:00"
     },
     {
-      "id_fonte": 19,
+      "id_fonte": 12,
       "importante": false,
-      "titolo": "Umbria, 500mila euro per vigneti sostenibili e risparmio idrico",
-      "sintesi": "La Regione Umbria stanzia mezzo milione di euro per finanziare l'adozione di nuove tecnologie orientate al risparmio idrico e alla sostenibilità nei vigneti.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "PerugiaToday",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmJGbHlIS2dPU1ZjRFFpaHozRWJHNTEtQV9GeklocDlBaE5YMWRJcWZ3amRJVUhHSVBrXzRYb28tX0NXSDllUmJZeUkwWm1XR1RRN09tSkJvRlNQbkNBSTEydFhjSkNrWnpjR0x0WnRFX1BJY2NTUHZZX3NEMWY0S25QXzl4TXczYUhGN0hwUUw5QQ?oc=5",
-      "pubblicato_iso": "2026-12-29T12:25:44+00:00"
-    },
-    {
-      "id_fonte": 24,
-      "importante": false,
-      "titolo": "Chianti Colli Fiorentini punta sul rafforzamento dei vitigni autoctoni",
-      "sintesi": "Il Consorzio del Chianti Colli Fiorentini annuncia strategie mirate alla valorizzazione e al recupero dei vitigni autoctoni del territorio.",
-      "categoria": "Viticoltura & Vino",
-      "fonte": "ANSA",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQUpIUWVJTG9aNjFsdjY1ZTNKXzZUTzRNWm4wWDRuWS1WSVV1VjRmZGVlTlNLdHZ3MS1LdlRSWl9kaFA2am5VaFBLS1ZQYmxVSEhPNWY5N0xrZXVuTUhKZW5Nemg3cXRBel9RUEp4RWZoYWVBRWVoaWpSRmRBbzZNaW50Z0RUTVhub0JPcTlxTGR4OTBjXzh5Wl9NdmhUNVdxeS1JUU82NlBBQjZpc3F4ZDMyQkhCWVNRT0YzRlpIRTBMZHZFQnFBVnBmb2FlaEhvNVliRlp1cFh6S0RwS0RlNjdldWhoNlhrY2FOT2NOVFZ5YzjSAfgBQVVfeXFMTlh0aDVpOUhqb3p6X2gtSGd5d0dnM2NsRlhiakFqamlfUVp4VmlFMG0teGQ5cldsSHRUR3lmWm9LU19lMnI2bEJzcDUwRFlVTVVDS2pzZkl5WEJtLXBqSkdxMWNVOS0zUjBadGp5Q2w4aVUyR1laVG5ZOVdMRmlEOFhrek9NNmIxWVNvX3JZaklwQzJoZGVlYXg1THQzVXBieTJwTm9wbUVtTF9UNVlPQjJtZU5vbC1ZbDhhNVNJNHY5d0JJOGRvM0JNb1BmRklZMWZuMm4wRzZweXJ0cllidnB0Si05UTR0UlBaNHZiQ2JUNWlJVXRVblY?oc=5",
-      "pubblicato_iso": "2026-12-28T15:39:00+00:00"
-    },
-    {
-      "id_fonte": 28,
-      "importante": true,
-      "titolo": "Fieragricola Tech: crescita del mercato e soluzioni per la qualità",
-      "sintesi": "Il comparto agritech registra una forte crescita, offrendo soluzioni tecnologiche sempre più mirate per incrementare la qualità e l'efficienza delle produzioni agricole.",
-      "categoria": "Agritech",
-      "fonte": "TgVerona",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVBeWlTc05BMXRkek02aVc5S2VKdUtiaHluemFEYzNFTGhycHlhQlJZdFdzMzlNYUhvbTQ5UDQ3TWxwRXpLS3Q4UldHcEFtbjNSanRXRHhmMXNBWFJBY2t5aExobnYwQVBpUTNFVGwzLTI1TTRiZVV0dnItOWt6RDNTZ2huNk10RXZ0VWw0RVREWXpmLUJZVjVqMnUzWVkwSXVsQ254QWNpYnlkRE1LZ21tWndZS3NNMHBnbVo2V2ZCVkRHWV9ZSUVucWhiTTh6WElOZ3RDNU81UQ?oc=5",
-      "pubblicato_iso": "2026-12-26T05:30:00+00:00"
-    },
-    {
-      "id_fonte": 34,
-      "importante": true,
-      "titolo": "Carbon farming in stalla: strategie e opportunità economiche",
-      "sintesi": "Analisi delle strategie applicabili per il carbon farming negli allevamenti zootecnici e delle relative opportunità di guadagno per le aziende agricole.",
-      "categoria": "Mercati Agricoli",
-      "fonte": "AgroNotizie",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDR4M2x3MDN2NnAwd0ZxcU9QNEx0eENWLWNndFJ0VzExZzhSMThyZk1KeGF6elZSdm8zUmJRSlhpd25JaEx3eG5yMmNPb2hYaTFxSjZ2RkFPclRVWTR4QWU4MnptZEstNDVBWklWUURsOERyZDY1OUo4c2ZCRnQ4RFlRa1J0YkxnQXlwSk1lREJVNWxTb1c5Ynp4eHpyWTlkSVBjMmxaZTA0SFVZcFR5VzM2X2VVTVZpcDVDeGRXZXU0aWZGUzNjdVp0M19ycFExUkdpOVd4V3dPUDVOeXp0T0JIZ1hvVGJmUjU0Mk5ST3NLMXhxa0xr?oc=5",
-      "pubblicato_iso": "2026-12-23T09:34:02+00:00"
+      "titolo": "Capodanno 2027 in FVG e Veneto, cosa fare dal 1° al 3 gennaio - Nordest24",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Nordest24",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uYzJnbE5ORW1fODRDU1lWVlhmcDNCU0lGc0wtWUJJeHpfZkxGemRZZjF4WTNlcmd5V2cxZC1vV25hbVFvNkwwSXNoZW5aOWdzOUpBWlB6LVZsalAzVHJ0UURyakM5c2V5OGYwV25EY2FUVU50VUh4cg?oc=5",
+      "pubblicato_iso": "2026-12-30T13:09:00+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-01T12:55:08.717497+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
 }

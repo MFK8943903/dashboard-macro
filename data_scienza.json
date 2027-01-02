@@ -1,134 +1,134 @@
 {
-  "aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "aggiornato_roma": "01/01/2027 13:55",
+  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
+  "aggiornato_roma": "02/01/2027 10:16",
   "tema": "Scienza & Ricerca",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. Progressi e nuove scoperte nell'esplorazione spaziale, tra cui i preparativi per il propellente della navetta Starliner e la ricerca su esopianeti e sistemi stellari. 2. Innovazioni e scoperte in ambito medico-biotech, come l'individuazione di composti naturali utili contro il cancro e lo studio dei meccanismi di difesa dei tumori. 3. Sviluppi nella fisica quantistica con il trasporto di oggetti macroscopici ai confini del mondo quantistico.)",
   "notizie": [
     {
+      "id_fonte": 1,
+      "importante": false,
+      "titolo": "I buoni propositi di inizio anno funzionano più di quanto si pensi",
+      "sintesi": "La chiave è non arrendersi ai primi insuccessi, ma perseverare",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2027/01/02/i-buoni-propositi-di-inizio-anno-funzionano-piu-di-quanto-si-pensi_957225da-61b9-473e-b8af-17dc14593a9e.html",
+      "pubblicato_iso": "2027-01-02T08:58:49+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "La Luna e la prima stazione spaziale privata nello spazio del 2027    VIDEO",
+      "sintesi": "Anche Plato, cacciatore di sosia della Terra. Neo Surveyor contro gli asteroidi pericoosi",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2027/01/02/la-luna-e-la-prima-stazione-spaziale-privata-nello-spazio-del-2027_d213c07c-b589-4fc5-80cb-d6704de4d8ab.html",
+      "pubblicato_iso": "2027-01-02T08:54:44+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Addio a Baldassare «Rino» Di Bartolo, il fisico trapanese che portò Trapani ai vertici della scienza mondiale - TrapaniOggi.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "TrapaniOggi.it",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMVI4dnJhWHEyYVB1UjdUOUxESTlXVWtvUG5jY2E1UTNyOUdlNFd2WW9vSlo5YmdYQ0Eza2lSUmxweVBJTkVsQzNZbGFLaWxCZU41U0FyVmRkVVBEVlRZcktiaHNReVkxNWlSRG9NNjNXVzF3RDM0MlhWZTJxajk0bkVwVjEwSEdoTFNHM2dnWERueEN2Mi1mTnhxWXdFNUp6M2NIaGxWR3pFNTZ0WjE1ZnpRQ3J6ekpBTTViN2ItNGJac1RheHJTR3V3?oc=5",
+      "pubblicato_iso": "2027-01-02T08:35:43+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Quando la conoscenza scientifica si \"blocca\" sulla soglia del mercato. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE9YSjlJSTRYb3NzNlUzZERZemhLak1jUFpiSzBSaDlwOU95TUI2TU1ZX3JCZjdtVTF2RGlzQTFfdlMxY3h0cmJyLUl3UVBid3hGWFpRbHREdk4yS2lhZGl0MDZFUW83ODlPUk1YQlhUUFh1allRMy1yY2NSdldrV1hB?oc=5",
+      "pubblicato_iso": "2027-01-02T08:25:02+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "La collaborazione promuove la ricerca scientifica di rilievo tra gli studenti. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcUVYNDlZUzhfdF84V3VKS0VmdWZiNUNvSENwQXBuaXZNLWlmdG9UYnhKcUViOG9WX0JMSFFLOUg3Q2VBZVJTS1d6bTJlVHJTVGFvNW00UHhRNTZNaTlkQ1MweVlsQWM1SktaTFlybW9IYjFtRERXdTljOFVrV091VldobUd6WDhVZ2JHdW9lSQ?oc=5",
+      "pubblicato_iso": "2027-01-02T02:41:08+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "\"La ricerca? La facciamo per passione, pur nelle difficoltà. Auguri per un 2027 luminoso e stabile\" - RaiNews",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "RaiNews",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVlsdnFnUFRxS0ZEUWc4ZXAydUVNOVNPN01DaEswRHlock42YU9JVTFHV093eHVMVENvNUd5SUpuOFBhejFBSXkxZk5HcDd1Mkw1OXdSSVdmRFBaRjZLRUQ0OXVhNGJKTDZPSENZaGE0R2ZoQjZnQi14S1BlT1psLUluUlhJVGRIel9BeHpxallyNUdaTFgxaEd4WnA2VEFmR3lwN3FReS1IUzJEQUZGak52NUtQeEdsMVhDXzBkYmhBNjNINnltZkJZUlZjdS10OTZoYWxNSdIB3AFBVV95cUxPZVl1b3B1bkswVk1ZUnNpWGxLampKUHRJTzFudlluZUlBa1JNRFRkR3Q3ME1GNGdIWlFjZkhrb1VqQm8teUJUYlBMMEl5ZEtUOWVtbFlRdUwwUzdsRHBwVjU4UjVQemttZjlNcXJ2RXl3S0NGZ253b1c3LVJEZ2ZoMU5nbTlTOWdUUlo5bWYyVG5yMk1SLUFyTkw4NE9KWTExX0JsYlkzMEJJSjVFMzdkMVJrM1p0aVR2c2JXYXBuNzJfRDUwOWxRdEFBQ1U3QlF1SzdsUFB0d3c3clBW?oc=5",
+      "pubblicato_iso": "2027-01-01T15:02:00+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Why the world’s best coffee could taste worse in the future",
+      "sintesi": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+      "pubblicato_iso": "2027-01-01T14:09:49+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "CERN may have just uncovered the hidden structure of empty space",
+      "sintesi": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+      "pubblicato_iso": "2027-01-01T13:46:05+00:00"
+    },
+    {
       "id_fonte": 9,
       "importante": false,
-      "titolo": "Al via il caricamento del propellente sulla navetta Starliner",
-      "sintesi": "Sono iniziate le operazioni di caricamento del propellente sulla navetta spaziale Starliner, segnando un nuovo passo per le attività operative.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/al-via-il-caricamento-del-propellente-sulla-navetta-spaziale-starliner_ccfd97c4-96e2-4905-b084-e390a9645128.html",
-      "pubblicato_iso": "2026-12-31T11:34:27+00:00"
-    },
-    {
-      "id_fonte": 15,
-      "importante": false,
-      "titolo": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
-      "sintesi": "Un team di ricerca è riuscito a spingere un oggetto di dimensioni record verso i confini del regime quantistico.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
-      "pubblicato_iso": "2026-12-31T07:10:17+00:00"
-    },
-    {
-      "id_fonte": 16,
-      "importante": false,
-      "titolo": "Così il tumore del seno silenzia il sistema immunitario",
-      "sintesi": "Nuovi studi svelano i meccanismi molecolari attraverso cui le cellule tumorali del seno riescono a inibire la risposta immunitaria.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
-      "pubblicato_iso": "2026-12-31T07:08:35+00:00"
-    },
-    {
-      "id_fonte": 17,
-      "importante": false,
-      "titolo": "Luna: in corso i lavori per le connessioni internet con 605 satelliti Lunarlink",
-      "sintesi": "Progettata una costellazione di 605 satelliti denominata Lunarlink per garantire la connettività internet sul nostro satellite.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/luna-si-lavora-alle-connessioni-internet-con-605-satelliti-lunarlink-_cd9811c0-9a1e-469e-8053-318bcd9aeb83.html",
-      "pubblicato_iso": "2026-12-31T07:08:30+00:00"
-    },
-    {
-      "id_fonte": 18,
-      "importante": false,
-      "titolo": "Il sistema di Trappist-1 considerato un falso indizio per la vita",
-      "sintesi": "Nuove analisi ridimensionano le aspettative sul sistema di Trappist-1, i cui pianeti potrebbero non essere indicatori ideali di abitabilità.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/il-sistema-di-trappist-1-un-fake-cosmico-dai-suoi-pianeti-false-spie-della_4ca61ce4-2f94-4142-a24b-2014571d1eae.html",
-      "pubblicato_iso": "2026-12-31T07:07:50+00:00"
-    },
-    {
-      "id_fonte": 22,
-      "importante": false,
-      "titolo": "I pianeti più grandi crescono divorando quelli nascenti",
-      "sintesi": "La ricerca astronomica mostra come i pianeti giganti aumentino la propria massa inglobando protopianeti vicini.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
-      "pubblicato_iso": "2026-12-30T16:33:57+00:00"
-    },
-    {
-      "id_fonte": 23,
-      "importante": false,
-      "titolo": "Una fontana di neuroni alimenta la crescita cerebrale in polpi e calamari",
-      "sintesi": "Scoperto un meccanismo biologico unico basato su una continua produzione di neuroni che spiega lo sviluppo del cervello dei cefalopodi.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
-      "pubblicato_iso": "2026-12-30T16:28:42+00:00"
-    },
-    {
-      "id_fonte": 24,
-      "importante": false,
-      "titolo": "Onde gravitazionali: Gemme nominato nuovo direttore dell'osservatorio europeo",
-      "sintesi": "Nomina ufficiale per la guida dell'osservatorio europeo dedicato alla rilevazione delle onde gravitazionali.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
-      "pubblicato_iso": "2026-12-30T16:23:46+00:00"
-    },
-    {
-      "id_fonte": 27,
-      "importante": false,
-      "titolo": "La vita su Marte potrebbe nascondersi appena sotto la superficie",
-      "sintesi": "Nuovi dati suggeriscono che eventuali tracce biologiche marziane potrebbero trovarsi protette a pochi millimetri di profondità dal suolo.",
-      "categoria": "Spazio & Astronomia",
+      "titolo": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "sintesi": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "categoria": null,
       "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "pubblicato_iso": "2026-12-30T15:49:22+00:00"
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "pubblicato_iso": "2027-01-01T12:53:41+00:00"
     },
     {
-      "id_fonte": 30,
+      "id_fonte": 10,
       "importante": false,
-      "titolo": "Cyberattacco al portale di Nature: siti offline dal 24 dicembre",
-      "sintesi": "Il celebre portale scientifico Nature è stato colpito da un attacco informatico che ha tenuto i siti offline per diversi giorni.",
-      "categoria": "Fisica & Tecnologie",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
-      "pubblicato_iso": "2026-12-30T14:05:28+00:00"
+      "titolo": "NASA, il 2026 in video : un anno di esplorazione spaziale, ricerca e innovazione - Rivista SRM",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Rivista SRM",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFJkcTRCemtyV19aSWFaZk1meHBIQVM3dVREZ2hxVExMd3JDaklacjB2bjN3UmhOb2s4bFRfQUw0eXh5OGVCeF9uSGNmSE1EdUw4LURiMFVRbUNsMVpIbzB2RHEySndDMjN1NW91Q01MaERwd2c5YU1wSVl0emlpYnM2aFJ5UGNkNm54ZXpNOXNuZUpralM5Z2Y4RXBnYTRjdUkwZm5pc3dhNmZ0aGtHVkQ4Yw?oc=5",
+      "pubblicato_iso": "2027-01-01T11:07:15+00:00"
     },
     {
-      "id_fonte": 32,
+      "id_fonte": 11,
       "importante": false,
-      "titolo": "Estratti dalle foglie di fragola scartate composti utili contro il Parkinson",
-      "sintesi": "Uno studio dimostra come i sottoprodotti agricoli delle fragole contengano molecole potenzialmente efficaci nel contrastare il morbo di Parkinson.",
-      "categoria": "Medicina & Biotech",
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "pubblicato_iso": "2026-12-30T13:40:21+00:00"
+      "titolo": "Chau Van Tao, l'insegnante del popolo: 42 anni dedicati a coltivare l'amore per la scienza. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWGpOTnN0a3BjVmpvRFdRTWhNcXVVaUtiM0tWZjFQQlpDUzdLLTIzR1FEUExGQUFOZi1MNGRaSURUQXo5NGJpMHVzV2ZDTjN0VE13VlJScTJidVN6ZFd5ZWZOLUlHNF9YVzJ0VzhYQlZaUnBPaFBDTWpZZzNyX1FSWjhockVYZk9nOERpbEZ2bkE0YTA?oc=5",
+      "pubblicato_iso": "2027-01-01T07:50:51+00:00"
     },
     {
-      "id_fonte": 35,
+      "id_fonte": 12,
       "importante": false,
-      "titolo": "Astrofilo dilettante scopre tre esopianeti in un solo mese",
-      "sintesi": "Straordinario traguardo per un astrofilo che è riuscito a identificare tre nuovi pianeti extrasolari nel giro di poche settimane.",
-      "categoria": "Spazio & Astronomia",
-      "fonte": "RSS di Scienza  - ANSA.it",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
-      "pubblicato_iso": "2026-12-30T10:37:45+00:00"
+      "titolo": "Accoglienza dell'Anno della Capra 2027: uno sguardo alle nuove opportunità per le scienze sociali e umanistiche. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXEtNDF0SGlNdHBKOVllbFdncTMwcWRfd1ktc3l1OFJET2w4eDNGLXNFWVNRVXFKWUk1cHNxb1ZDVDZJdVhISHJWZ0oyaks4eWkwemN4NVVvSmxvYlM1LUR0R21JRlJJTWd4RkNGYmlydmR2QThpRzFqcHRFeldqNzJKbFpEa2VSY3RodFdIQ1VBS3U5ZmJIelZQazVUcy1ZbUE?oc=5",
+      "pubblicato_iso": "2027-01-01T04:49:52+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-01T12:55:08.717497+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
 }

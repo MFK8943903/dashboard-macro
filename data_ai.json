@@ -1,104 +1,134 @@
 {
-  "aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "aggiornato_roma": "01/01/2027 13:55",
+  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
+  "aggiornato_roma": "02/01/2027 10:16",
   "tema": "Intelligenza Artificiale",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Grave violazione informatica per Google, con il furto del codice sorgente di due modelli Gemini su cui indaga l'FBI. 2. Anthropic rafforza la sicurezza e aumenta gli investimenti dopo aver sventato tentativi di cyberattacco. 3. Cresce l'attesa per l'evoluzione dei modelli di IA nel 2027, tra nuove previsioni e il debutto in versione beta di Grok 5.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Il 2027 secondo l'intelligenza artificiale",
-      "sintesi": "Le previsioni e gli scenari per il nuovo anno delineati dai principali assistenti IA, tra cui ChatGPT, Gemini e Claude.",
-      "categoria": "Modelli & Release",
+      "titolo": "How to regain control of your feed if you’re sticking with social media",
+      "sintesi": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "pubblicato_iso": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "Google e GM portano Gemini sulle auto: arriva il nuovo assistente OnStar AI - DigiTech.News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "DigiTech.News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmxDemVUdUNUaWUwNGxOQ0IzSGRpVGl3VXhwejVBN2pYVkxOR19nTHpmNXZ1aGhtbUNpMjBGbmlWSXZ4Q0pNdjZoV1cwZ1JZRzJhU1dXay04TmQwVzYxMXM3MlVkMHJJMi1jSGV2d3dVLTQ1dTNhRUVabUNqMkpqNWNoYmRERDFtN2tYWVExUUpmNnVfY0wwQnJxSlg3QmJrNUE?oc=5",
+      "pubblicato_iso": "2027-01-01T13:45:00+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Gemini, in test il gioco del dinosauro di Chrome in versione 3D - TecnoAndroid",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "TecnoAndroid",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX1dldG40b04zTHVpQ2RPczV1MjJWeEk4TDlMUk80NjlwV0plSjNHUzNyV2tIOFZPNEdHYnQyeDRKX3otNDhFd0FaeFcydWQ0alI1VFdiX2xwSG5NblJYZmY4TERkY05KVTc1dnRKb0h5TDZGODdRTGhFeXpQQm11QWREYUJweXlPVjJZdzNSc3dYUVVJLUpoMzFxeTlNaWNZLWdtOGREcw?oc=5",
+      "pubblicato_iso": "2027-01-01T13:25:00+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Cyberattacchi contro i giganti dell’intelligenza artificiale: Anthropic resiste, Google violata - La Discussione",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "La Discussione",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94aGdjRTNRTkRWRW0tZHR5U3NoQ2ZkcWFlRlFKMGxlV2xUbmxZYXB5NWw4S3hBTzByUzl6Z0F0SVdYaGZBNlFkdWVzbXpRTHFYazdvcXBHZnJwWEFHRDdvSkdQTmtHUndFbTVxYjltRjhCY2E0NjZpU3F6T3lpdHM?oc=5",
+      "pubblicato_iso": "2027-01-01T11:42:22+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "What is Ajax? PewDiePie unveils his own local AI model and claims OpenAI banned him twice during its development - primetimer.com",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "primetimer.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObjJrZHE3NkxHSXUzRkJqeTBTVERxSUVwLS1DQVdHS0lUQkhpaG04aWlReXd0ZUhmTnFkVnM0OHBJWlFHZHF0MTRCcndjWldZZnAyOXhRUTNQeU1mRlIwaEt3Wl8yazQtMGFrRHdCbk5ZZXpfc0NCWHdzQjJCU2RrX2ZHVnhNdnZIRHpUak50UzY5OHBZS241eHJiNmxDSXY2M3dZSG52cFJXQ1VldlJjSG80VFdYQlAwNkNScnFtLTI0X1RObS1pQU9lSW90YkNSSUw5MG5aNW5QVkk?oc=5",
+      "pubblicato_iso": "2027-01-01T11:12:00+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Usa, attacco hacker a Google: sottratto il codice di due modelli Gemini 4 - Notizie Geopolitiche",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Notizie Geopolitiche",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkFXUEtMQk1TZms3dXQyYnNWZG4tTERoYzNlbDV3amVVM1BfREFLZTdQS2NrMVdEclVoYnVDOWFoNVVkMFkydHBmVlhGQ3JfMndwZk9iMDdOcUZLX0NBQ0szbmZXYWhGd0Q2ODJaT2JheFVEVWxqQ3ZzQU9ibmd6cEtLdllEelBVamNlTnJCd1BITGs1WktJdGNGeU1MMmZyRUVDZ1NaYmFJZ3dI?oc=5",
+      "pubblicato_iso": "2027-01-01T08:45:36+00:00"
+    },
+    {
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Il 2027 secondo l'IA: cosa succederà nel nuovo anno? Le previsioni di ChatGpt, Gemini, Meta AI, Claude e CoPilot - FIRSTonline",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "FIRSTonline",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWxiN2V3UzlPa08xYkRGb0F2dHRvMXN5dnFXOTY5QXlCX00wcEV5dGlvN3VJV1M1RUE0TmdzX2lLX1JCVmxad0kyWGN6Rm9wY3Axd1NtbUxFbVlGNHowS3BCVjFCZzlhTkJVY0Z0SG5oQkJtMk5La0pqYkpCU29qc05JcktPQ0Y5cjczb2ZqOG9EUkM0eWJsLTJUM3NjSkVxTWQ4NTA4SmFSRUNGYTJsRmo4ZUE3SVVlM0dwdmZFSnlRalA4eXpBWVJVaG1IVHhMeVE?oc=5",
       "pubblicato_iso": "2027-01-01T06:30:00+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 8,
       "importante": false,
-      "titolo": "ZeroTrain.ai introduce la compilazione dei modelli",
-      "sintesi": "Un nuovo approccio all'intelligenza artificiale che punta a compilare i modelli direttamente invece di procedere con il training tradizionale.",
-      "categoria": "Modelli & Release",
-      "fonte": "Asbury Park Press",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLWNQaGVyc2tHZF9EZmNiMkZnTVlYNlFYWVZnVldSRXJ3RGZqY3IwZHBlS0JiZ3pXSU10TWt0TFAzNkhfcEFNakpkZVYxNjFIdktTMDVkTHlMWEY3M1F3YVdIZ1BPM3ZVbTJydE9rQ1ZCc0ZpcFhJV1g2WVE5eWV3SktoS2ZNS21SV2hMT1lHOS1WQXEtX2s4NTVBTEtfWFJhZk02emFvX0FOeXhvcWRvT3I3U2RWaVNCd19zVlUzZzhnX3pFYjZua011Nm9GOFJLVjhWWlk1ekVvQnYzNkE3dVFmeWVrRER1?oc=5",
-      "pubblicato_iso": "2027-01-01T05:40:03+00:00"
+      "titolo": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Kitsap Sun",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDBHWE1tM0dObzdwQ09yQXlnNU9DR3NrV1VoUWc4TjJscll5emVQeGk0bjdMQzBwVl9vZGtvZW5zdzhRREUxUUtVcjVUWV9tLWtNdU90b1k1WldmQ3g2OGtEQjNKUWNTSk84ak1HTnVWcFNSTURrMmxpcWNzdkRrMlZBekVHa2lfeTZNeTl3UFB1MHVxWm5xaXZ5eFpLSUFSUVZoZ1hJVHlUUTVOZTA4Q0xKQ1hyemRwT1V4S3oydDJrbU5yRkFhNzIwSlVHYmZmNHlwemJnNmItRzFQellwdFJLRHJoT04xUVVhZ3ZBcVM?oc=5",
+      "pubblicato_iso": "2027-01-01T05:50:03+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 9,
       "importante": false,
-      "titolo": "Grok 5 in beta limitata con sconto API",
-      "sintesi": "Elon Musk lancia Grok 5 in versione beta per utenti selezionati, accompagnato da uno sconto del 50% sulle API.",
-      "categoria": "Modelli & Release",
+      "titolo": "Grok 5 enters limited beta with a 50% API discount - CEO Economy",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "CEO Economy",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1dPRnIxR1FkdVlmQkstb0wwWVFLeGE5TzdxUW9TNkVOSUxNQms4TGVFRWdsNmlHaGpZX1VIbUZQX2sxaHlYZjI5VGttWWMzVW1mWjJGeEFEVEZkdDUxcmhEdXIxTEhQblJEclh5c1hNR2Z4alNhZzBWUE5SRE9namZwUGpLdkdCRGh3RmxwX0RTMGpYdW9CRzNUbzRkMDhYQ0E?oc=5",
       "pubblicato_iso": "2027-01-01T00:54:04+00:00"
     },
     {
-      "id_fonte": 7,
-      "importante": true,
-      "titolo": "Anthropic sventa attacchi informatici",
-      "sintesi": "I sistemi di Claude hanno sventato diversi tentativi di cyberattacco, spingendo l'azienda a chiedere una maggiore sicurezza nell'IA.",
-      "categoria": "AI Act & Business",
-      "fonte": "Demócrata",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNWpzejl1MXRHR0NNSWFTaURFVl9hdDNTODg5LW9EanctYk9kUURZSGRXUzRtWHNqSGdTTFFYeE12Rlk2TVF4cFRTNFR6WWxld3dnUWVTdE5GMHhjNnpGUTd0MUdBMngxVEgzWXlLTFM2M3NELU1qUW9pRkRtUnZVTGJWOEVDQ2N2aGQzWG9pVFg1SHp5d3ZFYzNsWWtDWXBNWE5MSTRiR3JpaTNZWV9PTTEtc1VTMmRTbzM0OFctcU5sa2MxSlZoaUZnN0VTTXVPMnl0T3JlWjEtNzZuRk5TX2x2MS1ncnFnX2RSLU9QcW44UjZINlE1LdIB_gFBVV95cUxPYWM0cXZqZVFmaUlFd255NGZFeTVLZlFLQS05QUNKNmp0NTR1Z2VnU2Y2aVBtNzBYVXlCVkgzVlVxOGJiWlVySFF2ZFFqeU04OEJmeW1xNDh0Z0VocXppS1lyN0RqUU9ndnBhblRmbWtacmlST1o3Qnlta0tHWW5fNXAyVTJzckR4VVM3bUZsWE9KOENsTXZ4Q0s2U2VpTEdpcHhsbWNIS2lmbkhvUGFzVEFucGpmdnhNSEZ5aWZXTkllQXRhYVVjb3FVTER5SWxFOVFJUGhTRDE3MU84TkJ1bi01cExDVW1QOVpWUFBieHZ0eFd5cW5RV2dkMlB4Zw?oc=5",
-      "pubblicato_iso": "2026-12-31T12:50:33+00:00"
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "AI is coming up with math that even experts find strange",
+      "sintesi": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "pubblicato_iso": "2026-12-31T19:27:58+00:00"
     },
     {
-      "id_fonte": 9,
-      "importante": true,
-      "titolo": "Lanciato Alfie CrossSignal per mercati finanziari",
-      "sintesi": "Alfie Holdings rilascia un framework di confronto tra modelli di IA ottimizzato per l'analisi dei mercati finanziari.",
-      "categoria": "Strumenti & App",
-      "fonte": "Market.us",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiUnhYZzItUFZoQ1U5YlVmclZ0MFZTb3ZSMXVFa2ozSEdHeDFWbE1MSGVaMnVwaXJzQ0d6d3EtbDFZMURXNGtVM1V3cDg5eG5WTmlZdW5pRkpFbW9vZThlZQ?oc=5",
-      "pubblicato_iso": "2026-12-31T09:58:01+00:00"
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "sintesi": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "categoria": null,
+      "fonte": "AI News & Artificial Intelligence | TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "pubblicato_iso": "2026-12-31T18:30:00+00:00"
     },
     {
-      "id_fonte": 15,
-      "importante": true,
-      "titolo": "Anthropic: Dario Amodei annuncia più fondi per la sicurezza",
-      "sintesi": "A seguito del recente attacco hacker sventato, Anthropic incrementerà gli investimenti nella protezione delle infrastrutture IA.",
-      "categoria": "AI Act & Business",
-      "fonte": "RaiNews",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPamRtYUtXUHQzaGxIZ2tZVTFkdGxBX0YybkQ4N0NkdFFJNVVxZXUwRkN1dkFUU0c4dnVqaWxkQVV6UUE0YWw1bHZQOUpTY0RiTmJhaTZFTEQxZ2hJOTlqdkYxYVVUSmhaN044TWEyaWNwYXcyejhSQU9VZGRiQTJ6RXRlMms5MXMtWDJHX2lfUFBLamVNeVBBeXNydS1NVVRDNHhPZmhXcndja2UycmdkOXI4dXJObGtha0JyQnhFM2luSU5paXJSQmlWU0tBVHlCVmkwLU1BdHJnYTV3b19rWk1Pcko1Vk9JNHJNTkpQQVLSAfYBQVVfeXFMTk9lTXM3bnpYTzU0UVRsVDM3RWE3QVh4VzZVMnh1ZzFPbGdlUXlmMjhrXzhCSzBTOHRmeXBRRVhwNDBGaS1CMS1hUGpaY3VfTmplNkU1RGQ0NkJweEpyTmNsdUtZdXR5NmhseF9SSUJaRWNXc2hYQkthLWhGUmN0UVAtaElCeGsxQ1VJZEx6OVM2UTZYYlBLUzdIWEhqNjhhU3FPOWl3eVRiYTFDazNVcjRCNDFScnptbjQ2TjVCRDE2a2VHelUxczR1czgxQ2VqU2FsTzllbjRLclhscGN2ZHpReVlsblNDcFE1SXV2N0F0X01wbEt3?oc=5",
-      "pubblicato_iso": "2026-12-31T00:50:00+00:00"
-    },
-    {
-      "id_fonte": 20,
-      "importante": true,
-      "titolo": "Alibaba Qwen gestisce perfettamente il testo in Hindi nelle immagini",
-      "sintesi": "Il nuovo modello Qwen di Alibaba introduce miglioramenti significativi nella generazione di immagini con testi accurati in lingua hindi.",
-      "categoria": "Modelli & Release",
-      "fonte": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
-      "pubblicato_iso": "2026-12-30T13:56:57+00:00"
-    },
-    {
-      "id_fonte": 25,
-      "importante": true,
-      "titolo": "Furto del codice di Gemini, indaga l'FBI",
-      "sintesi": "Sottratto a Natale il codice sorgente di due modelli dell'intelligenza artificiale Gemini di Google; l'FBI ha aperto un'indagine ufficiale.",
-      "categoria": "AI Act & Business",
-      "fonte": "Corriere della Sera",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR2NXcHJhYzJ0MUhfWEVzOXBhMVNHalNQaWRjc1J0MTVVS2JLQXhNRzd6dUZ3aVhNVThvY0VyZXFvMm5mdlNFVFpWQmtwRF9HYlJJN1ZUWnRXak9feTRiczhwRWlEUU5XMEJUbzRUUG1sc0RCbmNoM3ltVXVlcXFWel9SUUwyU0p2eDNuTmxyT3p6YlVVSWJRTXMzQ3RuZl9ZdDZzX3JDMkpaR0I5MDEwV21CQlpaNENqWk15V19ISzdlYUVzN3lMLWVSaXJjTGZSN2JtaTU4Tlh2UlNSTXA5SjJJNHZ1WVctNWdVcVNYaUZWd3pWZC1kVXNGN2Nabl9LU1EyeTRSd1JKTGNMR2dESUxDUzNscGFMZmfSAZ8CQVVfeXFMTzFhMlJadTk4eEpqZUdVM3pwRjJkRkxESDNzX0RfY2VOVGN1MENwWWU0TWt0NVdmRnlqb1FSb0VSbkQ2Ym9WbkVrQVJKUlM0M0RlUFY1YWZrdVFYZGZXc0RmNk5lZDNQaWR2czA5Ym8zVF9La3l0c3ZkOFZBaFpLcWdfeGctWUdHOTlKUnIxOUI5Wk5KRXZUbG9mNEtNSFZuR19ST0N3dFFRd3NmX1I1RmZfWnFWeHZUTHdsODI5dzlmaExRZVBzdENfYlljTENlOC1xUldjZmFubTNDa3FoTHQ4V044R3JuWmhQVFNpaTNWSFRmekNiLVo0dkhtckhoalk0X2M1TXVDVy01S24xNGYxdmo3aTBNMzF0dlFFTE0?oc=5",
-      "pubblicato_iso": "2026-12-30T10:41:03+00:00"
-    },
-    {
-      "id_fonte": 30,
-      "importante": true,
-      "titolo": "La spinta cinese sui chip IA si scontra con la dipendenza dai modelli USA",
-      "sintesi": "Un'analisi evidenzia come lo sviluppo dei chip per l'intelligenza artificiale in Cina debba ancora fare i conti con la forte dipendenza dai modelli americani.",
-      "categoria": "Hardware & Chip",
-      "fonte": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcllpRTFzWktFVVhJMm9hOE9admpHWGpkQTQ2Q29zYnZvTnJMSFNTcHFwdDE4R1B4T1FJTHVHQXVKYmZPLWMwYlp4eEdZUW1aLUkxSFBuZjdzM1F2THNITGNaY1F4YXhjNWxfZE96TkdhTTg5R3JYVFZtd2VreExocGxiMVkwX3hRYU4xTVVpUkNYeEFJb0o5emZZZTQ3LTZDWlRodGJjQnRQVUQ3dFZHTFNvLWJJa2JaLWRwc0xhUGfSAcABQVVfeXFMT1R2Q3BLdFZWSWRLeENpWmdDdmJIaGhOcnRCWHM2dm5salB5YmNJX1NxeWhyb1RkME16OWZxZ2Q2Y1lMN2V0MzZTMHIzcDFrSnQyZkFqZUxQNVdiNTA0Y3ZtVmQtSmxWaW1CanF4bVA1dWFCQ0gtRV96cF82MXVqR0trdnpRV3RxWm1SV2xDTjlvQ0Nmakt3YS00ekdsbF9jbFJDM2lLeS1KVjdZUXpRZV8xNEd2eEpyc2xxRWNFSlhm?oc=5",
-      "pubblicato_iso": "2026-12-30T09:00:09+00:00"
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Anthropic attacco informatico sventato, cosa è successo - Meteora Web",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTFRX2txMEZTRFZLSDllMzRlQmszdUFNb1JIeXVVcFZLSzJTV0VBMV9QRTNpR0Z5S3g4YzJXRDRmb3o4akNNbENYX09LdTc4ZElod25FQmVuR25hV0RWRG8zdE1GUzlKRHZsVHppcTduR3BlOE1sVWZjdG1yNXJFRkFzNUdaWE1sWFF6dlY5cnlod0NkajlOak5SamtxWl83b1VlR2ZzUmdSY29Nb1Etd0dlSDh1QQ?oc=5",
+      "pubblicato_iso": "2026-12-31T17:16:06+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-01T12:55:08.717497+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
 }

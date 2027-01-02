@@ -1,16 +1,16 @@
 {
-  "aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "aggiornato_roma": "01/01/2027 13:55",
+  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
+  "aggiornato_roma": "02/01/2027 10:16",
   "tema": "Energia, Fotovoltaico & Agrivoltaico",
-  "solo_rss": false,
+  "solo_rss": true,
   "quadro_giornata": "1. Il 2027 si apre con l'avvio del Decreto Bollette bis e le nuove regole operative di ARERA per il contenimento dei prezzi energetici. 2. Sul fronte industriale, Transizione 5.0 registra quasi 12 miliardi di euro prenotati da oltre 28mila imprese, confermando una forte spinta agli investimenti efficienti. 3. Il mercato del gas mostra tensioni e fluttuazioni geopolitiche (con prezzi attorno ai 63-66 €/MWh), mentre il fotovoltaico europeo celebra il record di 69,2 GW installati nel 2026.",
   "notizie": [
     {
       "id_fonte": 1,
       "importante": false,
-      "titolo": "Decreto Bollette bis e sconti su luce e gas per il 2027",
-      "sintesi": "Entrano in vigore le misure del Decreto Bollette bis, che prevede sconti stimati fino a 32 euro per le forniture di luce e gas nel corso del 2027.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Decreto Bollette bis, come funzionano gli sconti su luce e gas: risparmieremo fino a 32 euro nel 2027 - Geopop",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Geopop",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzNMbkN2WG5CeXVCTFVVOHdDV3RmOWJGMkNkX1U4VFB1bkFxcFlPQkZaM3lWcUI3b0NuZmNneVFqMkpPbFdpSTJoeWNEVnk1WWNfOHJ4UU90UWR5NTA1c1hUcWkwMXd3MlpIRW56eTVYclFzTG5UMHVpdHNvZENtRTVpX3pCNk42T0VKSE9ZWU1UWXhpVVdocDRRM09DTVdsR2QxVFllbW1yZkRsaEY5R0F2NHlac3c?oc=5",
       "pubblicato_iso": "2027-01-01T07:00:32+00:00"
@@ -18,47 +18,117 @@
     {
       "id_fonte": 2,
       "importante": false,
-      "titolo": "Transizione 5.0, boom di prenotazioni a quasi 12 miliardi di euro",
-      "sintesi": "Raggiunti quasi 12 miliardi di euro di investimenti prenotati da oltre 28.000 imprese, con l'81% già confermato tramite acconto.",
-      "categoria": "Incentivi & CER",
-      "fonte": "Eventi e News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yem5qdTRXZkJMcEdoS1lXaldNWUpGMUxOZzIxVkNEbGRhTHIxd0htNFFwS3RJcDE2QVpoYWxrMGc3U0JnWEVuUjV4MV80U0dna1IzV3I5RlBJa2RTQUF2ZDNoTEtEeFpMZG95UjhzZWpBbHA5YXJkRGsyaVBDNVE?oc=5",
-      "pubblicato_iso": "2026-12-31T19:40:00+00:00"
+      "titolo": "Gas, Italia sempre più dipendente dagli Usa - il manifesto",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "il manifesto",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ubGFYY21JVE5FZlhUQmhPbU9zNS1EbFB4bmIxeGlaRVhZWlFkbXA3U2R1NmFCN3o1akNyQUlpb3VyYWhkMFlMbnJUWU9OVXptdnhGRnR0bWMtdlBFRnJNeXlJUDhON2huRDZROURhQ1RGZDQ?oc=5",
+      "pubblicato_iso": "2027-01-01T05:08:43+00:00"
     },
     {
       "id_fonte": 3,
       "importante": false,
-      "titolo": "Mercato energetico, gas oltre i 66 euro e Brent sopra gli 89 dollari",
-      "sintesi": "Le tensioni geopolitiche e logistiche, in particolare legate all'area di Hormuz, continuano a pesare sui prezzi internazionali di gas e petrolio.",
-      "categoria": "Prezzi PUN/PSV",
+      "titolo": "Gas oltre 66 euro e Brent sopra 89, Hormuz presenta il conto - Il Politico Web",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "Il Politico Web",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUjczeVZhMW9iUjMweTUzTkV6ZVNpWkFsQi05eEg3T2MyY2l3djdad0FZYVZJNWM4UVU0VkNrbDdfQllGUjBjSm1pNDhlR2ozdmxNekVLYmtwYVk5d3p6am9Bb1dzMmQxTmZZVTl2czQ3TUp5bEpELVAwaTE?oc=5",
       "pubblicato_iso": "2026-12-31T15:06:21+00:00"
     },
     {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Emissioni, il picco si avvicina ma il mondo continua a scaldarsi - QualEnergia.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "QualEnergia.it",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYm4xd281OFNfRGVWTjA5blBhWktLUzhLSmUweF8tN05Kc1o4UDBCZ1FFeG5ja3RwcFlkS3hKWC1CNFhWODVtQXRiOGowRXItSVp3Y0FGODNOVHozdkQxTncxZUNRbWw4b2lyZmRaeXBGbEpxdjBIdmpkajFlMkJiSk1jNE1sRHU2a1EyVlFRNGtFRHVl?oc=5",
+      "pubblicato_iso": "2026-12-31T10:15:10+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "PSV gas del mercoledì 30/12/2026: 0,68112 €/Smc (-4,6%) |... - ComparaSemplice",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "ComparaSemplice",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ2MwOE8ySTVOSy1vOGlkY0gxc2xmTnhxaDJlbm0wWHdnb2pfeDdqMlJESXl2dHlzTGdzX3JqbHhubXhQcTB1RWpvRXFTNW1SNmVaVDl6aUxsdFBKR0FHNkdIUVVVR3AtbXJ1SDEwOWdLVlVMeTFHNXpHbzhPMTZWaHJtLUdESTcydk9vT3BGMDR1MkRDZ3lzOW90VVdTZw?oc=5",
+      "pubblicato_iso": "2026-12-31T10:06:19+00:00"
+    },
+    {
       "id_fonte": 6,
       "importante": false,
-      "titolo": "Fotovoltaico in Europa: record di 69,2 GW installati nel 2026",
-      "sintesi": "Il solare europeo segna un nuovo primato con quasi 70 GW aggiunti nel corso del 2026, consentendo un risparmio stimato di 50 miliardi di metri cubi di gas.",
-      "categoria": "Fotovoltaico",
+      "titolo": "Fotovoltaico, è record in Europa: 69,2 GW installati nel 2026 e 50 miliardi di gas risparmiati grazie al sole - greenMe",
+      "sintesi": "",
+      "categoria": null,
       "fonte": "greenMe",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHN0a1RFSXJkMkdnM09LQ2FRYlY0aUkzTzFEb0NyVnNGOWpoaG44X1g1THV6akNfY2RrY3ZnNGdlQWdEQ3oyakdVa1N0RnY3MEIza2huMGtUT3oyMEY5cFdmcFI2bW1tRGpfZDFIYy1uYklreGdCNGl5ZVp2STZIc0FPdHE3VXZVOUFNZTdxWVNKOTJjRTAyNURwbGRUT25vdlZmc0NfeWVhc0QxZW9tMU1fSVlSQi16NXpONHlZX00ydVB0TnlMeDdUMHNNaURlNkFKSg?oc=5",
       "pubblicato_iso": "2026-12-31T07:59:27+00:00"
     },
     {
-      "id_fonte": 29,
-      "importante": true,
-      "titolo": "Arera pubblica le regole operative del tetto al gas italico",
-      "sintesi": "L'Autorità di regolazione ha definito il quadro applicativo per il meccanismo di limitazione dei prezzi del gas in vista dell'avvio nel 2027.",
-      "categoria": "Prezzi PUN/PSV",
-      "fonte": "pv magazine Italia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUZvSXlucWdPRHNZZDVWTmMzcVZNQ3RMV2tKYU1UOUUzUVl2TS1xVTJUOXR4VE9VblAtTmRwNVQ3R3hXQ1JVd081Q0t6NmJXalNoTHdIVWVQN1kxQkRSeEowTGFGU3JTRzM2VGh6UjNLRzN6ZHpRMVZGMllOVW5MNWlIT0N4ZS00LTZEUHhsY1Q?oc=5",
-      "pubblicato_iso": "2026-12-29T12:27:00+00:00"
+      "id_fonte": 7,
+      "importante": false,
+      "titolo": "Il prezzo del gas è in calo a 63,91 euro al megawattora - il Nord Est",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "il Nord Est",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk8xV3VmZEdVN2ZIVGRnTF80ay1oN3dZVkRkSUpJMk0zak45YUx5cGJaWV9mVWdyWkJBMWZ5czNhdjZDQWNBMDZHa3ppOFQ1bTlvYjZPd25TN2NDQjRNOGlhOGNBTV81OTI1bGN3YTRIbzhnVDBLdDFZZ2dZQmctbWFDczJ1aVJ1NlFEc0FYdHpuSHROOWJCRHNkOGdzeGZYR1g0OUpPb2w1dw?oc=5",
+      "pubblicato_iso": "2026-12-30T17:45:10+00:00"
+    },
+    {
+      "id_fonte": 8,
+      "importante": false,
+      "titolo": "Il prezzo del gas è in calo a 63,91 euro al megawattora - Alto Adige",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Alto Adige",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUhaRDB2YXpKZ1MzZGQ2bks2d0FQdlJwZTEzOXdZbElZbklnWUgxM1VPbEhoVFZXWkJnRHg3UzltbmREMjZmSjZsdEk1NWktbVZ4ZVNEV005YnNXY2ZqSGhpTGVHWUtzOU9xWDR3eUNyMTl6d0w4Rzc3dTBXZFI0dkZqMDBpNURrX21DWVg0czlqam1VM0Vjbk1xand0alhzeUxhQg?oc=5",
+      "pubblicato_iso": "2026-12-30T17:44:00+00:00"
+    },
+    {
+      "id_fonte": 9,
+      "importante": false,
+      "titolo": "Transizione 5.0: 11,95 miliardi prenotati, l’81% già confermato con acconto - Eventi e News",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Eventi e News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDE5ZjN6OGtIZlhLOHBvY2gwRnhtNjJfYklZUV9xblhUT2QxeHF6UFhubXNDWEVNb3d0MUlTY1pjN0I0MkRjX1g2cnAweWVKbWxFM2IwYXpuWDZsdEJTOXFQdW8yNWZ5U1puaVlpWGhFdlRNUURmZnZJMGd3UHNCVEVPbVE1dWpYOGRKOGd6c3JycTh3R2htQw?oc=5",
+      "pubblicato_iso": "2026-12-30T17:30:00+00:00"
+    },
+    {
+      "id_fonte": 10,
+      "importante": false,
+      "titolo": "Transizione 5.0, gli investimenti prenotati valgono quasi 12 miliardi - QualEnergia.it",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "QualEnergia.it",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzhHRENCUlBnRU5LNm93WVR2QTVLT00tWXV2bU1ibHNkV3lLVlVGUXk5WWl4ZTk1NFIta09IYzR0bUNEUnF0X0haNlZORS1mOXhuODhEWWNLdmF1UlQ2MGw4YXNVOHlBdVBjOVp1WnZFTGNFcUp0NmpEQU9Rd3JXNEFudEdQSUx4NG9oTlBDaFZJQVdSMXRXUjB2elBReUhMczZKenJIRzZUdVFIQmc?oc=5",
+      "pubblicato_iso": "2026-12-30T15:01:53+00:00"
+    },
+    {
+      "id_fonte": 11,
+      "importante": false,
+      "titolo": "Auto a GPL: le migliori 5 del 2027 - Auto Rattix",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Auto Rattix",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NWVhGeERfeElJeWplbDU4LU42ZFI3bzRzODF4ek1LY1JHMDZKX0J1RXNyM1laN3RjelA5UjEwdHpkbVBaN0lndDVDMXdJWF9fanlhZy1LYlUwUXZud1MzMWVXc3liZmdKNVl1VG51d2trd0pHd1k0Tm5n0gF_QVVfeXFMUHZVTURUOEJrRnQ4VDV6LVRzSnFpYnRhc3BoeDVXR1JsX3hWV3BVd2M5QUVlWGVVbldtMUZ4V1pHTURfSkpvTVpNbEtORE5Kd1NxNlpmQ19uVUZxWW9iblM0VzJfNW5EbkJxVWdQaU5MTWVCeTdjRHZDYm1BcThhSQ?oc=5",
+      "pubblicato_iso": "2026-12-30T14:30:00+00:00"
+    },
+    {
+      "id_fonte": 12,
+      "importante": false,
+      "titolo": "Bollette, perché nel 2027 bloccare il prezzo non basterà - Startmag",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Startmag",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR0pmVzgyY0ZtVDNMQmdmTklwMTdGYUZFRC1NYnlEc3gzUzNONUxKSVQ3RWQ1UTJJM1BRTDhUanQ0QklEdFZfeElyVlg4UmxVVVBLTmZiZjQzRm5qdlpBYjJCSlBYMU9vZHlkaEt0aHZYdFZ3czJIQW9RTmZPZUNTZjFRZmVFMWZYenB2VzlDUkRoVFk?oc=5",
+      "pubblicato_iso": "2026-12-30T13:45:00+00:00"
     }
   ],
-  "ai_ok": true,
-  "stato_ai": "ok",
+  "ai_ok": false,
+  "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-01T12:55:08.717497+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
 }
