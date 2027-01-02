@@ -1,12 +1,72 @@
 {
-  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
-  "aggiornato_roma": "02/01/2027 10:16",
+  "aggiornato_alle": "2027-01-02T16:27:10.425152+00:00",
+  "aggiornato_roma": "02/01/2027 17:27",
   "tema": "Scienza & Ricerca",
   "solo_rss": true,
   "quadro_giornata": "Sintesi chiara in 3 punti chiave (1. Progressi e nuove scoperte nell'esplorazione spaziale, tra cui i preparativi per il propellente della navetta Starliner e la ricerca su esopianeti e sistemi stellari. 2. Innovazioni e scoperte in ambito medico-biotech, come l'individuazione di composti naturali utili contro il cancro e lo studio dei meccanismi di difesa dei tumori. 3. Sviluppi nella fisica quantistica con il trasporto di oggetti macroscopici ai confini del mondo quantistico.)",
   "notizie": [
     {
       "id_fonte": 1,
+      "importante": false,
+      "titolo": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+      "sintesi": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+      "pubblicato_iso": "2027-01-02T15:37:19+00:00"
+    },
+    {
+      "id_fonte": 2,
+      "importante": false,
+      "titolo": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+      "sintesi": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable clues about when and where life might once have emerged on the Red Planet.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+      "pubblicato_iso": "2027-01-02T14:41:40+00:00"
+    },
+    {
+      "id_fonte": 3,
+      "importante": false,
+      "titolo": "Scientists may have cracked the mystery of a volcanic giant beneath the Pacific",
+      "sintesi": "Scientists may have cracked the mystery of how Earth's largest oceanic plateau formed beneath the Pacific Ocean. Their findings suggest that an unusual combination of intense heat and dense, easily melted rock deep within Earth could explain the origins of this enormous volcanic structure.",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+      "pubblicato_iso": "2027-01-02T11:52:34+00:00"
+    },
+    {
+      "id_fonte": 4,
+      "importante": false,
+      "titolo": "Israele fa rivivere una ricerca scientifica che risale a oltre un secolo fa. - Vietnam.vn",
+      "sintesi": "",
+      "categoria": null,
+      "fonte": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaENReUtNamp0TW1OMUtJTVNTOHcyQ04tU2xfU2Vodll5MHpBbVktM2hMY3ZIa085YVpCbGhSVk1FcEwxZVlGQUwzZVUza1RrQ28zamRKeG4yOGVBcXo0elNKUWI4TlZNZ3hBS2JKTmJNamg2RzBrdW5GdldfQUhQMmtzNXp0c3BKaTJ0aEk0WkFXOXBQWlZDeg?oc=5",
+      "pubblicato_iso": "2027-01-02T11:44:02+00:00"
+    },
+    {
+      "id_fonte": 5,
+      "importante": false,
+      "titolo": "A radical new Alzheimer’s drug could restore memory by reprogramming brain cells",
+      "sintesi": "Scientists have developed an experimental Alzheimer’s drug that reprograms gene activity in brain cells, reducing harmful protein buildup while restoring memory and cognitive function in animal models. The breakthrough could usher in a new generation of treatments that target the underlying mechanis",
+      "categoria": null,
+      "fonte": "All Top News -- ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225747.htm",
+      "pubblicato_iso": "2027-01-02T10:13:10+00:00"
+    },
+    {
+      "id_fonte": 6,
+      "importante": false,
+      "titolo": "Quando ci si presenta le parole contano più di quanto si creda",
+      "sintesi": "Un esperimento ridimensiona l’importanza del linguaggio del corpo",
+      "categoria": null,
+      "fonte": "RSS di Scienza  - ANSA.it",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2027/01/02/quando-ci-si-presenta-le-parole-contano-piu-di-quanto-si-creda_a5b762c1-e3de-4740-86f1-b7ab30ef9c82.html",
+      "pubblicato_iso": "2027-01-02T09:17:11+00:00"
+    },
+    {
+      "id_fonte": 7,
       "importante": false,
       "titolo": "I buoni propositi di inizio anno funzionano più di quanto si pensi",
       "sintesi": "La chiave è non arrendersi ai primi insuccessi, ma perseverare",
@@ -16,7 +76,7 @@
       "pubblicato_iso": "2027-01-02T08:58:49+00:00"
     },
     {
-      "id_fonte": 2,
+      "id_fonte": 8,
       "importante": false,
       "titolo": "La Luna e la prima stazione spaziale privata nello spazio del 2027    VIDEO",
       "sintesi": "Anche Plato, cacciatore di sosia della Terra. Neo Surveyor contro gli asteroidi pericoosi",
@@ -26,7 +86,7 @@
       "pubblicato_iso": "2027-01-02T08:54:44+00:00"
     },
     {
-      "id_fonte": 3,
+      "id_fonte": 9,
       "importante": false,
       "titolo": "Addio a Baldassare «Rino» Di Bartolo, il fisico trapanese che portò Trapani ai vertici della scienza mondiale - TrapaniOggi.it",
       "sintesi": "",
@@ -36,7 +96,7 @@
       "pubblicato_iso": "2027-01-02T08:35:43+00:00"
     },
     {
-      "id_fonte": 4,
+      "id_fonte": 10,
       "importante": false,
       "titolo": "Quando la conoscenza scientifica si \"blocca\" sulla soglia del mercato. - Vietnam.vn",
       "sintesi": "",
@@ -46,7 +106,7 @@
       "pubblicato_iso": "2027-01-02T08:25:02+00:00"
     },
     {
-      "id_fonte": 5,
+      "id_fonte": 11,
       "importante": false,
       "titolo": "La collaborazione promuove la ricerca scientifica di rilievo tra gli studenti. - Vietnam.vn",
       "sintesi": "",
@@ -56,7 +116,7 @@
       "pubblicato_iso": "2027-01-02T02:41:08+00:00"
     },
     {
-      "id_fonte": 6,
+      "id_fonte": 12,
       "importante": false,
       "titolo": "\"La ricerca? La facciamo per passione, pur nelle difficoltà. Auguri per un 2027 luminoso e stabile\" - RaiNews",
       "sintesi": "",
@@ -64,71 +124,11 @@
       "fonte": "RaiNews",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVlsdnFnUFRxS0ZEUWc4ZXAydUVNOVNPN01DaEswRHlock42YU9JVTFHV093eHVMVENvNUd5SUpuOFBhejFBSXkxZk5HcDd1Mkw1OXdSSVdmRFBaRjZLRUQ0OXVhNGJKTDZPSENZaGE0R2ZoQjZnQi14S1BlT1psLUluUlhJVGRIel9BeHpxallyNUdaTFgxaEd4WnA2VEFmR3lwN3FReS1IUzJEQUZGak52NUtQeEdsMVhDXzBkYmhBNjNINnltZkJZUlZjdS10OTZoYWxNSdIB3AFBVV95cUxPZVl1b3B1bkswVk1ZUnNpWGxLampKUHRJTzFudlluZUlBa1JNRFRkR3Q3ME1GNGdIWlFjZkhrb1VqQm8teUJUYlBMMEl5ZEtUOWVtbFlRdUwwUzdsRHBwVjU4UjVQemttZjlNcXJ2RXl3S0NGZ253b1c3LVJEZ2ZoMU5nbTlTOWdUUlo5bWYyVG5yMk1SLUFyTkw4NE9KWTExX0JsYlkzMEJJSjVFMzdkMVJrM1p0aVR2c2JXYXBuNzJfRDUwOWxRdEFBQ1U3QlF1SzdsUFB0d3c3clBW?oc=5",
       "pubblicato_iso": "2027-01-01T15:02:00+00:00"
-    },
-    {
-      "id_fonte": 7,
-      "importante": false,
-      "titolo": "Why the world’s best coffee could taste worse in the future",
-      "sintesi": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
-      "pubblicato_iso": "2027-01-01T14:09:49+00:00"
-    },
-    {
-      "id_fonte": 8,
-      "importante": false,
-      "titolo": "CERN may have just uncovered the hidden structure of empty space",
-      "sintesi": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
-      "pubblicato_iso": "2027-01-01T13:46:05+00:00"
-    },
-    {
-      "id_fonte": 9,
-      "importante": false,
-      "titolo": "For the first time, scientists pinpoint two types of brain cells linked to depression",
-      "sintesi": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
-      "categoria": null,
-      "fonte": "All Top News -- ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-      "pubblicato_iso": "2027-01-01T12:53:41+00:00"
-    },
-    {
-      "id_fonte": 10,
-      "importante": false,
-      "titolo": "NASA, il 2026 in video : un anno di esplorazione spaziale, ricerca e innovazione - Rivista SRM",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Rivista SRM",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFJkcTRCemtyV19aSWFaZk1meHBIQVM3dVREZ2hxVExMd3JDaklacjB2bjN3UmhOb2s4bFRfQUw0eXh5OGVCeF9uSGNmSE1EdUw4LURiMFVRbUNsMVpIbzB2RHEySndDMjN1NW91Q01MaERwd2c5YU1wSVl0emlpYnM2aFJ5UGNkNm54ZXpNOXNuZUpralM5Z2Y4RXBnYTRjdUkwZm5pc3dhNmZ0aGtHVkQ4Yw?oc=5",
-      "pubblicato_iso": "2027-01-01T11:07:15+00:00"
-    },
-    {
-      "id_fonte": 11,
-      "importante": false,
-      "titolo": "Chau Van Tao, l'insegnante del popolo: 42 anni dedicati a coltivare l'amore per la scienza. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWGpOTnN0a3BjVmpvRFdRTWhNcXVVaUtiM0tWZjFQQlpDUzdLLTIzR1FEUExGQUFOZi1MNGRaSURUQXo5NGJpMHVzV2ZDTjN0VE13VlJScTJidVN6ZFd5ZWZOLUlHNF9YVzJ0VzhYQlZaUnBPaFBDTWpZZzNyX1FSWjhockVYZk9nOERpbEZ2bkE0YTA?oc=5",
-      "pubblicato_iso": "2027-01-01T07:50:51+00:00"
-    },
-    {
-      "id_fonte": 12,
-      "importante": false,
-      "titolo": "Accoglienza dell'Anno della Capra 2027: uno sguardo alle nuove opportunità per le scienze sociali e umanistiche. - Vietnam.vn",
-      "sintesi": "",
-      "categoria": null,
-      "fonte": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXEtNDF0SGlNdHBKOVllbFdncTMwcWRfd1ktc3l1OFJET2w4eDNGLXNFWVNRVXFKWUk1cHNxb1ZDVDZJdVhISHJWZ0oyaks4eWkwemN4NVVvSmxvYlM1LUR0R21JRlJJTWd4RkNGYmlydmR2QThpRzFqcHRFeldqNzJKbFpEa2VSY3RodFdIQ1VBS3U5ZmJIelZQazVUcy1ZbUE?oc=5",
-      "pubblicato_iso": "2027-01-01T04:49:52+00:00"
     }
   ],
   "ai_ok": false,
   "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (504); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T16:27:10.425152+00:00"
 }

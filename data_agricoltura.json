@@ -1,6 +1,6 @@
 {
-  "aggiornato_alle": "2027-01-02T09:16:28.027667+00:00",
-  "aggiornato_roma": "02/01/2027 10:16",
+  "aggiornato_alle": "2027-01-02T16:27:10.425152+00:00",
+  "aggiornato_roma": "02/01/2027 17:27",
   "tema": "Agricoltura & Viticoltura",
   "solo_rss": true,
   "quadro_giornata": "1. Confermato per il 2026 il regime che consente la tenuta del registro dei trattamenti fitosanitari in formato cartaceo, offrendo maggiore flessibilità agli agricoltori. 2. La Regione Umbria stanzia 500mila euro per sostenere la tecnologia e il risparmio idrico nei vigneti, puntando su una maggiore sostenibilità. 3. Le festività di fine anno registrano un forte protagonismo dei vini e delle etichette DOP e IGP italiane sulle tavole.",
@@ -13,7 +13,7 @@
       "categoria": null,
       "fonte": "PadovaOggi",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUZWZVFoX2o2NWlxSzlBTUViU1FPZVZhbXVDYnVyVS1vU0tVQTlkMkVJSmFydjdMT1RzbGRkWGNZN05tTXhBS1Fja2lpOVluUTVPWlNzVlJTcXVPWDJIdnVhSlBsMjRfQk5NRU5VVUhjdXVUNE9Jd0NFVy1xSGZYVGczVFBCTmZpV0ZV?oc=5",
-      "pubblicato_iso": "2027-01-02T09:14:07+00:00"
+      "pubblicato_iso": "2027-01-02T15:17:27+00:00"
     },
     {
       "id_fonte": 2,
@@ -130,5 +130,5 @@
   "stato_ai": "Nessun modello AI disponibile (gemini-3.8-flash: sovraccarico (503); gemini-3.5-flash: sovraccarico (503); gemini-3.5-flash-lite: sovraccarico (503))",
   "modello_ai": "gemini-3.5-flash-lite",
   "ai_aggiornato_alle": "2027-01-01T12:55:08.717497+00:00",
-  "ai_ultimo_tentativo_alle": "2027-01-02T09:16:28.027667+00:00"
+  "ai_ultimo_tentativo_alle": "2027-01-02T16:27:10.425152+00:00"
 }
